@@ -1,0 +1,2477 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "97e467e3-6ead-44bc-86c5-907954ecf104",
+  "title": "Dyatlov Pass",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "parent": "SBF 1.0 parent: “THE DYATLOV PASS CASE BRAIN” — the Elsewhere book dyatlov-brain.html / dyatlov.case.brain in the live repository VeritasO/mystery-brains (fetched live from GitHub at build time; the local tree is stale and was not used). This 2.0 genesis is minted from it, refreshed against the record through December 2026.",
+    "sources": [
+      "The SBF 1.0 parent book (above), itself built from the 1959 investigation and autopsy record as published, the Investigative Committee’s 2015–2019 review and the Prosecutor General’s 2020 conclusion as reported, and the Dyatlov Foundation’s keeping of the diaries and photographs",
+      "The 1959 record: the criminal case file (the closing decree of 28 May 1959; Churkina’s tent examination; Levashov’s radiological examination) and the autopsy acts of Boris Vozrozhdenny, with his questioning of 28 May 1959 — the injuries of Dubinina, Zolotaryov and Thibeaux-Brignolles restated from the acts exactly",
+      "Gaume & Puzrin, “Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident in 1959,” Communications Earth & Environment 2, 10 (28 January 2021), with its supplementary forensic note; Puzrin & Gaume, “Post-publication careers: follow-up expeditions reveal avalanches at Dyatlov Pass,” Communications Earth & Environment 3, 63 (24 March 2022)",
+      "Refresh to December 2026: the Prosecutor General’s reinvestigation record (the March 2019 slope examinations; the announcement of 11 July 2020, via TASS and Interfax); the January 2023 Kholat Syakhl slab observation (Dyatlovpass.com, April 2023); C. Detry’s forensic objection, open preprint, February 2026; the families’ petitions through June 2026",
+      "Case literature: D. Eichar, Dead Mountain (2013) — its hypothesis labeled as its author presents it; the Dyatlov Foundation archive and the standard secondary literature, cross-checked against each other"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the case. The nine are the subjects: their points come before the event, and the medical record is stated at the record’s own level of detail — findings, not spectacle. Documented fact is filed settled; disputed readings are filed contested with claimant and disputant named; theories are labeled THEORY in their titles and carried at their evidence weight, none presented as proven beyond its standing; the state’s conclusions are labeled OFFICIAL FINDING, with their critics named in the same point. Unknowns are filed as open lacunae. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "kc4EWO6pQxw+KpMTUH6RJ1+hAT9rLNkB+hbPX9MarGABYOGGvAj97WcBRDhoTIoxDC9kQOY7PbVyn8ayApdbBw=="
+  },
+  "preamble": "A sphere brain on the Dyatlov Pass case: the nine first — students and graduates of one institute, a veteran among them, and the tenth who turned back and lived; the road north by train, lorry, and ski to a Grade III route’s last camp; the mountain, its name, its slope, and its disputed weather; the night itself — the cut canvas, the walking footprints, the cedar, the fire, the line back uphill, the den in the ravine; the evidence at the record’s own level of detail, the injuries stated exactly as the 1959 medical record states them; the investigation that closed on ‘a compelling natural force’; the theories at their evidence weights — the slab avalanche modeled, tested, answered, and objected to, the winds, the infrasound, the military claims — and the state’s avalanche verdict of 2020 with its critics named; and the long memory of the case, kept by a foundation, a prosecutor, two journals, and the families’ unclosed file. This brain does not say what happened on that slope. It organizes what is documented, and labels the rest.",
+  "core": {
+    "id": "core",
+    "title": "The case in one breath",
+    "text": "In the last week of January 1959, ten young skiers of the Ural Polytechnical Institute — students and graduates, led by 23-year-old Igor Dyatlov — set out on the hardest grade of winter expedition their country certified, bound for Mount Otorten in the far northern Urals. One, Yuri Yudin, turned back ill on the second day, and lived. The nine who went on were last seen by their own cameras digging a tent platform into the open slope of Kholat Syakhl in blowing snow, and last heard in their own hand in a joke newspaper they made that evening. In the night, something drove them out of the tent through cuts made from inside, down 1.5 kilometres of dark slope in socks and underwear, in a storm, in cold that kills. Six died of hypothermia; three died of injuries a forensic expert compared to a car crash and said no human hands could have made. The 1959 investigation closed with the words ‘a compelling natural force.’ The state has since concluded, twice, that it was an avalanche; a 2021 physics study showed how a small slab of snow could have done it. The families and many researchers still dispute it. No one was there. This brain holds what the record holds — beginning, as it should, with the nine themselves."
+  },
+  "rings": [
+    {
+      "id": "timeline",
+      "name": "TIMELINE"
+    },
+    {
+      "id": "the-nine",
+      "name": "THE NINE"
+    },
+    {
+      "id": "the-mountain",
+      "name": "THE MOUNTAIN"
+    },
+    {
+      "id": "the-night",
+      "name": "THE NIGHT"
+    },
+    {
+      "id": "the-evidence",
+      "name": "THE EVIDENCE"
+    },
+    {
+      "id": "theories",
+      "name": "THEORIES"
+    },
+    {
+      "id": "the-memory",
+      "name": "THE MEMORY"
+    }
+  ],
+  "memories": [
+    {
+      "id": "t-sverdlovsk",
+      "ring": "timeline",
+      "title": "A Grade III winter",
+      "text": "The group formed at the Ural Polytechnical Institute in Sverdlovsk for the hardest undertaking Soviet sport tourism certified: a Grade III ski expedition, the highest grade then given, requiring a route of some 300 kilometres through the far northern Urals in February. Its leader, Igor Dyatlov, 23, assembled nine others — fellow students and graduates, eight men and two women, every one an experienced Grade II hiker. The city route commission approved the plan, and on 23 January 1959 the group was issued its route book. Documents later found in their tent suggest the expedition was named for the 21st Congress of the Communist Party, then in session — ten young citizens of 1959, going north with the state’s blessing and their institute’s flag.",
+      "status": "settled",
+      "sources": [
+        "The 1959 case file: route book and route-commission record; Dyatlov Foundation archive"
+      ]
+    },
+    {
+      "id": "t-route",
+      "ring": "timeline",
+      "title": "The route as planned",
+      "text": "The plan the route book carried: north by train and lorry to Vizhai, the last settlement; then on skis up the frozen Lozva and its tributary the Auspiya; over the pass at the head of the valley; a climb of Mount Otorten, the route’s summit; and the long ski home to Vizhai, where Dyatlov would send a telegram to the institute’s sports club — expected by about 12 February, with his own warning that it might come later. Some 300 kilometres in all, in the deep cold of the northern Ural winter, by a party that had done such things before. The route was never completed. Its unskied middle — the pass, the summit, the road home — is the space the rest of this brain stands in.",
+      "status": "settled",
+      "sources": [
+        "The 1959 case file: route book; the Dyatlov Foundation’s route reconstruction"
+      ]
+    },
+    {
+      "id": "t-ivdel",
+      "ring": "timeline",
+      "title": "North by train and lorry",
+      "text": "They travelled as expeditions travelled: by train to Ivdel, arriving in the early morning of 25 January, then on the 26th by lorry to Vizhai — the last inhabited settlement on the road north, a village of log houses at the edge of the taiga. Beyond Vizhai there were no more villages: only river ice, forest, the abandoned camps of geologists, and the hunting country of the Mansi. The group’s cameras record the journey north in the expedition’s own cheerful register — young faces at train windows, skis and packs loaded on a truck, the road running out.",
+      "status": "settled",
+      "sources": [
+        "The group diaries and expedition photographs, Dyatlov Foundation archive"
+      ]
+    },
+    {
+      "id": "t-trek",
+      "ring": "timeline",
+      "title": "Up the Lozva",
+      "text": "On 27 January the ten shouldered their packs and skied out of Vizhai toward Otorten, following the frozen Lozva river. They were heavily laden and practised: a big tent made of two tents sewn together, Dyatlov’s own collapsible stove, food for weeks, five cameras, and diaries — the group diary and several personal ones — in which the road north still survives in their own words. Nothing in those pages, or in the photographs of grinning skiers in deep snow, suggests anything but a strong party moving well through country it understood.",
+      "status": "settled",
+      "sources": [
+        "The group diaries; expedition photographs; Dyatlov Foundation archive"
+      ]
+    },
+    {
+      "id": "t-farewell",
+      "ring": "timeline",
+      "title": "The farewell at Second Northern",
+      "text": "On 28 January, at the abandoned geological settlement called Second Northern, Yuri Yudin turned back. He had rheumatism and a congenital heart defect, and knee and joint pain had made the march impossible for him; the decision was medical, mutual, and final. A photograph from that morning — Yudin embracing Lyudmila Dubinina in farewell, Dyatlov looking on — became the expedition’s most reproduced image: the moment the ten became nine, and the moment, though no one could know it, that its only survivor was chosen. Yudin carried the news of the parting home with him. He carried the nine with him for the rest of his life.",
+      "status": "settled",
+      "sources": [
+        "Expedition photographs; Yudin’s later testimony; Dyatlov Foundation archive"
+      ]
+    },
+    {
+      "id": "t-auspiya",
+      "ring": "timeline",
+      "title": "The Auspiya valley",
+      "text": "For two more days the nine skied up the Auspiya river, a tributary of the Lozva, through birch and pine forest in deep snow. The diaries and the film from these days show the expedition’s ordinary happiness: loads redistributed, skis repaired, birthdays noted — Yuri Doroshenko had turned 21 on 29 January, on the march. They were moving at the pace the plan assumed, and on 31 January they reached the edge of the highland below the pass, where the forest thins and the open slopes begin.",
+      "status": "settled",
+      "sources": [
+        "The group diaries; expedition photographs"
+      ]
+    },
+    {
+      "id": "t-storage",
+      "ring": "timeline",
+      "title": "The storage pit",
+      "text": "On 31 January, in a wooded valley at the edge of the highland, the group built a storage pit — a labaz — and cached the surplus food and equipment they would need on the way back but not on the climb over the pass. It was the practised act of people planning a return: lighter packs for the high ground, a stocked camp waiting below. The group diary’s last entry is dated this day. What was written on the climb the next day, if anything was written, has not survived — the record of the expedition in its own words stops here, at the edge of the trees, with everything still in order.",
+      "status": "settled",
+      "sources": [
+        "The group diary (last entry, 31 January 1959); the 1959 search record"
+      ]
+    },
+    {
+      "id": "t-climb",
+      "ring": "timeline",
+      "title": "The climb toward the pass",
+      "text": "On 1 February the nine climbed toward the pass between the Auspiya valley and the headwaters of the Lozva, meaning to cross and camp on the far side. The weather worsened as they rose — snowstorm, wind, falling visibility. In the murk they deviated west of the intended line and came up, not through the pass, but onto the open eastern slope of Kholat Syakhl itself, some ten kilometres short of Otorten. When they understood where they were, the light was going and the storm was up. The decision they made next is the last decision of theirs the record holds.",
+      "status": "settled",
+      "sources": [
+        "The 1959 investigation’s reconstruction; the search record; Dyatlov Foundation route studies"
+      ]
+    },
+    {
+      "id": "t-camp",
+      "ring": "timeline",
+      "title": "Camp on the open slope",
+      "text": "They camped where they stood: on the open slope, in the wind, rather than descend about a kilometre and a half to the shelter of the forest below. It has been second-guessed for sixty years, and it was not madness — camping high kept the altitude they had won and the next day’s line over the pass, and this group had the stove, the tent, and the experience for an exposed bivouac. Yuri Yudin, who knew Dyatlov’s mind, said it plainly years later: ‘Dyatlov probably did not want to lose the altitude they had gained, or he decided to practice camping on the mountain slope.’ They dug a platform into the snow, cut level into the slope, and pitched the big tent on it.",
+      "status": "settled",
+      "sources": [
+        "Yudin’s later statements; the 1959 search record (the platform and tent site)"
+      ]
+    },
+    {
+      "id": "t-newspaper",
+      "ring": "timeline",
+      "title": "The Evening Otorten",
+      "text": "That evening, in the tent, the nine produced the first issue of a satirical wall newspaper — the ‘Evening Otorten,’ dated 1 February 1959 — with jokes, a quiz, and mock-scientific proceedings, the humour of tired people amusing themselves in a warm tent. Searchers found it weeks later among their belongings. It is the last document of the expedition: evidence, as strong as paper can give, that on the final evening nothing was wrong — no fear, no quarrel, no foreboding that any of them set down. After the newspaper, the record of the nine in their own words ends. Everything else that is known of that night was reconstructed from snow, canvas, and bodies.",
+      "status": "settled",
+      "sources": [
+        "The Evening Otorten, recovered from the tent; Dyatlov Foundation archive"
+      ]
+    },
+    {
+      "id": "t-silence",
+      "ring": "timeline",
+      "title": "The telegram that never came",
+      "text": "Dyatlov had agreed to send a telegram to the institute’s sports club as soon as the group returned to Vizhai — expected by about 12 February, though he had warned Yudin it might take longer. The 12th passed in silence. At first there was no alarm: winter expeditions ran late as a matter of course, and the club waited. But the silence lengthened past anything weather could explain, and on 20 February the relatives of the nine demanded a rescue. Only then did the machinery begin to move — eight days after the telegram was due, nineteen days after the night on the slope.",
+      "status": "settled",
+      "sources": [
+        "The 1959 case file; Dyatlov Foundation chronology"
+      ]
+    },
+    {
+      "id": "t-search-begins",
+      "ring": "timeline",
+      "title": "The search begins",
+      "text": "The first rescue parties were the group’s own world: volunteer students and teachers of the institute, skiers who knew the country and the nine by name. The army and the militsiya followed, with aircraft and helicopters, and Mansi hunters who knew the valleys joined the ground parties. They searched a large, white, silent map with almost nothing to go on — the route book’s line, the storage pit, and hope. On 25 February one party picked up the group’s ski tracks; on 26 February, working up toward the pass, a party found the tent.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record; searchers’ testimony"
+      ]
+    },
+    {
+      "id": "t-search-parties",
+      "ring": "timeline",
+      "title": "The search and its organization",
+      "text": "The search grew into one of the largest the Soviet north had mounted for a tourist party: student and teacher volunteers of the institute at its core, soldiers, militsiya, Mansi hunters and trackers, dog teams, and aircraft quartering the valleys. Its field direction fell to men of the group’s own world — Yevgeny Maslennikov, a master of sport in tourism, among the search’s leading organizers, with the student Boris Slobtsov leading one of the ground parties. It was Slobtsov’s party that found the tent, and the student Mikhail Sharavin who is usually named as the first man to reach it. The searchers were not strangers reading a file: they were friends, classmates, and fellow hikers, looking for people they knew, in country some of them had skied with the nine. That fact colours every page of testimony they left.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record; searchers’ testimony and later interviews"
+      ]
+    },
+    {
+      "id": "n-dyatlov",
+      "ring": "the-nine",
+      "title": "Igor Dyatlov — the leader",
+      "text": "Igor Alekseyevich Dyatlov was 23, a radio-engineering student, and the reason the expedition existed: he conceived the route, won its approval, and assembled the party. He was a maker as much as a walker — the lightweight collapsible stove the group carried into the Urals was his own design and construction, and among Sverdlovsk tourists he was known for building the gear others merely bought. He had led hard trips before and was trusted. On the slope he was found lowest of the three who died climbing back toward the tent. The pass and the case carry his name; the record should carry the rest of him too: an engineer, a builder, a leader of 23.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; the 1959 case file"
+      ]
+    },
+    {
+      "id": "n-zina",
+      "ring": "the-nine",
+      "title": "Zinaida Kolmogorova — the diarist",
+      "text": "Zinaida Alekseyevna Kolmogorova — Zina — was 22, a student, and among the most experienced hikers in the party, with hard expeditions behind her and the steadiness they teach. She kept a personal diary on the march, one of the voices in which the road north survives. She was found highest of the three on the slope — about 630 metres from the cedar, on the line back to the tent — having climbed further toward it, alone in the dark and the storm, than anyone. The record of her death is a record of direction: she died going back for the camp, and for whoever might still be saved by what it held.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; Kolmogorova’s diary; the 1959 search record"
+      ]
+    },
+    {
+      "id": "n-lyuda",
+      "ring": "the-nine",
+      "title": "Lyudmila Dubinina — the youngest",
+      "text": "Lyudmila Aleksandrovna Dubinina — Lyuda — was 20, the youngest of the nine, a student who kept a diary and laughed in half the expedition’s photographs. On an earlier expedition she had been accidentally shot in the leg and had to be carried out by her companions; she healed, and came back to the mountains — the measure of her is in that return. She is the girl in the farewell photograph, embracing Yudin on the last morning the group was ten. She was found in the stream in the ravine, one of the three whose injuries the medical record could not explain by cold. Her death is the case’s hardest page; this brain keeps her life on the page before it.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; Dubinina’s diary; expedition photographs"
+      ]
+    },
+    {
+      "id": "n-kolevatov",
+      "ring": "the-nine",
+      "title": "Alexander Kolevatov — the physicist",
+      "text": "Alexander Sergeyevich Kolevatov was 24, a physics student, methodical and quiet in the diaries’ background, keeping one of his own. Before returning to study he had worked at a closed research institute in Moscow — a plain fact of his biography that later writers would build spy theories upon; the fact is documented, the theories are labeled theories in this brain’s THEORIES ring, and nothing in his conduct on the march was ever questioned by anyone who was there. He was found in the ravine, lying against Zolotaryov with his arms around him — in the end, the record shows, the four in the forest were still taking care of each other.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; Kolevatov’s diary; the 1959 case file"
+      ]
+    },
+    {
+      "id": "n-krivonishenko",
+      "ring": "the-nine",
+      "title": "Georgiy Krivonishenko — the engineer",
+      "text": "Georgiy Alekseyevich Krivonishenko — Yura to his friends — was 23, a construction-engineering graduate working on the great building projects of the Urals. He had worked at the Chelyabinsk-40 plutonium complex, and had been in the zone of the 1957 Kyshtym disaster in its aftermath: the documented fact most often proposed, decades later, as the ordinary source of the radiation found on a few of the group’s garments. One of the expedition’s cameras was his; its negatives survived him in an investigator’s private archive and came home to the Dyatlov Foundation in 1997. He was found at the cedar, by the fire, with burns the autopsy laid to his closeness to it.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; the 1959 autopsy act; the radiological examination"
+      ]
+    },
+    {
+      "id": "n-doroshenko",
+      "ring": "the-nine",
+      "title": "Yuri Doroshenko — twenty-one on the march",
+      "text": "Yuri Nikolayevich Doroshenko was a student and an experienced hiker who turned 21 on 29 January 1959 — three days before the last camp, in the middle of the Auspiya valley, as far from a birthday table as a young man can be. The expedition photographs show him as they show all of them: working, joking, at ease in the cold. He was found at the cedar beside Krivonishenko, the two of them in their underwear by the remains of the fire — the pair the record judges to have died first, whose clothing the survivors later took in the attempt to live. He had been on the mountain four days as a 21-year-old. The record gives him back his age on purpose.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; the group diary; the 1959 search record"
+      ]
+    },
+    {
+      "id": "n-slobodin",
+      "ring": "the-nine",
+      "title": "Rustem Slobodin — the mandolin",
+      "text": "Rustem Vladimirovich Slobodin was 23, a graduate working as an engineer, and the expedition’s musician: he carried a mandolin up the Lozva, weight no quartermaster would approve and no one begrudged — the measure of what this group thought an expedition was for. He was found on the slope between the cedar and the tent, about 480 metres from the fire, in the line of the three who died climbing back. His autopsy recorded a small crack in the skull, judged not fatal — he died, as the five others on the open mountain did, of the cold. The mandolin came down with the belongings. The music is part of the record too.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; the 1959 autopsy act; the search record"
+      ]
+    },
+    {
+      "id": "n-thibeaux",
+      "ring": "the-nine",
+      "title": "Nikolai Thibeaux-Brignolles — the humorist",
+      "text": "Nikolai Vladimirovich Thibeaux-Brignolles was 23, a construction graduate working as an engineer, remembered in the group’s recollections for his humour — the expedition’s joker, with a French surname inherited from a distant ancestor that made him sound like a character in a novel he would have enjoyed. The last, blurred, endlessly argued-over frame of film is attributed to his camera. He was found in the ravine with the case’s gravest single injury: a major fracture of the skull, the wound the forensic expert set beside the chest injuries of Dubinina and Zolotaryov as beyond the strength of human hands. The jokes and the injury are both in the record. This brain lists the jokes first, as his friends would have.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; the 1959 autopsy act"
+      ]
+    },
+    {
+      "id": "n-zolotaryov",
+      "ring": "the-nine",
+      "title": "Semyon Zolotaryov — the veteran",
+      "text": "Semyon Alekseyevich Zolotaryov — Sasha, as he asked to be called — was 38, fifteen years older than anyone else in the tent: a decorated veteran of the Great Patriotic War and a professional tourism instructor, assigned first to another expedition and transferred to Dyatlov’s late. His age, his late arrival, and his camera made him, for later writers, the group’s mystery man; his family knew him simply as their Semyon. He was found in the ravine wearing two wristwatches, a camera around his neck, with multiple fractured ribs. In 2018 his grave was opened and DNA confirmed what his family had never doubted: the man in it is Semyon Zolotaryov. His birthdate is given as 1 February in current references and 2 February in older ones — either way, he died within a day of his 38th birthday.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; the 1959 autopsy act; the 2018 exhumation record"
+      ]
+    },
+    {
+      "id": "n-yudin",
+      "ring": "the-nine",
+      "title": "Yuri Yudin — the tenth, who lived",
+      "text": "Yuri Yefimovich Yudin was 21 when joint pain and a weak heart turned him back at Second Northern on 28 January 1959 — the illness that made him the expedition’s sole survivor and, for the remaining 54 years of his life, its witness and mourner-in-chief. He identified the belongings, knew which mitten was whose, answered investigators and journalists for half a century, and never stopped asking the question his survival entitled him to ask. He died on 27 April 2013, aged 75; a memorial plaque to him stands in Solikamsk. Every account of the nine, including this one, exists partly because the tenth man lived to insist they be remembered as people.",
+      "status": "settled",
+      "sources": [
+        "Dyatlov Foundation biographical record; Yudin’s testimony and interviews"
+      ]
+    },
+    {
+      "id": "m-kholat",
+      "ring": "the-mountain",
+      "title": "Kholat Syakhl — the name",
+      "text": "The mountain’s name is Mansi: Kholat Syakhl, conventionally translated ‘Mountain of the Dead.’ The translation has done atmospheric work for the legend, so the record should be plain: the name predates 1959, and the sober explanation of it is that the summit country was dead for hunting — barren, game-poor, a place the Mansi crossed rather than used. The claim that the Mansi shunned it as cursed is folklore layered on afterward. Nine people did die there, in the end; but they died under a name that meant an empty hunting ground, not a prophecy.",
+      "status": "settled",
+      "sources": [
+        "Mansi place-name record; Dyatlov Foundation studies"
+      ]
+    },
+    {
+      "id": "m-otorten",
+      "ring": "the-mountain",
+      "title": "Otorten, the goal",
+      "text": "Ten kilometres north of the tent stood the expedition’s goal: Mount Otorten, the summit the Grade III route was built around. The group never reached it; the pass they were crossing runs between the Auspiya and the Lozva, short of the mountain. A folk etymology of the Mansi name — ‘do not go there’ — circulates in the literature and is repeated in almost every retelling. It is carried in this brain as what it is: a folk etymology, contested as linguistics, that survives because the story makes it feel true. The mountain’s real name for the group was simpler. It was the finish line.",
+      "status": "contested",
+      "sources": [
+        "Mansi place-name record; the route book; the case literature"
+      ]
+    },
+    {
+      "id": "m-mansi-land",
+      "ring": "the-mountain",
+      "title": "Mansi land",
+      "text": "The valleys the group skied were the ancestral country of the Mansi — reindeer herders and hunters whose camps, trails, and sacred places lay across the northern Urals, and who knew this ground the way the students knew their institute. When the search came, Mansi men joined it — the hunter Stepan Kurikov among the search leaders — and Mansi knowledge of the valleys guided the parties. That the investigation’s first suspicion fell on the Mansi anyway, and how the record itself cleared them, is told in THE EVIDENCE. The mountain was never empty land. It was somebody’s home country, and the nine were guests on it, as their diaries’ respectful interest in Mansi life quietly shows.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record; Mansi testimony in the case file"
+      ]
+    },
+    {
+      "id": "m-slope",
+      "ring": "the-mountain",
+      "title": "The slope above the tent",
+      "text": "CONTESTED TERRAIN — the ground itself is part of the argument. The slope where the tent stood averages, by the 2021 study’s reconstruction, about 23 degrees — gentler than the 30 degrees at which snow slabs usually release, which is why an avalanche was doubted for sixty years. But the slope is not smooth: it is built of rock steps four to six metres high, and Gaume and Puzrin reconstruct a buried weak layer following steeper buried ground — locally at least 28 degrees — directly above the tent. Other researchers answer that the ridge-top wind scours snow off that side rather than loading it. Both readings of the same hillside are in the record; the brain does not settle the hillside.",
+      "status": "contested",
+      "sources": [
+        "Gaume & Puzrin, Communications Earth & Environment (2021) and the 2022 follow-up; the critics’ literature"
+      ]
+    },
+    {
+      "id": "m-weather",
+      "ring": "the-mountain",
+      "title": "The weather that night",
+      "text": "What the weather was on the night of 1–2 February is known only by reconstruction, and the reconstructions are carried here side by side. The 1959 summaries describe a storm with temperatures about −25 to −30 °C. The Investigative Committee’s 2015–2019 review, reconstructing from meteorological records, gives hurricane-force winds of 20–30 metres per second and temperatures reaching −40 °C. The reinvestigation’s commissioned microclimate study put a north-west wind of 8 metres a second, gusting to 30, over the slope, and the snow cover above the tent site at more than 150 centimetres deep. No instrument stood on that slope that night; the nearest stations were far away, and every figure here is a model of the night, not a measurement of it. What is certain is the contrast the reviewers stress: the searchers who reached the slope three weeks later worked in far calmer weather, and judged the campsite by the mountain in its mild mood — not in the mood that had killed.",
+      "status": "contested",
+      "sources": [
+        "The 1959 case summaries; the Investigative Committee review (2015–2019); Pigol’tsyna’s commissioned microclimate study (2019)"
+      ]
+    },
+    {
+      "id": "m-tent",
+      "ring": "the-mountain",
+      "title": "The tent",
+      "text": "The tent was the group’s own construction: two standard tents sewn into one long shelter for ten, with Dyatlov’s collapsible stove slung inside — a proven design that had served on earlier expeditions, warm enough to sit in shirt sleeves while the storm worked outside. On the last afternoon they dug a platform for it into the slope, cutting down through the snow to level ground: an ordinary, correct piece of mountaineering. Hold the detail. Sixty-two years later, two Swiss physicists would build their whole explanation on that cut — on what it did to the layers of snow above the sleepers’ heads. The cut is documented. What it did is theory, and it is labeled theory where this brain tells it.",
+      "status": "settled",
+      "sources": [
+        "The 1959 case file; searchers’ testimony; the tent examination"
+      ]
+    },
+    {
+      "id": "m-forest",
+      "ring": "the-mountain",
+      "title": "The forest below",
+      "text": "A kilometre and a half below the tent, down the slope to the north-east, the open mountain gives way to forest — the treeline the footprints would make for in the night. At its edge stood the great Siberian cedar of the record, and beyond it the ground falls into a ravine where a stream runs under the snow. The forest was the mountain’s shelter: out of the wind, with firewood, with snow deep enough to dig into. Everything the nine did after leaving the tent, as the record reconstructs it, was aimed at this strip of trees. They reached it. It was not enough, in that cold, with what they were wearing — but the aiming was right, and the record shows them aiming.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record; the case geography"
+      ]
+    },
+    {
+      "id": "m-lozva",
+      "ring": "the-mountain",
+      "title": "The Lozva and its valley",
+      "text": "The Lozva is the river of the whole story: rising on the eastern slopes of the northern Urals and running south-east to join the Tavda, it was the expedition’s road north — skied on its ice from Vizhai — and the forest below the tent stands in the valley of its headwaters. The stream in the ravine, where the last four were found, is one of its young tributaries. The geography is the case’s quiet skeleton: a river road in, a high pass at its head, an open slope above the treeline, and a wooded ravine a kilometre and a half below the camp. Every movement of the last night, and of the search that followed, runs on that skeleton.",
+      "status": "settled",
+      "sources": [
+        "The case geography; the route book; Dyatlov Foundation maps"
+      ]
+    },
+    {
+      "id": "m-pass",
+      "ring": "the-mountain",
+      "title": "The pass that took his name",
+      "text": "The pass over the ridge now bears Dyatlov’s name — Dyatlov Pass — though the tent stood on the slope of Kholat Syakhl, some 1,700 metres from the pass itself, and the name has gently mislocated the event ever since. A rock outcrop near the site serves as the memorial, carrying the group’s portrait in relief. Names are how the living file the dead; this brain notes the filing error for the same reason it notes the rest: the record deserves to be read exactly. The nine did not die at Dyatlov Pass. They died on the eastern slope of Kholat Syakhl, short of Otorten, in Mansi country, in a storm.",
+      "status": "settled",
+      "sources": [
+        "The case geography; the memorial record"
+      ]
+    },
+    {
+      "id": "ni-digging",
+      "ring": "the-night",
+      "title": "The last frames",
+      "text": "The expedition’s cameras were recovered from the tent and the storage, and their final frames are the last certain sight of the nine alive: the group at work on the slope in blowing snow and flat, failing light, digging the platform, hauling snow, raising the big tent. There is no drama in them. They show practised people doing a practised thing competently, in weather that was bad but not beyond them. Everything argued since — every theory of panic, terror, or flight — has to begin from these frames: at the last moment the record can see, nothing was wrong.",
+      "status": "settled",
+      "sources": [
+        "The expedition films, recovered 1959; Dyatlov Foundation archive"
+      ]
+    },
+    {
+      "id": "ni-frame",
+      "ring": "the-night",
+      "title": "The last frame",
+      "text": "CONTESTED — one blurred frame, three readings. The final exposure on the film attributed to Thibeaux-Brignolles’ camera is a blur of bright shapes on darkness. It has been read as lights in the sky over the slope — and built into the military-test and UFO literature as the group’s own photograph of what came for them. It has been read, by skeptics, as an out-of-focus shot of the camp itself by flashlight, or as an accidental exposure of no subject at all. No reading commands agreement, and the frame’s provenance within the roll is itself part of the dispute. The brain carries it as what it demonstrably is: a blurred frame, taken at the end of a roll of film, by a man who died that night.",
+      "status": "contested",
+      "sources": [
+        "The expedition films; the case literature on the final frame"
+      ]
+    },
+    {
+      "id": "ni-evening",
+      "ring": "the-night",
+      "title": "Inside the tent that evening",
+      "text": "What the evening inside the tent was like is known only from what the searchers found three weeks later — this point is that reconstruction, labeled as such. They found a camp in order: boots and outer clothing set aside, food laid out, the stove’s remains, money and documents untouched, the Evening Otorten fresh-written, diaries and cameras at hand. Nothing was overturned; nothing suggested haste, quarrel, or fear at any point in the evening. Nine people had eaten, joked in print, and settled to sleep in a warm tent on a cold mountain, exactly as they had done a dozen times before. The night’s disorder begins at the tent wall — not before it.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record of the tent’s contents (reconstruction, labeled)"
+      ]
+    },
+    {
+      "id": "ni-meal",
+      "ring": "the-night",
+      "title": "The last meal",
+      "text": "The autopsies fixed one hour of the night with unusual precision: the forensic examination found that the nine had died some six to eight hours after their last meal. The meal itself is in the tent record — food laid out for the evening, sliced loin and rusks among the belongings the searchers inventoried. Read together, the two records put the deaths in the deep of the night, hours after the evening in the warm tent — not at its edge. The slab model’s arithmetic leans on this interval: whatever happened at the tent happened long after the platform was dug and the meal eaten, which is why any snow explanation needs a delay, and why the delay became the model’s central problem to solve.",
+      "status": "settled",
+      "sources": [
+        "The 1959 autopsy acts (the six-to-eight-hour finding); the tent inventory; Gaume & Puzrin (2021), supplementary forensic note"
+      ]
+    },
+    {
+      "id": "ni-cut",
+      "ring": "the-night",
+      "title": "Cut from the inside",
+      "text": "The tent was cut open from within. That is not a theory: the forensic examination of the canvas — by the criminalist Henrietta Churkina, for the 1959 investigation — established that the slashes in the tent wall were made from the inside, by a knife, by the people sheltering there. At some point in the night, the nine chose the canvas over the door: they cut their way out through the wall of their own tent and went down the slope into the storm. Why the door would not serve — whether it was blocked, buried, or simply not where the danger seemed to be — is the first of the night’s unanswered questions. That they cut is fact. Everything about why is argument.",
+      "status": "settled",
+      "sources": [
+        "Churkina’s forensic examination of the tent canvas, 1959 case file"
+      ]
+    },
+    {
+      "id": "ni-footprints",
+      "ring": "the-night",
+      "title": "Nine lines of footprints",
+      "text": "From the tent, the searchers followed the night’s clearest sentence: eight or nine sets of footprints in the snow, made by feet in socks, in a single shoe, some bare — leading down the slope, north-east, toward the treeline a kilometre and a half away. They walked. The prints, preserved in a raised, wind-hardened layer, show a group moving at a walking pace, sometimes together, sometimes strung out — not the churned snow of a rout. After some 500 metres, drifting snow covered them. Every theory of that night must walk its nine people down this track at this pace, in this state of dress, in cold between −25 and −40 degrees. Most theories find the walking the hardest part to explain.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record: the footprint evidence and search photographs"
+      ]
+    },
+    {
+      "id": "ni-cedar",
+      "ring": "the-night",
+      "title": "The cedar and the fire",
+      "text": "At the treeline, under the great cedar, the record resumes in detail. A small fire had been built and had burned its time. Beside it lay Krivonishenko and Doroshenko — in their underwear, shoeless; the two the record judges to have died first. The cedar’s branches were broken off up to five metres high, and skin and flesh traces on the trunk told of climbing: someone went up that tree in the dark, high into the branches — to look for the tent’s light, for bearings, for the others; the record shows the climb, not its purpose. From the cedar, the tent was visible in daylight. That night, in storm and darkness, it might as well have been on the moon.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record: the cedar scene"
+      ]
+    },
+    {
+      "id": "ni-two-groups",
+      "ring": "the-night",
+      "title": "Three ways from the cedar",
+      "text": "Below the cedar, the record’s reconstruction divides the nine three ways — a reading of where the bodies lay, labeled as the reconstruction it is. Two died at the fire. Three turned back uphill, toward the tent, and died on the climb. Four went the other way, deeper into the woods, to the ravine, and made their stand there. Nothing in the record shows an order given or a plan agreed; what it shows is a group, in the dark, in killing cold, doing three sensible things at once — keeping a fire, sending for the camp’s shelter and supplies, and digging in where the snow was deep. The division is the night’s second legible act: not a rout, but a party distributing its last strength across every chance it had.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record: the positions of the bodies (reconstruction, labeled)"
+      ]
+    },
+    {
+      "id": "ni-return",
+      "ring": "the-night",
+      "title": "The line back uphill",
+      "text": "Three of the nine died on the open slope, strung out on the line between the cedar and the tent: Dyatlov at about 300 metres from the fire, Slobodin at about 480, Kolmogorova at about 630 — each further from shelter, each facing, in the searchers’ reading of their poses, uphill, toward the tent. The natural reading is the one the record makes: after the first deaths at the fire, three of them tried to climb back to the camp — for the stove, the clothing, the sleeping bags, for everything left in the cut tent — and the cold took them one by one on the way. Kolmogorova got furthest. None of them got there. It is the night’s most legible act: not flight, but a rescue attempt, uphill, in a storm, in socks.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record: the positions on the slope"
+      ]
+    },
+    {
+      "id": "ni-den",
+      "ring": "the-night",
+      "title": "The den in the ravine",
+      "text": "The other four went the other way: deeper into the woods, to the ravine, where they made the thing the record calls the den — a flooring of cut fir branches laid in the snow, with pieces of clothing set on it as insulation, a platform to sit and lie on out of the worst of the cold. They were the best dressed of the nine, and they had taken clothing from the two dead at the fire to be so: Dubinina wore Krivonishenko’s burned, torn trousers, one foot wrapped in a torn jacket. Read it as the record reads it — not ghoulishness but seamanship: the living using everything the mountain left them, methodically, in the dark. Some researchers put the den much closer to the cedar than the 75 metres of the main record; the distance is disputed, and the dispute is carried in this brain’s fact base, not settled here.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record: the den and its flooring; the clothing record"
+      ]
+    },
+    {
+      "id": "ni-stream",
+      "ring": "the-night",
+      "title": "The four in the stream",
+      "text": "The four were not found until 4 May, under up to four metres of snow in the ravine, in and beside the stream that runs beneath it. Dubinina lay in the water itself. Kolevatov lay against Zolotaryov, his arms around him. The May autopsies changed the case: three of the four carried the fatal traumas — the skull, the two crushed chests — that cold alone could not explain, and the whole shape of the mystery, and of this brain, comes from that May morning in the morgue. What position each body was found in, and what the stream had done to them in three months, is stated in THE EVIDENCE at the record’s own level of detail: findings, not spectacle.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record (4 May 1959); the May autopsy acts"
+      ]
+    },
+    {
+      "id": "ni-unknown",
+      "ring": "the-night",
+      "title": "The minutes no record holds",
+      "text": "Between the Evening Otorten and the cut canvas, the record holds nothing: no diary entry, no photograph, no witness, no survivor. Those minutes — what was heard, seen, felt, or feared inside a warm tent on a dark slope — are the space into which every explanation of this case must pour itself, and not one of them can be documented. This brain leaves the space empty on purpose. It is the honest centre of the mystery: nine people, warm and joking at one end of it, cutting their way into a killing storm at the other — and between the two, a silence that sixty years of argument have not filled and that this brain will not fill with invention.",
+      "status": "open",
+      "sources": [
+        "The record itself: the gap is the finding"
+      ]
+    },
+    {
+      "id": "e-tent-found",
+      "ring": "the-evidence",
+      "title": "The tent as they found it",
+      "text": "On 26 February 1959 the search party of Boris Slobtsov — the student Mikhail Sharavin is the man usually named as the first to reach it — found the tent on the slope of Kholat Syakhl. Sharavin’s words: ‘The tent was half torn down and covered with snow. It was empty, and all the group’s belongings and shoes had been left behind.’ Food was laid out; money and documents lay untouched; a flashlight rested on top of the tent. Everything the nine would need to live was inside the shelter they had cut their way out of. The searchers’ bewilderment on that first day is the case in miniature: the scene was orderly, and it made no sense.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record; Sharavin’s testimony"
+      ]
+    },
+    {
+      "id": "e-tent-inventory",
+      "ring": "the-evidence",
+      "title": "What the tent held",
+      "text": "On 28 February the tent’s contents were sorted and inventoried — the searcher Vadim Brusnitsyn, a friend of Kolmogorova and Doroshenko, among those who did the sorting. The inventory is the evening’s negative image: the party’s backpacks; boots and outer clothing; food laid out, sliced loin and rusks among it; Dyatlov’s stove; money and personal documents untouched; diaries and cameras; a flask of medicinal alcohol, unopened; an ice axe standing by the entrance. Almost everything a winter party needs in order to live was inside that tent. Almost none of it went down the slope with the nine. The inventory, more than any single finding, is what makes the exit the case’s central fact: whatever happened, nine experienced people left their shelter, their boots, and their food, in a storm, in the small hours, and did not come back for them.",
+      "status": "settled",
+      "sources": [
+        "The 1959 case file: the tent inventory of 28 February 1959"
+      ]
+    },
+    {
+      "id": "e-churkina",
+      "ring": "the-evidence",
+      "title": "The examination of the canvas",
+      "text": "The tent itself was examined as evidence. The criminalist Henrietta Churkina, working for the 1959 investigation, subjected the canvas to forensic examination in April 1959 and concluded that its cuts — three of them — had been made from the inside, with a knife, by the people sheltering in the tent; the tears and damage of weather were distinguished from the cuts and set apart. Her finding is one of the few in the case that no later party has overturned: the reinvestigations of 2015–2019 and 2019–2020 both begin from it. Everything else about the exit is inference. This is measurement: the nine cut their own way out.",
+      "status": "settled",
+      "sources": [
+        "Churkina’s forensic examination of the tent, April 1959, case file"
+      ]
+    },
+    {
+      "id": "e-first-bodies",
+      "ring": "the-evidence",
+      "title": "The first five",
+      "text": "In the days after the tent, the searchers found five of the nine: Krivonishenko and Doroshenko at the cedar on 27 February, Dyatlov and Kolmogorova on the slope the same day, and Slobodin — under shallow snow, between the other two on the line — on 5 March. The first medical examinations found no injury that could have killed them, and the conclusion for all five was the mountain’s ordinary one: hypothermia — death by cold, in a storm, inadequately dressed. Slobodin’s skull bore a small crack, noted and judged non-fatal. For a few weeks the case, though strange, had a shape: something had frightened them out, and the cold had done the rest. The ravine, when the snow melted enough to search it, broke that shape apart.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record; the March autopsy acts"
+      ]
+    },
+    {
+      "id": "e-first-autopsies",
+      "ring": "the-evidence",
+      "title": "The March findings",
+      "text": "In March 1959 the forensic expert Boris Vozrozhdenny, assisted by Ivan Laptev, examined the first bodies recovered. His verdicts were uniform: death by hypothermia — in the acts’ formula, the action of low temperature. No wound on any of the five could have killed. The one injury of note was Slobodin’s: a fissure in the skull, a crack about six centimetres long, recorded and judged not the cause of his death. The March findings are the case’s baseline: five healthy young people, unmarked by violence, killed by cold they were equipped to survive — because the equipment was in the tent and they were not. Everything the May examinations added stands against this baseline, and the argument of sixty years is, in one sense, the argument between March and May.",
+      "status": "settled",
+      "sources": [
+        "The March 1959 autopsy acts (Vozrozhdenny, with Laptev)"
+      ]
+    },
+    {
+      "id": "e-ravine-found",
+      "ring": "the-evidence",
+      "title": "The ravine, found",
+      "text": "The last four were found by following what the survivors had cut. On 4 May 1959, with the thaw begun, searchers working the woods beyond the cedar followed cut fir branches and scraps of clothing showing at the snow’s surface into the ravine, and probed the deep snow there. They found first the den’s flooring of branches, then the four bodies, under up to four metres of snow, in and beside the stream. The search for the four had run more than two months — probing lines across the slope and the forest, in worsening spring conditions. It ended where the nine’s own woodcutting pointed: the mountain gave back its last evidence along the trail of the survivors’ work.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record (4 May 1959)"
+      ]
+    },
+    {
+      "id": "e-autopsies",
+      "ring": "the-evidence",
+      "title": "The autopsies",
+      "text": "The forensic expert Boris Vozrozhdenny’s findings divide the nine into six and three. Six died of hypothermia. Three died of trauma: Thibeaux-Brignolles, of major damage to the skull; Dubinina and Zolotaryov, of severe fractures of the chest — in Dubinina’s case, with internal bleeding into the heart muscle the recorded cause of death. Vozrozhdenny’s judgment is the pivot of the whole case, and it is quoted, not paraphrased, wherever this brain leans on it: the force required was extremely high, comparable to the force of a car crash — and the fractures came without the external wounds such force usually tears, as if the bodies had been subjected to great pressure. Questioned by the investigator on 28 May 1959, he set the chest fractures beside the trauma of a bomb’s shock wave, and stated the fatal injuries could not have been caused by human beings, ‘because the force of the blows had been too strong and no soft tissue had been damaged.’",
+      "status": "settled",
+      "sources": [
+        "The 1959 autopsy acts; Ivanov’s questioning of Vozrozhdenny, 28 May 1959, case file"
+      ]
+    },
+    {
+      "id": "e-vozrozhdenny",
+      "ring": "the-evidence",
+      "title": "The examiner",
+      "text": "Boris Alekseyevich Vozrozhdenny, forensic medical expert of the Sverdlovsk regional bureau, performed or directed the examinations of all nine — the March autopsies of the first five, with his assistant Ivan Laptev, and the May autopsies of the ravine four. His acts are short by modern standards, and later researchers have argued over their gaps for decades; but his central distinctions have held under every later review, including the state’s own reinvestigations: six deaths by cold, three by a force he compared, in the acts, to a car crash and, in his sworn answers of 28 May 1959, to a bomb’s shock wave — a force, he said, that no human hands could have delivered, because the soft tissues bore no matching damage. He also fixed the night’s clock: Dubinina, he testified, died ten to twenty minutes after her trauma. Every serious account of this case, from the slab model to its forensic objection, is built on — or against — this one examiner’s pages.",
+      "status": "settled",
+      "sources": [
+        "The 1959 autopsy acts; Ivanov’s questioning of Vozrozhdenny, 28 May 1959"
+      ]
+    },
+    {
+      "id": "e-dubinina-injuries",
+      "ring": "the-evidence",
+      "title": "Dubinina — the record, exactly",
+      "text": "The autopsy act of 9 May 1959 records, for Lyudmila Dubinina: fractures of the ribs on both sides — the second, third, fourth and fifth ribs on the right, the second through the seventh on the left — with bleeding into the surrounding tissue; haemorrhage into the heart muscle, in the region of the right ventricle; and up to about a litre and a half of blood in the pleural cavities. A bruise of ten by five centimetres is recorded on the left thigh. The act’s conclusion: death from massive haemorrhage into the right ventricle, with multiple bilateral fractures of the ribs and internal bleeding — the result of an impact of great force, sustained during life. Vozrozhdenny’s later testimony adds the interval: she died ten to twenty minutes after the trauma. The missing tongue and eyes are not in this list of injuries, because the examiner did not record them as injuries; they are carried, with his judgment on them, in the stream’s-work point.",
+      "status": "settled",
+      "sources": [
+        "The autopsy act of Lyudmila Dubinina, 9 May 1959; Vozrozhdenny’s testimony"
+      ]
+    },
+    {
+      "id": "e-zolotaryov-injuries",
+      "ring": "the-evidence",
+      "title": "Zolotaryov — the record, exactly",
+      "text": "The autopsy act of 9 May 1959 records, for Semyon Zolotaryov: fractures of the second through the sixth ribs on the right side, broken in two lines — the pattern the literature calls a flail chest — with bleeding into the surrounding tissue and about a litre of blood in the right pleural cavity; and an open wound on the side of the head. The act records his death as the result of the chest injuries: multiple fractures of the ribs with internal haemorrhage, sustained during life, by the same great force the examiner found in Dubinina’s case. The missing eyes are not in this list, because the examiner did not record them as injuries; they are carried, with his judgment, in the stream’s-work point. He was found wearing two wristwatches and a camera, the best-equipped of the four in the ravine — a man dressed for the attempt, killed by a broken chest.",
+      "status": "settled",
+      "sources": [
+        "The autopsy act of Semyon Zolotaryov, 9 May 1959"
+      ]
+    },
+    {
+      "id": "e-thibeaux-injuries",
+      "ring": "the-evidence",
+      "title": "Thibeaux-Brignolles — the record, exactly",
+      "text": "The autopsy act of 9 May 1959 records, for Nikolai Thibeaux-Brignolles: a depressed, multi-fragment fracture of the skull — a fragment of the right temporal bone, three by seven centimetres, driven inward — with the fracture extending into the base of the skull, and bleeding beneath the membranes and into the brain. The examiner recorded the injury as sustained during life and as the cause of death, the product of a great force; he specifically excluded a simple fall onto a rock as sufficient to produce it. His testimony adds the consequence: after such a trauma the man would have been unconscious, unable to move voluntarily — he could only have been carried or dragged — though signs of life might have continued for two to three hours. There was no external wound of the scalp to match the ruin beneath it. It is the single finding of the case that most resists every gentle explanation.",
+      "status": "settled",
+      "sources": [
+        "The autopsy act of Nikolai Thibeaux-Brignolles, 9 May 1959; Vozrozhdenny’s testimony"
+      ]
+    },
+    {
+      "id": "e-soft-tissue",
+      "ring": "the-evidence",
+      "title": "The stream’s work",
+      "text": "The four found in the ravine had lain three months in running water, and the water had done what water does. Dubinina was missing her tongue, her eyes, part of her lips and facial tissue, and a fragment of skull bone; Zolotaryov, his eyes; Kolevatov, his eyebrows. These losses are the case’s most repeated horrors, and the record’s own judgment on them is plain and is stated here at the record’s level: Vozrozhdenny judged them post-mortem — the work of decomposition and scavengers in the stream, after death, not injuries inflicted in life. Later theories have used them as evidence of violence or worse. The man who examined the bodies said otherwise, in writing, in 1959. This brain stands with the written record and labels the rest as use, not evidence.",
+      "status": "settled",
+      "sources": [
+        "The May 1959 autopsy acts (the post-mortem findings)"
+      ]
+    },
+    {
+      "id": "e-clothing",
+      "ring": "the-evidence",
+      "title": "Clothing taken from the dead",
+      "text": "The distribution of clothing among the nine is evidence of the survivors’ state of mind, and the record reads it so. The two at the cedar died in underwear. The four in the ravine were the best dressed — and some of what they wore had belonged to the dead: Dubinina in Krivonishenko’s burned, torn trousers, her foot wrapped in a torn jacket. People in the grip of blind panic do not stop to dress themselves from their dead friends, build a branch platform, and lay clothing on it for insulation. Whatever drove them from the tent, the record below the treeline shows method — cold, darkness, and dwindling strength, met with seamanship to the end. The Prosecutor General’s investigator would use the word ‘heroic’ for it in 2020. The evidence for the word is here.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search and autopsy records: the clothing findings"
+      ]
+    },
+    {
+      "id": "e-watches",
+      "ring": "the-evidence",
+      "title": "The stopped watches",
+      "text": "The 2021 study’s forensic note works from a small, physical record: the stopped watches of the dead. In the search record it cites, Dyatlov’s watch stopped at 5:31, Slobodin’s at 8:45, and Thibeaux-Brignolles wore two watches, stopped at 8:14 and 8:39. Rescue experience held that a watch in such cold stops within about an hour of its wearer’s death, and the note works the arithmetic backward to deaths in the small hours — the same window the last meal’s six-to-eight hours gives. The watches matter beyond their arithmetic: they are the kind of evidence this case is short of — mechanical, dated, uninterested. Every theory needs the night to run at its own speed, and the watches are one of the two clocks it must answer to.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record; Gaume & Puzrin (2021), supplementary forensic note"
+      ]
+    },
+    {
+      "id": "e-radiation",
+      "ring": "the-evidence",
+      "title": "The radiation readings",
+      "text": "A radiological examination — by the specialist Levashov — found beta contamination above background on a few items of the group’s clothing, strongest on garments of Krivonishenko’s and Dubinina’s. The finding is real and narrow: a few garments, not the party, not the equipment, not the slope. Two cautions ride with it in the literature. The first is source-critical: the radiation finding is prominent in later documents and is not mentioned in the contemporary summaries of the file. The second is explanatory: the proposed mundane sources are proposals — Krivonishenko’s work at the Mayak plutonium complex and his presence in the Kyshtym disaster zone in 1957; the ordinary fallout background of the era. Neither proposal is proven. Both are more documented than the use the radiological-weapons theory makes of these readings, which is told, labeled, in THEORIES.",
+      "status": "settled",
+      "sources": [
+        "Levashov’s radiological examination, 1959 case file; the case literature"
+      ]
+    },
+    {
+      "id": "e-spheres",
+      "ring": "the-evidence",
+      "title": "Orange spheres in the sky",
+      "text": "On the night of the incident, another party of hikers some 50 kilometres south reported strange orange spheres in the sky to the north. Similar spheres were reported around Ivdel through February and March 1959 by various witnesses, including meteorological-service and military personnel. The fact base of this brain records them exactly as the record holds them: the sightings were not part of the 1959 investigation — the witnesses came forward years later — and no instrument record accompanies them. They are the factual seed of two very different growths: the military-test theories, for which the spheres are flares or descending mines, and investigator Ivanov’s 1990 claim that he was ordered to bury the sphere reports. A seed is not a tree. This brain keeps the seed labeled.",
+      "status": "contested",
+      "sources": [
+        "Witness reports, surfaced years after 1959; the case literature"
+      ]
+    },
+    {
+      "id": "e-mansi",
+      "ring": "the-evidence",
+      "title": "The Mansi, questioned and cleared",
+      "text": "The investigation’s first hypothesis was the ugliest available: that the Mansi, on whose land the group had camped, had attacked them. Mansi men were interrogated. The hypothesis died of the evidence: the only tracks on the mountain were the nine’s own; there were no signs of struggle; and Vozrozhdenny’s judgment put the fatal injuries beyond human strength altogether. The Mansi — whose hunters had joined the search for the missing students — were cleared by the record they had helped to build, and the clearing is stated in this brain as firmly as the suspicion was. It matters to say plainly, because the suspicion is still repeated in retellings that omit its ending.",
+      "status": "settled",
+      "sources": [
+        "The 1959 case file: the Mansi interrogations and their closure"
+      ]
+    },
+    {
+      "id": "e-funerals",
+      "ring": "the-evidence",
+      "title": "The funerals",
+      "text": "The first five were buried in March 1959 and the last four in May, at the Mikhailovskoe Cemetery in Sverdlovsk, where the group’s common tomb stands today. Among the mourners at five of the funerals was a 12-year-old boy, Yuri Kuntsevich, who remembered ever after that the dead had a ‘deep brown tan’ — a detail the legend has used darkly, and which the forensic literature assigns to death in extreme cold and wind, a known discoloration of the frozen dead. Kuntsevich grew up to found the Dyatlov Foundation. The line from the cemetery to the Foundation is direct: the case was kept, from the beginning, by people who had stood at the graves.",
+      "status": "settled",
+      "sources": [
+        "The funeral record, Mikhailovskoe Cemetery; Kuntsevich’s recollections"
+      ]
+    },
+    {
+      "id": "e-file",
+      "ring": "the-evidence",
+      "title": "The case file",
+      "text": "The criminal case file is the ground everything in this brain stands on. It was opened on 26 February 1959 — its cover bears the date 6 February, an anomaly the literature notes and no one has explained — by the Ivdel prosecutor Vladimir Tempalov, and taken over by the regional investigator Lev Ivanov. Two volumes: search testimony, the tent examination, the footprint record, the autopsy acts, the radiological report, the closing decree. Then a closed archive, for thirty years. Modern research cites the file by its sheet numbers, and every 1959 claim in this brain rests, at one remove, on those sheets. The file is unusually rich for its era — and, as the missing-histology point in this ring records, it is incomplete even on its own terms.",
+      "status": "settled",
+      "sources": [
+        "The criminal case file, 1959 (two volumes); the case literature on the file"
+      ]
+    },
+    {
+      "id": "e-investigators",
+      "ring": "the-evidence",
+      "title": "The investigators of 1959",
+      "text": "Two men ran the inquest. Vladimir Tempalov, the Ivdel city prosecutor, opened the case on the day the tent was found and went up the slope to examine the tent himself on 28 February. Lev Abramovich Ivanov, an investigator of the Sverdlovsk regional prosecutor’s office, took the case over and directed it to its close: he questioned searchers, hunters, and the Mansi; received the autopsy acts as they came; questioned Vozrozhdenny on the last day, 28 May 1959; and signed the decree that closed the file for absence of a guilty party. The investigation they ran was fast, cold, and — by the standards its critics apply — thin; it was also the only one conducted while the snow still held its evidence. What Ivanov said about it thirty-one years later is carried in THE MEMORY, labeled as what it is.",
+      "status": "settled",
+      "sources": [
+        "The 1959 case file: the procedural record"
+      ]
+    },
+    {
+      "id": "e-conclusion",
+      "ring": "the-evidence",
+      "title": "A compelling natural force",
+      "text": "On 28 May 1959 the inquest was closed, for absence of a guilty party, and the files were sent to a closed archive. Its conclusion is the most quoted sentence in the case, and this brain quotes it as the record’s own words: the group had died because of ‘a compelling natural force.’ The Russian phrase — стихийная сила — is also rendered ‘an elemental force’ and ‘an unknown compelling force’; the variants are noted in the fact base, because a conclusion this empty invites every reader to pour a different meaning in, and sixty years of readers have. The area was barred to expeditions for three years. The state had spoken, and what it had said, in effect, was: something out there was stronger than they were, and we do not know what.",
+      "status": "settled",
+      "sources": [
+        "The closing decree of 28 May 1959, case file"
+      ]
+    },
+    {
+      "id": "e-shutdown",
+      "ring": "the-evidence",
+      "title": "The shutdown, as told later",
+      "text": "CONTESTED — one man’s account, recorded as his. Evgeny Okishev, deputy head of the regional investigative department in 1959, said in a 2015 interview that when the last four bodies were found he had been preparing a return expedition to the pass to investigate them fully — and that Deputy Prosecutor General Urakov then arrived from Moscow and ordered the case shut down. He added that the regional prosecutor, Klinov, had spent three days at the first post-mortems, something Okishev called highly unusual in his experience. The account is part of the record of the case’s afterlife; it is not corroborated in the file itself, and this brain carries it as testimony about 1959 given in 2015 — which is a different kind of thing from a document of 1959, and is labeled so.",
+      "status": "contested",
+      "sources": [
+        "Okishev’s interview, 2015 (testimony about 1959, uncorroborated in the file)"
+      ]
+    },
+    {
+      "id": "e-experiment",
+      "ring": "the-evidence",
+      "title": "The state on the slope — March 2019",
+      "text": "In March 2019 the reinvestigation went to the mountain to measure what 1959 had only described. A phototechnical examination — the 1959 search photographs set against modern photographs of the same ground — fixed the tent’s site with, the prosecutors said, great accuracy. Two masters of sports tourism, from Perm and Yekaterinburg, ran a situational examination of the camp itself and put the pitching of the tent at about two hours, begun near 5 p.m. Pigol’tsyna’s commissioned microclimate study reconstructed the night’s weather over Kholat Syakhl: a north-west wind of 8 metres a second, gusting to 30. Popovnin’s glaciology examined the slope’s snow. And the visibility question at the heart of the official story was tested on the ground: in the experiment the prosecutors described, a man and a woman were walked blindfolded some hundred feet down from a tent in such conditions, and could not find it again — ‘without seeing her on the mountain, you will never find it.’ These are the reinvestigation’s measurements, filed as its measurements: the documentary core beneath the 2020 conclusion, examinable as the 1959 record is examinable.",
+      "status": "settled",
+      "sources": [
+        "The Prosecutor General’s reinvestigation materials, March 2019, as reported"
+      ]
+    },
+    {
+      "id": "e-histology",
+      "ring": "the-evidence",
+      "title": "The missing histology",
+      "text": "A gap in the file, named in the file’s own terms. A Soviet forensic autopsy act did not stand alone: chemical and histological studies were required to accompany it. In the Dyatlov case file, the families’ lawyer Evgeny Chernousov has formally argued — in the petitions pressed in June 2026 — that those accompanying results are absent: not attached to the autopsy acts and, on his reading, never performed. The point is narrow and checkable, which is why it matters in a case of fog: whatever the histology might have shown about the injuries and their timing, the paper that should carry it is not in the record this brain is built from. The absence is documented; what it conceals, if anything, is not. It stands here as the record’s own incompleteness, raised through the record’s proper channels, awaiting an answer the file has not yet given.",
+      "status": "open",
+      "sources": [
+        "The families’ petitions (Chernousov), June 2026; the 1959 case file as published"
+      ]
+    },
+    {
+      "id": "e-diaries",
+      "ring": "the-evidence",
+      "title": "The diaries, as evidence",
+      "text": "The writings are physical evidence, and are filed here as such. Four notebooks came off the mountain: the group diary, kept in turns, its last entry dated 31 January at the storage pit; Kolmogorova’s personal diary; Dubinina’s; Kolevatov’s — and a further diary, found among the group’s belongings, whose author the file never established and researchers still argue over. With the Evening Otorten, they are the expedition’s whole surviving voice, and they stop, all of them, before the last day. The Dyatlov Foundation keeps them; the diaries entered Russia’s public domain in 2009. What they prove is narrow and precious: a harmonious, competent, well-fed party, writing ordinary happiness, as far as the edge of the highland — and then silence, which is itself the evidence every theory must start from.",
+      "status": "settled",
+      "sources": [
+        "The diaries, Dyatlov Foundation archive; the 1959 case file"
+      ]
+    },
+    {
+      "id": "th-first-avalanche",
+      "ring": "theories",
+      "title": "The first avalanche idea",
+      "text": "The avalanche explanation is not a modern invention laid over an old mystery: it was proposed in 1959 itself, in the incident’s first season, and it was doubted then for the same reasons it is doubted now. The searchers who reached the slope reported no debris field, no slide pattern, nothing swept away; the tent, though cut and partly collapsed, still stood; the first bodies lay under shallow snow where a slide strong enough to matter should have moved them. On 4 March 1959 two experienced tourists of the search, Moses Axelrod and Sergey Sogrin, examined the slope expressly for the avalanche question, and the idea went into the file’s long shadow with everything else — to wait sixty years for instruments that could argue with the searchers’ eyes. Its history matters: the argument of 2020 and 2021 is the argument of 1959, resumed with better tools — not settled by them, as the points around this one state from both sides.",
+      "status": "settled",
+      "sources": [
+        "The 1959 search record (the Axelrod–Sogrin slope examination, 4 March 1959); the case literature"
+      ]
+    },
+    {
+      "id": "th-objections",
+      "ring": "theories",
+      "title": "The standing objections",
+      "text": "CONTESTED — the gauntlet every avalanche reading must run, enumerated once, in the open. (1) No debris: the searchers of February–March 1959 reported no crown, no slide path, no swept slope — answered by the lateness of their arrival and the smallness of the proposed slab. (2) The angle: the slope averages about 23 degrees, below the usual release threshold — answered by the buried steps and their locally steeper ground. (3) The scene: the tent still stood, its contents orderly, the footprints leaving it undisturbed — answered by a slab that stopped at the tent and a storm that reworked the surface. (4) The injuries: avalanche trauma does not usually look like this, and three of the injured then walked a kilometre and a half — answered by the modeled impact against a rigid base, and contested again, on the examiner’s own numbers, by the forensic objection. (5) The delay: any release came hours after the cut — answered by the wind-loading model. (6) The hikers themselves: Dyatlov and Zolotaryov were too experienced to camp in a slide path — to which the model replies that the path was not readable as one. The objections are listed here because they are the theory’s real shape: the slab model is not a story told once, but six answers held against six facts.",
+      "status": "contested",
+      "sources": [
+        "The 1959 search record; Gaume & Puzrin (2021, 2022) and their critics, read together"
+      ]
+    },
+    {
+      "id": "th-slab",
+      "ring": "theories",
+      "title": "THEORY — the slab avalanche, modeled",
+      "text": "THEORY — stated as a theory: the leading physical model, offered by its own authors as a demonstration of plausibility, not as proof. On 28 January 2021, Johan Gaume of EPFL and Alexander Puzrin of ETH Zürich published in Communications Earth & Environment a mechanism built from the record’s own details. Digging the tent platform, the group cut through a buried weak layer of depth hoar that follows steeper buried ground — locally some 28 degrees — above the tent. Katabatic winds then loaded snow onto the slope above the cut, hour by hour. After a delay their model puts at roughly 7.5 to 13.5 hours, a small slab — about five metres by up to nine — released onto the tent, its blocks reaching the sleepers at about two metres a second and striking them against the hard surface beneath them: the tent floor laid over skis and packs. Calibrated against cadaver crash-test data, the modeled forces fit the rib and skull fractures, including their lack of external wounds; the slab was small enough, and the following storm strong enough, to leave almost nothing for searchers arriving 26 days later. The injured, on this reading, could still walk — which the evacuation, the fire, and the den require. It is the first explanation of the case built to be tested. What it demonstrates is that the thing can have happened. The record that it did is not in the model, and the authors do not claim it is.",
+      "status": "contested",
+      "sources": [
+        "Gaume & Puzrin, “Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident in 1959,” Communications Earth & Environment 2, 10 (28 January 2021)"
+      ]
+    },
+    {
+      "id": "th-slab-tests",
+      "ring": "theories",
+      "title": "The model, tested",
+      "text": "A model earns its keep by going back to the mountain. In the years after the 2021 study, its authors helped organize three follow-up expeditions to Dyatlov Pass, with Russian snow scientists and mountain guides, and reported the results in the same journal: the slopes above the tent site are, in fact, avalanche-prone; buried layers there do lie steep enough to release; and independent Russian research supported the model’s assumptions about the snowpack — Pigol’tsyna’s reconstruction put the snow cover above the tent that night at more than 150 centimetres, with winds in the range the delay model requires, and Popovnin’s measurements confirmed the snow properties the model used. None of this is proof of the night — a slope that can slide is not a slope that slid, on 1 February 1959, onto that tent. But it moves the slab theory out of the armchair: its premises have now been checked against the ground they describe, which is more than any rival explanation of the case has done. The distinction between ‘premises confirmed’ and ‘event confirmed’ is kept bright in this brain, because the theory’s own scientists keep it bright.",
+      "status": "settled",
+      "sources": [
+        "Puzrin & Gaume, “Post-publication careers: follow-up expeditions reveal avalanches at Dyatlov Pass,” Communications Earth & Environment 3, 63 (24 March 2022)"
+      ]
+    },
+    {
+      "id": "th-slab-reply",
+      "ring": "theories",
+      "title": "THEORY — the model’s authors, answering in print",
+      "text": "THEORY — the debate, carried in the journal where the model was published. In March 2022, Puzrin and Gaume published a follow-up in Communications Earth & Environment, part field report, part answer to the objections the 2021 paper had drawn. Its evidence: a drone survey found slopes above the tent site steeper than 30 degrees; the Moscow snow scientists Galina Pigol’tsyna and Vladimir Popovnin — whose studies the prosecutors had commissioned for their own reinvestigation — independently confirmed the model’s assumptions about the snowpack; and in January 2022 the expedition leaders Oleg Demyanenko and Dmitriy Borisov filmed two fresh slab avalanches on a slope less than three kilometres from the tent, one small slab’s traces erased by wind-blown snow in under an hour — the first filmed answer to sixty years of ‘no avalanche has ever been seen there.’ To the standing objections they answered in print: the footprints stand on undisturbed snow because the modeled slab stopped a metre or two below the tent; the urine traces survive at the tent’s entrance, which so small a slab need not have reached; and the injuries were modeled as severe but not fatal — adding, in their own words, that they remain open to the worst traumas having happened later, in the ravine. It is a reply, not a verdict: the premises strengthened, the night itself still unobserved.",
+      "status": "contested",
+      "sources": [
+        "Puzrin & Gaume, Communications Earth & Environment 3, 63 (24 March 2022)"
+      ]
+    },
+    {
+      "id": "th-slab-2023",
+      "ring": "theories",
+      "title": "The mountain answers again — 2023",
+      "text": "On 7 January 2023 the same Ural guides who had worked the model’s expeditions photographed another fresh slab avalanche — this time on Kholat Syakhl itself, about 700 metres from where the tent had stood. Puzrin reported it in terms this brain adopts: the observation confirms that slab avalanches are not only possible in the area around Dyatlov Pass, but also on the mountain where the group died — and, as he added, only the nine could confirm whether one killed them. The point is filed as what it is: a dated observation, by named observers, on the mountain itself. It strengthens the model’s premises again. It does not touch the night of 1 February 1959, and nothing in this brain lets it.",
+      "status": "settled",
+      "sources": [
+        "Dyatlovpass.com, “Avalanche 2023” (15 April 2023): Puzrin’s report; photograph by Dmitriy Borisov, 7 January 2023"
+      ]
+    },
+    {
+      "id": "th-slab-forensics",
+      "ring": "theories",
+      "title": "THEORY — the forensic objection, filed and declined",
+      "text": "CONTESTED — a critique formally submitted to the model’s own journal as a Matters Arising, not accepted there, and published by its author as an open preprint in February 2026; filed here at exactly that standing. Caroline Detry, an independent researcher in Belgium, built the objection from nothing but the 1959 autopsy reports and the sworn testimony of the forensic examiner Boris Vozrozhdenny, and argued that the slab model’s sequence fails on the record’s own physiology. Vozrozhdenny testified that Dubinina died ten to twenty minutes after her trauma; Detry’s walking model gives an uninjured group a minimum of twenty to twenty-one minutes for the 1.5-kilometre descent — so on the examiner’s own numbers, Dubinina cannot have been injured at the tent and still reached the stream. Thibeaux-Brignolles, with a comminuted basilar skull fracture, was on the same testimony immediately unconscious and unable to move voluntarily. Zolotaryov’s flail chest, she argues, is physiologically incompatible with sustained locomotion. And the footprint record — eight or nine orderly sets of tracks, no widening, no dragging — shows that nobody was carried. Her conclusion: the severe traumas did not happen at the tent, wherever they happened. Communications Earth & Environment declined the submission; Gaume and Puzrin have published no reply. The objection stands as the debate’s most formal statement since the model — unanswered in print, and unrefereed.",
+      "status": "contested",
+      "sources": [
+        "C. Detry, “Forensic constraints on the tent-site trauma in the Dyatlov incident,” open preprint (Zenodo), February 2026; the 1959 autopsy reports and Vozrozhdenny’s testimony as cited there"
+      ]
+    },
+    {
+      "id": "th-finding",
+      "ring": "theories",
+      "title": "OFFICIAL FINDING — the avalanche, twice concluded",
+      "text": "OFFICIAL FINDING — the stated position of the Russian state, reached twice, and labeled a finding wherever this brain states it. The Investigative Committee’s review (2015–2019), made at the families’ request, confirmed an avalanche reading of the 1959 evidence. The Prosecutor General’s reinvestigation (2019–2020) then concluded the same: on 11 July 2020, Andrey Kuryakov announced that a snow slab had released onto the tent; the group cut out, moved downslope, sheltered in the woods, made a fire, dug in — and died of the cold, in visibility he estimated at six to sixteen metres. His judgment on the nine is part of the finding: ‘It was a heroic struggle. There was no panic, but they had no chance to save themselves under the circumstances.’ THE CRITICS, NAMED: the families’ representative, lawyer Evgeny Chernousov, argued the reinvestigation ignored evidence and pressed a man-made cause; the Dyatlov Foundation’s researchers dispute it; and the standing counter-arguments — no debris reported in 1959, the low average slope, the unswept bodies, the standing tent, the walking footprints, the experience of Dyatlov and Zolotaryov — are set out in the points around this one. The finding’s defenders answer that the 1959 searchers came three weeks late, in calm weather, looking at a small slab’s remains with the naked eye. Both the finding and the dispute are the record. This brain reports the state’s conclusion as the state’s conclusion — no more, and no less.",
+      "status": "settled",
+      "sources": [
+        "The Investigative Committee review (2015–2019); the Prosecutor General’s announcement, 11 July 2020 (TASS; Interfax)"
+      ]
+    },
+    {
+      "id": "th-katabatic",
+      "ring": "theories",
+      "title": "THEORY — the katabatic wind",
+      "text": "THEORY — stated as a theory. In February 2019 a Swedish–Russian expedition visited the site in winter and came back proposing a different violence of the same mountain: a katabatic wind — a sudden, violent downslope wind of the kind implicated in Sweden’s Anaris disaster of 1978, where eight hikers died. On this reading, the wind made the tent uninhabitable; the group deliberately covered it with snow, left the flashlight burning on top as a beacon for their return, and sheltered below the treeline, building two bivouacs — one of which collapsed onto four of them, doing the injuries’ work. The basis is the expedition’s own winter observation of the site and the topography’s resemblance to Anaris. The weaknesses are stated with it: no instrument recorded such a wind that night; the injuries still require the collapse to strike with car-crash force; and the reading, like all the others, is a reconstruction laid over a record that does not name it.",
+      "status": "contested",
+      "sources": [
+        "The Swedish–Russian expedition’s published proposal (2019); the Anaris record, 1978"
+      ]
+    },
+    {
+      "id": "th-hurricane",
+      "ring": "theories",
+      "title": "THEORY — the hurricane wind",
+      "text": "THEORY — stated as a theory: the state’s third version. When the Prosecutor General reopened the case in 2019, his office announced it would examine three natural causes: an avalanche, a snow slab, and a hurricane-force wind. The wind version rests on the Investigative Committee’s reconstructed weather — gusts of 20 to 30 metres a second on that slope, in temperatures reaching −40 °C: a storm, on this reading, violent enough to make the tent untenable and the night unsurvivable once the nine were out of it, without any snow needing to move at all. The prosecutors tested the version against their March 2019 measurements and did not choose it; Kuryakov’s conclusion was the slab. The wind figures themselves remain part of the record’s open weather dispute — reconstructions, all of them, of a night no instrument measured. The version is carried here because the state examined it in the open, and because it marks the boundary of the official imagination in 2019: three natural causes admitted, everything else set aside before the work began — a framing the families’ side contested from the first day.",
+      "status": "contested",
+      "sources": [
+        "The Prosecutor General’s announcement of terms, 4 February 2019; the Investigative Committee review’s weather reconstruction"
+      ]
+    },
+    {
+      "id": "th-infrasound",
+      "ring": "theories",
+      "title": "THEORY — infrasound",
+      "text": "THEORY — stated as a theory. Donnie Eichar’s Dead Mountain (2013), the book that carried the case to the English-speaking world, proposes that wind rounding the summit of Kholat Syakhl shed a Kármán vortex street — a documented phenomenon — generating infrasound: sound below hearing, which at sufficient intensity produces physical distress, dread, and panic. On this reading, the nine were driven from the tent by a terror with no object, cut their way out in that state, recovered their senses below the slope’s shoulder, and then could not find the tent again in the dark; the three traumatic deaths are assigned to a fall into the ravine. The basis is real physics and real physiology. The weaknesses, as scientists cited against it state them: no measurement places infrasound of the needed intensity at that tent; and the footprints — walking, orderly, unhurried — sit awkwardly beside a story of panic. The theory explains the exit more readily than the injuries, and its own author presents it as a proposal. It is carried here as he presents it.",
+      "status": "contested",
+      "sources": [
+        "D. Eichar, Dead Mountain (2013); the published scientific responses"
+      ]
+    },
+    {
+      "id": "th-military",
+      "ring": "theories",
+      "title": "THEORIES — the military tests",
+      "text": "THEORIES — a family of claims, stated as claims. Their basis is not nothing: parachute mines were tested by the Soviet military in the region in that era, as a matter of record; air-burst mines produce heavy internal injury with little external trauma, which resembles the autopsy findings; the orange spheres reported that winter could be read as descending flares or mines; radiation was found on some clothing; and the Soviet state’s secrecy around the file was real. THE WEAKNESSES, stated with the claims: no document ties any test to that night or that slope; the radiation sat on a few garments only, which fits a radiological weapon badly; and secrecy about a domestic tragedy was standard Soviet practice, which makes it weak evidence of anything specific. The reinvestigation states it examined the man-made versions and set them aside. These theories persist, in the end, because the secrecy was real — and a real secrecy will hold any shape poured into it. The record ties none of them to the mountain.",
+      "status": "contested",
+      "sources": [
+        "The claims’ literature; the 1959 record as cited by both sides; the reinvestigation’s stated scope"
+      ]
+    },
+    {
+      "id": "th-rocket",
+      "ring": "theories",
+      "title": "THEORY — the rocket",
+      "text": "THEORY — stated as a theory, in the form its principal living advocate gives it. Evgeny Chernousov, the Moscow lawyer who represents the Dyatlov families, holds that a rocket test went wrong over the mountain that night — a man-made disaster at a weapons trial — and the families’ own petitions state their held position in the same direction. The claim’s supports are the family of facts carried in the military point: the spheres in the sky, the secrecy of the file, injuries that resemble a blast wave — a resemblance the examiner himself put on the record in 1959. Its weaknesses are the family’s weaknesses, sharpened: no launch, range, or unit document has ever been produced for that night; no debris was found on a slope searched for two months by hundreds of men; and the state’s reinvestigation states it examined the man-made versions and set them aside — an answer the claim’s side does not accept, from a state it does not trust. The claim is carried at its standing: the held position of the families’ counsel, pressed through petitions and courts, unproven on the record as it stands.",
+      "status": "contested",
+      "sources": [
+        "Chernousov’s public statements and the families’ petitions; the reinvestigation’s stated scope"
+      ]
+    },
+    {
+      "id": "th-coverup",
+      "ring": "theories",
+      "title": "THEORY — the cover-up",
+      "text": "THEORY — stated as a theory, and distinguished from the military claims it usually rides with: the claim that the state knew what happened on the slope and hid it. Its evidence is the case’s own paper trail — a file closed in May 1959 and sent to a secret archive; an area barred for three years; Okishev’s 2015 account of a shutdown ordered from Moscow; Ivanov’s 1990 statement that he was ordered to dismiss the flying-sphere reports. All of that is in this brain’s record, labeled as what each piece is. The weakness is structural: every element of it is also explained by the ordinary secrecy of the Soviet state toward any embarrassing domestic event, and a cover-up of something requires the something, which no document has ever produced. The claim cannot be refuted — that is its strength as a story and its weakness as an explanation. It is carried here because the record’s silences are real, and because the reader is owed the silences labeled, rather than filled.",
+      "status": "contested",
+      "sources": [
+        "The case’s paper trail as cited; Okishev (2015); Ivanov (1990) — each labeled in its own point"
+      ]
+    },
+    {
+      "id": "th-setaside",
+      "ring": "theories",
+      "title": "SET ASIDE — the record’s dead ends",
+      "text": "SET ASIDE — by the record itself, with its reasons. THE MANSI: investigated in 1959 and cleared on the evidence — no foreign tracks, no struggle, injuries beyond human strength; told in full in THE EVIDENCE. ANIMALS: no animal tracks were found, and nine armed-with-knives adults do not abandon a tent to wildlife. A FIGHT: the diaries and the Evening Otorten show a harmonious group; the only alcohol was a small flask of medicinal spirit, found intact; no quarrel explains the exit, and no quarrel explains the injuries. THE ‘YETI’: the creature’s entire dossier is a joking line in the group’s own satirical newspaper and the blurred last frame — the record contains jokes and a blur, not an animal. These endings are recorded because the literature keeps reviving them, and because a brain that organizes a case owes the reader the difference between an open question and a closed one.",
+      "status": "settled",
+      "sources": [
+        "The 1959 case file; the diaries and the Evening Otorten"
+      ]
+    },
+    {
+      "id": "th-undressing",
+      "ring": "theories",
+      "title": "A partial mechanism — paradoxical undressing",
+      "text": "A PARTIAL MECHANISM — recorded because the literature records it, and labeled as the partial thing it is. In advanced hypothermia, a known terminal behaviour — paradoxical undressing — makes the dying tear off their clothing under a false sensation of heat. It has been offered to explain why two of the nine were found in their underwear at the cedar. It may even be true of them. But it explains a detail, not the night: it does not cut a tent, does not walk nine people a kilometre and a half downhill in order, and does not account for the survivors dressing themselves from the dead — the behaviour of minds still working. The cold in this case is not in dispute: six of the nine died of it, on the medical record. What is in dispute is only what set them walking into it.",
+      "status": "contested",
+      "sources": [
+        "The forensic literature on hypothermia; the case literature’s use of it"
+      ]
+    },
+    {
+      "id": "th-questions",
+      "ring": "theories",
+      "title": "What every theory must answer",
+      "text": "The case’s discipline, stated once, in the open. Any explanation of the night of 1–2 February 1959 must answer, all at once: why nine experienced hikers cut their tent from inside; why they walked — walked — a kilometre and a half in socks and underwear, in a storm, in killing cold; why three of them carry injuries of car-crash force with no external wounds; why the deaths then arrange themselves as fire, return, and den; why radiation sat on a few garments; and what the blurred last frame shows. And it must say what would settle it: a document of 1959 not yet public, if one exists — for nothing recoverable remains on the mountain itself. As the record stands, the questions are open, the official finding is an avalanche, the leading physical model is a small slab of snow, and the last word still belongs to 1959: a compelling natural force. This brain’s work is the organizing, not the answering.",
+      "status": "open",
+      "sources": [
+        "The record itself, read whole"
+      ]
+    },
+    {
+      "id": "l-gushchin",
+      "ring": "the-memory",
+      "title": "1990 — the file opens",
+      "text": "For thirty years the case lived in a closed archive and in the memories of families. In 1990 two publications opened it: Anatoly Gushchin’s book The Price of State Secrets Is Nine Lives, which argued the secret-weapons reading; and an article by Lev Ivanov himself — the 1959 investigator — admitting that his team had had no rational explanation for the incident, and stating that after his team reported sightings of flying spheres, he received direct orders from senior regional officials to dismiss that line of inquiry. Ivanov’s statement is carried in this brain as what it is: a claim about 1959, made in 1990, by the man who had signed the file. It cannot be checked against the file he signed. Both things are true, and the tension between them is the modern case in embryo.",
+      "status": "settled",
+      "sources": [
+        "Gushchin (1990); Ivanov’s 1990 article — the latter labeled a claim in the text"
+      ]
+    },
+    {
+      "id": "l-foundation",
+      "ring": "the-memory",
+      "title": "The Dyatlov Foundation",
+      "text": "In 1999 the Dyatlov Foundation was founded at Yekaterinburg, with the Ural State Technical University, and Yuri Kuntsevich — the 12-year-old who had attended five of the funerals in 1959 — became its head and the case’s keeper. Its stated aims are the two this brain shares: to continue the investigation of the case, and to preserve the memory of the dead hikers. A Dyatlov Museum followed; the group’s diaries entered Russia’s public domain in 2009. The Foundation’s archive — diaries, photographs, search documents, interviews with the searchers — is the ground on which most modern work on the case, including this brain, stands. Memory, in this case, was not an accident of fame. It was an institution, built on purpose, by a boy from the funerals.",
+      "status": "settled",
+      "sources": [
+        "The Dyatlov Foundation’s record; the funeral record"
+      ]
+    },
+    {
+      "id": "l-negatives",
+      "ring": "the-memory",
+      "title": "The negatives come home",
+      "text": "The expedition’s film survived by a private act of keeping. In 1997 it was revealed that the negatives from Krivonishenko’s camera had been held for decades in the personal archive of Lev Ivanov, the 1959 investigator — and Ivanov’s daughter donated them to the Dyatlov Foundation. Among them are the frames of the road north and the last frames on the slope. The chain of custody is imperfect, and the fact base of this brain notes what that means for the argued-over last frame: the case’s most contested image spent thirty-eight years in a desk drawer. Archives are usually imagined as institutions. In this case, for one crucial roll of film, the archive was a man’s conscience and his daughter’s decision.",
+      "status": "settled",
+      "sources": [
+        "The Dyatlov Foundation’s record of the 1997 donation"
+      ]
+    },
+    {
+      "id": "l-eichar",
+      "ring": "the-memory",
+      "title": "Dead Mountain",
+      "text": "In 2013 the American writer Donnie Eichar published Dead Mountain, the book that carried the case to the English-speaking world. It did two things at once: it told the nine’s story with unusual care — Eichar travelled the route, interviewed Yudin in the last year of his life, and treated the hikers as people rather than pieces — and it proposed the infrasound hypothesis that this brain carries, labeled, in THEORIES. The book’s double legacy is the modern case’s: a wide audience, and a new theory for that audience to argue with. The legend’s industrial phase — the horror film Devil’s Pass the same year, the video game Kholat in 2015, a shelf of solution-books — begins here too. The Foundation’s answer, and this brain’s, is that the nine come first.",
+      "status": "settled",
+      "sources": [
+        "D. Eichar, Dead Mountain (2013); the publication record"
+      ]
+    },
+    {
+      "id": "l-exhumation",
+      "ring": "the-memory",
+      "title": "The grave opened, the name confirmed",
+      "text": "In April 2018, on the initiative of the newspaper Komsomolskaya Pravda, the grave of Semyon Zolotaryov was opened. Around the late-joining, older stranger of the expedition, a small literature of identity theories had grown — that the buried man was someone else, that Zolotaryov had not died on the mountain at all. The exhumation answered on the record: DNA comparison with a living relative confirmed that the man in the grave is Semyon Zolotaryov, and the examination found his injuries consistent with the 1959 documents. It is one of the few points in the whole case where a modern instrument closed a question outright. This brain marks it for that rarity: here, at least, the argument is over, and a family has its name back.",
+      "status": "settled",
+      "sources": [
+        "The 2018 exhumation record (Komsomolskaya Pravda initiative), as reported"
+      ]
+    },
+    {
+      "id": "l-swedish",
+      "ring": "the-memory",
+      "title": "The Swedish–Russian winter",
+      "text": "In February 2019 — sixty years after the last camp, in the same weeks the Prosecutor General was announcing his reopening — a Swedish–Russian expedition led by Richard Holmgren travelled to the site in winter conditions, to see the mountain as the nine had seen it rather than as the summer literature describes it. They came back with the katabatic-wind proposal carried in this brain’s THEORIES, and with a comparison that has stayed in the argument: Sweden’s own Anaris disaster of 1978, where eight hikers died in a sudden mountain wind on similar ground. The expedition matters beyond its theory: it is part of the case’s modern pattern, in which the mountain itself has become a place researchers return to with instruments — the record now grows by expedition, not only by archive.",
+      "status": "settled",
+      "sources": [
+        "The Swedish–Russian expedition’s published record (2019)"
+      ]
+    },
+    {
+      "id": "l-reopen",
+      "ring": "the-memory",
+      "title": "The state looks again",
+      "text": "On 1 February 2019, sixty years to the day after the last camp, the Russian Prosecutor General’s Office announced it was reopening the case; on 4 February, Andrey Kuryakov of the regional prosecutor’s office laid out the terms. His team, he said, had catalogued 75 theories of the night — and would examine three: an avalanche, a snow slab, or a hurricane-force wind. Criminal explanations were set aside from the start. That framing was itself immediately contested: critics, including voices for the families, said that to examine only natural causes was to prejudge the answer the state had reached once before. The reopening is carried here as an event of the record, with its terms and its critics both named; its conclusion has its own point, and its treatment as a finding lives in THEORIES, where findings are weighed.",
+      "status": "settled",
+      "sources": [
+        "The Prosecutor General’s announcements, 1 and 4 February 2019, as reported"
+      ]
+    },
+    {
+      "id": "l-kuryakov",
+      "ring": "the-memory",
+      "title": "The 2020 conclusion",
+      "text": "On 11 July 2020, Kuryakov announced the reinvestigation’s conclusion: an avalanche — a snow slab onto the tent — was the official cause of the deaths of the Dyatlov group. He described the group’s actions after the slab as textbook: an emergency evacuation to ground safe from further slides, shelter in the woods, a fire lit, a snow shelter dug. And he gave the nine the sentence that has since travelled with the case: ‘It was a heroic struggle. There was no panic, but they had no chance to save themselves under the circumstances.’ The announcement closed the state’s second investigation of the case, sixty-one years after its first. It did not close the argument — the families’ representative disputed it at once — and this brain carries the conclusion as what it formally is: the official finding of the Russian state, labeled, with its critics named beside it in THEORIES.",
+      "status": "settled",
+      "sources": [
+        "The Prosecutor General’s announcement, 11 July 2020 (TASS; Interfax)"
+      ]
+    },
+    {
+      "id": "l-tomb",
+      "ring": "the-memory",
+      "title": "The tomb and the pass",
+      "text": "The nine lie together at the Mikhailovskoe Cemetery in Yekaterinburg, under a common tomb that carries their portrait — students and graduates of one institute, buried as they had travelled, as a group. The pass bears Dyatlov’s name; a memorial rock stands near the site on Kholat Syakhl; and in 2016 a plaque was unveiled in Solikamsk to the tenth of them, Yuri Yudin, three years after his death — the survivor formally remembered alongside the remembered. The case has become, in the years since, an industry of films, games, and solution-books; against that industry this brain sets the geography of the grief: one tomb, one rock, one plaque, and a foundation in Yekaterinburg still answering letters. The nine were not a mystery that happened to have people in it. They were people, who have a mystery after them.",
+      "status": "settled",
+      "sources": [
+        "The memorial record: Mikhailovskoe Cemetery; the pass memorial; the Solikamsk plaque (2016)"
+      ]
+    },
+    {
+      "id": "l-review",
+      "ring": "the-memory",
+      "title": "The first review — the Investigative Committee, 2015–2019",
+      "text": "Before the prosecutors, the investigators. Between 2015 and 2019, at the families’ request, experienced investigators of the Investigative Committee of the Russian Federation — one of them a veteran alpinist — reviewed the 1959 investigation’s evidence end to end. Their review confirmed an avalanche reading of the record, and hardened its weather: wind on the night of 20 to 30 metres a second, hurricane force, a snowstorm, temperatures reaching −40 °C. It was the state’s first formal return to the case in more than half a century, and it set the pattern the second look would follow: a natural cause, concluded by a state organ, in answer to families who would not accept the conclusion. When this brain says the avalanche was twice concluded, this review is the first of the two.",
+      "status": "settled",
+      "sources": [
+        "The Investigative Committee’s review (2015–2019), as reported"
+      ]
+    },
+    {
+      "id": "l-kuryakov-man",
+      "ring": "the-memory",
+      "title": "Andrey Kuryakov — the prosecutor",
+      "text": "The state’s second investigation had a face, and it was a prosecutor’s. Andrey Valentinovich Kuryakov, head of the department for supervision of federal legislation in the Sverdlovsk regional prosecutor’s office — later described as a deputy head of the Prosecutor General’s office for the Urals Federal District — fronted the reinvestigation from its first announcement to its last. His stated ground was institutional: the nine had gone out under a state sports club, on a state-approved route, so the state owed them an answer. His method was a catalogue: 75 versions of the night collected, three natural ones — avalanche, snow slab, hurricane wind — taken forward for examination, and crime excluded from the start, a framing his critics challenged before the work began. He took the work to the mountain himself in March 2019, with geodesy, cartography and geology experts, and commissioned the two studies his conclusion would rest on — Galina Pigol’tsyna’s microclimate reconstruction of the night, and Vladimir Popovnin’s glaciology of the slope. His conclusion, when it came in July 2020, was his own construction, not the Swiss one: a first slab drove the group out of the tent; a second, in the ravine, dealt the worst injuries. He was, at the time, writing a doctoral thesis on the case. The finding that bears the state’s name bears his first.",
+      "status": "settled",
+      "sources": [
+        "The reinvestigation’s public record (2019–2020); the announcement of 11 July 2020"
+      ]
+    },
+    {
+      "id": "l-petitions",
+      "ring": "the-memory",
+      "title": "The families, in writing",
+      "text": "The families’ refusal of the state’s answers is not commentary; it is paperwork, filed and signed. In June 2019 the Dyatlov Foundation and relatives — Igor Dyatlov’s sister Tatyana Perminova among them — petitioned Alexander Bastrykin, chairman of the Investigative Committee, to open a real criminal case. On 29 June 2020, days before Kuryakov announced his conclusion, the sisters of Dyatlov, Doroshenko, Slobodin and Kolmogorova petitioned the Prosecutor General to take the case away from the Sverdlovsk office, and to press Bastrykin to open a murder investigation; their stated ground was that the 1959 case, closed inside three months, never answered the cause of death at all — and their own held position, stated in the filing and labeled here as theirs, is a man-made disaster at a weapons test. Their lawyer, Evgeny Chernousov of the Moscow bar, carried the filings onward: an appeal to the President in 2023, and a further petition reported on 2 June 2026, which added a new, checkable ground — the histology and chemical studies that must accompany autopsy acts are absent from the 1959 file — asked federal television channels to stop broadcasting theories of the deaths, and recorded that the families would consent to the exhumation of all nine if it would end the speculation. The state’s file says closed. The families’ file is still being written.",
+      "status": "settled",
+      "sources": [
+        "The petitions of June 2019, 29 June 2020, 2023, and June 2026, as filed and reported"
+      ]
+    },
+    {
+      "id": "l-yudin-life",
+      "ring": "the-memory",
+      "title": "The tenth man’s long life",
+      "text": "Yuri Yudin’s own point stands in THE NINE; this is the fifty-four years after. He had gone home to his village for the class break, and was among the last to learn: investigators found him there and flew him to Ivdel to identify the bodies and the belongings. He finished his studies, worked as an engineer and economist, and rose to deputy head of the city of Solikamsk for economics. At the farewell at Second Northern, Lyudmila Dubinina had given him a small teddy bear; he kept it all his life, and it is kept now by the Dyatlov Foundation. He never married. Every 2 February he came to the graves at the Mikhailovskoe cemetery in Yekaterinburg, and the searcher Sergey Sogrin remembered him standing there in tears, saying to his friends: ‘I should have been with you.’ In interview after interview he gave the avalanche readings no quarter; his own stated view, labeled as his, was that something man-made had driven the nine out of the tent. He died on 27 April 2013, of rheumatic heart disease, aged 75. The archive still keeps the list of a hundred questions researchers had prepared for him. With him, the expedition’s last living member was gone — and every question since has been asked of paper.",
+      "status": "settled",
+      "sources": [
+        "Yudin’s interviews and obituaries; Sogrin’s recollection; the Dyatlov Foundation archive"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "t-sverdlovsk",
+      "to": "t-route",
+      "why": "The approved plan this point certifies is set out in the route point."
+    },
+    {
+      "from": "t-sverdlovsk",
+      "to": "n-dyatlov",
+      "why": "The leader who assembled the party has his own point in THE NINE."
+    },
+    {
+      "from": "t-route",
+      "to": "t-sverdlovsk",
+      "why": "The route was the Grade III undertaking certified at Sverdlovsk."
+    },
+    {
+      "from": "t-route",
+      "to": "m-otorten",
+      "why": "The route’s goal, Mount Otorten, has its own point in THE MOUNTAIN."
+    },
+    {
+      "from": "t-route",
+      "to": "t-silence",
+      "why": "The telegram that was to close the route is the point where its failure first showed."
+    },
+    {
+      "from": "t-ivdel",
+      "to": "t-trek",
+      "why": "From Vizhai the road ran out and the ski march began."
+    },
+    {
+      "from": "t-trek",
+      "to": "m-lozva",
+      "why": "The river they followed has its own point in THE MOUNTAIN."
+    },
+    {
+      "from": "t-trek",
+      "to": "e-diaries",
+      "why": "The diaries named here are carried as evidence in THE EVIDENCE."
+    },
+    {
+      "from": "t-farewell",
+      "to": "n-yudin",
+      "why": "The tenth man has his own point in THE NINE."
+    },
+    {
+      "from": "t-farewell",
+      "to": "n-lyuda",
+      "why": "The girl in the farewell photograph is Dubinina; her point stands in THE NINE."
+    },
+    {
+      "from": "t-auspiya",
+      "to": "n-doroshenko",
+      "why": "The birthday on the march was Doroshenko’s; his point stands in THE NINE."
+    },
+    {
+      "from": "t-auspiya",
+      "to": "t-storage",
+      "why": "At the edge of the highland they built the storage pit."
+    },
+    {
+      "from": "t-storage",
+      "to": "t-climb",
+      "why": "The next day they climbed toward the pass."
+    },
+    {
+      "from": "t-storage",
+      "to": "e-diaries",
+      "why": "The diary that stops here is carried as evidence in THE EVIDENCE."
+    },
+    {
+      "from": "t-climb",
+      "to": "t-camp",
+      "why": "The decision was to camp where they stood."
+    },
+    {
+      "from": "t-climb",
+      "to": "m-kholat",
+      "why": "The mountain they had climbed onto has its own point in THE MOUNTAIN."
+    },
+    {
+      "from": "t-camp",
+      "to": "m-tent",
+      "why": "The tent they pitched has its own point in THE MOUNTAIN."
+    },
+    {
+      "from": "t-camp",
+      "to": "th-slab",
+      "why": "The cut they dug is the hinge of the slab model, carried in THEORIES."
+    },
+    {
+      "from": "t-camp",
+      "to": "ni-digging",
+      "why": "Their own cameras caught the work of making this camp."
+    },
+    {
+      "from": "t-newspaper",
+      "to": "ni-evening",
+      "why": "The evening this newspaper belongs to is reconstructed in THE NIGHT."
+    },
+    {
+      "from": "t-newspaper",
+      "to": "th-setaside",
+      "why": "A joke in this newspaper is the whole dossier of one set-aside theory."
+    },
+    {
+      "from": "t-silence",
+      "to": "t-search-begins",
+      "why": "The rescue the silence finally forced is the next point."
+    },
+    {
+      "from": "t-silence",
+      "to": "t-route",
+      "why": "The telegram was the route plan’s closing act."
+    },
+    {
+      "from": "t-search-begins",
+      "to": "t-search-parties",
+      "why": "How the search was organized is the next point."
+    },
+    {
+      "from": "t-search-begins",
+      "to": "e-tent-found",
+      "why": "What the searchers found on 26 February is carried in THE EVIDENCE."
+    },
+    {
+      "from": "t-search-parties",
+      "to": "e-tent-found",
+      "why": "The tent this search found is carried in THE EVIDENCE."
+    },
+    {
+      "from": "t-search-parties",
+      "to": "m-mansi-land",
+      "why": "The Mansi hunters who joined the search were working their own home country."
+    },
+    {
+      "from": "n-dyatlov",
+      "to": "t-sverdlovsk",
+      "why": "The expedition he conceived is the TIMELINE’s opening point."
+    },
+    {
+      "from": "n-dyatlov",
+      "to": "ni-return",
+      "why": "He died on the line back uphill, lowest of the three."
+    },
+    {
+      "from": "n-dyatlov",
+      "to": "e-watches",
+      "why": "His stopped watch is part of the night’s forensic arithmetic."
+    },
+    {
+      "from": "n-dyatlov",
+      "to": "m-pass",
+      "why": "The pass that took his name is carried in THE MOUNTAIN."
+    },
+    {
+      "from": "n-zina",
+      "to": "ni-return",
+      "why": "She got furthest of the three on the line back uphill."
+    },
+    {
+      "from": "n-zina",
+      "to": "e-diaries",
+      "why": "Her diary is carried among the writings in THE EVIDENCE."
+    },
+    {
+      "from": "n-lyuda",
+      "to": "t-farewell",
+      "why": "The farewell photograph belongs to the parting at Second Northern."
+    },
+    {
+      "from": "n-lyuda",
+      "to": "e-dubinina-injuries",
+      "why": "Her injuries, stated exactly as the medical record states them, stand in THE EVIDENCE."
+    },
+    {
+      "from": "n-lyuda",
+      "to": "ni-stream",
+      "why": "She was found in the stream in the ravine."
+    },
+    {
+      "from": "n-kolevatov",
+      "to": "ni-stream",
+      "why": "He was found in the ravine, against Zolotaryov."
+    },
+    {
+      "from": "n-kolevatov",
+      "to": "th-military",
+      "why": "The spy readings built on his biography are carried, labeled, in THEORIES."
+    },
+    {
+      "from": "n-krivonishenko",
+      "to": "ni-cedar",
+      "why": "He was found at the cedar, by the fire."
+    },
+    {
+      "from": "n-krivonishenko",
+      "to": "e-radiation",
+      "why": "The radiation readings and their proposed ordinary sources stand in THE EVIDENCE."
+    },
+    {
+      "from": "n-krivonishenko",
+      "to": "l-negatives",
+      "why": "His camera’s negatives came home in 1997; the point stands in THE MEMORY."
+    },
+    {
+      "from": "n-doroshenko",
+      "to": "t-auspiya",
+      "why": "His birthday on the march is noted in the Auspiya point."
+    },
+    {
+      "from": "n-doroshenko",
+      "to": "ni-cedar",
+      "why": "He was found at the cedar beside Krivonishenko."
+    },
+    {
+      "from": "n-doroshenko",
+      "to": "e-clothing",
+      "why": "The clothing later taken from the two at the cedar is carried in THE EVIDENCE."
+    },
+    {
+      "from": "n-slobodin",
+      "to": "ni-return",
+      "why": "He died on the line back uphill, between Dyatlov and Kolmogorova."
+    },
+    {
+      "from": "n-slobodin",
+      "to": "e-first-autopsies",
+      "why": "The skull crack his autopsy recorded is carried in the March findings."
+    },
+    {
+      "from": "n-thibeaux",
+      "to": "ni-frame",
+      "why": "The last frame attributed to his camera is carried in THE NIGHT."
+    },
+    {
+      "from": "n-thibeaux",
+      "to": "e-thibeaux-injuries",
+      "why": "His injury, stated exactly as the medical record states it, stands in THE EVIDENCE."
+    },
+    {
+      "from": "n-thibeaux",
+      "to": "e-watches",
+      "why": "The two stopped watches on his wrists are part of the forensic arithmetic."
+    },
+    {
+      "from": "n-zolotaryov",
+      "to": "e-zolotaryov-injuries",
+      "why": "His injuries, stated exactly as the medical record states them, stand in THE EVIDENCE."
+    },
+    {
+      "from": "n-zolotaryov",
+      "to": "l-exhumation",
+      "why": "The 2018 opening of his grave is carried in THE MEMORY."
+    },
+    {
+      "from": "n-zolotaryov",
+      "to": "ni-stream",
+      "why": "He was found in the ravine, Kolevatov against him."
+    },
+    {
+      "from": "n-yudin",
+      "to": "t-farewell",
+      "why": "His turning back is the farewell at Second Northern."
+    },
+    {
+      "from": "n-yudin",
+      "to": "t-camp",
+      "why": "His reading of Dyatlov’s mind is quoted at the last camp."
+    },
+    {
+      "from": "n-yudin",
+      "to": "l-yudin-life",
+      "why": "The fifty-four years after are carried in THE MEMORY."
+    },
+    {
+      "from": "m-kholat",
+      "to": "m-mansi-land",
+      "why": "The people whose language named the mountain have their own point."
+    },
+    {
+      "from": "m-kholat",
+      "to": "t-climb",
+      "why": "The nine came up onto this mountain on 1 February."
+    },
+    {
+      "from": "m-otorten",
+      "to": "t-route",
+      "why": "Otorten was the summit the route was built around."
+    },
+    {
+      "from": "m-otorten",
+      "to": "m-pass",
+      "why": "The pass short of the mountain took another name."
+    },
+    {
+      "from": "m-mansi-land",
+      "to": "e-mansi",
+      "why": "The suspicion of the Mansi, and their clearing, stand in THE EVIDENCE."
+    },
+    {
+      "from": "m-mansi-land",
+      "to": "t-search-parties",
+      "why": "Mansi hunters and trackers served in the search parties."
+    },
+    {
+      "from": "m-slope",
+      "to": "th-slab",
+      "why": "The slab model is built on this hillside’s buried steps."
+    },
+    {
+      "from": "m-slope",
+      "to": "th-objections",
+      "why": "The slope’s gentleness is the first of the standing objections."
+    },
+    {
+      "from": "m-slope",
+      "to": "e-experiment",
+      "why": "The state measured this slope again in March 2019."
+    },
+    {
+      "from": "m-weather",
+      "to": "th-hurricane",
+      "why": "The hurricane wind the state examined as a cause is built on these figures."
+    },
+    {
+      "from": "m-weather",
+      "to": "th-katabatic",
+      "why": "The katabatic proposal is another reading of the same wind."
+    },
+    {
+      "from": "m-weather",
+      "to": "e-experiment",
+      "why": "The 2019 expedition tested the night’s visibility on this ground."
+    },
+    {
+      "from": "m-tent",
+      "to": "t-camp",
+      "why": "The pitching of this tent is the last camp of the TIMELINE."
+    },
+    {
+      "from": "m-tent",
+      "to": "e-tent-found",
+      "why": "The tent as the searchers found it stands in THE EVIDENCE."
+    },
+    {
+      "from": "m-tent",
+      "to": "e-churkina",
+      "why": "The forensic examination of its canvas stands in THE EVIDENCE."
+    },
+    {
+      "from": "m-tent",
+      "to": "th-slab",
+      "why": "The cut beneath this tent is the slab model’s first premise."
+    },
+    {
+      "from": "m-forest",
+      "to": "ni-cedar",
+      "why": "What happened at the cedar is carried in THE NIGHT."
+    },
+    {
+      "from": "m-forest",
+      "to": "ni-den",
+      "why": "The den in the ravine beyond is carried in THE NIGHT."
+    },
+    {
+      "from": "m-forest",
+      "to": "m-lozva",
+      "why": "The stream in the ravine runs down to the Lozva."
+    },
+    {
+      "from": "m-lozva",
+      "to": "t-trek",
+      "why": "The march up this river is the TIMELINE’s third point."
+    },
+    {
+      "from": "m-lozva",
+      "to": "ni-stream",
+      "why": "The four in the stream were found in its tributary ravine."
+    },
+    {
+      "from": "m-pass",
+      "to": "n-dyatlov",
+      "why": "The man the pass is named for stands in THE NINE."
+    },
+    {
+      "from": "m-pass",
+      "to": "l-tomb",
+      "why": "The tomb and the memorials are carried in THE MEMORY."
+    },
+    {
+      "from": "ni-digging",
+      "to": "t-camp",
+      "why": "The work in these frames is the making of the last camp."
+    },
+    {
+      "from": "ni-digging",
+      "to": "ni-frame",
+      "why": "The roll’s final frame is the next point — and another matter."
+    },
+    {
+      "from": "ni-frame",
+      "to": "n-thibeaux",
+      "why": "The camera is attributed to Thibeaux-Brignolles, whose point stands in THE NINE."
+    },
+    {
+      "from": "ni-frame",
+      "to": "e-spheres",
+      "why": "The sky-sightings this frame is married to are carried in THE EVIDENCE."
+    },
+    {
+      "from": "ni-frame",
+      "to": "th-military",
+      "why": "The military readings built on this frame are carried, labeled, in THEORIES."
+    },
+    {
+      "from": "ni-evening",
+      "to": "e-tent-inventory",
+      "why": "The inventory this reconstruction rests on stands in THE EVIDENCE."
+    },
+    {
+      "from": "ni-evening",
+      "to": "ni-meal",
+      "why": "The meal of that evening is fixed by the autopsies’ clock."
+    },
+    {
+      "from": "ni-evening",
+      "to": "ni-cut",
+      "why": "The disorder begins at the tent wall."
+    },
+    {
+      "from": "ni-meal",
+      "to": "e-autopsies",
+      "why": "The finding belongs to the autopsy record carried in THE EVIDENCE."
+    },
+    {
+      "from": "ni-meal",
+      "to": "th-slab",
+      "why": "The delay this interval forces is the slab model’s central problem."
+    },
+    {
+      "from": "ni-meal",
+      "to": "e-watches",
+      "why": "The stopped watches give the night its second clock."
+    },
+    {
+      "from": "ni-cut",
+      "to": "e-churkina",
+      "why": "The examination that established the cuts stands in THE EVIDENCE."
+    },
+    {
+      "from": "ni-cut",
+      "to": "ni-footprints",
+      "why": "From the cuts, the footprints take the story down the slope."
+    },
+    {
+      "from": "ni-cut",
+      "to": "ni-unknown",
+      "why": "Why they cut belongs to the minutes no record holds."
+    },
+    {
+      "from": "ni-footprints",
+      "to": "ni-cedar",
+      "why": "The track’s destination was the cedar at the treeline."
+    },
+    {
+      "from": "ni-footprints",
+      "to": "th-slab-forensics",
+      "why": "The orderliness of these tracks is a load-bearing fact in the forensic objection."
+    },
+    {
+      "from": "ni-footprints",
+      "to": "th-infrasound",
+      "why": "The walking sits awkwardly beside the panic the infrasound theory requires."
+    },
+    {
+      "from": "ni-cedar",
+      "to": "n-krivonishenko",
+      "why": "Krivonishenko, found here, stands in THE NINE."
+    },
+    {
+      "from": "ni-cedar",
+      "to": "n-doroshenko",
+      "why": "Doroshenko, found here, stands in THE NINE."
+    },
+    {
+      "from": "ni-cedar",
+      "to": "ni-two-groups",
+      "why": "From the cedar, the nine’s night divides three ways."
+    },
+    {
+      "from": "ni-cedar",
+      "to": "e-clothing",
+      "why": "What the survivors took from the two who died here is carried in THE EVIDENCE."
+    },
+    {
+      "from": "ni-two-groups",
+      "to": "ni-return",
+      "why": "The three who turned back uphill are the next point."
+    },
+    {
+      "from": "ni-two-groups",
+      "to": "ni-den",
+      "why": "The four who dug in at the ravine are carried in the den point."
+    },
+    {
+      "from": "ni-two-groups",
+      "to": "e-clothing",
+      "why": "The dressing of the ravine four from the dead is the division’s material trace."
+    },
+    {
+      "from": "ni-return",
+      "to": "n-dyatlov",
+      "why": "Dyatlov, lowest of the three, stands in THE NINE."
+    },
+    {
+      "from": "ni-return",
+      "to": "n-slobodin",
+      "why": "Slobodin, between the other two, stands in THE NINE."
+    },
+    {
+      "from": "ni-return",
+      "to": "n-zina",
+      "why": "Kolmogorova, who got furthest, stands in THE NINE."
+    },
+    {
+      "from": "ni-den",
+      "to": "e-ravine-found",
+      "why": "How the den and the four were found in May stands in THE EVIDENCE."
+    },
+    {
+      "from": "ni-den",
+      "to": "e-clothing",
+      "why": "The clothing on the den’s floor is carried in THE EVIDENCE."
+    },
+    {
+      "from": "ni-den",
+      "to": "ni-stream",
+      "why": "The four were found in and beside the stream, below the den."
+    },
+    {
+      "from": "ni-stream",
+      "to": "e-autopsies",
+      "why": "The May autopsies that changed the case stand in THE EVIDENCE."
+    },
+    {
+      "from": "ni-stream",
+      "to": "e-soft-tissue",
+      "why": "What the stream did to the bodies is stated in THE EVIDENCE."
+    },
+    {
+      "from": "ni-stream",
+      "to": "e-ravine-found",
+      "why": "The finding of the ravine stands in THE EVIDENCE."
+    },
+    {
+      "from": "ni-unknown",
+      "to": "ni-cut",
+      "why": "The cut canvas is the first fact on the far side of these minutes."
+    },
+    {
+      "from": "ni-unknown",
+      "to": "th-questions",
+      "why": "What every theory must pour into this space is listed in THEORIES."
+    },
+    {
+      "from": "e-tent-found",
+      "to": "e-tent-inventory",
+      "why": "What was inside the tent is inventoried in the next point."
+    },
+    {
+      "from": "e-tent-found",
+      "to": "t-search-parties",
+      "why": "The party that found it was Slobtsov’s; the search’s organization stands in TIMELINE."
+    },
+    {
+      "from": "e-tent-found",
+      "to": "ni-cut",
+      "why": "The cuts in its wall are the night’s first fact."
+    },
+    {
+      "from": "e-tent-inventory",
+      "to": "ni-evening",
+      "why": "The evening this inventory preserves is reconstructed in THE NIGHT."
+    },
+    {
+      "from": "e-tent-inventory",
+      "to": "ni-meal",
+      "why": "The laid-out food is half of the last meal’s evidence."
+    },
+    {
+      "from": "e-tent-inventory",
+      "to": "e-diaries",
+      "why": "The diaries in this inventory are carried in their own point."
+    },
+    {
+      "from": "e-churkina",
+      "to": "ni-cut",
+      "why": "The cut itself is carried in THE NIGHT."
+    },
+    {
+      "from": "e-churkina",
+      "to": "e-file",
+      "why": "The examination rests in the case file, whose own point follows in this ring."
+    },
+    {
+      "from": "e-first-bodies",
+      "to": "e-first-autopsies",
+      "why": "The March findings on these five are the next point."
+    },
+    {
+      "from": "e-first-bodies",
+      "to": "ni-cedar",
+      "why": "The scene at the cedar is carried in THE NIGHT."
+    },
+    {
+      "from": "e-first-bodies",
+      "to": "ni-return",
+      "why": "The three on the slope are carried in THE NIGHT."
+    },
+    {
+      "from": "e-first-autopsies",
+      "to": "e-autopsies",
+      "why": "The May examinations that broke the March shape are carried in the autopsies point."
+    },
+    {
+      "from": "e-first-autopsies",
+      "to": "n-slobodin",
+      "why": "Slobodin, whose skull bore the crack, stands in THE NINE."
+    },
+    {
+      "from": "e-first-autopsies",
+      "to": "e-vozrozhdenny",
+      "why": "The examiner himself has the next point but one."
+    },
+    {
+      "from": "e-ravine-found",
+      "to": "ni-den",
+      "why": "The den the searchers found first is carried in THE NIGHT."
+    },
+    {
+      "from": "e-ravine-found",
+      "to": "ni-stream",
+      "why": "The four as they lay are carried in THE NIGHT."
+    },
+    {
+      "from": "e-ravine-found",
+      "to": "e-autopsies",
+      "why": "What the finding led to, in the morgue, is the next point."
+    },
+    {
+      "from": "e-autopsies",
+      "to": "e-vozrozhdenny",
+      "why": "The examiner, and the standing of his testimony, are the next point."
+    },
+    {
+      "from": "e-autopsies",
+      "to": "e-dubinina-injuries",
+      "why": "Dubinina’s injuries, exactly as recorded, stand in their own point."
+    },
+    {
+      "from": "e-autopsies",
+      "to": "e-zolotaryov-injuries",
+      "why": "Zolotaryov’s injuries, exactly as recorded, stand in their own point."
+    },
+    {
+      "from": "e-autopsies",
+      "to": "e-thibeaux-injuries",
+      "why": "Thibeaux-Brignolles’ injury, exactly as recorded, stands in its own point."
+    },
+    {
+      "from": "e-autopsies",
+      "to": "th-questions",
+      "why": "Every theory must answer these findings; the list is in THEORIES."
+    },
+    {
+      "from": "e-vozrozhdenny",
+      "to": "e-autopsies",
+      "why": "His findings are summarized in the autopsies point."
+    },
+    {
+      "from": "e-vozrozhdenny",
+      "to": "th-slab-forensics",
+      "why": "The forensic objection of 2026 is built from his testimony, and says so."
+    },
+    {
+      "from": "e-vozrozhdenny",
+      "to": "e-histology",
+      "why": "The studies that should accompany his acts are the file’s named gap."
+    },
+    {
+      "from": "e-dubinina-injuries",
+      "to": "n-lyuda",
+      "why": "The person precedes the findings: Dubinina stands in THE NINE."
+    },
+    {
+      "from": "e-dubinina-injuries",
+      "to": "e-soft-tissue",
+      "why": "The post-mortem losses, and the examiner’s judgment on them, stand in their own point."
+    },
+    {
+      "from": "e-dubinina-injuries",
+      "to": "th-slab-forensics",
+      "why": "The ten-to-twenty-minute interval is the hinge of the forensic objection."
+    },
+    {
+      "from": "e-zolotaryov-injuries",
+      "to": "n-zolotaryov",
+      "why": "The person precedes the findings: Zolotaryov stands in THE NINE."
+    },
+    {
+      "from": "e-zolotaryov-injuries",
+      "to": "e-soft-tissue",
+      "why": "The post-mortem losses, and the examiner’s judgment on them, stand in their own point."
+    },
+    {
+      "from": "e-zolotaryov-injuries",
+      "to": "th-slab-forensics",
+      "why": "Whether a man with this chest could walk is contested in the forensic objection."
+    },
+    {
+      "from": "e-thibeaux-injuries",
+      "to": "n-thibeaux",
+      "why": "The person precedes the findings: Thibeaux-Brignolles stands in THE NINE."
+    },
+    {
+      "from": "e-thibeaux-injuries",
+      "to": "th-slab-forensics",
+      "why": "His immobility on the examiner’s testimony is a pillar of the forensic objection."
+    },
+    {
+      "from": "e-thibeaux-injuries",
+      "to": "th-slab",
+      "why": "The slab model’s answer — severe but survivable impact — must carry this skull."
+    },
+    {
+      "from": "e-soft-tissue",
+      "to": "ni-stream",
+      "why": "The four as they were found are carried in THE NIGHT."
+    },
+    {
+      "from": "e-soft-tissue",
+      "to": "e-dubinina-injuries",
+      "why": "Dubinina’s ante-mortem injuries are listed separately, exactly."
+    },
+    {
+      "from": "e-soft-tissue",
+      "to": "th-setaside",
+      "why": "The uses made of these losses are among the record’s set-aside dead ends."
+    },
+    {
+      "from": "e-clothing",
+      "to": "ni-den",
+      "why": "The platform this clothing insulated is carried in THE NIGHT."
+    },
+    {
+      "from": "e-clothing",
+      "to": "th-finding",
+      "why": "The 2020 finding’s word for this conduct is quoted in THEORIES."
+    },
+    {
+      "from": "e-clothing",
+      "to": "th-undressing",
+      "why": "The rival reading of the underwear — paradoxical undressing — is carried in THEORIES."
+    },
+    {
+      "from": "e-watches",
+      "to": "ni-meal",
+      "why": "The meal interval is the night’s other clock."
+    },
+    {
+      "from": "e-watches",
+      "to": "n-dyatlov",
+      "why": "Dyatlov’s stopped watch belongs to his point in THE NINE."
+    },
+    {
+      "from": "e-watches",
+      "to": "n-thibeaux",
+      "why": "The two watches were on Thibeaux-Brignolles’ wrists."
+    },
+    {
+      "from": "e-radiation",
+      "to": "n-krivonishenko",
+      "why": "The proposed ordinary source runs through Krivonishenko’s biography."
+    },
+    {
+      "from": "e-radiation",
+      "to": "th-military",
+      "why": "The weapons readings of these figures are carried, labeled, in THEORIES."
+    },
+    {
+      "from": "e-radiation",
+      "to": "th-questions",
+      "why": "The readings are on the list every theory must answer."
+    },
+    {
+      "from": "e-spheres",
+      "to": "ni-frame",
+      "why": "The blurred last frame is the sightings’ photographic cousin."
+    },
+    {
+      "from": "e-spheres",
+      "to": "th-military",
+      "why": "The military readings of the spheres are carried, labeled, in THEORIES."
+    },
+    {
+      "from": "e-spheres",
+      "to": "l-gushchin",
+      "why": "Ivanov’s 1990 claim about the sphere reports stands in THE MEMORY."
+    },
+    {
+      "from": "e-mansi",
+      "to": "m-mansi-land",
+      "why": "The Mansi and their country stand in THE MOUNTAIN."
+    },
+    {
+      "from": "e-mansi",
+      "to": "th-setaside",
+      "why": "The suspicion is filed among the record’s set-aside dead ends."
+    },
+    {
+      "from": "e-funerals",
+      "to": "l-foundation",
+      "why": "The Foundation the mourner founded stands in THE MEMORY."
+    },
+    {
+      "from": "e-funerals",
+      "to": "l-tomb",
+      "why": "The common tomb is carried in THE MEMORY."
+    },
+    {
+      "from": "e-file",
+      "to": "e-investigators",
+      "why": "The men who built the file are the next point."
+    },
+    {
+      "from": "e-file",
+      "to": "e-histology",
+      "why": "The file’s named incompleteness stands in this ring."
+    },
+    {
+      "from": "e-file",
+      "to": "l-gushchin",
+      "why": "The file’s opening to the world in 1990 stands in THE MEMORY."
+    },
+    {
+      "from": "e-investigators",
+      "to": "e-conclusion",
+      "why": "The decree Ivanov signed is the next point but one."
+    },
+    {
+      "from": "e-investigators",
+      "to": "e-vozrozhdenny",
+      "why": "The examiner he questioned on the closing day stands in this ring."
+    },
+    {
+      "from": "e-investigators",
+      "to": "l-gushchin",
+      "why": "Ivanov’s 1990 statements stand in THE MEMORY."
+    },
+    {
+      "from": "e-conclusion",
+      "to": "e-shutdown",
+      "why": "The account of how the shutdown came is the next point, labeled contested."
+    },
+    {
+      "from": "e-conclusion",
+      "to": "th-questions",
+      "why": "The sentence is where the list of unanswered questions begins."
+    },
+    {
+      "from": "e-conclusion",
+      "to": "l-reopen",
+      "why": "The state’s return to the case, sixty years on, stands in THE MEMORY."
+    },
+    {
+      "from": "e-shutdown",
+      "to": "e-conclusion",
+      "why": "The closure this account describes stands in the decree point."
+    },
+    {
+      "from": "e-shutdown",
+      "to": "th-coverup",
+      "why": "The cover-up reading built partly on this account is carried in THEORIES."
+    },
+    {
+      "from": "e-experiment",
+      "to": "m-weather",
+      "why": "The weather figures these studies produced stand in THE MOUNTAIN."
+    },
+    {
+      "from": "e-experiment",
+      "to": "m-slope",
+      "why": "The slope they measured is the contested hillside of THE MOUNTAIN."
+    },
+    {
+      "from": "e-experiment",
+      "to": "l-kuryakov",
+      "why": "The conclusion these measurements underlie stands in THE MEMORY."
+    },
+    {
+      "from": "e-histology",
+      "to": "e-file",
+      "why": "The file this gap is in stands in its own point."
+    },
+    {
+      "from": "e-histology",
+      "to": "e-vozrozhdenny",
+      "why": "The acts the missing studies should accompany are the examiner’s."
+    },
+    {
+      "from": "e-histology",
+      "to": "l-petitions",
+      "why": "The petitions that name the gap stand in THE MEMORY."
+    },
+    {
+      "from": "e-diaries",
+      "to": "t-storage",
+      "why": "The group diary’s last entry belongs to the storage pit."
+    },
+    {
+      "from": "e-diaries",
+      "to": "t-newspaper",
+      "why": "The Evening Otorten is the voice’s last document."
+    },
+    {
+      "from": "e-diaries",
+      "to": "th-setaside",
+      "why": "The harmony these pages show is one ground for setting the fight theory aside."
+    },
+    {
+      "from": "th-first-avalanche",
+      "to": "th-objections",
+      "why": "The doubts of 1959, enumerated as the standing objections, are the next point."
+    },
+    {
+      "from": "th-first-avalanche",
+      "to": "th-slab",
+      "why": "The model that resumed the argument stands in this ring."
+    },
+    {
+      "from": "th-first-avalanche",
+      "to": "l-swedish",
+      "why": "Sogrin lived to see the argument resume; his later life runs through THE MEMORY."
+    },
+    {
+      "from": "th-objections",
+      "to": "th-slab",
+      "why": "The model that attempts the six answers stands in this ring."
+    },
+    {
+      "from": "th-objections",
+      "to": "m-slope",
+      "why": "The hillside at the centre of objections one and two stands in THE MOUNTAIN."
+    },
+    {
+      "from": "th-objections",
+      "to": "th-slab-forensics",
+      "why": "Objection four, in its most formal modern dress, stands in this ring."
+    },
+    {
+      "from": "th-slab",
+      "to": "m-slope",
+      "why": "The buried steps the model stands on are carried in THE MOUNTAIN."
+    },
+    {
+      "from": "th-slab",
+      "to": "m-tent",
+      "why": "The cut the model stands on was dug for this tent."
+    },
+    {
+      "from": "th-slab",
+      "to": "ni-meal",
+      "why": "The delay the model must produce is set by the meal’s clock."
+    },
+    {
+      "from": "th-slab",
+      "to": "th-slab-tests",
+      "why": "The model’s premises, tested on the mountain, are the next point."
+    },
+    {
+      "from": "th-slab",
+      "to": "th-slab-forensics",
+      "why": "The forensic objection to this model stands in this ring."
+    },
+    {
+      "from": "th-slab-tests",
+      "to": "th-slab-reply",
+      "why": "The same paper answers the model’s critics in print; the next point."
+    },
+    {
+      "from": "th-slab-tests",
+      "to": "th-slab-2023",
+      "why": "A further observation, on the mountain itself, followed in 2023."
+    },
+    {
+      "from": "th-slab-tests",
+      "to": "e-experiment",
+      "why": "The Russian scientists named here had first measured the slope for the state in 2019."
+    },
+    {
+      "from": "th-slab-reply",
+      "to": "th-slab-tests",
+      "why": "The expeditions this paper reports are carried in the model-tested point."
+    },
+    {
+      "from": "th-slab-reply",
+      "to": "th-objections",
+      "why": "The objections answered here are enumerated in the gauntlet point."
+    },
+    {
+      "from": "th-slab-reply",
+      "to": "ni-footprints",
+      "why": "The footprint answer turns on these tracks."
+    },
+    {
+      "from": "th-slab-2023",
+      "to": "th-slab-tests",
+      "why": "The expeditions that began this sequence of observations stand in this ring."
+    },
+    {
+      "from": "th-slab-2023",
+      "to": "m-kholat",
+      "why": "The mountain the slab was photographed on stands in THE MOUNTAIN."
+    },
+    {
+      "from": "th-slab-forensics",
+      "to": "e-vozrozhdenny",
+      "why": "The testimony the objection is built from is the examiner’s own."
+    },
+    {
+      "from": "th-slab-forensics",
+      "to": "e-dubinina-injuries",
+      "why": "The ten-to-twenty-minute interval comes from Dubinina’s record."
+    },
+    {
+      "from": "th-slab-forensics",
+      "to": "e-thibeaux-injuries",
+      "why": "The immobility premise comes from Thibeaux-Brignolles’ record."
+    },
+    {
+      "from": "th-slab-forensics",
+      "to": "ni-footprints",
+      "why": "The no-carrying premise comes from these tracks."
+    },
+    {
+      "from": "th-slab-forensics",
+      "to": "th-slab",
+      "why": "The model this objection is filed against stands in this ring."
+    },
+    {
+      "from": "th-finding",
+      "to": "l-review",
+      "why": "The first of the two conclusions stands in THE MEMORY."
+    },
+    {
+      "from": "th-finding",
+      "to": "l-kuryakov",
+      "why": "The announcement of the second stands in THE MEMORY."
+    },
+    {
+      "from": "th-finding",
+      "to": "th-objections",
+      "why": "The counter-arguments named here are enumerated in the gauntlet point."
+    },
+    {
+      "from": "th-finding",
+      "to": "l-petitions",
+      "why": "The families’ refusal of the finding, in writing, stands in THE MEMORY."
+    },
+    {
+      "from": "th-katabatic",
+      "to": "l-swedish",
+      "why": "The expedition that proposed it stands in THE MEMORY."
+    },
+    {
+      "from": "th-katabatic",
+      "to": "m-weather",
+      "why": "The wind it invokes is reconstructed in THE MOUNTAIN."
+    },
+    {
+      "from": "th-katabatic",
+      "to": "th-hurricane",
+      "why": "The state’s own wind version, differently built, stands in this ring."
+    },
+    {
+      "from": "th-hurricane",
+      "to": "l-reopen",
+      "why": "The reopening that set the three versions stands in THE MEMORY."
+    },
+    {
+      "from": "th-hurricane",
+      "to": "m-weather",
+      "why": "The figures this version rests on are carried, disputed, in THE MOUNTAIN."
+    },
+    {
+      "from": "th-hurricane",
+      "to": "th-katabatic",
+      "why": "The other wind theory — the Swedish one — stands in this ring."
+    },
+    {
+      "from": "th-infrasound",
+      "to": "l-eichar",
+      "why": "The book that proposed it stands in THE MEMORY."
+    },
+    {
+      "from": "th-infrasound",
+      "to": "ni-footprints",
+      "why": "The orderly tracks are the standing difficulty for this theory."
+    },
+    {
+      "from": "th-military",
+      "to": "e-spheres",
+      "why": "The spheres these theories read as flares stand in THE EVIDENCE."
+    },
+    {
+      "from": "th-military",
+      "to": "e-radiation",
+      "why": "The readings these theories read as a weapon’s trace stand in THE EVIDENCE."
+    },
+    {
+      "from": "th-military",
+      "to": "th-rocket",
+      "why": "The rocket version of this family, in its modern dress, is the next point."
+    },
+    {
+      "from": "th-military",
+      "to": "n-kolevatov",
+      "why": "The spy readings built on Kolevatov’s biography begin from his point in THE NINE."
+    },
+    {
+      "from": "th-rocket",
+      "to": "th-military",
+      "why": "The wider family of military claims stands in this ring."
+    },
+    {
+      "from": "th-rocket",
+      "to": "l-petitions",
+      "why": "The petitions pressing the man-made position stand in THE MEMORY."
+    },
+    {
+      "from": "th-rocket",
+      "to": "e-spheres",
+      "why": "The spheres this claim reads as a test’s trace stand in THE EVIDENCE."
+    },
+    {
+      "from": "th-coverup",
+      "to": "e-shutdown",
+      "why": "Okishev’s account, one of its pillars, stands labeled in THE EVIDENCE."
+    },
+    {
+      "from": "th-coverup",
+      "to": "e-file",
+      "why": "The closed file it rests on stands in THE EVIDENCE."
+    },
+    {
+      "from": "th-coverup",
+      "to": "l-gushchin",
+      "why": "Ivanov’s 1990 statement stands in THE MEMORY."
+    },
+    {
+      "from": "th-setaside",
+      "to": "e-mansi",
+      "why": "The clearing of the Mansi is told in full in THE EVIDENCE."
+    },
+    {
+      "from": "th-setaside",
+      "to": "t-newspaper",
+      "why": "The joke that is the yeti’s whole dossier is in the Evening Otorten."
+    },
+    {
+      "from": "th-setaside",
+      "to": "ni-frame",
+      "why": "The blur that is its other exhibit stands in THE NIGHT."
+    },
+    {
+      "from": "th-setaside",
+      "to": "th-questions",
+      "why": "What remains genuinely open is listed in the next point."
+    },
+    {
+      "from": "th-undressing",
+      "to": "e-clothing",
+      "why": "The clothing record this mechanism is offered against stands in THE EVIDENCE."
+    },
+    {
+      "from": "th-undressing",
+      "to": "ni-cedar",
+      "why": "The two at the cedar, to whom it is applied, are carried in THE NIGHT."
+    },
+    {
+      "from": "th-questions",
+      "to": "e-autopsies",
+      "why": "The injuries on this list are the autopsy record’s."
+    },
+    {
+      "from": "th-questions",
+      "to": "ni-unknown",
+      "why": "The space these questions surround is the empty centre of THE NIGHT."
+    },
+    {
+      "from": "th-questions",
+      "to": "e-conclusion",
+      "why": "The last word quoted here is the 1959 decree’s."
+    },
+    {
+      "from": "l-gushchin",
+      "to": "e-investigators",
+      "why": "The investigator who made the 1990 claim stands in THE EVIDENCE."
+    },
+    {
+      "from": "l-gushchin",
+      "to": "e-spheres",
+      "why": "The sphere reports at the claim’s centre stand in THE EVIDENCE."
+    },
+    {
+      "from": "l-gushchin",
+      "to": "th-coverup",
+      "why": "The cover-up reading draws on this statement; it is carried in THEORIES."
+    },
+    {
+      "from": "l-foundation",
+      "to": "e-funerals",
+      "why": "The funerals where its founder first stood are carried in THE EVIDENCE."
+    },
+    {
+      "from": "l-foundation",
+      "to": "l-petitions",
+      "why": "The Foundation’s petitions, in the families’ cause, stand in this ring."
+    },
+    {
+      "from": "l-negatives",
+      "to": "n-krivonishenko",
+      "why": "The camera was Krivonishenko’s; he stands in THE NINE."
+    },
+    {
+      "from": "l-negatives",
+      "to": "ni-frame",
+      "why": "The frame whose custody this point describes stands in THE NIGHT."
+    },
+    {
+      "from": "l-negatives",
+      "to": "ni-digging",
+      "why": "The frames that came home with it are the last frames point."
+    },
+    {
+      "from": "l-eichar",
+      "to": "th-infrasound",
+      "why": "The hypothesis the book proposed stands, labeled, in THEORIES."
+    },
+    {
+      "from": "l-eichar",
+      "to": "l-yudin-life",
+      "why": "The interviewee of the book’s last year was Yudin; his long life stands in this ring."
+    },
+    {
+      "from": "l-exhumation",
+      "to": "n-zolotaryov",
+      "why": "The man whose name was confirmed stands in THE NINE."
+    },
+    {
+      "from": "l-exhumation",
+      "to": "e-zolotaryov-injuries",
+      "why": "The injuries the exhumation found consistent are listed in THE EVIDENCE."
+    },
+    {
+      "from": "l-swedish",
+      "to": "th-katabatic",
+      "why": "The proposal the expedition brought back stands in THEORIES."
+    },
+    {
+      "from": "l-swedish",
+      "to": "th-first-avalanche",
+      "why": "A searcher of 1959, Sogrin, belongs to this point’s prehistory."
+    },
+    {
+      "from": "l-reopen",
+      "to": "th-hurricane",
+      "why": "The third of the three versions examined stands in THEORIES."
+    },
+    {
+      "from": "l-reopen",
+      "to": "l-kuryakov",
+      "why": "The conclusion this reopening reached stands in this ring."
+    },
+    {
+      "from": "l-reopen",
+      "to": "l-review",
+      "why": "The earlier state review, which set the pattern, stands in this ring."
+    },
+    {
+      "from": "l-kuryakov",
+      "to": "th-finding",
+      "why": "The finding, weighed with its critics, stands in THEORIES."
+    },
+    {
+      "from": "l-kuryakov",
+      "to": "e-experiment",
+      "why": "The March 2019 measurements beneath the conclusion stand in THE EVIDENCE."
+    },
+    {
+      "from": "l-kuryakov",
+      "to": "l-kuryakov-man",
+      "why": "The man who announced it has his own point in this ring."
+    },
+    {
+      "from": "l-tomb",
+      "to": "m-pass",
+      "why": "The pass that bears the name stands in THE MOUNTAIN."
+    },
+    {
+      "from": "l-tomb",
+      "to": "e-funerals",
+      "why": "The funerals that began the geography stand in THE EVIDENCE."
+    },
+    {
+      "from": "l-tomb",
+      "to": "n-yudin",
+      "why": "The tenth man, remembered on the plaque, stands in THE NINE."
+    },
+    {
+      "from": "l-review",
+      "to": "th-finding",
+      "why": "The finding this review first reached stands, weighed, in THEORIES."
+    },
+    {
+      "from": "l-review",
+      "to": "m-weather",
+      "why": "The weather this review hardened is carried, disputed, in THE MOUNTAIN."
+    },
+    {
+      "from": "l-review",
+      "to": "l-reopen",
+      "why": "The second look, which followed its pattern, stands in this ring."
+    },
+    {
+      "from": "l-kuryakov-man",
+      "to": "l-kuryakov",
+      "why": "The conclusion he announced stands in this ring."
+    },
+    {
+      "from": "l-kuryakov-man",
+      "to": "e-experiment",
+      "why": "The March 2019 expedition he led stands in THE EVIDENCE."
+    },
+    {
+      "from": "l-kuryakov-man",
+      "to": "th-finding",
+      "why": "His construction of the night, weighed as a finding, stands in THEORIES."
+    },
+    {
+      "from": "l-petitions",
+      "to": "th-rocket",
+      "why": "The man-made position the petitions hold is carried in THEORIES."
+    },
+    {
+      "from": "l-petitions",
+      "to": "e-histology",
+      "why": "The missing histology the 2026 petition names stands in THE EVIDENCE."
+    },
+    {
+      "from": "l-petitions",
+      "to": "l-foundation",
+      "why": "The Foundation that files beside the families stands in this ring."
+    },
+    {
+      "from": "l-yudin-life",
+      "to": "n-yudin",
+      "why": "The tenth man’s own point stands in THE NINE."
+    },
+    {
+      "from": "l-yudin-life",
+      "to": "l-eichar",
+      "why": "The book that interviewed him in his last year stands in this ring."
+    },
+    {
+      "from": "l-yudin-life",
+      "to": "l-tomb",
+      "why": "The plaque raised to him in 2016 stands in the tomb point."
+    },
+    {
+      "from": "core",
+      "to": "t-sverdlovsk",
+      "why": "The core claim begins with the certified undertaking: ten experienced hikers, a Grade III route, a state’s blessing."
+    },
+    {
+      "from": "core",
+      "to": "n-dyatlov",
+      "why": "The nine come first: the leader’s point opens the ring of the people."
+    },
+    {
+      "from": "core",
+      "to": "m-kholat",
+      "why": "The mountain, named in Mansi long before 1959, is the ground of the whole record."
+    },
+    {
+      "from": "core",
+      "to": "ni-cut",
+      "why": "The night’s first certain fact: the tent was cut from the inside."
+    },
+    {
+      "from": "core",
+      "to": "e-autopsies",
+      "why": "The evidence turns on the autopsies: six deaths by cold, three by a force the examiner could not name."
+    },
+    {
+      "from": "core",
+      "to": "th-slab",
+      "why": "The leading physical model: a small slab of snow, modeled, tested, and still a theory."
+    },
+    {
+      "from": "core",
+      "to": "l-tomb",
+      "why": "The memory ends where the nine lie: one tomb, one rock, one plaque."
+    },
+    {
+      "from": "core",
+      "to": "ni-unknown",
+      "why": "The honest centre: the minutes no record holds, left empty on purpose."
+    }
+  ],
+  "genesis_sha256": "88000714f76cbece04b76f467fff1f2215836e6bfc7207f2881960293b410ec9",
+  "patches": []
+}
