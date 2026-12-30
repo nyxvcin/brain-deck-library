@@ -1,0 +1,2469 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "5c41319a-fbe3-4aa8-8caa-b79d0a3d468c",
+  "title": "How Writing Began",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "Museum and primary-source anchors named point by point: the British Museum (Rosetta Stone, Diamond Sutra, Ani papyrus), the Louvre (Hammurabi stele), the Heraklion Museum (Phaistos Disc), the Egyptian Museum Cairo (Narmer Palette)",
+      "Primary texts and editions named per point: Plato, Phaedrus; Pliny, Natural History XIII; Shen Kuo, Dream Pool Essays (1088); Champollion, Lettre à M. Dacier (1822); Ventris & Chadwick (1953); Landa, Relación (c. 1566)",
+      "Standard scholarship named per point: Schmandt-Besserat (1992) and her critics (Zimansky 1993; Bennison-Chapman 2019); Nissen, Damerow & Englund (1993); Dreyer (1998); Qiu Xigui (2000); Naveh (1982); Goldwasser (2010); George (1999); Tsien (1985); Febvre & Martin (1958); Eisenstein (1979); Goody (1977); Pope (1999)"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the subject: museum catalogues, primary editions, and the standard scholarly literature named per point, with Wikipedia used only as corroboration, never as sole support. Contested items carry their status openly — the token theory, Egypt’s independence, the Cascajal block, the Proto-Sinaitic dates, Brahmi’s origin, the literacy thesis — with the dissent named; the undeciphered scripts are filed as open lacunae, with the missing ingredient stated for each. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "wZWWuMWHJPjNWdQNqXHK371EeyOBLMHmrgudlD6E3SUsqeshjt5nmS6TSllsLnKkeO1sWsQzpLUDqk0IxGGzCw=="
+  },
+  "preamble": "Five and a half thousand years ago, someone pressed a reed into wet clay to record how much barley a temple owed — and the human voice became something that could outlive the speaker. This brain tells the whole of that story as one connected journey: the tallies and clay tokens that came before writing; the first tablets of Sumer and the labels of Egypt; China’s oracle bones and its script that never died; the miners who stripped Egyptian pictures down into the alphabet your eye is using now; the scripts invented anew in the Americas and the scripts carried across the north; the clay, papyrus, parchment, and paper that shaped every letter; printing’s long Asian prehistory before Gutenberg; the decipherers who taught dead scripts to speak again; and — honestly labelled — the scripts no one can yet read, and what this one invention did to law, memory, and the inner life. Every point can be read alone, but the sphere is the argument: writing was invented very few times, borrowed a thousand ways, and it changed everything it touched. Start anywhere. The marks will meet you there.",
+  "core": {
+    "id": "core",
+    "title": "Writing began as a way to remember what memory could not hold",
+    "text": "Writing was not invented to record poetry, prayer, or the deeds of kings. It was invented, in the cities of southern Mesopotamia around 3400 BCE, to keep accounts — to fix quantities of grain, beer, livestock, and labour in a form that could outlast the witnesses and be checked by strangers. From that clerk’s tool everything else in this sphere unfolds: signs learned to stand for sounds, and so for any word in any sentence; the idea was invented independently in China and in Mesoamerica, and borrowed, bent, and rebuilt everywhere else; scripts took the shape of their materials, clay, papyrus, bamboo, paper; printing multiplied them; and the fixed, portable, checkable word went on to reorganise law, memory, religion, and the state. The core claim of this brain is that writing is a memory technology first and a literature second — and that its whole history, from the first clay token to the undeciphered seals of the Indus, is the story of what happens when a species moves its memory outside its skull."
+  },
+  "rings": [
+    {
+      "id": "before",
+      "name": "BEFORE WRITING"
+    },
+    {
+      "id": "sumer",
+      "name": "THE CLAY LEDGER"
+    },
+    {
+      "id": "nile",
+      "name": "THE NILE SCRIPT"
+    },
+    {
+      "id": "china",
+      "name": "THE CHINESE ROAD"
+    },
+    {
+      "id": "alphabet",
+      "name": "THE ALPHABET"
+    },
+    {
+      "id": "americas",
+      "name": "WRITING IN THE AMERICAS"
+    },
+    {
+      "id": "north",
+      "name": "RUNES, OGHAM AND THE TRAVELLING SCRIPTS"
+    },
+    {
+      "id": "materials",
+      "name": "CLAY, SKIN AND PAPER"
+    },
+    {
+      "id": "print",
+      "name": "PRINTING"
+    },
+    {
+      "id": "decipher",
+      "name": "THE DECIPHERERS"
+    },
+    {
+      "id": "silence",
+      "name": "THE UNREAD SCRIPTS"
+    },
+    {
+      "id": "change",
+      "name": "WHAT WRITING CHANGED"
+    }
+  ],
+  "memories": [
+    {
+      "id": "marks-before-writing",
+      "ring": "before",
+      "title": "Marks older than farming",
+      "text": "Long before writing, people made deliberate marks and left them to outlast the moment. A cross-hatched pattern drawn in red ochre on a stone flake at Blombos Cave in South Africa is dated to about 73,000 years ago, and engraved ostrich eggshells from Diepkloof, about 60,000 years old, carry repeated hatched designs. Whether such marks were symbols — things that stood for something else — or decoration is genuinely unsettled, and this brain files them as the honest prelude: marks are far older than farming, cities, or any need to count a harvest. Writing did not begin the human habit of leaving signs; it inherited it.",
+      "status": "contested",
+      "sources": [
+        "Henshilwood et al., “An abstract drawing from the 73,000-year-old levels at Blombos Cave”, Nature (2018); Texier et al. on the Diepkloof eggshells, PNAS (2010)"
+      ]
+    },
+    {
+      "id": "tally-sticks",
+      "ring": "before",
+      "title": "Counting in notches",
+      "text": "The simplest record is a notch: one cut for one thing. Bones notched in rows survive from deep prehistory — the Lebombo bone from southern Africa, a baboon fibula with 29 notches dated to roughly 35,000 years ago or more, and the Ishango bone from the Congo, about 20,000 years old, whose grouped notches have been read as tallies, a lunar calendar, and even as evidence of arithmetic play. The grander readings are speculation layered on arithmetic; the modest reading is secure. A tally is memory stored outside the body, in a form anyone can recount — the seed from which both numerals and writing would eventually grow, though by separate roads.",
+      "status": "contested",
+      "sources": [
+        "Marshack’s lunar-calendar readings of the Ishango bone (1972) and their critics; standard museum catalogues for the Lebombo and Ishango bones"
+      ]
+    },
+    {
+      "id": "tokens",
+      "ring": "before",
+      "title": "Clay tokens: the five-thousand-year ledger",
+      "text": "From about 8000 BCE, farming villages across the Fertile Crescent made small clay objects in standard shapes — cones, spheres, discs, cylinders, tetrahedra — and kept them for millennia. In Denise Schmandt-Besserat’s influential reading, the shapes were counters: a cone for a small measure of grain, a sphere for a large one, a disc for an animal, each token standing for one unit of one good in one-to-one correspondence. Around 4400 BCE the repertoire explodes into hundreds of “complex” types, incised and perforated, matching the workshops and processed goods of growing towns. On her account, this plain little technology — objects that hold a count when no one is watching — is the direct ancestor of writing.",
+      "status": "settled",
+      "sources": [
+        "Schmandt-Besserat, Before Writing (1992) and “The Evolution of Writing” (2014); Spar, “The Origins of Writing”, Metropolitan Museum of Art (2004)"
+      ]
+    },
+    {
+      "id": "token-theory-debate",
+      "ring": "before",
+      "title": "The token theory, contested",
+      "text": "Schmandt-Besserat’s chain — tokens, envelopes, impressed signs, writing — is the most famous origin story writing has, and specialists have pushed on every link. Critics note that the earliest Neolithic clay objects may not form one unified system at all: a 2019 study of some three thousand objects from 56 sites concluded they were not created to administer produce and show no single symbolic code. Others question whether token shapes really match the first written signs one-to-one, and whether the neat sequence respects the messy chronology of the finds, which rests on relative dating at Uruk rather than radiocarbon. The tokens exist; their job description is the argument. This brain carries the theory as the leading account and the dispute as part of the record.",
+      "status": "contested",
+      "sources": [
+        "Bennison-Chapman, “Clay Objects as ‘Tokens’?”, Cambridge Archaeological Journal 29 (2019); Zimansky’s 1993 review of Before Writing; Englund (1998)"
+      ]
+    },
+    {
+      "id": "bullae",
+      "ring": "before",
+      "title": "The sealed envelope",
+      "text": "Around 3700–3500 BCE, accountants in Mesopotamia and Iran began enclosing tokens inside hollow clay balls — bullae — and rolling a cylinder seal across the wet surface, so the contents could be verified and the seal identified whose count it was. Breaking the ball to check it destroyed the evidence, so clerks began pressing the tokens into the outside of the ball before sealing them in: the surface now showed the count, and the ball became redundant. A flattened ball is a tablet; the impressions on it are the first numerals. The step sounds small and is enormous — information had moved from objects you hold to marks you read.",
+      "status": "settled",
+      "sources": [
+        "Schmandt-Besserat, Before Writing (1992); Metropolitan Museum of Art, Heilbrunn Timeline, on bullae and numerical tablets"
+      ]
+    },
+    {
+      "id": "numerical-tablets",
+      "ring": "before",
+      "title": "Numbers before words",
+      "text": "The first tablets, from the late fourth millennium BCE, record numbers and little else: impressed wedges and circles in several different counting systems at once — base sixty for some goods, base ten for others, special measures for grain, beer, and time. Mesopotamia did not use one number system but a wardrobe of them, chosen by what was being counted, and scribes learned them all. The deep fact of this stage is the order of invention: humanity learned to write quantities centuries before it learned to write words. Numerals are the elder script, and accounting — not poetry, not prayer — is writing’s first profession.",
+      "status": "settled",
+      "sources": [
+        "Englund, “Texts from the Late Uruk Period” (1998); Nissen, Damerow & Englund, Archaic Bookkeeping (1993)"
+      ]
+    },
+    {
+      "id": "seals-and-ownership",
+      "ring": "before",
+      "title": "The seal: a signature you roll",
+      "text": "Writing’s twin was born beside it: the seal. Stamp seals are older than cities; the cylinder seal, a small engraved roller that leaves a continuous picture in clay, appears in the Uruk period and becomes Mesopotamia’s signature for three thousand years. Rolled across a jar sealing, a door peg’s clay, or a tablet’s edge, it said whose goods, whose door, whose promise — identity made mechanical, reproducible, and hard to fake. Every later technology of authentication descends from this pairing: a mark that records, and a mark that vouches. Writing told the world what; the seal told it who.",
+      "status": "settled",
+      "sources": [
+        "Collon, First Impressions: Cylinder Seals in the Ancient Near East (1987); British Museum references on cylinder seals"
+      ]
+    },
+    {
+      "id": "pictographs-to-signs",
+      "ring": "before",
+      "title": "The rebus: the hinge of writing",
+      "text": "A picture of a thing can only name things that can be pictured. The breakthrough that turns picture-signs into writing is the rebus principle: use a sign not for what it depicts but for the sound of its name, so it can build words no picture could draw. A drawing of a bee beside a leaf can spell “belief” in English; Sumerian did the same when the sign for “water”, read a, came to stand for the syllable a wherever it was needed, including inside other words. Every full writing system on Earth crossed this hinge — picture to sound — and each crossed it on its own road. It is the single most important idea in this brain.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of the rebus principle in writing-system history (Gelb, A Study of Writing, 1952; Coulmas, The Writing Systems of the World, 1989)"
+      ]
+    },
+    {
+      "id": "quipu",
+      "ring": "before",
+      "title": "The knotted archive",
+      "text": "The Inca Empire ran the largest state in the pre-Columbian Americas largely without alphabetic or pictorial writing — on knots. A quipu is a main cord with pendant strings whose knots, positions, colours, and twists record numbers in a decimal, positional system: census figures, taxes, warehouse stores, labour dues, kept by trained officials, the quipucamayoc. That much is read and agreed. Whether quipus also encoded words — names, categories, perhaps syllables — is a live research frontier, with recent work on village quipus suggesting labels and possibly more. Filed open where it must be: the knots certainly kept the empire’s accounts; whether they could tell its stories is not yet known.",
+      "status": "contested",
+      "sources": [
+        "Urton, Signs of the Inka Khipu (2003); Hyland’s work on the Collata khipus (2017 onward)"
+      ]
+    },
+    {
+      "id": "what-counts-as-writing",
+      "ring": "before",
+      "title": "What counts as writing?",
+      "text": "Specialists draw the line at language. Full writing — glottography — records speech itself: its signs map onto words and sounds, so anything sayable is writable. Systems that record ideas without fixing the words — a road sign, a mathematical formula, arguably a quipu — are semasiography: real communication, readable in any language, but not a transcript of one. The line matters because it decides the census of inventions: on the strict definition, full writing was invented very few times — in Mesopotamia, in China, in Mesoamerica, and possibly in Egypt, unless Egypt borrowed the idea. Everything else in the world’s scripts descends from, or was inspired by, those few beginnings.",
+      "status": "settled",
+      "sources": [
+        "Gelb, A Study of Writing (1952), for the glottography/semasiography distinction; Boone & Mignolo (eds.), Writing Without Words (1994), for the counter-arguments"
+      ]
+    },
+    {
+      "id": "durability-bias",
+      "ring": "before",
+      "title": "What survives is not what mattered",
+      "text": "A caution that hangs over this whole brain: the record is rigged by materials. Clay survives fire — indeed, the burning of a city baked its archives hard — while palm leaf, bark, bamboo, wood, and cloth rot. So the earliest writing we can hold is the writing kept on the most durable stuff, in the driest or most conveniently burned places, and whole literatures on perishable media may have vanished without a specimen. When this brain says “earliest”, it means earliest surviving. The history of writing is partly a history of what the ground chose to keep.",
+      "status": "settled",
+      "sources": [
+        "A standing caution of the field, stated in museum and handbook treatments of early scripts (e.g., British Museum, Writing: Making Your Mark, 2019)"
+      ]
+    },
+    {
+      "id": "uruk-tablets",
+      "ring": "sumer",
+      "title": "Uruk: the first tablets",
+      "text": "Writing’s first certain home is Uruk, in what is now southern Iraq — by 3400 BCE among the largest cities on Earth. From its temple precincts come thousands of clay tablets in the script called proto-cuneiform: numerals plus some six hundred to nine hundred picture-signs for goods, animals, offices, and places. Roughly eighty-five per cent of the archaic tablets are accounts — grain in and out, herds, rations, fields — and most of the rest are lexical lists, scribes’ exercises cataloguing the world category by category. The date sits close to 3400–3300 BCE for the earliest layer (Uruk IV). No sentence survives from this stratum, because no sentence was needed: the ledger came first.",
+      "status": "settled",
+      "sources": [
+        "Nissen, Damerow & Englund, Archaic Bookkeeping (1993); CDLI, archaic tablet corpus and proportions"
+      ]
+    },
+    {
+      "id": "first-subjects",
+      "ring": "sumer",
+      "title": "Beer, grain, goats: the first subjects",
+      "text": "The world’s first written documents are shopping lists and payrolls. A typical early tablet records jars of beer issued as rations, measures of barley, heads of cattle, teams of workers and the days they worked. One famous small tablet, now in the British Museum, calculates the grain for a brewery’s output; others track sheep across years with a patience no memory could match. There is a lesson in the humility of it: writing was not invented to speak to gods or kings but to answer a clerk’s question — how much, of what, whose, and when — after the witnesses had gone home.",
+      "status": "settled",
+      "sources": [
+        "British Museum collection notes on early ration and brewery tablets; Nissen et al., Archaic Bookkeeping (1993)"
+      ]
+    },
+    {
+      "id": "cuneiform-wedge",
+      "ring": "sumer",
+      "title": "The wedge",
+      "text": "The script is named for its tool marks: cuneiform, from Latin cuneus, a wedge. A scribe cut a reed, pressed its end into wet clay, and the stroke came out wedge-headed; curves are hard to press, so over centuries the early picture-signs straightened, rotated, and simplified into clusters of wedges that no longer look like anything but themselves. By the mid-third millennium the signs are abstract counters in a mature system, written left to right in ruled cases. The medium shaped the message absolutely: clay and reed made this script angular, just as brush and bamboo would keep Chinese characters supple. Every script carries its tools in its letterforms.",
+      "status": "settled",
+      "sources": [
+        "Standard palaeographic accounts (Walker, Cuneiform, British Museum Reading the Past series, 1987)"
+      ]
+    },
+    {
+      "id": "rebus-in-sumer",
+      "ring": "sumer",
+      "title": "Sumer crosses the hinge",
+      "text": "Between about 3000 and 2600 BCE, Sumerian scribes crossed the rebus hinge: signs began to be used for their sound values, detached from the things they pictured. The sign for “arrow”, ti, could write the word for “life”, also ti — a word no one can draw. With phonetic signs, scribes could spell names, then grammatical endings, then anything the language could say. Personal names in accounts are among the first phonetic spellings, because a name cannot be pictured, only sounded. By about 2600 BCE, tablets from Fara and Abu Salabikh hold hymns, proverbs, and incantations: within six centuries the ledger had learned to sing.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of cuneiform’s phonetisation (Walker 1987; Glassner, The Invention of Cuneiform, English ed. 2003)"
+      ]
+    },
+    {
+      "id": "enheduanna",
+      "ring": "sumer",
+      "title": "The first named author",
+      "text": "History’s first author whose name we know is a woman who wrote hymns. Enheduanna, daughter of Sargon of Akkad and high priestess of the moon god at Ur around 2300 BCE, composed temple hymns and the great personal poem known as the Exaltation of Inanna, and the tablets name her as their maker — she even describes her own act of composition in the text. For more than a thousand years before her, writing was anonymous: clerks, not authors. With Enheduanna the written word acquires a signature, a self, and a claim to be remembered — literature’s founding gestures, all in cuneiform.",
+      "status": "settled",
+      "sources": [
+        "Hallo & van Dijk, The Exaltation of Inanna (1968); Zgoll’s studies of Enheduanna’s hymns"
+      ]
+    },
+    {
+      "id": "gilgamesh",
+      "ring": "sumer",
+      "title": "Gilgamesh: literature begins",
+      "text": "The oldest substantial literature on Earth is Sumerian: poems about the kings of Uruk, including five about Gilgamesh, were written down by about 2100 BCE, and over the following centuries Babylonian poets wove them into the Epic of Gilgamesh — the flood story, the wild friend Enkidu, the failed quest for immortality. The standard Babylonian version is credited to an editor-scholar, Sîn-lēqi-unninni, around 1200 BCE, and the epic survives on tablets from libraries across the Near East, including Ashurbanipal’s at Nineveh. That we can read a four-thousand-year-old meditation on death is clay’s doing: the libraries burned, and the burning saved them.",
+      "status": "settled",
+      "sources": [
+        "George, The Epic of Gilgamesh (Penguin, 1999) — the standard critical edition and introduction"
+      ]
+    },
+    {
+      "id": "hammurabi",
+      "ring": "sumer",
+      "title": "Law you could read in the street",
+      "text": "Around 1754 BCE, Hammurabi of Babylon had his laws carved on a black stone stele over two metres tall, set up in public, with a prologue inviting the wronged man to come, have the stone read aloud, and find his case. The 282 provisions — the traditional count — cover trade, wages, marriage, assault, and the famous eye-for-an-eye tariffs, graded by social rank. Whether courts actually cited the code is debated; its stele is as much royal advertisement as statute book. But the gesture is the point of this brain: law taken out of the king’s mouth and fixed in writing, in a public place, where it could in principle be checked against the king’s own word.",
+      "status": "settled",
+      "sources": [
+        "Roth, Law Collections from Mesopotamia and Asia Minor (1995); the stele is Louvre Sb 8"
+      ]
+    },
+    {
+      "id": "scribal-schools",
+      "ring": "sumer",
+      "title": "The tablet house",
+      "text": "Becoming literate in Mesopotamia meant years in the edubba, the “tablet house”, where boys (and the record is overwhelmingly boys) copied sign lists, model contracts, proverbs, and mathematics from dawn, under masters armed with the stick — a whole genre of schoolboy literature complains about the beatings, the homework, and the lunch. Graduates staffed the temples, palaces, and merchant houses of every city. Literacy rates stayed low — estimates for most periods put them in the low single digits of the population — which made the scribe a professional caste: writing belonged to everyone’s life and almost no one’s hand.",
+      "status": "settled",
+      "sources": [
+        "Veldhuis, Elementary Education at Nippur (1997); “Schooldays” and related edubba literature in ETCSL"
+      ]
+    },
+    {
+      "id": "old-assyrian-letters",
+      "ring": "sumer",
+      "title": "Merchants’ letters: writing goes private",
+      "text": "At Kültepe in Anatolia — the Assyrian trading colony of Kanesh, about 1900 BCE — excavators have recovered more than twenty-three thousand cuneiform tablets from merchants’ houses: contracts, caravan accounts, and letters, many written by women managing the home firm in Assur while their husbands traded abroad. The letters are gloriously human — complaints about prices, marriages, slights, and slow donkeys. They mark a stage in writing’s social descent: from temple ledger to business correspondence, in the hands of a literate merchant class, women included. The archive survived because the colony burned — clay’s usual bargain.",
+      "status": "settled",
+      "sources": [
+        "Larsen, Ancient Kanesh (2015); Veenhof’s editions of the Old Assyrian letters"
+      ]
+    },
+    {
+      "id": "cuneiform-spread",
+      "ring": "sumer",
+      "title": "A script for empires",
+      "text": "Cuneiform outgrew its language. Adapted to Akkadian by the mid-third millennium, it went on to write Eblaite, Elamite, Hurrian, Hittite, Urartian, and Old Persian — languages with nothing in common but the wedge. In the fourteenth century BCE it was the diplomatic medium of the great powers: the pharaoh’s court corresponded with Babylon and Assyria in Akkadian cuneiform, as the Amarna letters show. At Ugarit on the Syrian coast, scribes even bent the wedge to a new purpose — a thirty-sign cuneiform alphabet, wedges doing the alphabet’s work. A writing system, this ring argues, is a technology, not a language’s property: it can be borrowed, bent, and rebuilt.",
+      "status": "settled",
+      "sources": [
+        "Moran, The Amarna Letters (1992); standard accounts of the Ugaritic alphabetic cuneiform (c. 1200 BCE)"
+      ]
+    },
+    {
+      "id": "last-cuneiform",
+      "ring": "sumer",
+      "title": "The last wedge",
+      "text": "Cuneiform died slowly and in the observatory. As Aramaic alphabetic writing on parchment and papyrus took over the Near East’s paperwork in the first millennium BCE, the wedge retreated to temples and astronomers’ tablets in a few Babylonian cities. The latest datable cuneiform tablet is an astronomical almanac of 75 CE. After that, a script that had served for more than three thousand years — longer than the Latin alphabet has yet existed — fell silent, and stayed illegible for seventeen centuries, until the decipherers of the nineteenth century taught the wedges to speak again.",
+      "status": "settled",
+      "sources": [
+        "Geller, “The Last Wedge”, Zeitschrift für Assyriologie 87 (1997)"
+      ]
+    },
+    {
+      "id": "tomb-u-j",
+      "ring": "nile",
+      "title": "Tomb U-j: labels at the dawn",
+      "text": "In 1988, excavators at Abydos in Upper Egypt opened a twelve-chamber tomb, U-j, in the royal cemetery of Umm el-Qaab, and found among its goods nearly two hundred small bone and ivory tags, each pierced to be tied to a jar or bale, each incised with one to four signs — birds, animals, plants, and numerals — together with ink inscriptions on vessels and hundreds of sealings. The excavator, Günter Dreyer, read many tags as naming places and goods delivered to the tomb’s owner, a predynastic ruler sometimes called Scorpion I. Radiocarbon work placed the tomb near 3320 BCE — as early as Uruk’s first tablets — though the dating has been questioned and the tags’ status as full writing debated. Filed contested on both counts, and filed first in this ring because, on any dating, Egypt was writing within a few generations of Sumer.",
+      "status": "contested",
+      "sources": [
+        "Dreyer, Umm el-Qaab I: Das prädynastische Königsgrab U-j (1998); Hendrickx (2006) on the dating debate"
+      ]
+    },
+    {
+      "id": "egypt-independence",
+      "ring": "nile",
+      "title": "Invention or idea?",
+      "text": "Did Egypt invent writing independently, or did the mere idea of writing travel from Mesopotamia and get rebuilt in Egyptian form? The systems share almost nothing concrete — different signs, different materials, different structures — which argues for separate invention; but the timing is close, the two regions traded (Mesopotamian motifs and cylinder seals appear in late predynastic Egypt), and Egypt’s script matures with suspicious speed. Most specialists today favour stimulus diffusion or independence with contact; few claim direct borrowing of signs. The honest position is this brain’s: the question is open, and the evidence may never settle it, because an idea leaves no artefact.",
+      "status": "contested",
+      "sources": [
+        "The debate as represented in Baines, “The earliest Egyptian writing” and Wengrow, The Archaeology of Early Egypt (2006)"
+      ]
+    },
+    {
+      "id": "narmer-palette",
+      "ring": "nile",
+      "title": "The Narmer Palette: writing crowns a king",
+      "text": "Around 3100 BCE, an Egyptian artist carved a ceremonial palette showing King Narmer wearing the crowns of both lands, smiting an enemy — and wrote the king’s name in a serekh, a framed palace-façade panel, using a catfish and a chisel: n’r-mr, Narmer, spelled by the rebus principle. The palette is often called the first historical document: image and writing fused in one royal statement, at the moment Egypt became a single kingdom. Within a few reigns, Egyptian writing is fully itself — logograms, sound-signs, and classifiers working together — and it would stay recognisably itself for three and a half thousand years.",
+      "status": "settled",
+      "sources": [
+        "The palette is Egyptian Museum, Cairo CG 14716; standard readings after Gardiner"
+      ]
+    },
+    {
+      "id": "hieroglyph-system",
+      "ring": "nile",
+      "title": "Seven hundred beautiful signs",
+      "text": "Classical Egyptian hieroglyphs number about seven hundred signs, and the system runs three kinds at once: logograms (a sign for a whole word), phonograms (signs for one, two, or three consonants — vowels go unwritten), and determinatives, silent classifiers placed after a word to say what family of thing it is. The script was used for monumental and sacred purposes — its Greek name, hieroglyphica, means “sacred carvings” — and Egyptians kept the pictures lifelike and gorgeous to the end, even multiplying signs in the Ptolemaic temples into the thousands as priestly virtuosity. Where cuneiform abstracted under the reed’s pressure, hieroglyphs stayed pictures because Egypt wanted them to.",
+      "status": "settled",
+      "sources": [
+        "Gardiner, Egyptian Grammar (1927), sign list; Allen, Middle Egyptian (3rd ed., 2014)"
+      ]
+    },
+    {
+      "id": "hieratic-demotic",
+      "ring": "nile",
+      "title": "The everyday hands",
+      "text": "Nobody wrote tax receipts in carved hieroglyphs. From early in Egyptian history, scribes writing with a brush on papyrus used hieratic, a cursive hand in which the sacred pictures blur into swift strokes; in the seventh century BCE a still faster business hand, demotic, split off for documents and literature, while hieratic retreated to priestly use. One language, three scripts, sorted by occasion — monument, manuscript, and memorandum. The arrangement lasted millennia, and it is why the Rosetta Stone, when it came, needed all three: the same decree in the sacred, the everyday, and the Greek of the rulers.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts (Allen 2014; Loprieno, Ancient Egyptian, 1995)"
+      ]
+    },
+    {
+      "id": "pyramid-texts",
+      "ring": "nile",
+      "title": "The Pyramid Texts: the oldest sacred corpus",
+      "text": "Around 2400–2300 BCE, the chambers of King Unas’s pyramid at Saqqara were inscribed floor to ceiling with spells for the king’s afterlife — the Pyramid Texts, the oldest large body of religious writing that survives anywhere. Later pyramids copied and expanded them; over the following two thousand years the tradition flows into the Coffin Texts and the Book of the Dead. The content is strange and magnificent — the king climbing a ladder of light, eating the gods, sailing with the sun. Their existence so early makes a point this brain keeps: within a millennium of its birth, writing had been conscripted for the largest questions a culture could ask.",
+      "status": "settled",
+      "sources": [
+        "Allen, The Ancient Egyptian Pyramid Texts (2005), translation and introduction"
+      ]
+    },
+    {
+      "id": "satire-of-trades",
+      "ring": "nile",
+      "title": "Be a scribe",
+      "text": "Egyptian schoolboys copied a text modern scholars call the Satire of the Trades: a father taking his son to scribal school catalogues every other occupation’s miseries — the smith’s burned fingers, the farmer’s ruined back, the soldier’s lice — and concludes, “be a scribe”, for the scribe directs the work of everyone and is taxed by no one. The text is propaganda for the profession that wrote it, and it tells the truth about writing’s social place in Egypt: a small literate class, perhaps one to three per cent of the population, standing between the state and everyone else, and well aware of its luck.",
+      "status": "settled",
+      "sources": [
+        "Lichtheim, Ancient Egyptian Literature, vol. I (1973), translation of the Satire of the Trades (the Teaching of Khety)"
+      ]
+    },
+    {
+      "id": "book-of-the-dead",
+      "ring": "nile",
+      "title": "The Book of the Dead",
+      "text": "What Egyptians called the Book of Coming Forth by Day — the modern “Book of the Dead” — is a collection of some two hundred spells, assembled on papyrus scrolls, often beautifully illustrated, and buried with anyone who could afford one from about 1550 BCE onward. The most famous copy, the Papyrus of Ani, runs about twenty-four metres. Where the Pyramid Texts served kings alone, the Book of the Dead is writing as a consumer product: workshops kept stock copies with blanks for the buyer’s name — occasionally left blank, or filled in carelessly, in surviving scrolls. Scripture, mass-produced, with the purchaser’s name written in by hand: print culture in embryo, on papyrus.",
+      "status": "settled",
+      "sources": [
+        "British Museum, the Papyrus of Ani (EA 10470); Taylor, Journey Through the Afterlife (2010)"
+      ]
+    },
+    {
+      "id": "last-hieroglyph",
+      "ring": "nile",
+      "title": "The last hieroglyph",
+      "text": "Egyptian writing died of a changed world: temples closed by a Christian empire, the priesthoods that taught the script dissolved. The last dated hieroglyphic inscription was carved at Philae on 24 August 394 CE — a graffito by a priest of a script already half-remembered — and the last demotic graffito followed in 452 CE, also at Philae, where the old cult lingered longest. After that, no one on Earth could read the inscriptions covering Egypt’s monuments, and for fourteen centuries the hieroglyphs were misread as pure picture-symbolism — a misunderstanding that itself delayed their decipherment, which waited for a black stone found by soldiers in 1799.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts: the Philae graffito of Esmet-Akhom (394 CE); the last demotic graffito (452 CE)"
+      ]
+    },
+    {
+      "id": "neolithic-signs-china",
+      "ring": "china",
+      "title": "Signs before the kings",
+      "text": "China’s road to writing has a long, disputed forecourt. Pottery from Banpo, of the Yangshao culture around 4500 BCE, carries simple incised marks; tortoise shells from Jiahu, dated to about 6600 BCE, bear signs, a few of which resemble much later characters for “eye” or “sun”. Excavators and some scholars have presented the Jiahu signs as early writing; most specialists are cautious — isolated marks, however suggestive, do not show a system recording language, and a gap of four thousand years separates them from the first certain Chinese writing. Filed contested: the marks are real, their meaning and lineage unproven. China’s certain story begins, as Egypt’s does, with a royal archive.",
+      "status": "contested",
+      "sources": [
+        "Li Xueqin et al. on the Jiahu signs, Antiquity 77 (2003); the cautious consensus in Bagley, “Anyang writing” (2004)"
+      ]
+    },
+    {
+      "id": "oracle-bones",
+      "ring": "china",
+      "title": "The oracle bones",
+      "text": "The earliest substantial Chinese writing is a king’s fortune-telling archive. At Anyang, capital of the late Shang dynasty, diviners from about 1250 to 1050 BCE inscribed questions to royal ancestors on cattle bones and turtle shells — will the harvest be good, will the king’s toothache stop, should the army march — heated them until they cracked, and recorded the answers, sometimes with the outcome. Rediscovered in 1899, when a scholar recognised characters on “dragon bones” sold as medicine, the bones preserve more than four thousand distinct graphs, of which roughly a third can be read with confidence. From its first appearance in the record, Chinese writing is already mature — which means its childhood happened on perishable materials and is lost.",
+      "status": "settled",
+      "sources": [
+        "Keightley, Sources of Shang History (1978) and The Ancestral Landscape (2000); Bagley (2004)"
+      ]
+    },
+    {
+      "id": "bronze-inscriptions",
+      "ring": "china",
+      "title": "Writing cast in bronze",
+      "text": "Alongside the oracle bones, the Shang and Zhou cast their other archive into ritual bronze vessels: inscriptions recording gifts of land, titles, and royal commands, meant to be read by ancestors and descendants. Western Zhou bronzes carry texts of several hundred characters — among the longest early Chinese documents — and their calligraphy, cast in moulds, preserves the script’s formal face while bamboo slips carried its everyday one. A bronze inscription is writing as monument and title deed at once: the vessel feeds the ancestor, and the text proves the family’s right to feed him.",
+      "status": "settled",
+      "sources": [
+        "Shaughnessy, Sources of Western Zhou History (1991)"
+      ]
+    },
+    {
+      "id": "qin-standardisation",
+      "ring": "china",
+      "title": "One empire, one script",
+      "text": "When Qin unified China in 221 BCE, its chancellor Li Si standardised the script: the small seal script, a regularised form of Qin’s own hand, became the empire-wide standard, and regional variants were abolished by decree. It is one of history’s most consequential acts of information policy — a single written standard across mutually unintelligible spoken languages, so that an edict, a contract, or a poem could be read in every province, by sound in the reader’s own tongue. The reform is a large part of why Chinese characters, alone among ancient scripts, are still in daily use: the written language became the empire’s connective tissue, and outlasted every dynasty.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts (Boltz, The Origin and Early Development of the Chinese Writing System, 1994; Qiu Xigui, Chinese Writing, English ed. 2000)"
+      ]
+    },
+    {
+      "id": "character-system",
+      "ring": "china",
+      "title": "How characters work",
+      "text": "Chinese characters are not pictures of ideas; they are spellings of words — mostly of syllables — in a specific language. The great majority, around ninety per cent of the inventory, are phono-semantic compounds: one component hints at the sound, another at the meaning family, so that characters sharing a sound-element cluster in pronunciation and those sharing a meaning-element cluster in sense. A reader commands a few thousand characters for full literacy; the largest dictionaries list tens of thousands, most of them rare or obsolete variants. The system is demanding to learn and remarkably stable to use — the same compound logic that built characters in 1200 BCE builds new ones today.",
+      "status": "settled",
+      "sources": [
+        "Qiu Xigui (2000); DeFrancis, The Chinese Language: Fact and Fantasy (1984), against the “ideographic” myth"
+      ]
+    },
+    {
+      "id": "shuowen",
+      "ring": "china",
+      "title": "The first dictionary",
+      "text": "In 121 CE the scholar Xu Shen presented the Shuowen Jiezi, an analysis of 9,353 characters arranged under 540 classifiers — the ancestors of the “radicals” by which dictionaries are still organised. Xu Shen explained each character’s structure from its seal-script form, and where his etymologies err, they err instructively, showing how a literate civilisation theorised its own script. The Shuowen is the first systematic dictionary of any writing system, and its premise is this brain’s in miniature: a script is a structure, and the structure can be taken apart, classified, and taught.",
+      "status": "settled",
+      "sources": [
+        "Bottéro & Harbsmeier on the Shuowen tradition; standard histories of Chinese lexicography"
+      ]
+    },
+    {
+      "id": "bamboo-and-silk",
+      "ring": "china",
+      "title": "The lost library of bamboo",
+      "text": "Before paper, China wrote on bamboo and wood slips — laced into bundles that were the books of the classical age — and, for precious texts, on silk. A slip-book was heavy (a famous anecdote has an emperor’s daily paperwork arriving by the cartload) and perishable, which is why the classical literature survives through copies of copies while the slips themselves mostly rotted. In waterlogged tombs a few bundles survive — at Mawangdui, sealed in 168 BCE, silk manuscripts preserved the oldest known copies of the Daodejing — showing what the normal record looked like and how much of it the ground took back.",
+      "status": "settled",
+      "sources": [
+        "Tsien, Paper and Printing (1985), on bamboo, wood, and silk as writing materials; the Mawangdui silk manuscripts (excavated 1973)"
+      ]
+    },
+    {
+      "id": "characters-spread",
+      "ring": "china",
+      "title": "Characters abroad",
+      "text": "The Chinese script became East Asia’s shared written medium. Korea, Japan, and Vietnam all wrote classical Chinese for government and scholarship, and each then bent characters to its own language: Japan derived the kana syllabaries by simplifying characters used for sound alone, Korea promulgated its own alphabet in the fifteenth century while keeping characters in learned use, and Vietnam built chữ Nôm, characters recombined for Vietnamese words. For two thousand years, officials from Hanoi to Kyoto who could not speak a word to each other could correspond in writing — the “brush talk” of a civilisation held together by one script.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts (Hannas, Asia’s Orthographic Dilemma, 1997; Kornicki, Languages and Scripts, 2018)"
+      ]
+    },
+    {
+      "id": "script-lives-on",
+      "ring": "china",
+      "title": "The script that never died",
+      "text": "Every other script in this brain’s early rings is dead or transformed beyond recognition; Chinese characters are read today, in modernised forms, by more people than any writing system in history, and a literate reader can still make out the sense of a Han-dynasty inscription. The continuity is not an accident of conservatism: the script fits the language’s structure (its morphemes are mostly one syllable, so a sign per morpheme-syllable fits like a glove), and each era reformed it just enough — clerical script in Han times, regular script after, simplified characters in the twentieth century — to keep it usable. Writing’s longest success story is a negotiation, renewed every century, between memory and convenience.",
+      "status": "settled",
+      "sources": [
+        "Qiu Xigui (2000); Norman, Chinese (1988)"
+      ]
+    },
+    {
+      "id": "proto-sinaitic",
+      "ring": "alphabet",
+      "title": "Miners invent the alphabet",
+      "text": "Somewhere around 1850–1500 BCE — the date is argued — Semitic-speaking workers in Egyptian service, at the turquoise mines of Serabit el-Khadim in Sinai, did something no one had done: they took a few dozen Egyptian hieroglyphic signs and kept only the first consonant of each sign’s Semitic name. The ox head, ’alp, stood for the glottal stop; the house, bayt, for b; water, maym, for m. About thirty signs, each for one consonant: the alphabet. Flinders Petrie found the inscriptions in 1905; in 1916 Alan Gardiner read a recurring group as l-b-ʿ-l-t, “to the Lady” — a dedication to the goddess of the temple the miners worked beside — and the reading still anchors the decipherment. The inventors were not scribes. That may be exactly why they simplified so radically.",
+      "status": "settled",
+      "sources": [
+        "Gardiner, “The Egyptian Origin of the Semitic Alphabet” (1916); Goldwasser, “How the Alphabet Was Born from Hieroglyphs”, Biblical Archaeology Review (2010)"
+      ]
+    },
+    {
+      "id": "wadi-el-hol",
+      "ring": "alphabet",
+      "title": "Wadi el-Hol: the alphabet in Egypt",
+      "text": "In the 1990s, John and Deborah Darnell found two short alphabetic inscriptions carved on a desert road at Wadi el-Hol in Upper Egypt, among Middle Kingdom Egyptian texts — one horizontal, one vertical, together some twenty-eight signs. Dated by their context to roughly 1850–1800 BCE, they are the earliest alphabetic writing known, and they place the invention inside Egypt itself, among soldiers and officials on a desert road, a generation or more before the Sinai miners’ texts can be securely dated. The dating of the whole Proto-Sinaitic corpus remains debated — an early date near 1850 BCE and a late one near 1550 BCE divide the field — but the direction of the evidence has moved the alphabet’s cradle from the mines to the Nile. Filed contested on the date; the inscriptions themselves are not in doubt.",
+      "status": "contested",
+      "sources": [
+        "Darnell et al., “Two Early Alphabetic Inscriptions from the Wadi el-Hôl”, Annual of the ASOR 59 (2005)"
+      ]
+    },
+    {
+      "id": "acrophony",
+      "ring": "alphabet",
+      "title": "Acrophony: the trick",
+      "text": "The alphabet’s founding trick has a name: acrophony, from Greek words for “edge” and “sound”. Take a picture-sign whose name, in your language, begins with the sound you want; keep the picture, discard the rest of the word, and let the sign mean that sound alone. It is the rebus principle with the training wheels removed — no logograms, no classifiers, just one sign per consonant, few enough to memorise in a day. The letter names still carry the fossils: aleph was the ox, beth the house, gimel perhaps the throwing-stick or camel; in Greek dress they became alpha, beta — the word “alphabet” itself is just the first two letter-names, said together.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts (Naveh, Early History of the Alphabet, 1982; Sass, The Genesis of the Alphabet, 1988)"
+      ]
+    },
+    {
+      "id": "ugarit-in-alphabet-ring",
+      "ring": "alphabet",
+      "title": "Ugarit: an alphabet in wedges",
+      "text": "Around 1200 BCE, scribes at Ugarit, on the Syrian coast, wrote their alphabetic script in cuneiform wedges on clay — thirty signs, pressed with a stylus, in the material of the old world and the method of the new. School tablets from Ugarit even preserve the letter order: a-b-g-ḫ-d…, recognisably the ancestor of the order still used in Hebrew and Arabic dictionaries, while a second tablet gives the South Semitic order. Ugarit proves the alphabet was a portable idea, detachable from any material or sign-shape — and its abecedaries are the first evidence of something easily missed: from very early, the alphabet had a fixed teaching order, and the order itself became a tradition three thousand years long.",
+      "status": "settled",
+      "sources": [
+        "Bordreuil & Pardee, A Manual of Ugaritic (2009); the Ugaritic abecedaries (KTU 5.6 and related tablets)"
+      ]
+    },
+    {
+      "id": "phoenician",
+      "ring": "alphabet",
+      "title": "The Phoenician twenty-two",
+      "text": "By about 1050 BCE the alphabet had settled, in the trading cities of Phoenicia, into twenty-two consonant signs written right to left — the Phoenician alphabet, ancestor of nearly every alphabet on Earth. Phoenician merchants were the ancient world’s carriers, and the script travelled in their cargo: cheap to learn, quick to write on papyrus, wood, or potsherd, it suited people who needed records more than monuments. The earliest long Phoenician text, the inscription on King Ahiram’s sarcophagus at Byblos, dates to about 1000 BCE. From these twenty-two signs descend the Hebrew, Aramaic, Greek, Arabic, and Latin alphabets — most of the letters in use on Earth today are this trading script, re-dressed.",
+      "status": "settled",
+      "sources": [
+        "Naveh (1982); the Ahiram inscription (KAI 1), c. 1000 BCE"
+      ]
+    },
+    {
+      "id": "greek-vowels",
+      "ring": "alphabet",
+      "title": "The Greeks add vowels",
+      "text": "When Greeks adopted the Phoenician alphabet — in the ninth or eighth century BCE; the earliest surviving Greek inscriptions, like the Dipylon jug’s dancing prize, date to about 740 BCE — they made the alphabet’s second great simplification. Greek needed vowel sounds the Semitic script didn’t write, so signs for consonants Greek lacked were reassigned: ’aleph became alpha (a), he became epsilon (e), yod became iota (i), ʿayin became omicron (o). For the first time, a script wrote speech nearly in full, consonants and vowels alike, and a reader who had never heard a text could sound it out cold. Literacy’s economics changed with it: a script a child can master in months is a different social force from one that takes a tablet house years.",
+      "status": "settled",
+      "sources": [
+        "Powell, Homer and the Origin of the Greek Alphabet (1991); Jeffery, The Local Scripts of Archaic Greece (1961)"
+      ]
+    },
+    {
+      "id": "etruscan-latin",
+      "ring": "alphabet",
+      "title": "To Rome",
+      "text": "The alphabet reached Italy through Greek colonists in the Bay of Naples; the Etruscans took it up in the seventh century BCE, trimmed the letters Greek had that Etruscan lacked, and passed the set to their neighbours — among them a small town on the Tiber. Rome’s alphabet, adjusted over centuries (G and Z are late refinements; J, U, and W are medieval and later additions), is the Etruscan-Greek-Phoenician line in its western dress. Its eventual planetary reach owes nothing to the letterforms’ superiority and everything to the empires, churches, and printing presses that carried it — a reminder that scripts spread by power and convenience, not by beauty contests.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts (Bonfante, The Etruscan Language, 2nd ed. 2002; Wallace, Zikh Rasna, 2008)"
+      ]
+    },
+    {
+      "id": "aramaic-branch",
+      "ring": "alphabet",
+      "title": "The Aramaic branch",
+      "text": "The alphabet’s eastern career was as great as its western one. Aramaic, written in a script split off from Phoenician, became the administrative language of the Persian Empire, and its letterforms seeded scripts across Asia: the Hebrew square script, the Arabic alphabet (via Nabataean cursive), Syriac, and — by routes still argued — the Brahmi script of India, from which descend Devanagari and the scripts of Southeast Asia and Tibet. Whether Brahmi derives from a Semitic model or was a fresh Indian creation informed by the idea is genuinely unsettled; Kharoshthi, India’s other early script, is certainly Aramaic-derived. Either way, by the early centuries CE one invention in Sinai had grandchildren writing from Morocco to Java.",
+      "status": "contested",
+      "sources": [
+        "Salomon, Indian Epigraphy (1998), on the Brahmi-origin debate; standard histories of the Aramaic scripts"
+      ]
+    },
+    {
+      "id": "alphabet-why-once",
+      "ring": "alphabet",
+      "title": "Why only once?",
+      "text": "Alphabets feel obvious — after someone invents one. The historical record says the trick was performed essentially once: every known alphabet descends from the Proto-Sinaitic experiment or was designed by someone who had seen alphabetic writing (Hangul and Cherokee are creations of the second kind — new signs, borrowed idea). The reason seems to be that acrophony is a conceptual leap, not an obvious improvement: mature scribal cultures, invested in their logographic systems, had every incentive not to make it, and it took outsiders — Semitic workers inside Egypt’s system but not of it — to strip writing down to sounds. Invention, here as often, came from the margin of the institution, not its centre.",
+      "status": "settled",
+      "sources": [
+        "Goldwasser (2010); Daniels, “The Study of Writing Systems” (1996), on the single-origin pattern"
+      ]
+    },
+    {
+      "id": "hangul",
+      "ring": "alphabet",
+      "title": "Hangul: the designed alphabet",
+      "text": "In 1443, King Sejong of Korea promulgated a script of his own court’s design — promulgated 1446 with its explanation, the Hunminjeongeum — twenty-eight letters (twenty-four survive) whose shapes diagram the mouth and throat making the sounds, grouped into syllable blocks in a nod to the character tradition. The preface states the motive plainly: the Chinese characters are hard, the people cannot express themselves, “therefore I have made twenty-eight letters, so that all may learn them easily and use them daily”. It is the only major script whose inventor, date, and design rationale are all documented — the alphabet as an act of policy, by a king who treated literacy as a public good.",
+      "status": "settled",
+      "sources": [
+        "The Hunminjeongeum Haerye (1446); Lee & Ramsey, A History of the Korean Language (2011)"
+      ]
+    },
+    {
+      "id": "cherokee-syllabary",
+      "ring": "alphabet",
+      "title": "Sequoyah’s syllabary",
+      "text": "Sequoyah, a Cherokee silversmith who spoke no English and could not read any language, watched settlers with their “talking leaves” and concluded that the marks carried speech. Working alone for some twelve years, and after abandoning a sign-per-word attempt as unlearnable, he arrived in 1821 at a syllabary — eighty-five signs, one per Cherokee syllable, some shapes borrowed from Latin letters whose sounds he did not know and reassigned. Within a few years a large share of the Cherokee Nation was literate in it, by many accounts surpassing settler literacy rates, and by 1828 the nation had a printing press and a newspaper. Sequoyah is the cleanest proof in this brain that the idea of writing, once seen, can be reinvented by one determined mind.",
+      "status": "settled",
+      "sources": [
+        "Walker & Sarbaugh, “The Early History of the Cherokee Syllabary”, Ethnohistory 40 (1993); Cherokee Phoenix (from 1828)"
+      ]
+    },
+    {
+      "id": "mesoamerica-independent",
+      "ring": "americas",
+      "title": "A third invention",
+      "text": "Mesoamerica is the one certain case of writing invented with no possible contact with the Old World — proof that the invention, while rare, is not unique to one genius culture. By the first millennium BCE the region had logosyllabic scripts — signs for words and for syllables — used for calendars, royal names, and history on stone monuments, ceramics, and bark-paper books. Fifteen or more distinct systems are identified, most barely understood; the Maya script is the best documented and now largely deciphered. What drove it was not accounting, as in Sumer, but time and kingship: the calendar, the genealogy, the boast carved where rivals would see it.",
+      "status": "settled",
+      "sources": [
+        "Houston, “Writing in Early Mesoamerica” (2004); standard surveys of the fifteen-plus Mesoamerican systems"
+      ]
+    },
+    {
+      "id": "cascajal",
+      "ring": "americas",
+      "title": "The Cascajal block",
+      "text": "In 2006, Science published a slab of serpentine from a gravel quarry near the Olmec centre of San Lorenzo, Veracruz, incised with sixty-two signs in ordered rows, about twenty-eight of them distinct — dated by its associated pottery to about 900 BCE, which would make it the oldest writing in the Americas by three centuries. The signs repeat in patterns that look like language. But the block has no excavation context (road builders found it), no parallel object anywhere, and a layout unlike any later Mesoamerican script; critics raised the possibility of error or worse, while materials analysis in 2019 supported ancient workmanship. Filed contested: possibly the Americas’ first text, possibly an orphan the record cannot place — and undeciphered either way.",
+      "status": "contested",
+      "sources": [
+        "Rodríguez Martínez et al., “Oldest Writing in the New World”, Science 313 (2006); Bruhns & Kelker’s critique (2007); Englehardt et al., materials analysis (2019)"
+      ]
+    },
+    {
+      "id": "zapotec",
+      "ring": "americas",
+      "title": "Zapotec: the first names in stone",
+      "text": "The earliest securely contextualised writing in Mesoamerica is Zapotec, from the Oaxaca valley. Monument 3 at San José Mogote, carved about 600–500 BCE, shows a slain captive with two glyphs between his legs — read as his calendrical name, “1 Earthquake”: a name-tag for the dead, and among the first historical statements in the Americas. At Monte Albán, the Zapotec capital, hundreds of carved stones list conquered places by glyph. The script, used for over a thousand years, remains only partly understood — its signs give up calendrical information readily and connected text grudgingly — but its purpose is already writing’s classic second career: power, memory, and the names of enemies.",
+      "status": "settled",
+      "sources": [
+        "Marcus & Flannery, Zapotec Civilization (1996); Urcid on the Zapotec script"
+      ]
+    },
+    {
+      "id": "maya-script",
+      "ring": "americas",
+      "title": "The Maya script",
+      "text": "The Maya script is the most complete writing system the ancient Americas produced: some eight hundred signs in a logosyllabic system — word-signs and syllable-signs combined with a freedom that let scribes spell the same word several ways for elegance — writing a family of Mayan languages in carved stone, painted ceramics, and folded bark-paper books. Painted texts at San Bartolo reach back to about 300–200 BCE; the script’s classic flowering, 250–900 CE, covers the lowlands with dynastic history: births, accessions, wars, and rituals of named kings and queens, dated to the day by the Long Count calendar. It is the only pre-Columbian American script that recorded history in full sentences — and, after four centuries of silence, it speaks again.",
+      "status": "settled",
+      "sources": [
+        "Saturno, Stuart & Beltrán on the San Bartolo texts (2006); Coe & Houston, The Maya (2015)"
+      ]
+    },
+    {
+      "id": "maya-books",
+      "ring": "americas",
+      "title": "The burning of the books",
+      "text": "The Maya wrote books — screen-fold codices of bark paper sized with lime, painted with glyphs and images — and at the Spanish conquest the friars burned them as works of the devil. Diego de Landa, who records the burning at Maní in 1562 and clearly regrets the loss even as he justifies it, wrote that the Maya “regretted it to an amazing degree”. Four codices survive, in Dresden, Madrid, Paris, and (its authenticity long debated, now widely accepted) the Grolier or Maya Codex of Mexico. A literature of centuries fits in one museum case. The episode is the darkest entry in this brain: writing’s fragility is not only material but political — a script can be murdered.",
+      "status": "settled",
+      "sources": [
+        "Landa, Relación de las cosas de Yucatán (c. 1566); the Maya Codex of Mexico authentication studies (2016–2018)"
+      ]
+    },
+    {
+      "id": "aztec-writing",
+      "ring": "americas",
+      "title": "Aztec writing: how far is it writing?",
+      "text": "The Aztec (Nahua) system of central Mexico recorded tribute, land, genealogy, and history in painted manuscripts, using logograms, place-signs, and — more than once supposed — phonetic elements: rebus spellings of names are documented, and recent work argues the phoneticism was systematic. Whether Aztec writing counts as full writing in the strict sense is a genuine scholarly argument, with strong cases made on both sides; the older verdict that it was mere picture-writing has not survived the evidence. What is certain is the system’s workload: an empire’s taxes, in painted books, audited province by province — the Codex Mendoza’s tribute lists are accounting as meticulous as Uruk’s, four and a half thousand years later and a world away.",
+      "status": "contested",
+      "sources": [
+        "Lacadena, “Regional Scribal Traditions” (2008); Whittaker, Deciphering Aztec Hieroglyphs (2021); Boone, Stories in Red and Black (2000)"
+      ]
+    },
+    {
+      "id": "isthmian",
+      "ring": "americas",
+      "title": "Isthmian: the decipherment that failed its test",
+      "text": "The Isthmian (or Epi-Olmec) script of Mexico’s Gulf coast carries some of the longest early American texts — La Mojarra Stela 1, dated by its Long Count to 162 CE, holds hundreds of glyphs in columns. In 1993 John Justeson and Terrence Kaufman published a decipherment reading it as an early Zoquean language, with a full signary and grammar. In 2003, Stephen Houston and Michael Coe applied the system to a newly surfaced text and found it failed to read. The decipherment remains unproven and largely unaccepted — a standing lesson, filed in this brain’s decipherment ring as well, that a proposed reading is a hypothesis until it predicts a text its maker never saw.",
+      "status": "contested",
+      "sources": [
+        "Justeson & Kaufman, “A Decipherment of Epi-Olmec Hieroglyphic Writing”, Science 259 (1993); Houston & Coe, “Has Isthmian Writing Been Deciphered?”, Mexicon 25 (2003)"
+      ]
+    },
+    {
+      "id": "elder-futhark",
+      "ring": "north",
+      "title": "Runes: letters for wood",
+      "text": "Around the second century CE, Germanic peoples of northern Europe created the runes: an alphabet of angular letters, all straight lines and branches, shaped for carving across the grain of wood. The oldest runic object often cited is the Vimose comb, about 160 CE; the Elder Futhark’s twenty-four letters take their name, like “alphabet”, from their first signs — f, u, th, a, r, k. Where the runes came from is argued: the letterforms suggest Latin or a north-Italic alphabet, adapted by someone who knew Mediterranean writing and re-engineered it for northern materials and a different language’s sounds. Over a thousand years, runes wrote memorials, ownership marks, love notes, and business letters across Scandinavia and the Germanic world.",
+      "status": "settled",
+      "sources": [
+        "Barnes, Runes: A Handbook (2012); Page, Runes (British Museum, 1987)"
+      ]
+    },
+    {
+      "id": "runes-origin-debate",
+      "ring": "north",
+      "title": "Whose idea were the runes?",
+      "text": "The runes’ parentage is a tidy scholarly quarrel. The letter shapes and some letter values point to an alphabet of the Roman world — Latin itself, or the Raetic and other north-Italic alphabets of the Alps — reaching Germanic speakers through trade and mercenary service. But the runic order (f-u-th-a-r-k, not a-b-c), the letter names (fehu “wealth”, uruz “aurochs”), and the wood-carving shapes are native work. Filed contested at the level of the exact channel; the broad shape of the answer — a borrowed idea, thoroughly re-made — is the same pattern this brain has seen at Ugarit, in Etruria, and in Sequoyah’s workshop.",
+      "status": "contested",
+      "sources": [
+        "The debate as represented in Barnes (2012) and Antonsen, Runes and Germanic Linguistics (2002)"
+      ]
+    },
+    {
+      "id": "runes-use",
+      "ring": "north",
+      "title": "What the runes say",
+      "text": "Popular imagination gives runes to magicians; the inscriptions give them to everyone. The great mass of runic texts are memorial stones (“X raised this stone after Y, his father”), ownership marks, makers’ signatures, and — in the medieval town of Bergen, where hundreds of rune-sticks were dug from the wharves — the whole inbox of a port: trade orders, love letters, jokes, and a few charms among the laundry lists. Runic writing was a utility technology of a largely non-bookish culture, carved on the material at hand. The magic is real but minority: most runes ever cut were somebody keeping a record or sending a message.",
+      "status": "settled",
+      "sources": [
+        "The Bergen rune-stick corpus (Bryggen inscriptions); Barnes (2012)"
+      ]
+    },
+    {
+      "id": "ogham",
+      "ring": "north",
+      "title": "Ogham: writing on the edge of a stone",
+      "text": "Ireland’s first script, Ogham, appears from about the fourth century CE on standing stones, mostly in the south and west: some four hundred inscriptions, nearly all of them memorial formulas — “of X, son of Y” — written in a code of strokes and notches cut across the stone’s sharp edge: one to five strokes for each of twenty letters, grouped in fours of five. Later medieval tradition dressed the letters in tree names — birch, rowan, ash — and credited the invention to the god Ogma. Whether Ogham was designed for stone, or adapted from a finger-sign or tally system, is argued; what is certain is its economy: a complete alphabet engineered to be carved with a chisel on an arris, by a culture that wanted its dead named in public.",
+      "status": "settled",
+      "sources": [
+        "McManus, A Guide to Ogam (1991); the Corpus of Inscribed Stones (CIIC)"
+      ]
+    },
+    {
+      "id": "glagolitic-cyrillic",
+      "ring": "north",
+      "title": "Scripts for a mission",
+      "text": "In 863 CE the Byzantine brothers Constantine (later Cyril) and Methodius went as missionaries to Moravia, and Constantine designed a script for the Slavic language of the mission: Glagolitic, the first alphabet built expressly to translate scripture. After the mission’s suppression, its disciples carried a simplified Greek-based successor — named Cyrillic in Cyril’s honour — into Bulgaria, whence it became the script of the Orthodox Slavic world and, much later, of the Russian Empire and the Soviet Union, which spread it across Central Asia. Scripts still travel with faiths and empires: Cyrillic’s map today is, to a first approximation, the map of a ninth-century mission and the states that inherited it.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts (Lunt, Old Church Slavonic Grammar, 2001; Cubberley in Daniels & Bright, The World’s Writing Systems, 1996)"
+      ]
+    },
+    {
+      "id": "arabic-script-spread",
+      "ring": "north",
+      "title": "One script, forty languages",
+      "text": "The Arabic script, born as a cursive of Nabataean Aramaic and fixed in the early Islamic centuries, became history’s most travelled writing system after Latin: carried by Islam and trade, it was adapted to Persian, Urdu, Ottoman Turkish, Malay (as Jawi), Swahili, Hausa, and dozens more languages it was never designed for, each adding letters for its own sounds. In the twentieth century several states left it by decree — Turkey adopted Latin letters in 1928, Soviet Central Asia was switched first to Latin and then to Cyrillic — showing the traffic runs both ways and is steered by politics as much as by fit. A script, at this scale, is not a tool but an alliance.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of the Arabic script and its adaptations; the Turkish alphabet reform of 1928 (Law 1353)"
+      ]
+    },
+    {
+      "id": "materials-intro",
+      "ring": "materials",
+      "title": "The material is half the message",
+      "text": "Every script in this brain was shaped by what it was written on. Clay made wedges and kept archives in fires; stone made letters monumental and slow; papyrus made Egypt’s handwriting fluent and its books long; bamboo made China’s characters compact; paper made everything cheap; and the angular runes are wood-carving wearing letters. Media are not neutral carriers: they set the price of a page, the speed of a hand, the life expectancy of a text, and so — quietly — who gets to write, and what survives for us to read. This ring takes the materials one by one.",
+      "status": "settled",
+      "sources": [
+        "A framing shared by the standard histories (Diringer, The Book Before Printing, 1982; Febvre & Martin, The Coming of the Book, 1958)"
+      ]
+    },
+    {
+      "id": "clay",
+      "ring": "materials",
+      "title": "Clay: the archive that fire improves",
+      "text": "Clay is the ancient world’s miracle medium: free, everywhere, reusable while wet, and — once dried or baked — nearly indestructible. A tablet could be recycled by soaking, corrected with a wet thumb, and filed in a basket with a label tablet on the lid. Its one enemy was water; its strange friend was fire, which baked whole archives into permanence at the moment it destroyed their cities. The great cuneiform collections — Ebla’s fifteen thousand tablets, Ashurbanipal’s library, the merchants’ houses of Kanesh — are all, in effect, kiln accidents. No other material in this brain rewards disaster so reliably.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of tablet manufacture and archive survival (Walker 1987; Larsen 2015)"
+      ]
+    },
+    {
+      "id": "papyrus",
+      "ring": "materials",
+      "title": "Papyrus: Egypt’s gift",
+      "text": "Papyrus is made from the pith of the reed Cyperus papyrus, sliced into strips, laid in two cross-grained layers, and pressed until the plant’s own juices glue the sheet — a writing surface smooth, light, flexible, and, in Egypt’s dry ground, durable for millennia. Egypt exported it around the Mediterranean for three thousand years; the Greek word for book, biblos, comes from Byblos, the port it shipped through, and “paper” itself is papyrus’s name, inherited by a material it never met. Its limits shaped antiquity’s literature: sheets glued into scrolls of a standard twenty pages or so made the book-roll the unit of ancient reading, and a long work a row of rolls in a bucket.",
+      "status": "settled",
+      "sources": [
+        "Pliny, Natural History XIII, on papyrus manufacture; Lewis, Papyrus in Classical Antiquity (1974)"
+      ]
+    },
+    {
+      "id": "parchment",
+      "ring": "materials",
+      "title": "Parchment and the Pergamum story",
+      "text": "Parchment — animal skin limed, stretched, and scraped into a writing surface — is tougher than papyrus, foldable, writable on both sides, and available anywhere there are herds. Antiquity told a neat origin story: Pliny reports that Ptolemaic Egypt, jealous of the library of Pergamum, embargoed papyrus exports, and Pergamum answered by inventing parchment. The story is too neat — prepared skins were used for writing centuries earlier, in Egypt and Mesopotamia both — and Pergamum’s role was improvement and popularisation, not invention. Filed contested as an invention claim; as a material, parchment’s career needs no myth: it carried the European book for over a thousand years.",
+      "status": "contested",
+      "sources": [
+        "Pliny, Natural History XIII.70, reporting Varro; Reed, Ancient Skins, Parchments and Leathers (1972), for the earlier evidence"
+      ]
+    },
+    {
+      "id": "paper-china",
+      "ring": "materials",
+      "title": "Paper: the quiet revolution",
+      "text": "Chinese tradition credits the eunuch official Cai Lun with paper in 105 CE — he presented a process for making sheets from bark, hemp waste, rags, and fishnets to the emperor. Archaeology has since found hemp papers a century or two older (the Fangmatan and Baqiao scraps, second century BCE), so Cai Lun stands as paper’s systematiser and promoter rather than its sole inventor — the usual pattern for famous inventions. What matters is the product: a surface cheaper than silk and lighter than bamboo, made from refuse. Within a few centuries paper was China’s default writing material, and the world’s history was quietly re-based on it.",
+      "status": "settled",
+      "sources": [
+        "Tsien, Paper and Printing (1985); the Hou Hanshu biography of Cai Lun"
+      ]
+    },
+    {
+      "id": "paper-road",
+      "ring": "materials",
+      "title": "Paper walks west",
+      "text": "Paper travelled the Silk Road at a walker’s pace: known in Central Asia for centuries, made at Samarkand by the eighth century — tradition ties its arrival to Chinese prisoners taken at the Battle of Talas in 751, a story tidier than the evidence, since paper was present in the region earlier — then Baghdad by the 790s, Egypt by the ninth or tenth century, Muslim Spain and Sicily by the twelfth, and Christian Europe’s mills in the thirteenth. Each step took generations; the material was that consequential and that slow. When it finally met the European printing press, the price of a page had fallen a hundredfold from parchment — and the rest of this brain’s print ring follows from that fall.",
+      "status": "contested",
+      "sources": [
+        "Bloom, Paper Before Print (2001), on the Talas story and paper’s actual diffusion"
+      ]
+    },
+    {
+      "id": "bark-and-leaves",
+      "ring": "materials",
+      "title": "Bark, palm, and birch: the perishable majority",
+      "text": "Most of the world wrote on plants. Mesoamerica folded books from fig bark (amatl in Nahuatl, huun in Maya); South and Southeast Asia wrote whole literatures on prepared palm leaves, incised and inked, strung between covers; Kashmir and Central Asia used birch bark, on which the oldest surviving Indian manuscripts — the Gandharan Buddhist scrolls of the first century CE — were written. These media were light, local, and renewable, and they rot: the Gandharan scrolls survived in a clay pot in a dry ruin, as exceptions that measure the loss. The written heritage of the tropics is a fraction of what was written, and every “earliest” in this brain should be read with that discount applied.",
+      "status": "settled",
+      "sources": [
+        "Salomon, Indian Epigraphy (1998) and the British Library’s Gandharan scrolls project; standard accounts of amatl and palm-leaf manuscripts"
+      ]
+    },
+    {
+      "id": "wax-tablets",
+      "ring": "materials",
+      "title": "The erasable page",
+      "text": "Every literate culture kept a draft medium: wax-filled wooden tablets in the Greco-Roman world, written with a stylus whose flat end erased; reused palimpsests, parchment scraped and rewritten; slates, sand trays, and dust boards. Almost none of it survives as text, and that is the point: the past’s writing comes to us pre-selected for permanence, while its thinking-out-loud — drafts, exercises, notes, accounts in progress — evaporated. A Roman schoolboy’s wax tablet from Egypt, a Greek poet’s draft scraped under a later psalter (the Archimedes palimpsest is the famous case): the exceptions hint at an ocean of provisional writing beneath the archive we have.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of wax tablets and palimpsests; Netz & Noel, The Archimedes Codex (2007)"
+      ]
+    },
+    {
+      "id": "codex",
+      "ring": "materials",
+      "title": "The codex: the book takes its shape",
+      "text": "Between the first and fourth centuries CE, the Mediterranean world swapped the scroll for the codex — folded sheets sewn at the spine, the form of every book since. Early Christians adopted it strikingly early and nearly completely, for reasons still argued: economy (both sides of the page), portability, the ease of finding a passage, perhaps the wish to look different from the synagogue’s scroll. The codex changed reading itself: random access, comparison, citation by page, the index and the concordance all become natural. It is the last great change in the book’s body before print — print merely mechanised the codex, and the screen is only now unmaking it.",
+      "status": "settled",
+      "sources": [
+        "Roberts & Skeat, The Birth of the Codex (1983); Gamble, Books and Readers in the Early Church (1995)"
+      ]
+    },
+    {
+      "id": "ink",
+      "ring": "materials",
+      "title": "Ink: soot and iron",
+      "text": "Writing needs a fluid that outlives its writer. Egypt and China independently settled on carbon ink — soot bound with gum or glue, ground from a stick with water at the moment of use — stable, black, and effectively eternal on the page; the ink stick and inkstone became fixtures of the East Asian desk for two thousand years. The West later favoured iron-gall ink, brewed from oak galls and iron salts, which bites into parchment and darkens with age but can also eat the page it writes on — conservators fight its corrosion in medieval manuscripts today. Two chemistries, two temperaments: carbon sits on the surface and forgives; iron gall enters the skin and sometimes wounds it.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of ink (Diringer 1982); conservation literature on iron-gall corrosion"
+      ]
+    },
+    {
+      "id": "seals-to-print",
+      "ring": "print",
+      "title": "Printing begins with the seal",
+      "text": "Print is older than the press by millennia, if print means what it is: many identical impressions from one prepared surface. Cylinder seals rolled the same image a thousand times; Chinese seals stamped names in vermilion; textile blocks printed patterns on cloth in India and China centuries before they printed words on paper. The conceptual leap of print culture — a text as a reproducible object, not a unique performance — was rehearsed in all of these. What the print ring adds is the marriage of that idea to paper, and then to machinery.",
+      "status": "settled",
+      "sources": [
+        "Febvre & Martin (1958); Tsien (1985), on seals and textile printing as print’s prehistory"
+      ]
+    },
+    {
+      "id": "woodblock-china",
+      "ring": "print",
+      "title": "Woodblock: the page as one carving",
+      "text": "In Tang-dynasty China, printers married paper to the carved block: a page of text, written in ink, was pasted face-down on a wooden block, carved in relief, inked, and pressed to paper — hundreds of identical pages from one carving. The oldest surviving dated printed book is the Diamond Sutra, a Buddhist scroll printed on 11 May 868, whose colophon says Wang Jie had it made “for universal free distribution” in honour of his parents; its frontispiece is a masterpiece of the carver’s art. In Japan, around 770, the Empress Shōtoku commissioned a million printed dharani charms in miniature pagodas — mass printing as an act of devotion, among the earliest print runs anywhere.",
+      "status": "settled",
+      "sources": [
+        "British Library, the Diamond Sutra (Or.8210/P.2) and its colophon; standard accounts of the Hyakumantō dharani (c. 770)"
+      ]
+    },
+    {
+      "id": "bi-sheng",
+      "ring": "print",
+      "title": "Bi Sheng’s movable type",
+      "text": "In the 1040s, an otherwise unknown artisan named Bi Sheng invented movable type: characters carved in fine clay, fired hard, and set in an iron frame on a plate coated with resin and wax, warmed to fix them and cooled to release — a page assembled, printed, and redistributed like a tray of counters. We know of him only because the polymath Shen Kuo described the process in his Dream Pool Essays (1088), in the same book that first describes the magnetic compass. Clay type was fragile and, for a script of thousands of characters, a heavy investment; China mostly kept to woodblock, which suited its texts. But the idea — type as a reusable alphabet of parts — was now in the world.",
+      "status": "settled",
+      "sources": [
+        "Shen Kuo, Mengxi Bitan (1088), the sole early account; Tsien (1985)"
+      ]
+    },
+    {
+      "id": "korea-metal",
+      "ring": "print",
+      "title": "Metal type in Korea",
+      "text": "Korean printers took movable type into metal — bronze characters cast in sand moulds, a technique adapted from coin-casting, by the thirteenth century. The oldest surviving book printed with movable metal type is the Jikji, an anthology of Zen teachings printed at Heungdeok temple in Cheongju in 1377; only its second volume survives, now in the Bibliothèque nationale de France, and UNESCO lists it in the Memory of the World register. Korean royal foundries later cast type by the hundreds of thousands of pieces for state publishing. When Gutenberg was born, East Asia had been printing with movable type for four centuries — in clay, wood, and bronze.",
+      "status": "settled",
+      "sources": [
+        "UNESCO Memory of the World, Baegun hwasang chorok buljo jikji simche yojeol (Jikji, 1377); standard histories of Korean type-founding"
+      ]
+    },
+    {
+      "id": "gutenberg",
+      "ring": "print",
+      "title": "Gutenberg’s system",
+      "text": "What Johannes Gutenberg assembled at Mainz around 1450 was not a single invention but a system: movable type cast in a hand mould from a lead-tin-antimony alloy (uniform, durable, castable by the thousand), oil-based ink that would stick to metal, and a screw press adapted from the wine and paper trades, fed by Europe’s now-cheap paper. The Bible he printed about 1455 — some 180 copies, a third of them on vellum — is beautiful in a way that announces a mature technology, not an experiment. Within fifty years presses in some 270 towns had printed more books than Europe’s scribes had copied in the previous thousand years: the usual estimate is eight to ten million copies before 1501.",
+      "status": "settled",
+      "sources": [
+        "Febvre & Martin (1958); the Gutenberg Bible census (British Library); incunabula counts after ISTC"
+      ]
+    },
+    {
+      "id": "gutenberg-transmission",
+      "ring": "print",
+      "title": "Did print travel from Asia to Gutenberg?",
+      "text": "Europe knew Asian printing existed — block-printed playing cards and images circulate in Europe by the late fourteenth century, and paper itself had walked the same road centuries before. Whether the specific idea of movable type reached Mainz from Korea or China, by Mongol-era contacts or returning travellers, has been argued for a century. No document records such a transfer, and Gutenberg’s key device — the adjustable hand mould for casting type — has no Asian counterpart; Korean casting used sand moulds. The honest verdict, and this brain’s: transmission of the general idea is plausible and unproven; the Mainz system as engineered is an independent achievement. Filed contested, because the absence of a document is not a document of absence.",
+      "status": "contested",
+      "sources": [
+        "The debate as represented in Febvre & Martin (1958) and Needham, Science and Civilisation in China, vol. V:1 (Tsien, 1985)"
+      ]
+    },
+    {
+      "id": "print-effects",
+      "ring": "print",
+      "title": "What print did",
+      "text": "Print changed the economics of the word past recognition. A text, once carved or set, could be had by anyone who could pay pennies; copies were identical, so scholars could cite page and line and build on one another’s exact words; errors, once printed, were also identical everywhere — print standardised mistakes as faithfully as truths. Luther’s pamphlets were the Reformation’s artillery; the scientific journal and the newspaper follow within two centuries; so does the author as a public figure and copyright as a legal idea. Eisenstein called print an agent of change whose deepest effect was fixity: for the first time, knowledge could accumulate without quietly rewriting itself in every copy.",
+      "status": "settled",
+      "sources": [
+        "Eisenstein, The Printing Press as an Agent of Change (1979); Anderson, Imagined Communities (1983), on print-capitalism"
+      ]
+    },
+    {
+      "id": "print-slow-adoption",
+      "ring": "print",
+      "title": "The presses that waited",
+      "text": "Print did not conquer everywhere at once, and the delays are instructive. In the Islamic world, Arabic-script printing was rare for three centuries after Gutenberg: Jewish, Christian, and Armenian minorities ran presses in Ottoman cities from 1493, but the first Muslim-run Arabic press, İbrahim Müteferrika’s in Istanbul, dates to 1727 — the delay owed less to a single ban (the famous sultanic prohibitions are poorly documented) than to a magnificent scribal culture, calligraphy’s religious prestige, and the economics of a manuscript trade employing thousands. Where writing is sacred art and cheap labour, the machine waits. Technology spreads at the speed of institutions, not of ideas.",
+      "status": "contested",
+      "sources": [
+        "Gdoura and successors on Ottoman printing; the Müteferrika press (1727) and its seventeen works"
+      ]
+    },
+    {
+      "id": "decipher-intro",
+      "ring": "decipher",
+      "title": "Reading the unreadable",
+      "text": "Every script in this brain’s later rings was once a locked door, and the decipherers are its locksmiths. Their stories share a grammar: a bilingual or a known descendant language, a corpus big enough for patterns, a guess about what kind of system it is — and then the discipline to let the texts vote on the guess. This ring tells the great openings — Egyptian, cuneiform, Linear B, Maya — and ends with the conditions that make an opening possible, which is also the map of why the scripts in the next ring stay shut.",
+      "status": "settled",
+      "sources": [
+        "Pope, The Story of Decipherment (2nd ed., 1999); Robinson, Lost Languages (2002)"
+      ]
+    },
+    {
+      "id": "hieroglyph-forgotten",
+      "ring": "decipher",
+      "title": "How Egypt forgot",
+      "text": "The strangest chapter in writing’s history is a civilisation forgetting its own script. As Egypt’s temples waned, hieroglyphic literacy shrank to a priestly remnant; the last hands carved the last signs at Philae in the fourth and fifth centuries CE, and knowledge died with the cult. What replaced it was confident nonsense: late-antique writers like Horapollo taught that each hieroglyph was a mystical symbol — the vulture means “mother” because vultures were believed all female — and Renaissance Europe built an emblem tradition on the error. The misunderstanding was itself the obstacle: decipherment could not begin until someone suspected the signs were, mostly, spelling.",
+      "status": "settled",
+      "sources": [
+        "Horapollo, Hieroglyphica (5th c. CE?); Iversen, The Myth of Egypt and its Hieroglyphs (1961)"
+      ]
+    },
+    {
+      "id": "rosetta",
+      "ring": "decipher",
+      "title": "The Rosetta Stone",
+      "text": "In 1799, French soldiers rebuilding a fort near Rosetta in the Nile Delta turned up a black granodiorite slab bearing one decree in three scripts: hieroglyphic, demotic, and Greek. The decree — issued for Ptolemy V in 196 BCE — was routine; the stone was not, because its Greek could be read and said the same text stood in all three. Copies raced across Europe, and the stone itself, surrendered to Britain in 1801, sits in the British Museum, whose claim Egypt periodically contests. A bilingual is decipherment’s master key, and this one is the archetype: everything the next point’s heroes did was done standing on this slab.",
+      "status": "settled",
+      "sources": [
+        "British Museum, the Rosetta Stone (EA 24); the decree of Memphis, 196 BCE"
+      ]
+    },
+    {
+      "id": "young-champollion",
+      "ring": "decipher",
+      "title": "Young, Champollion, and the cartouches",
+      "text": "The race to read hieroglyphs was won in stages. Thomas Young established that the demotic text corresponded to the hieroglyphic, identified the cartouche — the ringed name — of Ptolemy, and grasped that some signs were phonetic, at least for foreign names. Jean-François Champollion, armed with Coptic — the last stage of the Egyptian language, preserved in the Church — went the whole way: in 1822 his Lettre à M. Dacier announced that phonetic signs ran through the oldest texts, that the script mixed sound-signs, word-signs, and classifiers, and that he could read the cartouches of pharaohs a thousand years before the Ptolemies. Egyptology begins at that letter. The credit quarrel between Young’s and Champollion’s partisans began at the same moment and has never quite ended.",
+      "status": "settled",
+      "sources": [
+        "Champollion, Lettre à M. Dacier (1822); Adkins & Adkins, The Keys of Egypt (2000), on the shared credit"
+      ]
+    },
+    {
+      "id": "behistun",
+      "ring": "decipher",
+      "title": "Behistun: the cliff of three languages",
+      "text": "High on a cliff at Behistun in western Iran, Darius the Great had his victories carved around 520 BCE in three cuneiform scripts — Old Persian, Elamite, Babylonian. Henry Rawlinson, a British officer, copied the inscriptions at real personal risk through the 1830s and 1840s, dangling over the precipice; Old Persian, the simplest of the three (a near-alphabet of some forty signs), yielded first, and through it the syllabic Babylonian system was prised open. In 1857 the Royal Asiatic Society ran the famous controlled test: four scholars, working independently on the same unseen text, produced matching translations. Cuneiform was officially read — three thousand years of records reopened.",
+      "status": "settled",
+      "sources": [
+        "Rawlinson’s Behistun publications (1846–1851); the Royal Asiatic Society test of 1857"
+      ]
+    },
+    {
+      "id": "ventris",
+      "ring": "decipher",
+      "title": "Ventris and Linear B",
+      "text": "Linear B, the script of Mycenaean Greece, was deciphered without a bilingual — by pattern alone. The groundwork was Alice Kober’s, who in the 1940s, on index cards and cigarette-carton files, proved the language was inflected and mapped the script’s sign-grid, before her early death in 1950. Michael Ventris, an architect and amateur linguist, built on her grid; in 1952, testing the hypothesis he had long resisted — that the language was Greek — he found the place-names of Crete reading themselves: ko-no-so, Knossos; a-mi-ni-so, Amnisos. With John Chadwick he published the decipherment in 1953. The tablets proved to be palace accounts — inventories and rations again: the oldest Greek we have is bookkeeping, five centuries older than Homer.",
+      "status": "settled",
+      "sources": [
+        "Ventris & Chadwick, “Evidence for Greek Dialect in the Mycenaean Archives”, JHS 73 (1953); Fox, The Riddle of the Labyrinth (2013), on Kober"
+      ]
+    },
+    {
+      "id": "knorozov",
+      "ring": "decipher",
+      "title": "Knorozov and the Maya key",
+      "text": "The Maya script was misread for a century as pure picture-writing, partly because Bishop Landa’s sixteenth-century “alphabet” — a Maya scribe’s bemused attempt to spell Spanish letter-names in glyphs — was dismissed as a fraud. In the 1950s, Yuri Knorozov, working in Leningrad with published photographs and never visiting a Maya site, argued the script was logosyllabic like Egyptian and cuneiform, and that Landa’s list was a syllabary misunderstood. He was right; Tatiana Proskouriakoff then showed the inscriptions record dynastic history, and by the 1980s epigraphers were reading Maya texts fluently — royal biographies in the script that scholarship had declared incapable of history. The decipherment is the modern field’s founding triumph, and its moral is this brain’s: assume the script is a real writing system until it proves otherwise.",
+      "status": "settled",
+      "sources": [
+        "Knorozov (1952 onward); Proskouriakoff (1960); Coe, Breaking the Maya Code (1992)"
+      ]
+    },
+    {
+      "id": "decipher-conditions",
+      "ring": "decipher",
+      "title": "What a decipherment needs",
+      "text": "Lay the successes side by side and the recipe shows. A decipherment needs: enough text (Linear A and Indus starve here); a guessable language or a known relative (Coptic for Egyptian, Greek for Linear B); ideally a bilingual (Rosetta, Behistun); and a correct theory of the system’s type — the Maya case stalled for a century on the wrong theory, not on missing data. Above all it needs the prediction test: a true decipherment reads texts its maker never used to build it. By those lights the unread scripts of the next ring are not failures of effort. They are problems missing an ingredient — and the honest response is to name the ingredient, not to force the lock.",
+      "status": "settled",
+      "sources": [
+        "Pope (1999); Robinson (2002); the 1857 Royal Asiatic Society test as the historical template"
+      ]
+    },
+    {
+      "id": "silence-intro",
+      "ring": "silence",
+      "title": "The unread scripts",
+      "text": "A handful of writing systems still refuse us. They are not marginal scrawls: one served the Bronze Age’s great trading civilisation of the Indus, one the palaces of Minoan Crete, one a Pacific island’s wooden library. Each is filed here as open — not “unsolved yet, check back soon”, but open in the strict sense: the evidence now available does not determine a reading, and every claimed decipherment so far has failed the prediction test or the field’s scrutiny. Their silence is information too: it marks exactly where writing’s history still has blank pages, and it disciplines everything else in this brain.",
+      "status": "open",
+      "sources": [
+        "The consensus position across the specialist literature cited point by point in this ring"
+      ]
+    },
+    {
+      "id": "linear-a",
+      "ring": "silence",
+      "title": "Linear A: pronounced, not understood",
+      "text": "Crete’s first script, Linear A (about 1800–1450 BCE), survives in some fourteen hundred inscriptions — accounts on clay tablets, libation tables, seals — from the Minoan palaces. Because Linear B borrowed most of its signs, we can assign probable sound values to much of Linear A and “read” it aloud; the words that come out match no known language. The underlying tongue, conventionally called Minoan, has no identified relatives, no bilingual has been found, and the texts are short and formulaic. So Linear A stands in the strangest state a script can: legible and incomprehensible, a voice we can mimic without understanding a word.",
+      "status": "open",
+      "sources": [
+        "The Linear A corpus (Godart & Olivier, GORILA); standard assessments after Chadwick, The Decipherment of Linear B (1958)"
+      ]
+    },
+    {
+      "id": "indus",
+      "ring": "silence",
+      "title": "The Indus script",
+      "text": "The Indus Valley civilisation (about 2600–1900 BCE) — cities, drains, standardised weights, trade with Mesopotamia — left four to five thousand inscribed objects, mostly small steatite seals, and not one text longer than twenty-six signs; the average inscription is five. The sign list itself is unsettled, with counts from about four hundred to seven hundred depending on how variants are split. There is no bilingual, and the underlying language is unknown — Dravidian is the most argued candidate. A minority of scholars, most sharply in a 2004 paper by Farmer, Sproat, and Witzel, argue the signs are not full writing at all but a symbol system; the mainstream holds they are writing we cannot yet read. Either way the archive of a great civilisation — its names, its gods, its kings — is closed to us, and every confident “decipherment” published (there are over a hundred) has failed to convince the field.",
+      "status": "open",
+      "sources": [
+        "Mahadevan, The Indus Script (1977); Parpola, Deciphering the Indus Script (1994); Farmer, Sproat & Witzel, “The Collapse of the Indus-Script Thesis” (2004), for the dissent"
+      ]
+    },
+    {
+      "id": "proto-elamite",
+      "ring": "silence",
+      "title": "Proto-Elamite: Sumer’s unread neighbour",
+      "text": "At the same moment proto-cuneiform appears at Uruk, a sister system appears across the mountains in Iran: proto-Elamite, used about 3100–2900 BCE on some sixteen hundred clay tablets, mostly accounts from Susa and sites across the Iranian plateau. Its numerals are understood — they work like Sumer’s — but its roughly fourteen hundred non-numerical signs resist: the language behind it (an early form of Elamite?) is barely known, and the signary’s size suggests a system that never simplified. Proto-Elamite is the standing proof that proximity is not legibility: the same accounting revolution, in the same decades, produced one script we read fluently and one we cannot read at all.",
+      "status": "open",
+      "sources": [
+        "Dahl, “The Proto-Elamite Tablets” and the CDLI proto-Elamite corpus; Englund (1998)"
+      ]
+    },
+    {
+      "id": "rongorongo",
+      "ring": "silence",
+      "title": "Rongorongo: the wooden library",
+      "text": "On Rapa Nui (Easter Island), missionaries in the 1860s encountered wooden tablets and staffs covered in a script the islanders called rongorongo — neat rows of small glyphs, humans, birds, plants, read in reverse boustrophedon, turning the tablet at each line’s end. About two dozen authentic objects survive, scattered through the world’s museums. The island’s literate class died in the slave raids and epidemics of the 1860s, and with them the reading; the script’s age is itself debated, with proposals from the island’s settlement centuries to a stimulus of the 1770 Spanish visit. Claims of decipherment recur and none has carried the field. Filed open: a whole literature may be sitting in museum drawers, in a language whose older registers died with its readers.",
+      "status": "open",
+      "sources": [
+        "Fischer, Rongorongo (1997); Guy’s and Pozdniakov’s structural studies; the Barthel catalogue of the surviving objects"
+      ]
+    },
+    {
+      "id": "phaistos-disc",
+      "ring": "silence",
+      "title": "The Phaistos Disc: a text of one",
+      "text": "In 1908, excavators at Phaistos on Crete found a clay disc, about sixteen centimetres across, stamped on both sides with 241 impressions of forty-five distinct pictorial signs, spiralling inward — made not by writing but by pressing carved punches, a kind of printing seventeen centuries before Gutenberg. Dated to about 1800–1600 BCE, it is a corpus of exactly one object in an unknown system and language. Dozens of readings have been published — hymns, calendars, board games, in Greek, Luwian, Georgian, and more — and none can be tested, because a single short text can be fitted by many keys. The disc is this brain’s emblem of intellectual honesty: some locks cannot be picked with the evidence that exists, and the correct finding is to say so.",
+      "status": "open",
+      "sources": [
+        "Standard assessments (Godart, The Phaistos Disc, 1995); the disc is in the Heraklion Archaeological Museum"
+      ]
+    },
+    {
+      "id": "cypro-minoan",
+      "ring": "silence",
+      "title": "Cypro-Minoan: the missing middle",
+      "text": "Bronze Age Cyprus wrote in Cypro-Minoan (about 1550–1050 BCE), a script derived from Linear A and ancestral to the later Cypriot syllabary, which does read Greek. Cypro-Minoan itself — some two hundred inscriptions, many on clay balls and tablets from Enkomi and Ugarit — remains undeciphered: the corpus is small, the signs’ values only partly transferable from its descendants, and the language or languages behind it unknown (the island may have written more than one). It is the quiet member of this ring: no famous claims, no forgeries, just a script waiting for a longer text or a bilingual that the ground has not yet given up.",
+      "status": "open",
+      "sources": [
+        "Ferrara, Cypro-Minoan Inscriptions (2012–2013); the HoChyMin corpus project"
+      ]
+    },
+    {
+      "id": "change-intro",
+      "ring": "change",
+      "title": "The word that stays",
+      "text": "Speech is as old as our species; writing is about five and a half thousand years old — a late invention that then ate the world. This final ring collects its consequences: law that outlives the lawgiver, memory outsourced to objects, lists and tables that reorganised thought, canons and commentaries, empires run on paper, and the strange new interior life of diaries and letters. It ends where the brain began — with the marks — because the consequences are still arriving: the screen you are reading this on is writing’s latest material, and the story is not finished.",
+      "status": "settled",
+      "sources": [
+        "The framing of the standard literature: Goody, The Domestication of the Savage Mind (1977); Ong, Orality and Literacy (1982); Eisenstein (1979)"
+      ]
+    },
+    {
+      "id": "law-written",
+      "ring": "change",
+      "title": "Law that outlives the king",
+      "text": "Written law changes what law is. Hammurabi’s stele made the tariff public; Athens inscribed its laws and set them in the agora; Rome’s Twelve Tables (about 451–450 BCE) began, by tradition, as a plebeian demand that unwritten custom be published so patrician judges could no longer bend it in secret. A written law can be consulted, quoted, appealed to, and — eventually — argued with: the text stands still while interpretations move, and that stillness is the foundation of every later legalism, from the glossators of Bologna to the constitutional court. Writing did not invent justice, but it gave justice a memory that officials could not edit at will.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of the Twelve Tables tradition (Livy III); Roth (1995) for the Near Eastern collections"
+      ]
+    },
+    {
+      "id": "memory-critique",
+      "ring": "change",
+      "title": "Plato’s warning",
+      "text": "The first great critic of writing is Plato, and he made the criticism in writing. In the Phaedrus, Socrates tells of the Egyptian god Theuth offering King Thamus the invention of letters as a medicine for memory; Thamus refuses: writing, he says, will produce forgetfulness, since men will trust external marks instead of remembering, and will gain the appearance of wisdom without its reality — a text cannot answer questions, defend itself, or know when to stay silent. Twenty-four centuries of media criticism descend from this passage, and it is not simply wrong: writing did retire the trained memories that once held epics whole. The brain you are reading is itself the counter-argument and the proof, in one object.",
+      "status": "settled",
+      "sources": [
+        "Plato, Phaedrus 274c–275b"
+      ]
+    },
+    {
+      "id": "orality-literacy",
+      "ring": "change",
+      "title": "The literacy thesis, and its correction",
+      "text": "Twentieth-century scholars gave Thamus a research programme: Havelock argued that alphabetic literacy reshaped Greek thought itself, making abstract philosophy possible; Goody and Ong generalised the claim — writing restructures consciousness, enabling logic, history, and science as oral cultures cannot. The strong version has not held: careful fieldwork (Scribner and Cole among the Vai of Liberia) found the cognitive effects belonged to schooling and specific practices, not literacy as such, and every “oral” culture examined proved to have its own exact sciences of memory and classification. Filed contested as a grand theory; what survives is the modest, solid core — specific writing practices (lists, tables, archives, fixed texts) demonstrably change what specific institutions can do.",
+      "status": "contested",
+      "sources": [
+        "Havelock, Preface to Plato (1963); Goody (1977); Ong (1982); Scribner & Cole, The Psychology of Literacy (1981), for the correction"
+      ]
+    },
+    {
+      "id": "lists-and-tables",
+      "ring": "change",
+      "title": "The list: writing’s first genre",
+      "text": "The oldest texts in this brain are lists, and Jack Goody argued the list is a cognitive invention in its own right: it tears items out of the flow of speech and sets them in a column where they can be counted, sorted, compared, and found wanting. The table goes further — two dimensions of list, letting the eye cross-check what the ear never could. Ledgers, inventories, king lists, lexical lists, star catalogues, tax tables: the bureaucratic genres are also epistemic tools, and modern science still runs on their descendants, from the periodic table to the spreadsheet. Before writing could sing, it tabulated — and the tabulation turned out to be a way of thinking that speech alone rarely finds.",
+      "status": "settled",
+      "sources": [
+        "Goody, The Domestication of the Savage Mind (1977), ch. on lists and tables; Nissen et al. (1993) for the archaic lists"
+      ]
+    },
+    {
+      "id": "scripture-and-canon",
+      "ring": "change",
+      "title": "Fixed texts, endless commentary",
+      "text": "Writing fixes a text; a fixed text can become a canon; a canon breeds commentary, and commentary becomes a civilisation’s main intellectual industry. The pattern repeats across traditions: the Vedas — a revealing exception, preserved orally with fanatical precision for over a thousand years before being written down, which shows the fixing can be done by memory when a culture insists — the Hebrew Bible and its Talmud, the Confucian classics and their commentaries, the Quran and its tafsir, the Buddhist canons printed whole as prestige objects. Print later froze canons further and then, by making every reader a potential publisher, began to thaw them. The argument between the fixed word and the living voice is one of history’s longest, and it starts here.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts across the traditions named; Pollock on Sanskrit textual culture; the Chinese Tripitaka carvings (the Tripitaka Koreana’s 81,258 blocks, 13th c.) as print’s monument to canon"
+      ]
+    },
+    {
+      "id": "bureaucracy-empire",
+      "ring": "change",
+      "title": "The state is a filing system",
+      "text": "No large state has ever run without writing. Census, tax, land registry, law, orders that travel faster than the official: the archive is the state’s memory and its reach. Mesopotamia’s ration lists, China’s census registers (the Han count of 59.6 million persons in 2 CE survives in its histories), Rome’s military diplomas, the Domesday Book’s great audit of 1086, the Inca quipu administration working the same trick in knots — the scale differs, the instrument is one. Bureaucracy is often writing’s least loved child, and it is also the precondition of most of the others: schools, libraries, and this brain’s sources were all paid for out of taxed grain, recorded in ledgers.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts; the Han census figure from the Hanshu; Domesday Book (1086)"
+      ]
+    },
+    {
+      "id": "money-and-writing",
+      "ring": "change",
+      "title": "Money and writing, twins again",
+      "text": "Money and writing grew up together and keep exchanging tools. Tokens were proto-money and proto-writing in one object; coins took writing onto metal — Lydian and Greek issues carry names and types from the sixth century BCE; Chinese paper money of the Song dynasty was printed with warnings against counterfeiters, among the earliest mass printing jobs; bills of exchange and double-entry bookkeeping (codified by Pacioli in 1494, practised earlier in Genoa and Florence) made credit — trust between strangers — a written instrument. A banknote is a text that promises; a ledger is a memory that can be audited. Each technology lends the other its deepest idea: that a mark can stand for value, and be believed.",
+      "status": "settled",
+      "sources": [
+        "Standard numismatic and accounting histories; Pacioli, Summa de arithmetica (1494), the bookkeeping treatise"
+      ]
+    },
+    {
+      "id": "letters-and-self",
+      "ring": "change",
+      "title": "The written self",
+      "text": "Writing’s last conquest was the interior. Letters turned correspondence into literature; then came the diary, the memoir, the autobiography — selves composed on paper, for readers present and future. The road runs from the Old Assyrian merchants’ business letters through Cicero’s correspondence, Sei Shōnagon’s Pillow Book (about 1000 CE) — a court lady’s lists and judgements, among the world’s great private writings — to the early-modern diary and the modern novel of letters. A culture with cheap writing gets a new psychological organ: the self that can be drafted, revised, and reread. Enheduanna signed her hymns in 2300 BCE; it took four thousand years for the signature to become a mirror.",
+      "status": "settled",
+      "sources": [
+        "Standard literary histories; Sei Shōnagon, The Pillow Book (c. 1000 CE)"
+      ]
+    },
+    {
+      "id": "writing-now",
+      "ring": "change",
+      "title": "Writing now",
+      "text": "The story’s latest chapter is a change of material as large as clay-to-paper: writing has gone electronic, and with it searchable, copyable at zero cost, and writable by machines. The character set of the species is now a single negotiated standard — Unicode encodes over 140,000 characters from some 160 scripts, living and dead, Linear B and cuneiform among them: the unread scripts of this brain are in the standard too, waiting, encoded but not understood, where a standard exists for them at all. What electricity does to the word’s memory — whether the archive of the present will outlast clay or vanish faster than palm leaf — is a question this brain files open, as the newest of its honest ignorances.",
+      "status": "open",
+      "sources": [
+        "The Unicode Standard (current version, character and script counts); the Indus script’s absence from the standard as the standing exception"
+      ]
+    },
+    {
+      "id": "ice-age-signs",
+      "ring": "before",
+      "title": "The cave sign repertoire",
+      "text": "Ice Age caves across Europe repeat a small repertoire of geometric signs — dots, lines, grids, zigzags, hand stencils — alongside the famous animal paintings. Genevieve von Petzinger catalogued thirty-two sign types recurring across the continent over some twenty thousand years, a distribution that suggests shared convention rather than doodling: the signs meant something to their makers and audiences. What they meant is beyond recovery — counts, brands, maps, and ritual marks have all been proposed — and a recent claim that some sign sequences encode a lunar calendar tied to animal behaviour drew wide attention and wide scepticism in equal measure. Filed contested: the repertoire is real; every reading of it is a guess wearing the repertoire’s authority.",
+      "status": "contested",
+      "sources": [
+        "Von Petzinger, The First Signs (2016); Bacon et al., “An Upper Palaeolithic Proto-writing System”, Cambridge Archaeological Journal (2023), and published critiques"
+      ]
+    },
+    {
+      "id": "nineveh-library",
+      "ring": "sumer",
+      "title": "Ashurbanipal’s library",
+      "text": "In the seventh century BCE, Ashurbanipal of Assyria built at Nineveh the ancient world’s most deliberate library: agents across his empire collected and copied tablets — epics, hymns, omen series, medical and astronomical texts, bilingual dictionaries — until the collection held tens of thousands of tablets and fragments, some thirty thousand pieces in the British Museum’s share alone. Ashurbanipal boasted in writing of his own literacy, a king’s rare claim. When Nineveh fell in 612 BCE the palace burned and the library was buried in the collapse — which is why we have it. Excavated in the 1850s, it remains the single richest source for Mesopotamian literature, including the flood tablet whose reading in 1872 made George Smith famous.",
+      "status": "settled",
+      "sources": [
+        "British Museum, the Kuyunjik (Nineveh) collection; Fincke on the library’s organisation"
+      ]
+    },
+    {
+      "id": "meroitic",
+      "ring": "nile",
+      "title": "Meroitic: read aloud, not understood",
+      "text": "South of Egypt, the kingdom of Kush wrote its own language, Meroitic, in two scripts of its own devising — a hieroglyphic set borrowed in form from Egypt’s and a cursive — from about the third century BCE. In 1911 F. Ll. Griffith matched the signs to sounds using royal names in Egyptian sources, so Meroitic can be transliterated letter-perfectly; the language it spells remains essentially unknown, related to no identified family, its longer texts unreadable beyond names and formulas. Meroitic thus sits one shelf above Linear A in this brain’s cabinet of silences: a script solved and a language lost, proof that deciphering the signs is only half of reading.",
+      "status": "open",
+      "sources": [
+        "Griffith, Meroitic Inscriptions (1911–1912); Rilly & de Voogt, The Meroitic Language and Writing System (2012)"
+      ]
+    },
+    {
+      "id": "script-evolution-china",
+      "ring": "china",
+      "title": "Seal, clerical, regular: the script molts",
+      "text": "Chinese characters have changed their skin several times while keeping their bones. The seal script of the bronzes and the Qin standard gave way, in the Han dynasty, to the clerical script — flatter, faster, born in the offices of clerks processing paperwork — and clerical script matured by about the third century CE into the regular script (kaishu) that, with adjustments, is still the standard today. Each molt traded beauty for speed under administrative pressure, and each preserved the compound structure beneath: a modern reader who learns a few hundred old forms can feel their way into a Han text. The script’s famous continuity is not stillness; it is a river that never changed its course.",
+      "status": "settled",
+      "sources": [
+        "Qiu Xigui (2000); Galambos, Orthography of Early Chinese Writing (2006)"
+      ]
+    },
+    {
+      "id": "mixtec-codices",
+      "ring": "americas",
+      "title": "The Mixtec screenfolds",
+      "text": "The Mixtec of Oaxaca painted the Americas’ most historical books: screen-fold codices of deerskin, sized with gesso, recording dynastic genealogies across centuries — the marriages, wars, and successions of named lords, anchored to the calendar. The Codex Zouche-Nuttall follows the great lord 8 Deer “Jaguar Claw” (1063–1115) through a career of alliance and conquest that Mixtec, Zapotec, and central Mexican sources let historians cross-check. These books were read aloud in performance, the painted page serving as score for a trained reciter — a reminder that even full writing systems lean on memory and voice, and that the line between text and script-for-a-performance is thinner than literate pride admits.",
+      "status": "settled",
+      "sources": [
+        "Byland & Pohl, In the Realm of 8 Deer (1994); the Codex Zouche-Nuttall (British Museum)"
+      ]
+    },
+    {
+      "id": "orkhon",
+      "ring": "north",
+      "title": "The Orkhon stones: runes of the steppe",
+      "text": "In the 720s–730s CE, the Göktürk khaganate of Mongolia raised great inscribed stelae in the Orkhon valley — memorials to Prince Kül Tigin and to Bilge Khagan, carved in a runiform alphabet of thirty-eight signs, angular like the Germanic runes but independently derived (probably from Sogdian writing, with tamga clan-marks mixed in). The texts are political autobiography of the first order: a khagan reviewing his reign, warning his people against Chinese soft power in words that still sting. Vilhelm Thomsen deciphered the script in 1893, keyed by the Chinese text carved beside the Turkic. Two runiform worlds, at opposite ends of Eurasia, neither descended from the other: the angular letter is what carving in hard material does to any alphabet.",
+      "status": "settled",
+      "sources": [
+        "Thomsen’s decipherment (1893); Tekin, A Grammar of Orkhon Turkic (1968)"
+      ]
+    },
+    {
+      "id": "woodblock-persistence",
+      "ring": "print",
+      "title": "Why China kept the block",
+      "text": "A fair question hangs over the print ring: if China invented movable type, why did it print by woodblock for another nine hundred years? Because for Chinese, the block was often the better tool. A text of ten thousand distinct characters makes type-founding a capital project and composition slow, while a carved block could be stored and reprinted on demand for centuries — publishers kept block libraries as their capital. Woodblock also married text and image on one surface and needed no foundry. Movable type won where alphabets made it cheap: a few dozen sorts, endlessly reused. Print’s history is not a ladder of inventions but a set of fits between script, material, and market.",
+      "status": "settled",
+      "sources": [
+        "Tsien (1985); Chia, Printing for Profit: The Commercial Publishers of Jianyang (2002)"
+      ]
+    },
+    {
+      "id": "evans-knossos",
+      "ring": "decipher",
+      "title": "Evans at Knossos: naming the scripts",
+      "text": "Modern decipherment begins with an excavation. From 1900, Arthur Evans dug the palace of Knossos on Crete and pulled out thousands of clay tablets in unknown scripts, which he classified by their look: Cretan Hieroglyphic, then two “linear” scripts, A and B. Evans was a brilliant excavator and a possessive scholar — he published slowly, guarded the tablets, and spent decades trying to read Linear B as the language of a Minoan thalassocracy, which Greek could not be allowed to be. The scripts outlived his theory: Linear B fell to Ventris five years after Evans’s death, in a language Evans had ruled out. Filed in this ring as the human caution inside every triumph: the man who finds the archive may be the last man able to read it wrong with authority.",
+      "status": "settled",
+      "sources": [
+        "Evans, Scripta Minoa I (1909) and The Palace of Minos (1921–1935); MacGillivray, Minotaur (2000)"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "marks-before-writing",
+      "to": "tally-sticks",
+      "why": "Some of the oldest marks were counts — notches whose meaning is a number."
+    },
+    {
+      "from": "marks-before-writing",
+      "to": "what-counts-as-writing",
+      "why": "Where decoration ends and symbol begins is the definitional problem this ring keeps meeting."
+    },
+    {
+      "from": "tally-sticks",
+      "to": "tokens",
+      "why": "A notch counts one kind of thing. A shaped token can say what the thing was — the next step."
+    },
+    {
+      "from": "tally-sticks",
+      "to": "numerical-tablets",
+      "why": "Notches never died out; tally sticks were still settling English tax accounts in the 1800s."
+    },
+    {
+      "from": "tokens",
+      "to": "token-theory-debate",
+      "why": "The ancestor claim is famous — and disputed. The next point gives the critics their say."
+    },
+    {
+      "from": "tokens",
+      "to": "bullae",
+      "why": "Tokens were eventually sealed inside clay envelopes, and the envelope changed everything."
+    },
+    {
+      "from": "token-theory-debate",
+      "to": "tokens",
+      "why": "The claim under examination — stated in full in the point before this one."
+    },
+    {
+      "from": "token-theory-debate",
+      "to": "uruk-tablets",
+      "why": "Whatever the tokens were, the tablets at the end of the chain are not in doubt."
+    },
+    {
+      "from": "bullae",
+      "to": "tokens",
+      "why": "What went inside the envelope — the counters themselves."
+    },
+    {
+      "from": "bullae",
+      "to": "numerical-tablets",
+      "why": "The flattened envelope’s heir: the numerical tablet."
+    },
+    {
+      "from": "bullae",
+      "to": "seals-and-ownership",
+      "why": "The seal rolled across the bulla was itself a technology of identity."
+    },
+    {
+      "from": "numerical-tablets",
+      "to": "uruk-tablets",
+      "why": "Add pictures of goods to the numbers and you have the first true tablets of Uruk."
+    },
+    {
+      "from": "numerical-tablets",
+      "to": "tally-sticks",
+      "why": "The notch tradition is this stage’s ancestor — and its long-lived poor relation."
+    },
+    {
+      "from": "seals-and-ownership",
+      "to": "bullae",
+      "why": "Seals closed the token envelopes — the two technologies met on the bulla."
+    },
+    {
+      "from": "seals-and-ownership",
+      "to": "seals-to-print",
+      "why": "A seal is also, in embryo, a printing press: one carved surface, many identical impressions."
+    },
+    {
+      "from": "pictographs-to-signs",
+      "to": "rebus-in-sumer",
+      "why": "Sumer’s crossing of the hinge, in the clay record."
+    },
+    {
+      "from": "pictographs-to-signs",
+      "to": "acrophony",
+      "why": "The alphabet is the rebus principle pushed to its limit: one sign, one sound."
+    },
+    {
+      "from": "quipu",
+      "to": "what-counts-as-writing",
+      "why": "The quipu is the hardest test case for the definition of writing."
+    },
+    {
+      "from": "quipu",
+      "to": "mesoamerica-independent",
+      "why": "North of the Inca, Mesoamerica took the other road: true glyphic writing."
+    },
+    {
+      "from": "what-counts-as-writing",
+      "to": "egypt-independence",
+      "why": "The “possibly” in this point is Egypt — the next contested case but one."
+    },
+    {
+      "from": "what-counts-as-writing",
+      "to": "alphabet-why-once",
+      "why": "And the alphabet, astonishingly, seems to have been invented only once."
+    },
+    {
+      "from": "durability-bias",
+      "to": "clay",
+      "why": "Clay’s unfair advantage, examined in the materials ring."
+    },
+    {
+      "from": "durability-bias",
+      "to": "bark-and-leaves",
+      "why": "The perishable majority: bark, palm leaf, and bamboo."
+    },
+    {
+      "from": "uruk-tablets",
+      "to": "numerical-tablets",
+      "why": "The numbers-only stage that immediately precedes these tablets."
+    },
+    {
+      "from": "uruk-tablets",
+      "to": "first-subjects",
+      "why": "What the first tablets actually say, item by item."
+    },
+    {
+      "from": "uruk-tablets",
+      "to": "proto-elamite",
+      "why": "East of Uruk, a sister script appeared at the same moment — and is still unread."
+    },
+    {
+      "from": "first-subjects",
+      "to": "uruk-tablets",
+      "why": "The corpus these tablets belong to."
+    },
+    {
+      "from": "first-subjects",
+      "to": "lists-and-tables",
+      "why": "The list — writing’s first genre — turns out to be a cognitive tool in its own right."
+    },
+    {
+      "from": "cuneiform-wedge",
+      "to": "clay",
+      "why": "The medium that made the wedge inevitable."
+    },
+    {
+      "from": "cuneiform-wedge",
+      "to": "hieroglyph-system",
+      "why": "Egypt kept its pictures beautiful because its tools — chisel and brush on stone and papyrus — allowed it."
+    },
+    {
+      "from": "rebus-in-sumer",
+      "to": "pictographs-to-signs",
+      "why": "The rebus principle itself, stated in the first ring."
+    },
+    {
+      "from": "rebus-in-sumer",
+      "to": "gilgamesh",
+      "why": "What the mature script did first with its freedom: the oldest literature on Earth."
+    },
+    {
+      "from": "enheduanna",
+      "to": "gilgamesh",
+      "why": "The other immortal of early literature — a king who may or may not have lived."
+    },
+    {
+      "from": "enheduanna",
+      "to": "letters-and-self",
+      "why": "The long road from a priestess’s signature to the private diary."
+    },
+    {
+      "from": "gilgamesh",
+      "to": "clay",
+      "why": "Why fire, the destroyer of libraries, was clay’s preserver."
+    },
+    {
+      "from": "gilgamesh",
+      "to": "enheduanna",
+      "why": "Enheduanna’s hymns are older still — and carry an author’s name."
+    },
+    {
+      "from": "hammurabi",
+      "to": "law-written",
+      "why": "The long career of written law, from this stele to the Twelve Tables and beyond."
+    },
+    {
+      "from": "hammurabi",
+      "to": "bureaucracy-empire",
+      "why": "Law on stone is one face of the written state; the tax ledger is the other."
+    },
+    {
+      "from": "scribal-schools",
+      "to": "satire-of-trades",
+      "why": "Egypt’s version of the same sales pitch for the scribal life."
+    },
+    {
+      "from": "scribal-schools",
+      "to": "bureaucracy-empire",
+      "why": "The tablet house supplied the written state with its workforce."
+    },
+    {
+      "from": "old-assyrian-letters",
+      "to": "gilgamesh",
+      "why": "The libraries burned and were saved; the merchants’ houses did the same."
+    },
+    {
+      "from": "old-assyrian-letters",
+      "to": "letters-and-self",
+      "why": "Private writing begins here, in business — the diary comes much later."
+    },
+    {
+      "from": "cuneiform-spread",
+      "to": "ugarit-in-alphabet-ring",
+      "why": "Ugarit’s wedge alphabet gets its own point in the alphabet ring."
+    },
+    {
+      "from": "cuneiform-spread",
+      "to": "behistun",
+      "why": "Old Persian cuneiform, the last of the family, became decipherment’s first key."
+    },
+    {
+      "from": "last-cuneiform",
+      "to": "behistun",
+      "why": "The resurrection of cuneiform begins on a cliff face in Iran."
+    },
+    {
+      "from": "last-cuneiform",
+      "to": "decipher-conditions",
+      "why": "What it takes to resurrect a dead script — the decipherers’ ring sums it up."
+    },
+    {
+      "from": "tomb-u-j",
+      "to": "egypt-independence",
+      "why": "The question U-j forces: did Egypt invent writing, or hear of it?"
+    },
+    {
+      "from": "tomb-u-j",
+      "to": "uruk-tablets",
+      "why": "The near-simultaneous first tablets of Uruk — the coincidence to be explained."
+    },
+    {
+      "from": "egypt-independence",
+      "to": "tomb-u-j",
+      "why": "The evidence at the centre of the argument: the U-j tags."
+    },
+    {
+      "from": "egypt-independence",
+      "to": "what-counts-as-writing",
+      "why": "Why the census of inventions — three, four, or fewer — hangs on cases like this."
+    },
+    {
+      "from": "narmer-palette",
+      "to": "rebus-in-sumer",
+      "why": "Sumer crossed the same rebus hinge in the same centuries, in clay."
+    },
+    {
+      "from": "narmer-palette",
+      "to": "hieroglyph-system",
+      "why": "The mature system the palette already uses, taken apart."
+    },
+    {
+      "from": "hieroglyph-system",
+      "to": "hieratic-demotic",
+      "why": "The same language, in a hurry: the cursive scripts of daily life."
+    },
+    {
+      "from": "hieroglyph-system",
+      "to": "cuneiform-wedge",
+      "why": "The contrasting road — abstraction forced by clay and reed."
+    },
+    {
+      "from": "hieratic-demotic",
+      "to": "rosetta",
+      "why": "The stone that carries all three hands — and unlocked them all."
+    },
+    {
+      "from": "hieratic-demotic",
+      "to": "hieroglyph-system",
+      "why": "The formal script hieratic abbreviates."
+    },
+    {
+      "from": "pyramid-texts",
+      "to": "book-of-the-dead",
+      "why": "The tradition’s famous descendant, democratised onto papyrus."
+    },
+    {
+      "from": "pyramid-texts",
+      "to": "scripture-and-canon",
+      "why": "Fixed sacred texts are a technology with consequences — canon, commentary, orthodoxy."
+    },
+    {
+      "from": "satire-of-trades",
+      "to": "scribal-schools",
+      "why": "Mesopotamia’s tablet house preached the same sermon with more beatings."
+    },
+    {
+      "from": "satire-of-trades",
+      "to": "hieratic-demotic",
+      "why": "The hands the Egyptian scribe had to master."
+    },
+    {
+      "from": "book-of-the-dead",
+      "to": "pyramid-texts",
+      "why": "The royal ancestor of the Book of the Dead."
+    },
+    {
+      "from": "book-of-the-dead",
+      "to": "papyrus",
+      "why": "The material that made a twenty-four-metre book possible."
+    },
+    {
+      "from": "last-hieroglyph",
+      "to": "rosetta",
+      "why": "1799: the stone that ended the silence."
+    },
+    {
+      "from": "last-hieroglyph",
+      "to": "hieroglyph-forgotten",
+      "why": "How a civilisation forgot how to read itself — the decipherers’ ring tells it."
+    },
+    {
+      "from": "neolithic-signs-china",
+      "to": "oracle-bones",
+      "why": "The first certain Chinese writing: the oracle bones of Anyang."
+    },
+    {
+      "from": "neolithic-signs-china",
+      "to": "what-counts-as-writing",
+      "why": "The same definitional line, drawn on Chinese evidence."
+    },
+    {
+      "from": "oracle-bones",
+      "to": "durability-bias",
+      "why": "Bone survived; the bamboo childhood of the script did not."
+    },
+    {
+      "from": "oracle-bones",
+      "to": "bronze-inscriptions",
+      "why": "The bones’ contemporary: writing cast in bronze."
+    },
+    {
+      "from": "bronze-inscriptions",
+      "to": "oracle-bones",
+      "why": "Bone asks the ancestors questions; bronze files the paperwork with them."
+    },
+    {
+      "from": "bronze-inscriptions",
+      "to": "qin-standardisation",
+      "why": "From many regional hands to one imperial script."
+    },
+    {
+      "from": "qin-standardisation",
+      "to": "character-system",
+      "why": "How the character system works — and why it could serve many languages."
+    },
+    {
+      "from": "qin-standardisation",
+      "to": "characters-spread",
+      "why": "The standard travelled: characters abroad."
+    },
+    {
+      "from": "character-system",
+      "to": "qin-standardisation",
+      "why": "The system an empire could standardise."
+    },
+    {
+      "from": "character-system",
+      "to": "shuowen",
+      "why": "The first great dictionary anatomised exactly this compound logic."
+    },
+    {
+      "from": "shuowen",
+      "to": "character-system",
+      "why": "The compound system the Shuowen set out to explain."
+    },
+    {
+      "from": "shuowen",
+      "to": "lists-and-tables",
+      "why": "Classification itself as one of writing’s gifts to thought."
+    },
+    {
+      "from": "bamboo-and-silk",
+      "to": "paper-china",
+      "why": "The material that retired the bamboo bundle."
+    },
+    {
+      "from": "bamboo-and-silk",
+      "to": "durability-bias",
+      "why": "Another case of the archive the ground chose to keep."
+    },
+    {
+      "from": "characters-spread",
+      "to": "hangul",
+      "why": "Korea’s designed answer to the character’s difficulty."
+    },
+    {
+      "from": "characters-spread",
+      "to": "qin-standardisation",
+      "why": "The standardisation that made the shared script possible."
+    },
+    {
+      "from": "script-lives-on",
+      "to": "character-system",
+      "why": "The structural fit that made the continuity possible."
+    },
+    {
+      "from": "script-lives-on",
+      "to": "change-intro",
+      "why": "What a three-thousand-year writing tradition does to a civilisation’s memory."
+    },
+    {
+      "from": "proto-sinaitic",
+      "to": "acrophony",
+      "why": "The trick itself — acrophony — named and explained."
+    },
+    {
+      "from": "proto-sinaitic",
+      "to": "wadi-el-hol",
+      "why": "Two inscriptions in Egypt proper moved the alphabet’s birthplace and birthday."
+    },
+    {
+      "from": "proto-sinaitic",
+      "to": "phoenician",
+      "why": "The miners’ experiment, professionalised by Phoenician merchants."
+    },
+    {
+      "from": "wadi-el-hol",
+      "to": "proto-sinaitic",
+      "why": "The Sinai corpus the Wadi el-Hol texts reframe."
+    },
+    {
+      "from": "wadi-el-hol",
+      "to": "acrophony",
+      "why": "The principle both corpora share."
+    },
+    {
+      "from": "acrophony",
+      "to": "pictographs-to-signs",
+      "why": "Acrophony is the rebus principle, distilled."
+    },
+    {
+      "from": "acrophony",
+      "to": "proto-sinaitic",
+      "why": "The miners who first ran the trick at scale."
+    },
+    {
+      "from": "ugarit-in-alphabet-ring",
+      "to": "cuneiform-spread",
+      "why": "The wedge tradition Ugarit borrowed its tools from."
+    },
+    {
+      "from": "ugarit-in-alphabet-ring",
+      "to": "phoenician",
+      "why": "The linear alphabet spreading at the same time along the coast."
+    },
+    {
+      "from": "phoenician",
+      "to": "greek-vowels",
+      "why": "The Greek adaptation: the alphabet learns vowels."
+    },
+    {
+      "from": "phoenician",
+      "to": "aramaic-branch",
+      "why": "The other great branch: Aramaic, and half the scripts of Asia."
+    },
+    {
+      "from": "greek-vowels",
+      "to": "phoenician",
+      "why": "The twenty-two signs the Greeks inherited and reassigned."
+    },
+    {
+      "from": "greek-vowels",
+      "to": "etruscan-latin",
+      "why": "Westward: from Greek hands to Etruscan to Latin."
+    },
+    {
+      "from": "etruscan-latin",
+      "to": "greek-vowels",
+      "why": "The Greek stage of the journey."
+    },
+    {
+      "from": "etruscan-latin",
+      "to": "print-effects",
+      "why": "The press that finally carried these letters around the world."
+    },
+    {
+      "from": "aramaic-branch",
+      "to": "phoenician",
+      "why": "The common root of both branches."
+    },
+    {
+      "from": "aramaic-branch",
+      "to": "arabic-script-spread",
+      "why": "The Arabic script’s own second career, carried by a faith."
+    },
+    {
+      "from": "alphabet-why-once",
+      "to": "proto-sinaitic",
+      "why": "The one invention, at the mines of Serabit."
+    },
+    {
+      "from": "alphabet-why-once",
+      "to": "cherokee-syllabary",
+      "why": "Sequoyah: proof that the idea, once loose, can be re-run by a single mind."
+    },
+    {
+      "from": "hangul",
+      "to": "characters-spread",
+      "why": "The character culture Hangul was designed to open up."
+    },
+    {
+      "from": "hangul",
+      "to": "cherokee-syllabary",
+      "why": "The other famous single-handed script — designed by a man who could not read."
+    },
+    {
+      "from": "cherokee-syllabary",
+      "to": "alphabet-why-once",
+      "why": "The idea borrowed, the signs original — the pattern of all later script inventions."
+    },
+    {
+      "from": "cherokee-syllabary",
+      "to": "hangul",
+      "why": "The designed script of a king; Sequoyah’s is the designed script of a craftsman."
+    },
+    {
+      "from": "mesoamerica-independent",
+      "to": "cascajal",
+      "why": "The earliest candidate text — and the argument over it."
+    },
+    {
+      "from": "mesoamerica-independent",
+      "to": "zapotec",
+      "why": "The earliest secure monumental writing: Zapotec."
+    },
+    {
+      "from": "mesoamerica-independent",
+      "to": "maya-script",
+      "why": "The fullest flowering: the Maya script."
+    },
+    {
+      "from": "cascajal",
+      "to": "mesoamerica-independent",
+      "why": "The tradition the block would extend by three centuries."
+    },
+    {
+      "from": "cascajal",
+      "to": "silence-intro",
+      "why": "The block also belongs with the unread scripts — texts we cannot place or read."
+    },
+    {
+      "from": "zapotec",
+      "to": "maya-script",
+      "why": "The neighbour script that would go furthest."
+    },
+    {
+      "from": "zapotec",
+      "to": "cascajal",
+      "why": "Three centuries earlier, if the block is what its publishers claim."
+    },
+    {
+      "from": "maya-script",
+      "to": "maya-books",
+      "why": "The books — and what was done to them."
+    },
+    {
+      "from": "maya-script",
+      "to": "knorozov",
+      "why": "How the script was read again: the decipherment ring tells it."
+    },
+    {
+      "from": "maya-books",
+      "to": "maya-script",
+      "why": "What the burned books contained, the stones still partly tell."
+    },
+    {
+      "from": "maya-books",
+      "to": "durability-bias",
+      "why": "Perishability again — this time by fire set on purpose."
+    },
+    {
+      "from": "aztec-writing",
+      "to": "first-subjects",
+      "why": "Tribute lists and ration lists: accounting is every tradition’s home ground."
+    },
+    {
+      "from": "aztec-writing",
+      "to": "what-counts-as-writing",
+      "why": "The definitional line, tested on the Aztec case."
+    },
+    {
+      "from": "isthmian",
+      "to": "decipher-conditions",
+      "why": "The test every decipherment must pass — prediction, not fit."
+    },
+    {
+      "from": "isthmian",
+      "to": "silence-intro",
+      "why": "Isthmian sits on the border between the read and the unread."
+    },
+    {
+      "from": "elder-futhark",
+      "to": "runes-use",
+      "why": "What runes actually said — mostly the everyday, not the occult."
+    },
+    {
+      "from": "elder-futhark",
+      "to": "ogham",
+      "why": "Ireland’s parallel invention, in the same centuries, on stone edges."
+    },
+    {
+      "from": "runes-origin-debate",
+      "to": "elder-futhark",
+      "why": "The system whose origins are argued here."
+    },
+    {
+      "from": "runes-origin-debate",
+      "to": "alphabet-why-once",
+      "why": "Borrowed idea, original signs: the standard way scripts are born."
+    },
+    {
+      "from": "runes-use",
+      "to": "elder-futhark",
+      "why": "The letter-set these messages use."
+    },
+    {
+      "from": "runes-use",
+      "to": "old-assyrian-letters",
+      "why": "Bergen’s sticks and Kanesh’s tablets: private writing, two thousand years apart."
+    },
+    {
+      "from": "ogham",
+      "to": "elder-futhark",
+      "why": "The neighbouring experiment: angular letters for wood, strokes for stone."
+    },
+    {
+      "from": "ogham",
+      "to": "materials-intro",
+      "why": "Both scripts are what happens when the material dictates the letterform."
+    },
+    {
+      "from": "glagolitic-cyrillic",
+      "to": "arabic-script-spread",
+      "why": "The other great missionary script — and a larger map."
+    },
+    {
+      "from": "glagolitic-cyrillic",
+      "to": "hangul",
+      "why": "A designed script by royal policy; Glagolitic is one by missionary design."
+    },
+    {
+      "from": "arabic-script-spread",
+      "to": "aramaic-branch",
+      "why": "The Aramaic cursive the Arabic script descends from."
+    },
+    {
+      "from": "arabic-script-spread",
+      "to": "glagolitic-cyrillic",
+      "why": "The rival travelling script of the same centuries."
+    },
+    {
+      "from": "materials-intro",
+      "to": "clay",
+      "why": "First and most consequential: clay."
+    },
+    {
+      "from": "materials-intro",
+      "to": "durability-bias",
+      "why": "The survival bias this ring keeps demonstrating."
+    },
+    {
+      "from": "clay",
+      "to": "cuneiform-wedge",
+      "why": "The letterforms clay imposed."
+    },
+    {
+      "from": "clay",
+      "to": "gilgamesh",
+      "why": "The epic the fires preserved."
+    },
+    {
+      "from": "papyrus",
+      "to": "book-of-the-dead",
+      "why": "Papyrus at its most splendid: a twenty-four-metre scroll."
+    },
+    {
+      "from": "papyrus",
+      "to": "codex",
+      "why": "The roll’s successor — the bound book."
+    },
+    {
+      "from": "parchment",
+      "to": "codex",
+      "why": "Parchment and the codex grew up together — each made the other practical."
+    },
+    {
+      "from": "parchment",
+      "to": "paper-road",
+      "why": "The cheaper rival that eventually retired them both."
+    },
+    {
+      "from": "paper-china",
+      "to": "paper-road",
+      "why": "Paper’s thousand-year walk west."
+    },
+    {
+      "from": "paper-china",
+      "to": "bamboo-and-silk",
+      "why": "What paper replaced in China."
+    },
+    {
+      "from": "paper-road",
+      "to": "paper-china",
+      "why": "The source of the road."
+    },
+    {
+      "from": "paper-road",
+      "to": "gutenberg",
+      "why": "Where the road ends: paper, meet press."
+    },
+    {
+      "from": "bark-and-leaves",
+      "to": "durability-bias",
+      "why": "The caution, stated in the first ring and cashed out here."
+    },
+    {
+      "from": "bark-and-leaves",
+      "to": "maya-books",
+      "why": "Bark books at their most famous — and their fate."
+    },
+    {
+      "from": "wax-tablets",
+      "to": "clay",
+      "why": "Clay, alone among draft media, could be both erasable and eternal."
+    },
+    {
+      "from": "wax-tablets",
+      "to": "codex",
+      "why": "The form that finally organised the permanent page."
+    },
+    {
+      "from": "codex",
+      "to": "parchment",
+      "why": "The material that made the codex sturdy."
+    },
+    {
+      "from": "codex",
+      "to": "gutenberg",
+      "why": "The codex, mechanised."
+    },
+    {
+      "from": "ink",
+      "to": "papyrus",
+      "why": "Carbon ink and papyrus: Egypt’s matched pair."
+    },
+    {
+      "from": "ink",
+      "to": "woodblock-china",
+      "why": "Print needed a third ink — oil-based, sticky, and new."
+    },
+    {
+      "from": "seals-to-print",
+      "to": "seals-and-ownership",
+      "why": "The seal as identity — print’s other parent."
+    },
+    {
+      "from": "seals-to-print",
+      "to": "woodblock-china",
+      "why": "The prepared surface becomes a page."
+    },
+    {
+      "from": "woodblock-china",
+      "to": "bi-sheng",
+      "why": "Carving whole pages is slow. The next idea: carve the characters once, reuse them forever."
+    },
+    {
+      "from": "woodblock-china",
+      "to": "paper-china",
+      "why": "The surface that made block printing pay."
+    },
+    {
+      "from": "bi-sheng",
+      "to": "korea-metal",
+      "why": "Korea makes the type of metal — and it lasts."
+    },
+    {
+      "from": "bi-sheng",
+      "to": "tokens",
+      "why": "Type is the token idea returned: one object, one unit of meaning, endlessly recombined."
+    },
+    {
+      "from": "korea-metal",
+      "to": "bi-sheng",
+      "why": "The clay original of the metal idea."
+    },
+    {
+      "from": "korea-metal",
+      "to": "gutenberg",
+      "why": "The European reinvention — and the question of whether it was one."
+    },
+    {
+      "from": "gutenberg",
+      "to": "print-effects",
+      "why": "What the system did to Europe — and then to the world."
+    },
+    {
+      "from": "gutenberg",
+      "to": "gutenberg-transmission",
+      "why": "Did the idea travel from Asia? The evidence, honestly stated."
+    },
+    {
+      "from": "gutenberg-transmission",
+      "to": "korea-metal",
+      "why": "The prior art the claim points to."
+    },
+    {
+      "from": "gutenberg-transmission",
+      "to": "paper-road",
+      "why": "The proven precedent: paper demonstrably did make this journey."
+    },
+    {
+      "from": "print-effects",
+      "to": "scripture-and-canon",
+      "why": "Fixity’s first career was sacred: canon and commentary."
+    },
+    {
+      "from": "print-effects",
+      "to": "codex",
+      "why": "The form print mechanised."
+    },
+    {
+      "from": "print-slow-adoption",
+      "to": "gutenberg",
+      "why": "The system whose spread this point measures."
+    },
+    {
+      "from": "print-slow-adoption",
+      "to": "ink",
+      "why": "Calligraphy’s prestige rested partly on the hand’s inks and pens — the tools print discarded."
+    },
+    {
+      "from": "decipher-intro",
+      "to": "rosetta",
+      "why": "The most famous key ever found."
+    },
+    {
+      "from": "decipher-intro",
+      "to": "decipher-conditions",
+      "why": "The locksmith’s rules, stated at the ring’s end."
+    },
+    {
+      "from": "hieroglyph-forgotten",
+      "to": "last-hieroglyph",
+      "why": "The silence begins at Philae."
+    },
+    {
+      "from": "hieroglyph-forgotten",
+      "to": "young-champollion",
+      "why": "The men who suspected spelling — and proved it."
+    },
+    {
+      "from": "rosetta",
+      "to": "hieratic-demotic",
+      "why": "The three hands of Egypt, two of them on this stone."
+    },
+    {
+      "from": "rosetta",
+      "to": "young-champollion",
+      "why": "The race the stone started."
+    },
+    {
+      "from": "young-champollion",
+      "to": "rosetta",
+      "why": "The key both men turned."
+    },
+    {
+      "from": "young-champollion",
+      "to": "behistun",
+      "why": "The same method, on a cliff in Persia, opens cuneiform."
+    },
+    {
+      "from": "behistun",
+      "to": "cuneiform-spread",
+      "why": "The family of scripts Behistun unlocked."
+    },
+    {
+      "from": "behistun",
+      "to": "ventris",
+      "why": "A century later, the same discipline opens a script with no bilingual at all."
+    },
+    {
+      "from": "ventris",
+      "to": "linear-a",
+      "why": "Linear B’s mother script, Linear A, remains shut — the contrast is the lesson."
+    },
+    {
+      "from": "ventris",
+      "to": "first-subjects",
+      "why": "Bookkeeping again: the first Greek, like the first writing, is accounts."
+    },
+    {
+      "from": "knorozov",
+      "to": "maya-script",
+      "why": "The script Knorozov reopened."
+    },
+    {
+      "from": "knorozov",
+      "to": "isthmian",
+      "why": "And the neighbouring decipherment that failed its test — the control case."
+    },
+    {
+      "from": "decipher-conditions",
+      "to": "silence-intro",
+      "why": "The locked doors, one by one, with their missing ingredients named."
+    },
+    {
+      "from": "decipher-conditions",
+      "to": "isthmian",
+      "why": "The failed test that proves the rule."
+    },
+    {
+      "from": "silence-intro",
+      "to": "linear-a",
+      "why": "The nearest miss: we can pronounce it and not understand it."
+    },
+    {
+      "from": "silence-intro",
+      "to": "indus",
+      "why": "The largest silence: a civilisation’s whole archive."
+    },
+    {
+      "from": "silence-intro",
+      "to": "decipher-conditions",
+      "why": "Why these stay shut, by the locksmith’s rules."
+    },
+    {
+      "from": "linear-a",
+      "to": "ventris",
+      "why": "The daughter script that did yield — and why this one hasn’t."
+    },
+    {
+      "from": "linear-a",
+      "to": "proto-elamite",
+      "why": "Linear A’s contemporary in Iran, in the same condition."
+    },
+    {
+      "from": "indus",
+      "to": "what-counts-as-writing",
+      "why": "The Indus case is where the definition of writing does real work."
+    },
+    {
+      "from": "indus",
+      "to": "decipher-conditions",
+      "why": "Missing ingredients: length, bilingual, known language — all three."
+    },
+    {
+      "from": "proto-elamite",
+      "to": "uruk-tablets",
+      "why": "The twin birth: one twin readable, one not."
+    },
+    {
+      "from": "proto-elamite",
+      "to": "linear-a",
+      "why": "The other great unread accounting script."
+    },
+    {
+      "from": "rongorongo",
+      "to": "durability-bias",
+      "why": "Wood survived here by museum luck — the exception that shows the rule."
+    },
+    {
+      "from": "rongorongo",
+      "to": "maya-books",
+      "why": "The other script whose readers were destroyed within a generation."
+    },
+    {
+      "from": "phaistos-disc",
+      "to": "seals-to-print",
+      "why": "Stamped signs: the disc as print’s strangest anticipation."
+    },
+    {
+      "from": "phaistos-disc",
+      "to": "decipher-conditions",
+      "why": "A corpus of one fails the first condition on the list."
+    },
+    {
+      "from": "cypro-minoan",
+      "to": "linear-a",
+      "why": "Its parent script, equally shut."
+    },
+    {
+      "from": "cypro-minoan",
+      "to": "silence-intro",
+      "why": "Back to the ring’s premise: named ignorance, itemised."
+    },
+    {
+      "from": "change-intro",
+      "to": "law-written",
+      "why": "First consequence: the law stands still."
+    },
+    {
+      "from": "change-intro",
+      "to": "memory-critique",
+      "why": "The first critic of writing was a philosopher who wrote."
+    },
+    {
+      "from": "law-written",
+      "to": "hammurabi",
+      "why": "The stele that starts this story."
+    },
+    {
+      "from": "law-written",
+      "to": "bureaucracy-empire",
+      "why": "Law’s twin: the written machinery of the state."
+    },
+    {
+      "from": "memory-critique",
+      "to": "orality-literacy",
+      "why": "The modern scholarly version of Thamus’s argument — and its limits."
+    },
+    {
+      "from": "memory-critique",
+      "to": "lists-and-tables",
+      "why": "What the external memory made possible that the internal one could not."
+    },
+    {
+      "from": "orality-literacy",
+      "to": "memory-critique",
+      "why": "The ancient original of the thesis."
+    },
+    {
+      "from": "orality-literacy",
+      "to": "lists-and-tables",
+      "why": "The modest core, exhibited: the list."
+    },
+    {
+      "from": "lists-and-tables",
+      "to": "first-subjects",
+      "why": "The archaic lists themselves."
+    },
+    {
+      "from": "lists-and-tables",
+      "to": "shuowen",
+      "why": "Classification raised to scholarship: the dictionary."
+    },
+    {
+      "from": "scripture-and-canon",
+      "to": "pyramid-texts",
+      "why": "The earliest sacred corpus in this brain."
+    },
+    {
+      "from": "scripture-and-canon",
+      "to": "print-effects",
+      "why": "Print’s fixity — and its thaw."
+    },
+    {
+      "from": "bureaucracy-empire",
+      "to": "quipu",
+      "why": "The filing system in knots — the exception that tests the rule."
+    },
+    {
+      "from": "bureaucracy-empire",
+      "to": "scribal-schools",
+      "why": "The workforce the filing system required."
+    },
+    {
+      "from": "money-and-writing",
+      "to": "tokens",
+      "why": "Where the twins were born, in clay."
+    },
+    {
+      "from": "money-and-writing",
+      "to": "woodblock-china",
+      "why": "Paper money as an early print job — and a forgery arms race."
+    },
+    {
+      "from": "letters-and-self",
+      "to": "enheduanna",
+      "why": "The first signature."
+    },
+    {
+      "from": "letters-and-self",
+      "to": "old-assyrian-letters",
+      "why": "Private writing’s businesslike beginnings."
+    },
+    {
+      "from": "writing-now",
+      "to": "durability-bias",
+      "why": "The oldest caution, applied to the newest medium."
+    },
+    {
+      "from": "writing-now",
+      "to": "silence-intro",
+      "why": "The encoded-but-unread: the silence ring’s modern annex."
+    },
+    {
+      "from": "ice-age-signs",
+      "to": "marks-before-writing",
+      "why": "The ochre marks of Blombos are this repertoire’s far older African cousins."
+    },
+    {
+      "from": "ice-age-signs",
+      "to": "what-counts-as-writing",
+      "why": "Thirty-two shared signs that still fall short of writing — the definition’s hardest borderland."
+    },
+    {
+      "from": "nineveh-library",
+      "to": "gilgamesh",
+      "why": "The epic’s standard version survived on Nineveh’s shelves."
+    },
+    {
+      "from": "nineveh-library",
+      "to": "clay",
+      "why": "Buried by the fire that baked it — clay’s bargain at imperial scale."
+    },
+    {
+      "from": "meroitic",
+      "to": "linear-a",
+      "why": "The same condition, in Crete: pronunciation without comprehension."
+    },
+    {
+      "from": "meroitic",
+      "to": "hieroglyph-system",
+      "why": "The borrowed sign-shapes Meroitic took from its northern neighbour."
+    },
+    {
+      "from": "script-evolution-china",
+      "to": "qin-standardisation",
+      "why": "The seal standard the clerks rebelled against."
+    },
+    {
+      "from": "script-evolution-china",
+      "to": "script-lives-on",
+      "why": "The continuity these molts add up to."
+    },
+    {
+      "from": "mixtec-codices",
+      "to": "maya-books",
+      "why": "The other great screenfold tradition — and its burning."
+    },
+    {
+      "from": "mixtec-codices",
+      "to": "zapotec",
+      "why": "The older Oaxacan tradition the Mixtec books inherit."
+    },
+    {
+      "from": "orkhon",
+      "to": "elder-futhark",
+      "why": "The western runes — a parallel solution, not a relative."
+    },
+    {
+      "from": "orkhon",
+      "to": "decipher-conditions",
+      "why": "Orkhon yielded to a bilingual, exactly as the rules predict."
+    },
+    {
+      "from": "woodblock-persistence",
+      "to": "bi-sheng",
+      "why": "The invention whose economics this point examines."
+    },
+    {
+      "from": "woodblock-persistence",
+      "to": "korea-metal",
+      "why": "Korea’s state foundries could afford what Chinese commerce would not."
+    },
+    {
+      "from": "evans-knossos",
+      "to": "ventris",
+      "why": "The amateur who succeeded where the excavator would not look."
+    },
+    {
+      "from": "evans-knossos",
+      "to": "linear-a",
+      "why": "Evans’s other script still waits."
+    },
+    {
+      "from": "core",
+      "to": "tokens",
+      "why": "The core’s seed: writing begins as objects that hold a count."
+    },
+    {
+      "from": "core",
+      "to": "uruk-tablets",
+      "why": "The first certain writing — the ledger of Uruk."
+    },
+    {
+      "from": "core",
+      "to": "tomb-u-j",
+      "why": "Egypt at the same dawn: the labels of Abydos."
+    },
+    {
+      "from": "core",
+      "to": "oracle-bones",
+      "why": "China’s independent road, already mature in bone."
+    },
+    {
+      "from": "core",
+      "to": "proto-sinaitic",
+      "why": "The alphabet: writing’s great simplification, made by miners."
+    },
+    {
+      "from": "core",
+      "to": "mesoamerica-independent",
+      "why": "The proof of independent invention, across an ocean."
+    },
+    {
+      "from": "core",
+      "to": "elder-futhark",
+      "why": "The borrowed idea remade for wood and the north."
+    },
+    {
+      "from": "core",
+      "to": "materials-intro",
+      "why": "The media that shaped every script’s letterforms and lifespan."
+    },
+    {
+      "from": "core",
+      "to": "woodblock-china",
+      "why": "Print: the text becomes a reproducible object."
+    },
+    {
+      "from": "core",
+      "to": "rosetta",
+      "why": "The key that reopened the ancient world’s archives."
+    },
+    {
+      "from": "core",
+      "to": "silence-intro",
+      "why": "The doors still shut — the core’s honest edge."
+    },
+    {
+      "from": "core",
+      "to": "change-intro",
+      "why": "The consequences: what a permanent word does to a civilisation."
+    }
+  ],
+  "genesis_sha256": "8042765211fb8831129e602e6d75e9a8890b7c5e0e479277f041641372815ed0",
+  "patches": []
+}
