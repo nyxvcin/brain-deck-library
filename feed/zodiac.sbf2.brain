@@ -1,0 +1,2387 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "987dfa4b-0201-45f4-8917-e695e16b9bc2",
+  "title": "Zodiac",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "parent": "SBF 1.0 parent: “THE ZODIAC CASE BRAIN” — the Elsewhere book zodiac-brain.html in the live repository VeritasO/mystery-brains (fetched live from GitHub at build time; the local tree is stale and was not used). This 2.0 genesis is minted from it, refreshed against the record through December 2026.",
+    "sources": [
+      "The SBF 1.0 parent book (above), itself built from the public record: FBI public statements (the December 2020 cipher verification; the October 2021 “open and unsolved” restatement), agency records and statements across the five jurisdictions, San Francisco Chronicle and Vallejo Times-Herald reporting",
+      "Case literature: R. Graysmith, Zodiac (1986) and Zodiac Unmasked (2002) — labelled advocacy where used; M. Kelleher & D. Van Nuys, \"This Is the Zodiac Speaking\" (2002); M. Butterfield, Zodiac Killer Facts; T. Horan, The Myth of the Zodiac Killer (2014); J. Kobek, How to Find Zodiac (2022)",
+      "Cipher record: the Hardens’ published Z408 solution (1969); Oranchak, Blake & Van Eycke, the Z340 solution and method paper (2020–21); FBI San Francisco acknowledgment, December 11, 2020",
+      "Refresh to December 2026: Riverside PD Cold Case Unit updates (August 2021; October 2026, via City News Service); Placer County Sheriff’s Office / California DOJ identification of Donna Lass (December 27, 2023); This Is the Zodiac Speaking (Netflix, October 2024); Voigt’s report of Vallejo PD’s DNA statement (September 2025); Los Angeles Times on the Baber–Margolis claim (December 23, 2025) and 2026 follow-on reporting"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the case. The confirmed canon (four attacks, five dead, two wounded, the authenticated correspondence) is filed settled; attributions beyond it are filed contested with the owning agency’s position stated; suspect candidacies and claims are labelled as candidacies and claims, each carrying its claimant and the record’s answer in the same point — no person is presented as the killer. Unknowns are filed as open lacunae. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "hNoaGmQGw/HjxdyvcFI6raBjexqHmiKGQOAudiZtB3x6TW0N3QukahpKouqqRG94AijzBtmJzNtxdmlnVtBjDA=="
+  },
+  "preamble": "A sphere brain on the Zodiac case: the people first — five dead and two who lived; the four confirmed attacks of 1968–69; the penumbra of claimed and contested attributions around them; the letters, and the four ciphers — two solved, in 1969 and 2020, two still shut; the man as witnesses, profilers and his own theatre left him; the evidence, from a torn shirt to a disputed molecule; the one man police ever named, the men they tested and cleared, and the claimants who keep arriving, most recently in 2025; the investigation that five jurisdictions shared and none owned; and the theories, ending with an honest inventory of what is not known. No one is named here as the killer, because the record names no one.",
+  "core": {
+    "id": "core",
+    "title": "The case in one breath",
+    "text": "Between December 1968 and October 1969, a man who named himself the Zodiac murdered five people in the San Francisco Bay Area — two teenagers on a dark road, a young woman at a Vallejo lover’s lane, a student stabbed in daylight beneath an executioner’s hood, a cab driver in a wealthy San Francisco street — and then conducted a second crime in the mail: more than twenty letters and four ciphers to the newspapers, a victim’s bloody shirt enclosed as proof, taunts, bomb diagrams, and a claimed score of thirty-seven dead. Police investigated some 2,500 suspects and publicly named only one, Arthur Leigh Allen, whom the forensic record then excluded on every comparison ever run. Two ciphers were solved, in 1969 and 2020; neither named him. Claims still arrive — a private team’s in 2021, a family’s in 2024, a codebreaker’s in 2025 — and no agency has adopted any of them. He has never been identified. This brain holds what the record holds — and names no one as the killer."
+  },
+  "rings": [
+    {
+      "id": "people",
+      "name": "THE PEOPLE"
+    },
+    {
+      "id": "attacks",
+      "name": "THE ATTACKS"
+    },
+    {
+      "id": "penumbra",
+      "name": "THE PENUMBRA"
+    },
+    {
+      "id": "letters",
+      "name": "THE LETTERS"
+    },
+    {
+      "id": "ciphers",
+      "name": "THE CIPHERS"
+    },
+    {
+      "id": "man",
+      "name": "THE MAN"
+    },
+    {
+      "id": "evidence",
+      "name": "THE EVIDENCE"
+    },
+    {
+      "id": "named",
+      "name": "THE NAMED"
+    },
+    {
+      "id": "claims",
+      "name": "THE CLAIMS"
+    },
+    {
+      "id": "investigation",
+      "name": "THE INVESTIGATION"
+    },
+    {
+      "id": "theories",
+      "name": "THE THEORIES"
+    }
+  ],
+  "memories": [
+    {
+      "id": "faraday",
+      "ring": "people",
+      "title": "David Faraday, 17",
+      "text": "David Arthur Faraday was a senior at Hogan High School in Vallejo: a wrestler, an Eagle Scout, a member of his school’s Letterman’s and Bible clubs, and a member of the Christian Science church. On Friday, December 20, 1968 he was on an early date — his first with Betty Lou Jensen, by the usual account — and had told his parents they would go to a Christmas concert at the school before driving out to Lake Herman Road. He was shot once in the head at close range as he stepped out of the car, and died at the scene. He was seventeen. The record carries him first as a person: the case that bears a killer’s chosen name began with two teenagers on a Friday night before Christmas.",
+      "status": "settled",
+      "sources": [
+        "Vallejo Times-Herald reporting, December 1968; standard case record"
+      ]
+    },
+    {
+      "id": "jensen",
+      "ring": "people",
+      "title": "Betty Lou Jensen, 16",
+      "text": "Betty Lou Jensen was a sixteen-year-old student at Hogan High School, looking forward to the Christmas season and a school dance, out that Friday night with David Faraday. When the shooting started at the Lake Herman Road turnout she ran — and was shot five times in the back, falling some twenty-eight feet from the car. She died at the scene, ten days before her seventeenth birthday in the new year. There were no witnesses. Her murder, with Faraday’s, stood as an unsolved local double homicide for seven months, until the killer himself connected it to his later crimes in writing.",
+      "status": "settled",
+      "sources": [
+        "Vallejo Times-Herald reporting, December 1968; standard case record"
+      ]
+    },
+    {
+      "id": "ferrin",
+      "ring": "people",
+      "title": "Darlene Ferrin, 22",
+      "text": "Darlene Elizabeth Ferrin was twenty-two: a Vallejo waitress — she worked at Terry’s Restaurant — a wife, and the mother of a baby daughter, known to friends as lively and well liked across the town’s diners and drive-ins. In the early hours of July 5, 1969 she sat in her car at Blue Rock Springs Park with Michael Mageau when the killer opened fire. Shot repeatedly, she died at Kaiser Hospital that night. Because she was sociable and widely known, a durable sub-theory grew up that she knew her killer; the record supports only that she was a young woman in a parked car on a holiday night, and that the man who shot her then telephoned the police to report it himself.",
+      "status": "settled",
+      "sources": [
+        "Vallejo Times-Herald reporting, July 1969; M. Kelleher & D. Van Nuys, \"This Is the Zodiac Speaking\" (2002)"
+      ]
+    },
+    {
+      "id": "mageau",
+      "ring": "people",
+      "title": "Michael Mageau — the first witness",
+      "text": "Michael Mageau was nineteen, a friend of Darlene Ferrin’s, when he was shot through the jaw, shoulder and leg in her car at Blue Rock Springs. He survived — the first of only two survivors — and from a hospital bed gave the case its first description of the killer: heavyset, about five feet eight, a large face, curly light-brown hair. He then lived for decades mostly out of sight, carrying the wounds and the night with him, periodically found again by detectives and filmmakers. In 1991, shown a photo lineup twenty-two years after the shooting, he picked out Arthur Leigh Allen — an identification the police themselves filed as weak. His testimony is the case’s foundation and its warning: a gravely wounded teenager, at midnight, through a car window.",
+      "status": "settled",
+      "sources": [
+        "Vallejo Police Department reports, 1969; standard case record"
+      ]
+    },
+    {
+      "id": "shepard",
+      "ring": "people",
+      "title": "Cecelia Shepard, 22",
+      "text": "Cecelia Ann Shepard was twenty-two, a music student at Pacific Union College in Angwin, home for the weekend, picnicking on the Lake Berryessa shoreline with Bryan Hartnell on the afternoon of September 27, 1969. When the hooded man demanded money and a car, she was made to bind Hartnell’s wrists, and was then bound herself; the attacker stabbed her ten times. She described him to a ranger and to investigators before losing consciousness, and died of her wounds two days later, on September 29. She is the only victim of the confirmed canon killed by a knife, and the only one who faced the killer in daylight, in costume, and spoke of it afterwards.",
+      "status": "settled",
+      "sources": [
+        "Napa County Sheriff’s Office reports, 1969; standard case record"
+      ]
+    },
+    {
+      "id": "hartnell",
+      "ring": "people",
+      "title": "Bryan Hartnell — the fullest account",
+      "text": "Bryan Hartnell was twenty, a Pacific Union College student, when a hooded stranger bound and stabbed him at Lake Berryessa; he survived six stab wounds by feigning death, and three days later spoke to a television reporter from his hospital bed — the case’s fullest witness account, given almost in real time. He then built the life the attack interrupted: a law degree from McGeorge School of Law in 1975, a probate and estate practice in Southern California, a family. Decades on he served as a consultant to the 2007 film of the case and appears briefly in it. Of the seven people attacked in the confirmed canon, he is the one the record knows best — because he lived, and because he talked.",
+      "status": "settled",
+      "sources": [
+        "KPIX interview, September 30, 1969; standard case record"
+      ]
+    },
+    {
+      "id": "stine-person",
+      "ring": "people",
+      "title": "Paul Stine, 29",
+      "text": "Paul Lee Stine was twenty-nine, a Yellow Cab driver working his way through a doctorate at San Francisco State, married, living in the Richmond District. On the night of October 11, 1969 he picked up a fare downtown who directed him to Presidio Heights and shot him once in the head at Washington and Cherry Streets, then tore a piece of his shirt and walked away through the fog. Stine was the oldest of the confirmed victims and the only one killed inside the city of San Francisco — a working man on a night shift, chosen, so far as the record shows, at random. His murder ended the confirmed killing; everything after it from the Zodiac was paper.",
+      "status": "settled",
+      "sources": [
+        "San Francisco Chronicle reporting, October 1969; SFPD reports"
+      ]
+    },
+    {
+      "id": "survivors-after",
+      "ring": "people",
+      "title": "The two who lived — after",
+      "text": "Two of the seven people attacked in the confirmed canon lived, and their afterlives are part of the record. Michael Mageau carried his wounds into decades of obscurity, surfacing in the file at intervals — a 1991 photo identification the police themselves distrusted, interviews given and regretted. Bryan Hartnell carried his into a profession and a family, and into a consultant’s credit on the film of the case that nearly killed him. The survivors’ paths crossed again in later years — Hartnell the lawyer encountering Mageau in a legal matter, on Graysmith’s account. The brain carries them as it carries the dead: as persons first, and witnesses second.",
+      "status": "settled",
+      "sources": [
+        "R. Graysmith, Zodiac Unmasked (2002); standard case record"
+      ]
+    },
+    {
+      "id": "lake-herman",
+      "ring": "attacks",
+      "title": "Lake Herman Road — the first murders",
+      "text": "David Faraday (17) and Betty Lou Jensen (16), high-school students on an early date, parked at a gravel turnout on Lake Herman Road outside Vallejo on the night of December 20, 1968. The killer parked beside them, fired into the car, shot Faraday once in the head as he stepped out, and shot Jensen five times in the back as she fled. The weapon was a .22-caliber pistol; police estimated the attack took two to three minutes. There were no witnesses and no usable prints or tire tracks, and by the summer of 1969 the case was cold. It became a Zodiac crime only retroactively, when the killer claimed it in his own letters — the pattern of the whole case, set at its first scene: the murders were separate until he chose to connect them.",
+      "status": "settled",
+      "sources": [
+        "Solano County Sheriff / Vallejo PD reports, 1968–69; standard case record"
+      ]
+    },
+    {
+      "id": "blue-rock",
+      "ring": "attacks",
+      "title": "Blue Rock Springs — the survivor",
+      "text": "Darlene Ferrin (22), a Vallejo waitress, and Michael Mageau (19) sat in her car at Blue Rock Springs Park, two miles from Lake Herman Road, shortly after midnight on July 5, 1969. The killer parked beside them, drove away, returned minutes later with a flashlight — the couple took him for a policeman — and fired a 9mm pistol through the window, then fired again as Mageau struggled out. Ferrin died; Mageau, hit repeatedly, survived to become the case’s first describing witness. At about 12:40 a.m. the killer called Vallejo police from a payphone blocks from the station: “I want to report a double murder… They were shot with a 9-millimeter Luger. I also killed those kids last year. Good-bye.”",
+      "status": "settled",
+      "sources": [
+        "Vallejo Police Department reports, 1969; dispatcher Nancy Slover’s account"
+      ]
+    },
+    {
+      "id": "berryessa",
+      "ring": "attacks",
+      "title": "Lake Berryessa — the costume",
+      "text": "Bryan Hartnell (20) and Cecelia Shepard (22), Pacific Union College students, were picnicking on a Lake Berryessa shoreline on the afternoon of September 27, 1969, when a man emerged from behind a tree wearing a black executioner-style hood with clip-on sunglasses and a bib marked with a white crossed-circle symbol — the only time the killer was ever seen in costume. Claiming to be an escaped convict who needed their car for Mexico, he had Shepard bind Hartnell with pre-cut lengths of plastic clothesline, tightened the knots himself, and stabbed them both — Hartnell six times, Shepard ten. Hartnell survived by feigning death; Shepard died two days later. The killer then drove to Napa and reported a double murder from a payphone, leaving the receiver dangling.",
+      "status": "settled",
+      "sources": [
+        "Napa County Sheriff’s Office reports, 1969; Hartnell’s statements"
+      ]
+    },
+    {
+      "id": "car-door",
+      "ring": "attacks",
+      "title": "The car door — his signature at the scene",
+      "text": "Before leaving Lake Berryessa, the killer walked to Hartnell’s car and wrote on its door in black felt-tip pen, beneath his crossed-circle symbol: “Vallejo / 12-20-68 / 7-4-69 / Sept 27-69 – 6:30 / by knife.” It is the case’s most economical piece of evidence: in his own hand, at the scene, he claimed the two Vallejo attacks and dated his own crime — the authorship of three attacks established by the murderer himself, in ink, before any letter was mailed. He had also hiked some five hundred yards back to Knoxville Road, leaving the boot prints investigators recorded but never matched.",
+      "status": "settled",
+      "sources": [
+        "Napa County Sheriff’s Office reports, 1969"
+      ]
+    },
+    {
+      "id": "stine-murder",
+      "ring": "attacks",
+      "title": "Presidio Heights — the cab driver",
+      "text": "Paul Stine (29), a Yellow Cab driver working his way through a doctorate, picked up a fare downtown on October 11, 1969, and drove him to Presidio Heights. At Washington and Cherry Streets, about 9:55 p.m., the passenger shot him once in the head with a 9mm, took his wallet and keys, and tore a piece from his shirt. Three teenagers in a house across the street watched the man wipe down the cab and go through Stine’s clothes under the streetlight, and called the police — the best look anyone ever got at the killer, and the source of the famous composite sketch. He left two bloody partial fingerprints in the cab. Two days later he mailed a piece of the shirt to the Chronicle. It was the last confirmed murder; after this, the Zodiac existed only on paper.",
+      "status": "settled",
+      "sources": [
+        "SFPD reports, 1969; the teenagers’ witness statements"
+      ]
+    },
+    {
+      "id": "fouke",
+      "ring": "attacks",
+      "title": "The Fouke encounter — two minutes, still disputed",
+      "text": "CONTESTED — the record’s own accounts disagree, and the disagreement is carried, not resolved. Minutes after the Stine shooting, a dispatcher error broadcast the suspect as a Black man. Patrol officers Donald Fouke and Eric Zelms, hunting a Black suspect, passed a white man walking toward the Presidio. By the standard account they slowed and spoke with him, and were told a man had run past waving a gun; they drove on. In his seven-page letter a month later the Zodiac claimed exactly this: “2 cops pulled a goof… I said yes there was this man who was running by waving a gun & the cops peeled rubber.” Fouke long denied any conversation took place; his contemporaneous memo describes only observing a white male adult, 35–45, about five feet ten. His 1989 and 2007 documentary accounts differ from each other in detail, and first officer Armond Pelissetti’s account adds friction. Whether the killer talked his way past two policemen or merely walked past them under a wrong description is unresolved.",
+      "status": "contested",
+      "sources": [
+        "SFPD Fouke memorandum, 1969; the seven-page letter, November 9, 1969; documentary interviews, 1989 and 2007"
+      ]
+    },
+    {
+      "id": "timeline",
+      "ring": "attacks",
+      "title": "Ten months — the confirmed shape",
+      "text": "The confirmed case is compact: four attacks in under ten months. December 20, 1968 — two dead on Lake Herman Road. July 5, 1969 — one dead, one wounded at Blue Rock Springs. September 27, 1969 — one dead, one wounded at Lake Berryessa. October 11, 1969 — one dead in Presidio Heights. Five dead, two wounded, three weapons among four scenes, and then no confirmed attack ever again — only letters, tapering to a last accepted word in January 1974. Everything the case is famous for beyond those ten months — earlier victims, later victims, a score of thirty-seven — is claim, attribution, or theory, and this brain files it in the penumbra, the claims, and the theories, where it belongs.",
+      "status": "settled",
+      "sources": [
+        "The confirmed record across Vallejo, Solano, Napa and San Francisco jurisdictions"
+      ]
+    },
+    {
+      "id": "bates",
+      "ring": "penumbra",
+      "title": "Cheri Jo Bates — Riverside, 1966",
+      "text": "CONTESTED ATTRIBUTION — claimed for the Zodiac; the police who own the case say no. Cheri Jo Bates (18), a Riverside City College student, was beaten and stabbed to death near the campus library on October 30, 1966; her Volkswagen’s distributor wires had been pulled. The Zodiac himself, in March 1971, credited police for finding his “Riverside activity,” and California’s questioned-documents examiner Sherwood Morrill opined that a poem found carved under a library desk was in the Zodiac’s hand. But Riverside PD has stated since 2021 that it does not consider the Bates homicide Zodiac-related, and the handwritten letters that first suggested the link turned out to be a teenager’s hoax. The murder, the letters, and the poem are three separate questions that the case’s folklore fuses into one; the next two points keep them separate.",
+      "status": "contested",
+      "sources": [
+        "Riverside Police Department reports and Cold Case Unit updates, 1966–2026; the Los Angeles Times letter, March 13, 1971"
+      ]
+    },
+    {
+      "id": "bates-letters",
+      "ring": "penumbra",
+      "title": "The Bates papers — three trails, three fates",
+      "text": "Three different documents built the Bates–Zodiac bridge, and they have had three different fates. (1) The typewritten “Confession” letter, sent to police and the Press-Enterprise a month after the murder, claimed the killing with details not then public and warned she was “not the first and she will not be the last”; its author has never been identified. (2) The handwritten notes of 1967 — “Bates had to die” — sent to police, press and Bates’s father: in 2016 their author wrote anonymously to Riverside police admitting he had written them as a troubled teenager seeking attention; DNA taken from a stamp in 2020 confirmed his identity, and police state he had no involvement in the murder or the Zodiac crimes. (3) The poem “Sick of living / unwilling to die,” found carved under a library desk in 1967: Morrill’s opinion that the Zodiac wrote it remains an opinion, never tested against a known author. Folklore cites “the Bates letters” as one exhibit. The record holds one hoax confessed and confirmed, one letter unattributed, and one poem unproven.",
+      "status": "settled",
+      "sources": [
+        "Riverside Police Department Cold Case Unit update, August 2021; FBI Los Angeles Investigative Genealogy Team work, 2020"
+      ]
+    },
+    {
+      "id": "bates-today",
+      "ring": "penumbra",
+      "title": "Riverside today — a case of its own",
+      "text": "Riverside PD’s Bates investigation is active on its own terms. In August 2021 the department’s Cold Case Unit announced the hoax-letter finding, stated that it does not regard the homicide as Zodiac-related, and posted a fifty-thousand-dollar reward (which expired January 31, 2022); a childhood friend of Bates has since established a private reward of one hundred thousand dollars. In October 2026, at the case’s sixtieth anniversary, Detective Steve Espinosa told reporters that investigators have long held a primary person of interest — never publicly named, never arrested, the evidence never sufficient — and that the department is re-examining its evidence with current DNA analysis and probabilistic genotyping. Bates’s murder remains unsolved. Whatever hand held the knife, the department that owns the case is looking for it in Riverside, not in the Zodiac file.",
+      "status": "settled",
+      "sources": [
+        "Riverside Police Department statements, August 2021 and October 2026 (City News Service reporting, October 28, 2026)"
+      ]
+    },
+    {
+      "id": "domingos-edwards",
+      "ring": "penumbra",
+      "title": "Domingos & Edwards — Gaviota, 1963",
+      "text": "SPECULATIVE — an attribution resting on method’s resemblance, never on proof. Robert Domingos (18) and Linda Edwards (17) were shot to death on a beach in Santa Barbara County on June 4, 1963. The killer apparently tried to bind them with pre-cut rope — the Lake Berryessa method, six years early — shot them repeatedly as they fled, and tried to burn the shack where he laid the bodies. The .22 ammunition was a Winchester Western Super X lot also sold at Vandenberg Air Force Base. In 1972 the Santa Barbara County sheriff said publicly there was “a high degree of probability” the Zodiac did it; Toschi allowed the connection was possible. It has never been confirmed, and it would make the killer active at an age and in a place no confirmed fact reaches.",
+      "status": "contested",
+      "sources": [
+        "Santa Barbara County Sheriff’s statements, 1972; standard case literature"
+      ]
+    },
+    {
+      "id": "johns",
+      "ring": "penumbra",
+      "title": "Kathleen Johns — the ride",
+      "text": "CONTESTED — attribution resting on one witness’s identification and the killer’s own claim. On March 22, 1970, Kathleen Johns (22), seven months pregnant and travelling with her infant daughter, was flagged down near Modesto by a man who said her rear wheel was loose, “fixed” it so the wheel fell off, then drove her around for some two hours, repeatedly telling her he would kill her and her baby. She escaped by leaping from the car into a ditch; her car was found burned. At the police station she saw the Stine composite poster and said, “that’s him.” Four months later the Zodiac’s letter claimed “the woman and her baby that I gave a rather interesting ride.” Her account shifted in details across retellings, and the attribution rests on her identification plus his claim — and he was a proven liar when lying served him.",
+      "status": "contested",
+      "sources": [
+        "Stanislaus County Sheriff’s reports, 1970; the Zodiac letter of July 24, 1970"
+      ]
+    },
+    {
+      "id": "lass",
+      "ring": "penumbra",
+      "title": "Donna Lass — the disappearance",
+      "text": "CONTESTED — a disappearance linked to the Zodiac by a postcard and circumstance, and by nothing forensic. Donna Lass (25), a nurse at the Sahara Tahoe casino in Stateline, Nevada, was last seen after her shift in the early hours of September 6, 1970. Anonymous calls told her employer and her landlord that a family emergency had taken her away; her car and apartment were untouched. A pasted-collage postcard sent to reporter Paul Avery in March 1971 — “Peek through the pines… Sought Victim 12” — is widely read as the Zodiac claiming her. In 1986 a skull was found off Highway 20 in Placer County; on December 27, 2023, the Placer County Sheriff’s Office announced that California DOJ DNA testing had matched it to Lass’s family — the remains were hers. How she died remains unknown, and the announcement made no link to the Zodiac. She is connected to him by a postcard, a disappearance staged with phone calls, and nothing else.",
+      "status": "contested",
+      "sources": [
+        "Placer County Sheriff’s Office and California DOJ announcement, December 27, 2023; South Lake Tahoe PD records"
+      ]
+    },
+    {
+      "id": "radetich",
+      "ring": "penumbra",
+      "title": "Sgt. Radetich — the claim SFPD refused",
+      "text": "CLAIMED, AND REJECTED BY THE POLICE WHO OWN THE CASE. At 5:25 a.m. on June 19, 1970, SFPD Sergeant Richard Radetich (25) sat in his squad car on Waller Street in the Haight-Ashbury, writing a parking ticket, when a gunman fired three shots from a .38-calibre revolver through the closed driver’s window. He died some fifteen hours later; his murder is unsolved. A week later the Zodiac’s Mount Diablo letter announced, “I shot a man sitting in a parked car with a .38” — a sentence that fits Radetich’s death and no other recent shooting. SFPD investigated the link and has denied it ever since: the department does not count Radetich a Zodiac victim, and no physical evidence has ever connected the crimes. SFPD reopened the Radetich investigation in 2004; it remains open and unsolved in its own right, whatever hand held the gun.",
+      "status": "contested",
+      "sources": [
+        "SFPD statements and the Mount Diablo letter, June 26, 1970"
+      ]
+    },
+    {
+      "id": "watson",
+      "ring": "penumbra",
+      "title": "Isobel Watson — Tamalpais Valley, 1972",
+      "text": "SPECULATIVE — an attribution one senior detective believed and the record never confirmed. On the evening of Friday, April 7, 1972 — two and a half years after the last confirmed attack — Isobel Watson (33) got off a bus on Pine Hill Road in Tamalpais Valley, Marin County, and was struck by a light-coloured car. The driver got out, offered to drive her home, and when she refused him twice, stabbed her repeatedly in the neck and shoulder; her screams brought neighbours out and he fled. She survived. Her description — about five feet nine, early forties, heavy-rimmed glasses — and the Friday-night timing and the knife persuaded Napa detective Ken Narlow, who had carried the Berryessa case for three years, that there was a greater than fifty-fifty chance her attacker was the Zodiac. Against it: the method matches no confirmed attack; he claimed nothing in writing; and no physical evidence ever linked the scenes.",
+      "status": "contested",
+      "sources": [
+        "Marin County Sheriff’s reports, 1972; Narlow’s later statements"
+      ]
+    },
+    {
+      "id": "claimed-37",
+      "ring": "penumbra",
+      "title": "The claimed 37 — his arithmetic, not the record’s",
+      "text": "The Zodiac’s claimed score climbed through his letters like a stock ticker: seven in November 1969, then ten, thirteen, seventeen — and in his last accepted letter, January 1974, “Me = 37, SFPD = 0.” The confirmed record is five dead. The gap between the two numbers is itself a case fact: it contains his demonstrated willingness to claim crimes he may not have committed (he arguably claimed Radetich, Johns, and Riverside on thin ice), the letters’ function as theatre, and fifty years of researchers filling the gap with unsolved murders from three counties and two decades. Every attribution fight in this brain is, at bottom, an argument about how much of the thirty-seven to believe.",
+      "status": "settled",
+      "sources": [
+        "The accepted correspondence, 1969–1974"
+      ]
+    },
+    {
+      "id": "santa-rosa",
+      "ring": "penumbra",
+      "title": "The Santa Rosa shadow — adjacency, argued and abandoned",
+      "text": "SPECULATIVE ADJACENCY — raised by a sheriff, abandoned by his own department, never evidenced. Between February 1972 and December 1973, at least seven young women who had been hitchhiking around Santa Rosa, in Sonoma County north of the Zodiac’s map, were murdered; the cases were never solved. In 1975 Sonoma County Sheriff Don Striepeke told a press conference he considered the Zodiac a likely suspect and spoke of connections to still more unsolved California murders. The attribution had timing and geography and nothing else: the Santa Rosa killer took single hitchhikers, left no letters, claimed nothing, and performed for no one — the negative image of an offender whose crimes were half correspondence. Ted Bundy was considered for the same deaths and likewise never placed. By 2004, retired investigators who had worked the cases described the department’s settled view: the Zodiac was not involved. The Santa Rosa file remains open and unsolved on its own terms.",
+      "status": "contested",
+      "sources": [
+        "Sonoma County Sheriff’s statements, 1975; retired investigators’ accounts, 2004"
+      ]
+    },
+    {
+      "id": "first-letters",
+      "ring": "letters",
+      "title": "July 31, 1969 — three letters, one cipher in pieces",
+      "text": "On July 31, 1969, the killer mailed near-identical letters to the Vallejo Times-Herald, the San Francisco Chronicle and the San Francisco Examiner, each claiming the Lake Herman Road and Blue Rock Springs attacks with details only the killer and police knew — and each enclosing one third of a 408-symbol cipher. “In this cipher is my identity,” he wrote, demanding front-page publication on pain of a weekend killing spree. The letters were in the papers’ hands on August 1. Vallejo’s police chief publicly doubted them and demanded more proof, a challenge the writer answered in humiliating detail four days later. These letters are the hinge of the case: before them, two unsolved local shootings; after them, a named phenomenon with a symbol, a score, and a readership.",
+      "status": "settled",
+      "sources": [
+        "The three letters of July 31, 1969; Chronicle and Examiner publication, August 1969"
+      ]
+    },
+    {
+      "id": "debut",
+      "ring": "letters",
+      "title": "“This is the Zodiac speaking” — the persona debuts",
+      "text": "On August 4, 1969, the Examiner received the letter that begins “Dear Editor, This is the Zodiac speaking” — the first time the killer used the name. Answering Chief Stiltz’s demand for proof, it supplied the case’s most chilling holdback detail: at Lake Herman Road he had taped a pencil flashlight to his gun barrel to aim in the dark; it described the Blue Rock Springs shooting minute by minute, down to the golf-course caretaker who heard the shots. “What I have to say is… when they do crack it they will have me.” The name, the symbol, and the taunting register all date from this letter — the persona was not a press invention but his own second act, launched in response to a police chief’s doubt.",
+      "status": "settled",
+      "sources": [
+        "The Examiner letter of August 4, 1969"
+      ]
+    },
+    {
+      "id": "stine-letter",
+      "ring": "letters",
+      "title": "The Stine letter — proof in an envelope",
+      "text": "Two days after the Presidio Heights murder, the Chronicle received a letter beginning “I am the murderer of the taxi driver over by Washington St. & Maple St.” and enclosing a torn piece of Paul Stine’s bloodstained shirt. The letter boasted of watching the police search for him, mocked the composite sketch (“I look like the description passed out only when I do my thing”), and threatened to shoot out a school bus tire and “pick off the kiddies as they come bouncing out.” The shirt swatch ended all authentication debate for this letter: whoever wrote it had stood in that cab. It also marks the correspondence’s turn — from claiming crimes to staging them for an audience he now knew was listening.",
+      "status": "settled",
+      "sources": [
+        "The Chronicle letter of October 13, 1969, with shirt swatch"
+      ]
+    },
+    {
+      "id": "belli-letter",
+      "ring": "letters",
+      "title": "The Belli letter — “please help me”",
+      "text": "On December 20, 1969 — the first anniversary of Lake Herman Road — attorney Melvin Belli received a letter enclosing another piece of Paul Stine’s shirt: “Dear Melvin, This is the Zodiac speaking I wish you a happy Christmass. The one thing I ask of you is this, please help me I am drownding… I will loose control again + kill my ninth + tenth victim… I can not remain in control for much longer.” The register is unlike any other letter: pleading, almost confessional, from the man who had spent the autumn taunting. Performance or fracture is still argued; either way it is the correspondence’s strangest artefact — and its shirt swatch authenticates it as surely as the October letter.",
+      "status": "settled",
+      "sources": [
+        "The Belli letter of December 20, 1969, with shirt swatch"
+      ]
+    },
+    {
+      "id": "seven-page",
+      "ring": "letters",
+      "title": "The seven-page letter — the police stop, claimed",
+      "text": "On November 9, 1969, the Chronicle received the longest Zodiac letter: seven pages claiming seven victims, enclosing a detailed diagram of a bomb rigged to annihilate a school bus, and boasting “I have been too clever for them.” Its postscript is the Fouke encounter from the other side: “p.s. 2 cops pulled a goof abot 3 min after I left the cab… one of them called me over + asked if I saw anyone acting suspicious or strange in the last 5 to 10 min + I said yes there was this man who was running by waveing a gun & the cops peeled rubber.” If true, the killer’s closest brush with capture was a conversation. If embroidered, it is still evidence — of how precisely he read the police’s embarrassment and spent it.",
+      "status": "settled",
+      "sources": [
+        "The Chronicle letter of November 9, 1969"
+      ]
+    },
+    {
+      "id": "tv-caller",
+      "ring": "letters",
+      "title": "The TV caller who wasn’t",
+      "text": "On October 22, 1969, a man claiming to be the Zodiac called Oakland police demanding to speak on television with attorney Melvin Belli or F. Lee Bailey. On KGO-TV’s A.M. San Francisco, calling himself “Sam,” he told Belli he feared the gas chamber, arranged a Daly City rendezvous, and never appeared. He was Eric Weill, a mental patient; investigators cleared him quickly. The episode matters twice over: it shows the correspondence generating impostors within weeks — the signal problem that would dog the case forever — and it is the event the solved Z340 answers eleven months before the fact was knowable: “That wasn’t me on the TV show.” The real killer watched an impostor take his stage, and resented it in cipher.",
+      "status": "settled",
+      "sources": [
+        "KGO-TV broadcast, October 22, 1969; Oakland PD records"
+      ]
+    },
+    {
+      "id": "dragon-card",
+      "ring": "letters",
+      "title": "The Dragon card — buttons and blast",
+      "text": "On April 28, 1970, the Chronicle received a greeting card — a dragon — on which the Zodiac wrote “I hope you enjoy yourselves when I have my BLAST,” threatening his bus bomb unless the paper publicised it and citizens began wearing “some nice Zodiac buttons.” The buttons demand is the correspondence in miniature: a murderer measuring his fame in lapel pins, furious at an audience that would not wear his symbol. The threat campaign worked on the city’s nerves if not its wardrobe — the school-bus threats of 1969–70 put armed guards and changed routes across Bay Area districts, the largest public-safety effect the killer ever achieved without firing a shot.",
+      "status": "settled",
+      "sources": [
+        "The Dragon card, April 28, 1970"
+      ]
+    },
+    {
+      "id": "halloween-card",
+      "ring": "letters",
+      "title": "The Halloween card — for Paul Avery",
+      "text": "On October 27, 1970, Chronicle reporter Paul Avery — who had covered the case more closely than any journalist — received a Halloween card signed “Z”: a skeleton pasted over a pumpkin, “Peek-a-boo, you are doomed” written inside, and a cryptic “4-teen” that some read as a fourteenth-victim claim. It was the correspondence’s only direct personal threat to a named civilian. Avery took to carrying a pistol; his newsroom colleagues wore buttons reading “I Am Not Avery.” Days later an anonymous letter reached Avery pointing him at the unsolved Bates murder in Riverside — the tip, whoever sent it, that fused Bates to the Zodiac canon in the public mind.",
+      "status": "settled",
+      "sources": [
+        "The Halloween card, October 27, 1970"
+      ]
+    },
+    {
+      "id": "punch-card",
+      "ring": "letters",
+      "title": "The 13-hole punch card",
+      "text": "On October 5, 1970, the Chronicle received a three-by-five card assembled from cut-out Chronicle type, punched with thirteen holes, signed with the crossed-circle and a small cross reportedly drawn in blood: “Some of them fought it was horrible… you’ll hate me… the pace isn’t any slower! In fact it’s just one big thirteenth.” Detectives Armstrong and Toschi judged it “highly probable” the Zodiac sent it. It is the correspondence at its most collage-like — the killer literally composing himself out of the newspaper that covered him.",
+      "status": "settled",
+      "sources": [
+        "The punch card of October 5, 1970; SFPD assessments"
+      ]
+    },
+    {
+      "id": "little-list",
+      "ring": "letters",
+      "title": "The July letters — a little list (July 24 & 26, 1970)",
+      "text": "Two letters closed July 1970, and together they are the correspondence’s midsummer peak. The first, postmarked July 24, complained again that nobody wore Zodiac buttons and claimed the Kathleen Johns abduction in writing — “the woman and her baby that I gave a rather interesting ride” — converting a contested roadside story into a signed claim four months after the fact. The second, postmarked July 26, ran five pages: it paraphrased The Mikado’s “little list” — the Lord High Executioner’s catalogue of people who would not be missed — into a roster of intended victims, described torturing his “slaves” in the afterlife in detail, and paused to explain that the Mount Diablo code “concerns radians and # inches along the radians.” Threat, claim, literary parody and a geometry hint in forty-eight hours: the persona at full stretch, performing for an audience he complained was not wearing his buttons. Neither letter carried proof of anything. Both are accepted as genuine — and the Johns claim inside the first is the strongest paper the Johns attribution will ever have, which is to say the word of a demonstrated liar, in his own hand.",
+      "status": "settled",
+      "sources": [
+        "The Chronicle letters of July 24 and July 26, 1970"
+      ]
+    },
+    {
+      "id": "la-times",
+      "ring": "letters",
+      "title": "The LA Times letter — “I am crack proof”",
+      "text": "On March 13, 1971, breaking a five-month silence, the Zodiac wrote to the Los Angeles Times — his only letter to that paper: “This is the Zodiac speaking. Like I have allways said I am crack proof… This is the real reason I have not written in almost 5 months.” He claimed seventeen victims and, crucially, addressed Riverside: “I do have to give them credit for discovering my Riverside activity, but they are only finding the easy ones, there are a hell of a lot more down there.” It is the strongest single exhibit for the Bates connection — the killer claiming Riverside in his own hand — sent to the paper nearest the crime. Then, for nearly three years, nothing.",
+      "status": "settled",
+      "sources": [
+        "The Los Angeles Times letter, March 13, 1971"
+      ]
+    },
+    {
+      "id": "exorcist",
+      "ring": "letters",
+      "title": "The Exorcist letter — the last accepted word",
+      "text": "On January 29, 1974, after almost three years of silence, the Chronicle received the last letter generally accepted as genuine: “I saw + think The Exorcist was the best saterical comidy that I have ever seen.” It quoted the Tit-willow song from The Mikado, bore an unexplained new symbol, and closed with the final score: “Me = 37, SFPD = 0.” A film review, a Gilbert & Sullivan verse, and a claim of thirty-seven dead — the persona intact and the man, if it was the man, unchanged. Its authenticity has been questioned since 1978 (the Toschi affair put every late letter under suspicion), but no examiner has withdrawn it, and the correspondence’s accepted canon ends here: not with a capture or a confession, but with a movie tip.",
+      "status": "settled",
+      "sources": [
+        "The Exorcist letter, January 29, 1974"
+      ]
+    },
+    {
+      "id": "letters-1974",
+      "ring": "letters",
+      "title": "The 1974 letters that fail authentication",
+      "text": "Three further 1974 communications sit outside the accepted canon. The February 14 “SLA letter” offered that the Symbionese Liberation Army’s initials spelled an Old Norse word for “kill” — handwriting not authenticated. A May 8 letter signed “A citizen” attacked the film Badlands as “murder-glorification.” A July 8 letter signed “the Red Phantom (red with rage)” complained about a Chronicle columnist. Their tone and sarcasm resemble the genuine letters; resemblance is all they have. They mark the point where the archive stops being self-authenticating: after 1974, every “Zodiac letter” is a claim about handwriting, and handwriting is an opinion.",
+      "status": "settled",
+      "sources": [
+        "The SLA, Citizen and Red Phantom letters, 1974; examiner assessments"
+      ]
+    },
+    {
+      "id": "letter-1978",
+      "ring": "letters",
+      "title": "The 1978 letter — “I am back with you”",
+      "text": "SET ASIDE — widely judged a hoax, authorship unknown, its damage real. On April 24, 1978, the Chronicle received: “This is the Zodiac speaking. I am back with you. Tell Herb Caen I am here, I have always been here. That city pig Toschi is good — but I am smarter and better. He will get tired then leave me alone. I am waiting for a good movie about me. Who will play me. I am now in control of all things.” Columnist Armistead Maupin saw parallels with fake fan mail that Inspector Dave Toschi admitted sending about himself, reported the suspicion, and Toschi was removed from the case and demoted, though officially cleared of writing it (“I wrote no Zodiac letter”). An SFPD DNA chart later classed DNA from the 1978 letter as not authentic. Some researchers note the letter’s stylistic echoes of the genuine 1969 Belli letter and keep a sliver of doubt; the mainstream verdict stands: forgery, author unknown.",
+      "status": "settled",
+      "sources": [
+        "The letter of April 24, 1978; SFPD statements; Maupin’s account"
+      ]
+    },
+    {
+      "id": "eureka-card",
+      "ring": "letters",
+      "title": "The Eureka card — a ghost from 1990",
+      "text": "SET ASIDE — deemed inauthentic by a forensic document examiner. In 2007, a Christmas card surfaced in the Chronicle’s own photo files: postmarked Eureka, 1990, enclosing a photocopy of two US Postal Service keys on a magnet chain. The envelope handwriting resembled the Zodiac’s closely enough to electrify researchers — it implied the killer alive and mailing sixteen years after the Exorcist letter. The examiner’s verdict closed that door. The card is the correspondence’s last ripple: by 1990 the persona had become a costume anyone could wear, and the archive’s central problem — telling the man from his imitators — had become permanent.",
+      "status": "settled",
+      "sources": [
+        "The Eureka card (postmarked 1990, surfaced 2007); examiner’s assessment"
+      ]
+    },
+    {
+      "id": "pines-card",
+      "ring": "letters",
+      "title": "The Peek Through the Pines card — Lass, claimed in paste",
+      "text": "On March 22, 1971, the Chronicle received a postcard assembled from cut-out type and a pasted advertisement for the Forest Pines condominiums near Lake Tahoe: “Sierra Club around in the snow, Sought Victim 12, Peek through the pines, Pass Lake Tahoe areas.” It was addressed to Paul Avery and signed with the crossed-circle. The card is the whole of the Zodiac’s paper claim on Donna Lass, the Sahara Tahoe nurse who had vanished six months earlier — no detail only her killer could know, no proof enclosed, just a collage pointing at the pines. It is generally filed with the genuine correspondence on its construction and hand, and it did its work: Lass entered the Zodiac canon on the strength of a pasted advertisement. Read beside the shirt-swatch letters, the card shows the claim economy at its cheapest — by 1971, his signature alone was enough to annex a missing woman to his score, and the annexation has never been undone by evidence either way.",
+      "status": "settled",
+      "sources": [
+        "The Peek Through the Pines card, March 22, 1971"
+      ]
+    },
+    {
+      "id": "z408",
+      "ring": "ciphers",
+      "title": "The Z408 — the cipher that promised his identity",
+      "text": "The 408-symbol cipher mailed in three parts on July 31, 1969 is a homophonic substitution cipher — multiple symbols standing for common letters, defeating frequency counting — with the period misspellings of its author preserved in the plaintext. Its sender announced: “In this cipher is my identity.” Solved within about a week, it contained everything except his identity: a manifesto about collecting slaves for an afterlife in “paradice.” The Z408 set the case’s permanent pattern in its first month — the killer’s texts promise revelation and deliver theatre. Its last eighteen characters, EBEORIETEMETHHPITI, have never been convincingly explained and are generally read as filler.",
+      "status": "settled",
+      "sources": [
+        "The Z408 as published, August 1969; FBI cryptanalysis records"
+      ]
+    },
+    {
+      "id": "hardens",
+      "ring": "ciphers",
+      "title": "The Hardens solve the Z408",
+      "text": "The 408 cipher fell within a week — not to the FBI or the CIA, who both worked it, but to Donald and Bettye Harden, Salinas schoolteachers, who broke it from a guessed crib: the word “kill,” and the likely phrase “I like killing.” Its text is the killer’s manifesto: “I like killing people because it is so much fun it is more fun than killing wild game in the forrest because man is the most dangeroue anamal of all… when I die I will be reborn in paradice and all the I have killed will become my slaves. I will not give you my name because you will try to sloi down or atop my collectiog of slaves for my afterlife.” The cipher that promised his identity contained everything except it. The Hardens’ solve is also the case’s first lesson in who cracks it: outsiders, working by hand, on a hunch.",
+      "status": "settled",
+      "sources": [
+        "The Hardens’ published solution, August 1969; contemporary reporting"
+      ]
+    },
+    {
+      "id": "z340",
+      "ring": "ciphers",
+      "title": "The Z340 — the locked room",
+      "text": "On November 8, 1969, the Chronicle received a punning greeting card — signed with a dripping pen — enclosing a 340-character cipher. Where the Z408 fell in a week, the Z340 resisted the FBI, the NSA’s orbit of hobbyists, and two generations of computer attack for fifty-one years; one cryptologist ranked the Zodiac ciphers second only to the Voynich manuscript among famous unsolved codes. The card itself joked about the police (“I thought you would need a good laugh”) while claiming seven dead. For half a century the Z340 was the case’s locked room: the one place a name might be, sealed.",
+      "status": "settled",
+      "sources": [
+        "The Dripping Pen card and Z340, November 8, 1969"
+      ]
+    },
+    {
+      "id": "z340-solved",
+      "ring": "ciphers",
+      "title": "December 2020 — the Z340 falls",
+      "text": "The Z340 was solved in early December 2020 by three private citizens — David Oranchak (United States), Sam Blake (Australia), and Jarl Van Eycke (Belgium), named here for their published work — and submitted to the FBI on December 5, 2020; the Bureau’s Cryptanalysis and Racketeering Records Unit verified it, and the FBI acknowledged the solution publicly on December 11. The text: “I hope you are having lots of fun in trying to catch me. That wasn’t me on the TV show which brings up a point about me. I am not afraid of the gas chamber because it will send me to paradice all the sooner because I now have enough slaves to work for me…” No name, no new crime, no confession of method — the locked room contained another taunt. It remains the case’s greatest modern event: proof the archive can still yield, and proof that what it yields may not help.",
+      "status": "settled",
+      "sources": [
+        "Oranchak, Blake & Van Eycke, solution and paper (2020–21); FBI San Francisco statement, December 11, 2020"
+      ]
+    },
+    {
+      "id": "z340-method",
+      "ring": "ciphers",
+      "title": "How the Z340 hid — transposition over substitution",
+      "text": "The Z340 defeated fifty-one years of attack because solvers assumed the wrong structure. It is a homophonic substitution cipher, like the Z408, but its plaintext was first written into a grid in sections and read off in a diagonal, knight’s-move-like pattern — a transposition layered over the substitution, scrambling word shapes so thoroughly that no crib could bite. Van Eycke’s AZdecrypt software, driven by Oranchak and Blake through hundreds of thousands of reading-direction variants — some 650,000 were tried — found the reading pattern; the substitution then yielded. The lesson the team’s published paper draws is methodological: the cipher was never stronger than its era; the search space of plausible constructions was simply larger than any one generation’s assumptions. The same warning hangs over the two ciphers still unsolved: they may be hiding construction, not content.",
+      "status": "settled",
+      "sources": [
+        "Oranchak et al., “The Z340: A Transposition Cipher” (2021); AZdecrypt documentation"
+      ]
+    },
+    {
+      "id": "cipher-community",
+      "ring": "ciphers",
+      "title": "The citizen solvers — a fifty-year relay",
+      "text": "From the Hardens’ kitchen table in 1969 to a three-continent software team in 2020, the ciphers were worked continuously by amateurs: teachers, programmers, and hobbyist cryptanalysts trading candidate keys in newsletters and, later, forums and code repositories. Institutions worked them too — the FBI from the first week — but both solutions came from outside, and the second required a tool, AZdecrypt, built by a hobbyist for the purpose. The community is now part of the case’s permanent structure: it maintains transcription archives, tests claimed solutions (hundreds have been announced for the Z13 alone), and supplies the scrutiny that keeps a claimed solve honest. Its verdict discipline — a solution must decrypt cleanly, in full, under a stated method — is the standard every new cipher claim, including the 2025 Z13 claim, is judged against.",
+      "status": "settled",
+      "sources": [
+        "The published record of the Z408 and Z340 solutions; AZdecrypt project records"
+      ]
+    },
+    {
+      "id": "z13",
+      "ring": "ciphers",
+      "title": "The Z13 — “My name is —”",
+      "text": "On April 20, 1970, the Chronicle received a letter whose centrepiece is thirteen cipher characters under the words “My name is —”. The Z13 has never been solved, and on the assessment of the man who solved the Z340, David Oranchak, it likely cannot be: at thirteen characters, hundreds of mutually incompatible “solutions” fit, and it is “practically impossible to determine if any of them are correct.” Proposed readings include “Alfred E. Neuman” and readings extracted by re-using the Z340 key. The same letter carried another bus-bomb diagram and the score “Zodiac = 10, SFPD = 0.” A name in a box too small to hold it: the Z13 is less a clue than a permanent generator of claimants, several of whom built suspect theories on readings of it — most recently in 2025.",
+      "status": "open",
+      "sources": [
+        "The letter of April 20, 1970; Oranchak’s published assessments"
+      ]
+    },
+    {
+      "id": "z32",
+      "ring": "ciphers",
+      "title": "The Z32 and the Mount Diablo map",
+      "text": "On June 26, 1970, the Chronicle received a letter enclosing a Phillips 66 road map of the Bay Area. On Mount Diablo the writer drew his symbol as a compass rose — 0, 3, 6, 9 — with “0 is to be set to Mag. N.,” and appended a 32-character cipher, the Z32, which he said, with the map, would reveal where a bomb was buried. No bomb was ever found; the Z32 has never been solved, and at thirty-two characters it may share the Z13’s unverifiability. A follow-up letter explained the code “concerns Radians + # inches along the radians.” The same letter claimed, falsely or not, “I shot a man sitting in a parked car with a .38” — a claim on Sergeant Radetich that SFPD has always rejected.",
+      "status": "open",
+      "sources": [
+        "The Mount Diablo letter and map, June 26, 1970"
+      ]
+    },
+    {
+      "id": "radian-claim",
+      "ring": "ciphers",
+      "title": "The radian theory — geometry laid over the map",
+      "text": "CONTESTED — an interpretation, not a decryption. In 1981 researcher Gareth Penn argued that the Mount Diablo map’s instruction — the code set to magnetic north, the radians note in the July 26 letter — defines an angle whose rays, drawn from Mount Diablo, pass through or near attack sites, and built a geometric reading of the case on it. The reading is ingenious and unfalsifiable in the way of all such overlays: with a compass point, two rays, and a map full of unsolved crimes, alignments can be manufactured as easily as discovered. No agency has adopted it, and the Z32 it purports to gloss remains unread. The brain files it where it belongs: as the most elaborate structure ever built on thirty-two unread characters.",
+      "status": "contested",
+      "sources": [
+        "G. Penn’s published radian analyses (1981 onward); the July 26, 1970 letter"
+      ]
+    },
+    {
+      "id": "descriptions",
+      "ring": "man",
+      "title": "The descriptions — a face that won’t hold still",
+      "text": "No two witnesses describe quite the same man. Mageau (shot, at night, through a car window): heavyset, about five feet eight, 195–200 pounds, large face, curly light-brown hair. The Berryessa witnesses who saw him unhooded: about six feet, two hundred pounds, dark hair worn in a pompadour style. The Presidio teenagers (streetlight, across the street): stocky, short reddish-blond crew cut, glasses. Fouke’s memo: 35–45 years old, five feet ten, light-coloured hair possibly greying in back. The discrepancies — four inches of height, three hair colours — are not noise around the case; they are one of its load-bearing facts, because every suspect ever proposed has been matched against one of these descriptions by his accusers and against another by his defenders.",
+      "status": "settled",
+      "sources": [
+        "Witness statements, 1969: Mageau; Berryessa-area witnesses; the Presidio teenagers; Fouke memorandum"
+      ]
+    },
+    {
+      "id": "sketch",
+      "ring": "man",
+      "title": "The composite sketch — the case’s most famous face",
+      "text": "The Presidio Heights teenagers worked with a police artist to produce the image the world knows: a crew-cut man with heavy-rimmed glasses and a flat, wide face. Officers Fouke and Zelms contributed to an amended version. The sketch has done more work — and more damage — than any other single artefact: suspects are proposed because they resemble it (Sullivan, Van Best, Poste’s “scar lines”) and dismissed because resemblance to a 1969 crew-cut-and-glasses sketch is, as researcher Michael Butterfield notes, hardly a unique look. It is a drawing of what three teenagers saw across a street at night, promoted by fifty years of repetition into a portrait. The brain keeps it wired to every suspect it has ever been used for or against, which is most of them.",
+      "status": "settled",
+      "sources": [
+        "SFPD composite sketches, October 1969; M. Butterfield, Zodiac Killer Facts"
+      ]
+    },
+    {
+      "id": "voice",
+      "ring": "man",
+      "title": "The voice — “Good-bye”",
+      "text": "The killer spoke to the state three times by telephone: the Vallejo call reporting the Blue Rock Springs shooting (“I also killed those kids last year. Good-bye.”), the Napa call reporting Berryessa, and the Berryessa payphone left off the hook. Dispatchers Nancy Slover (Vallejo) and David Slaight (Napa) described a male voice that was measured, unhurried, and rehearsed-sounding — neither young nor old, without a marked accent. No recording survives in usable public form, so the voice became a memory held by two dispatchers — and, decades later, an exhibit: Slover told researchers that a recording of suspect Richard Gaikowski’s voice matched the voice she remembered. A memory of a voice, matched to a suspect by its owner thirty years on: the brain records it as what it is — testimony, not measurement.",
+      "status": "settled",
+      "sources": [
+        "Dispatcher accounts, 1969; Slover’s later statements to researchers"
+      ]
+    },
+    {
+      "id": "performance",
+      "ring": "man",
+      "title": "The performance — costume, tally, theatre",
+      "text": "Strip the murders out and a second pattern remains: this offender staged himself. An executioner’s hood with his symbol on the bib. A tally written on a victim’s car door. A shirt torn as a mailing trophy. Ciphers timed to newspaper deadlines, a bomb that existed only as a diagram, buttons demanded, a score kept like a sports page (“SFPD = 0”), verses from The Mikado, a film review as a farewell. Theatricality is the most consistent behavioural evidence in the case — more consistent than his height — and it cuts two ways: it supports the profilers’ picture of an ego-driven offender who killed, in part, for an audience; and it warns that everything he produced, including apparent confessions and breakdowns, may be performance rather than leakage.",
+      "status": "settled",
+      "sources": [
+        "The scenes and the accepted correspondence, read together"
+      ]
+    },
+    {
+      "id": "handwriting",
+      "ring": "man",
+      "title": "The handwriting — the era’s biometric, an opinion",
+      "text": "The letters were written in a distinctive felt-tip printing — cramped, slanted, idiosyncratically spelled (“Christmass,” “paradice,” “cid” for kid). California’s questioned-documents examiner Sherwood Morrill authenticated the core correspondence and opined that even the 1966 Riverside desk poem was the same hand. Handwriting comparison went on to exclude, in whole or part, Allen, Kane, and Kaczynski. But handwriting evidence is expert judgment, not instrumentation: examiners have disagreed, advocates re-litigate the comparisons (Graysmith argued Allen wrote with his other hand; examiners who took both hands’ samples still found no match), and every post-1974 letter’s fate has hung on it. The brain treats it as what it is — real evidence of contested weight, strongest as authentication of the early letters, weakest as a machine for excluding men.",
+      "status": "contested",
+      "sources": [
+        "California DOJ questioned-documents examinations (Morrill and successors)"
+      ]
+    },
+    {
+      "id": "name-symbol",
+      "ring": "man",
+      "title": "The name and the crosshair — where did they come from?",
+      "text": "He signed with a circle quartered by a cross — a gunsight, a compass rose, an astrological glyph. The name “Zodiac” and the symbol together closely match the logo of Zodiac watches, a Swiss brand sold in Bay Area stores; the resemblance mattered enormously to the case against Arthur Leigh Allen, who wore one. Whether the killer took his brand from a watch dial is plausible but unproven — no statement of his explains it, and the symbol does other work in his letters (the Mount Diablo compass, set to magnetic north) that suggests he enjoyed its meanings rather than borrowed one. Claimant: investigators and researchers noting the logo match. Disputant: the record itself, which contains no origin story from the only man who knows.",
+      "status": "contested",
+      "sources": [
+        "The correspondence’s signatures; the Zodiac watch company’s period logo"
+      ]
+    },
+    {
+      "id": "doctrine",
+      "ring": "man",
+      "title": "The “slaves in paradice” doctrine — and its borrowed script",
+      "text": "Both solved ciphers state the same creed: killing is collecting slaves who will serve him in “paradice” after death; he withholds his name precisely to protect the collection. The Z408 says it at length; the Z340, read fifty-one years later, repeats it almost verbatim (“I now have enough slaves to work for me”). A Vacaville psychiatrist who read the Z408 in 1969 saw omnipotence fantasy and a “brooding and isolated” man. And the doctrine’s centrepiece is a quotation: “man is the most dangerous animal of all” is lifted from Richard Connell’s 1924 story “The Most Dangerous Game,” in which a hunter of men explains himself in almost the same words. The killer’s grandest statement of motive is borrowed — together with the Mikado verses, the movie references, and the punning cards, it sketches a man whose inner theatre was furnished from popular culture. Whether the doctrine was belief, borrowed occultism, or a taunt built for the newspapers is unknowable; its consistency across both ciphers is one of the few through-lines of the man’s inner life the record contains — and it cautions against reading any single letter as sincere autobiography. His philosophy was, at least in part, a costume like the hood.",
+      "status": "settled",
+      "sources": [
+        "The Z408 and Z340 plaintexts; R. Connell, “The Most Dangerous Game” (1924)"
+      ]
+    },
+    {
+      "id": "profilers",
+      "ring": "man",
+      "title": "The profilers’ man — brooding, local, weekend",
+      "text": "The professional guesses accumulated: the Vacaville psychiatrist’s “brooding and isolated” omnipotent (1969); Toschi’s speculation (1976) of a local man with a menial weekday job — “He’s a weekend killer. Why can’t he get away Monday through Thursday?” — intelligent and better educated than his misspellings pretend. All four confirmed attacks fell on weekends or holidays, a pattern the profile leans on and the sample size (four) cannot bear. The profiles agree with the letters’ portrait — local, literate, theatrical, controlled — because they were largely drawn from it. No profile ever produced a name; the one suspect police named came from a friend’s tip, not a profile.",
+      "status": "contested",
+      "sources": [
+        "Contemporary psychiatric commentary, 1969; Toschi interviews, 1976"
+      ]
+    },
+    {
+      "id": "car",
+      "ring": "man",
+      "title": "The car — light-coloured, and never found",
+      "text": "Every scene had a car, and no two tellings quite agree — but the colour never changes. At Lake Herman Road, raccoon hunters saw a white 1959–60 Chevrolet Impala hardtop parked at the pumping-station gate that evening; William Crow, chased off the turnout by a car that reversed toward him, described it to police as possibly a blue Valiant and said years later it was a light-coloured Chevrolet, its driver a man with short hair and glasses. At Lake Berryessa, three college students watched a late-model silver-blue 1966–67 Chevrolet sedan park behind their car for half an hour before its driver walked down to stare at them; tyre tracks were found some twenty feet behind Hartnell’s Volkswagen. Kathleen Johns’s abductor drove a light-coloured car; so did the man who struck Isobel Watson in 1972. A light-coloured Chevrolet recurs the way the glasses do — often enough to be a pattern, loosely enough to fit a hundred thousand Bay Area driveways. No suspect’s car was ever matched to a scene, and the car, like the man, was never found.",
+      "status": "settled",
+      "sources": [
+        "Witness statements across the scenes, 1968–1972"
+      ]
+    },
+    {
+      "id": "shirt",
+      "ring": "evidence",
+      "title": "The shirt pieces — the self-authenticating evidence",
+      "text": "The killer tore Paul Stine’s shirt in the cab and mailed pieces of it in at least three letters (to the Chronicle in October 1969, to Melvin Belli that December, and a further swatch in 1970 correspondence). The shirt is the case’s gold standard: possession of it could belong only to the man in the cab, so the letters carrying it are genuine beyond argument — the anchor points against which all other correspondence is judged. It is also a measure of the man: he took a trophy not to keep but to spend, converting a murder into postage, proof, and leverage over the newspapers.",
+      "status": "settled",
+      "sources": [
+        "The Stine, Belli and 1970 letters, with swatches; SFPD records"
+      ]
+    },
+    {
+      "id": "cab-prints",
+      "ring": "evidence",
+      "title": "The cab prints — bloody, partial, unmatched",
+      "text": "The killer wiped down Stine’s cab as three teenagers watched — and still left two partial bloody fingerprints from his right hand. They are the best conventional forensic evidence in the case, and they have never matched anyone: not Allen, not Kane, not any of the thousands in the files. Their limits are structural — partial prints exclude more readily than they identify, and it cannot be proved with certainty that they are the killer’s rather than a fare’s from earlier that night, though investigators treated them as his. Every named suspect’s file eventually runs into these prints, and every one has passed through them unmatched — the case’s great negative space.",
+      "status": "settled",
+      "sources": [
+        "SFPD fingerprint examinations, 1969 onward"
+      ]
+    },
+    {
+      "id": "palm-print",
+      "ring": "evidence",
+      "title": "The Napa palm print — lifted wet, matched never",
+      "text": "When the Berryessa killer left the Napa payphone receiver dangling, detectives lifted a still-wet palm print from the phone — made, in all likelihood, minutes earlier by the man who had just reported a double stabbing. It has never been matched to any suspect. Arthur Leigh Allen’s palm print was compared and did not match — one of the independent forensic exclusions that stand against the most circumstantial case ever built on a suspect. A palm print from a payphone the killer certainly used, excluding the man the public is most certain of: the Berryessa phone booth is where the Allen theory goes to be wounded.",
+      "status": "settled",
+      "sources": [
+        "Napa County Sheriff’s Office fingerprint work, 1969 onward"
+      ]
+    },
+    {
+      "id": "ballistics",
+      "ring": "evidence",
+      "title": "Ballistics — two 9mms and a .22",
+      "text": "The gun attacks do not share a weapon. Lake Herman Road was a .22-caliber pistol. Blue Rock Springs and Presidio Heights were both 9mm — but ballistics showed two different 9mm weapons. So no single gun ties the shootings together; the linkage of the attacks rests on the killer’s own letters, the car-door tally, and the shirt. The finding quietly shapes everything: it is why the first two attacks sat unconnected for seven months, why the correspondence is load-bearing evidence rather than decoration, and why a suspect’s gun collection (Allen owned many) could never settle anything by itself.",
+      "status": "settled",
+      "sources": [
+        "Ballistics examinations across the four scenes"
+      ]
+    },
+    {
+      "id": "wingwalker",
+      "ring": "evidence",
+      "title": "The Wing Walker prints — size 10½, government issue",
+      "text": "The most specific physical trace the killer ever left was under his feet. Along the path at Lake Berryessa, investigators cast boot prints with a parallel-bar tread and a circular instep mark: size 10½ “Wing Walker” boots — government-issue footwear made for air and ground crews who walked on aircraft wings, distributed through military channels. Compaction tests on the prints put the wearer’s weight in excess of 220 pounds. Detectives traced the pattern to Travis Air Force Base, twenty-five miles away, where hundreds of pairs — by one officer’s report, five hundred to a thousand as surplus alone — had been sold; the traceable buyers were checked and none was arrested. The boots became a token every candidacy since has had to hold or explain: Graysmith’s case noted Allen wore size 10½ and owned a pair; the Case Breakers cited the print for Poste fifty years later. A boot print that fits thousands of servicemen excludes almost no one — but it is one of the few things in this case measured rather than remembered, and it has never pointed at a name.",
+      "status": "settled",
+      "sources": [
+        "Napa County Sheriff’s Office scene work, 1969"
+      ]
+    },
+    {
+      "id": "berryessa-trace",
+      "ring": "evidence",
+      "title": "The Berryessa trace — the richest scene, the emptiest result",
+      "text": "Lake Berryessa gave investigators more than every other scene combined: footprints on the five-hundred-yard walk back to the road (a heavy man, large military-style boots), pre-cut clothesline bindings, the car-door writing in the killer’s own felt-tip hand, a surviving victim who conversed with the attacker for minutes, a second victim who described him, three other witnesses who saw him unhooded, and the payphone palm print. None of it ever matched a named man. Berryessa is the standing refutation of the idea that the case failed for lack of evidence: it failed, if it failed, in the comparisons — against a suspect pool that may never have contained the right name.",
+      "status": "settled",
+      "sources": [
+        "Napa County Sheriff’s Office scene record, 1969"
+      ]
+    },
+    {
+      "id": "timex",
+      "ring": "evidence",
+      "title": "The Timex watch at the Bates scene",
+      "text": "Beside Cheri Jo Bates’s body lay a man’s paint-spattered Timex watch with a torn band, stopped at 12:24 — though police believed the attack came earlier. If it was torn from her attacker’s wrist in the struggle, it is the only object at any claimed scene that might have belonged to the killer himself. A Timex also figured in the 1964 Swindle murders in San Diego — the killer took Johnny Swindle’s Timex — a rhyme researchers note without being able to spend it. The watch was never traced to an owner. It sits in the record the way the case likes its evidence: suggestive, physical, and mute — and it belongs to a scene whose attribution is itself contested.",
+      "status": "settled",
+      "sources": [
+        "Riverside Police Department scene record, 1966"
+      ]
+    },
+    {
+      "id": "envelopes",
+      "ring": "evidence",
+      "title": "The envelopes — stamps, felt-tip, saliva",
+      "text": "The letters are physical objects before they are texts: felt-tip printing on period stationery, excess postage as a habit, stamps licked and envelopes sealed by — presumably — the writer. That presumption is the case’s most consequential physical assumption. Everything the modern investigation hopes for rides on the envelopes’ biology: the 2002 partial profile came from beneath their stamps; Vallejo’s genealogy attempt worked on two of them; every future test will work on what is left of them. They were also handled — by mailrooms, editors, detectives, and a television production — for five decades before modern custody standards reached them. The brain files the envelopes as evidence with a chain of custody problem built in: the most promising exhibits in the case are also the most touched.",
+      "status": "settled",
+      "sources": [
+        "SFPD and Vallejo PD evidence records; the 2002 and 2018 testing histories"
+      ]
+    },
+    {
+      "id": "custody",
+      "ring": "evidence",
+      "title": "Custody — five jurisdictions, fifty years, one television lab",
+      "text": "The evidence was never one collection. It lived in Vallejo, Benicia, Napa, San Francisco, and Riverside file rooms; it was handled by 1969 standards, loaned between agencies, and in 2002 partly consumed by a DNA extraction performed for a television programme. No confirmed DNA exists from any crime scene — the killer’s blood appears only in prints he may have wiped. Items researchers most want re-tested (the Berryessa clothesline, the cab prints’ originals, the envelopes) sit in different custodies with different policies; SFPD’s 2004 decision to mark the case “inactive” froze some of it in place for three years. The case’s evidence problem is not only what the killer left. It is what five decades of institutions did with it.",
+      "status": "settled",
+      "sources": [
+        "Agency evidence records; SFPD case-status history"
+      ]
+    },
+    {
+      "id": "dna-2002",
+      "ring": "evidence",
+      "title": "The 2002 partial DNA profile — a machine for saying no",
+      "text": "In 2002, SFPD crime-lab analyst Cydne Holt developed a partial DNA profile from saliva traces under the stamps and envelopes of the letters — notably the stamp on the November 8, 1969 Dripping Pen card — for an ABC News Primetime Thursday segment. The profile is real but small: too partial for CODIS, able to exclude a man but never to identify one. Its first and most consequential uses were against the case’s central figures: Arthur Leigh Allen’s DNA did not match it, and neither did Don Cheney’s. The 2002 profile is the single most powerful evidence point in this brain — one laboratory result that reaches into more suspect files than any other fact — and, as the next point records, it carries a crack in its foundation that has kept the case’s argument alive for twenty more years.",
+      "status": "settled",
+      "sources": [
+        "SFPD crime laboratory (C. Holt), 2002; ABC News Primetime Thursday, 2002"
+      ]
+    },
+    {
+      "id": "dna-caveat",
+      "ring": "evidence",
+      "title": "The caveat — whose saliva is it?",
+      "text": "CONTESTED — the objection that keeps the central candidacy open. Researcher Tom Voigt and others have argued that the 2002 sample may have been taken from the front surface of a stamp — handled, licked, or contaminated by others — and may not be the letter-writer’s DNA at all. If the donor was a postal worker, a mailroom hand, or anyone but the killer, then the profile excludes nobody, and the forensic case against Allen collapses back to prints and handwriting. SFPD treated the profile as the sender’s; the methodology was television-era, the sample consumed, the chain of custody arguable. This single uncertainty is the hinge of the modern case: believe the DNA is his, and Allen is excluded and the killer is a man never named; doubt it, and the strongest circumstantial suspect walks back into the centre of the graph.",
+      "status": "contested",
+      "sources": [
+        "Voigt’s published critiques; SFPD’s stated position"
+      ]
+    },
+    {
+      "id": "genealogy-2018",
+      "ring": "evidence",
+      "title": "2018 — Vallejo reaches for genealogy",
+      "text": "After forensic genealogy identified the Golden State Killer in April 2018, the Vallejo Police Department submitted two of the earliest Zodiac envelopes to a private laboratory for modern DNA extraction, hoping to build a profile rich enough to search genealogy databases for the killer’s relatives. A profile was reported obtained by 2019. No identification was ever announced — and the attempt’s sequel, in 2025, was stranger than its silence. The attempt matters as a marker: the case’s centre of gravity moved from witnesses and handwriting to laboratories and databases — and its quiet since 2018 is itself data about how little usable DNA the envelopes may hold.",
+      "status": "open",
+      "sources": [
+        "Vallejo Police Department statements, 2018; contemporary reporting (UPI, May 2018)"
+      ]
+    },
+    {
+      "id": "vallejo-2025",
+      "ring": "evidence",
+      "title": "September 2025 — the profile that wasn’t his",
+      "text": "In September 2025, researcher Tom Voigt reported that Vallejo police had told him the DNA profile developed from the evidence submitted in the genealogy effort belonged to a person who could not have been the Zodiac killer — the donor was definitively ruled out, and the department did not disclose who the donor was. The statement, relayed by the researcher who has pressed the department hardest on DNA, closes the 2018 attempt’s public arc: seven years of work produced a profile of somebody else — a handler, a mailroom hand, a contaminant of exactly the kind the 2002 caveat warns about. It is not a finding about any suspect. It is a finding about the evidence: the envelopes’ biology is a crowd, and picking the killer out of it remains undone.",
+      "status": "settled",
+      "sources": [
+        "Voigt’s report of Vallejo PD’s statement, September 2025; press coverage, autumn 2025"
+      ]
+    },
+    {
+      "id": "pool",
+      "ring": "named",
+      "title": "The pool — 2,500 names",
+      "text": "By 2009 the SFPD alone had investigated an estimated 2,500 Zodiac suspects, of whom the department considered about a half-dozen credible. Researcher Richard Grinell estimates fifty to a hundred new suspects are still proposed by the public every year — the newest layers arriving by documentary and podcast, each announced, each unadopted. The pool is not background noise; it is a structural feature of the case — the letters were engineered to generate it, and every generation since has added its own accused, usually a father, a neighbour, a patient, a colleague. Of the thousands, police publicly named exactly one. The men in this ring and the next are the ones with followings; each candidacy opens with its status, and the brain wires each to the evidence that raised him and the evidence that sank or stranded him.",
+      "status": "settled",
+      "sources": [
+        "SFPD estimates reported 2009; Grinell’s published estimates"
+      ]
+    },
+    {
+      "id": "allen",
+      "ring": "named",
+      "title": "CANDIDACY — Arthur Leigh Allen, the only man police ever named",
+      "text": "CANDIDACY — the strongest circumstantial case in the file; excluded by every forensic comparison ever run; never charged. Arthur Leigh Allen (1933–1992) was a Vallejo elementary-school teacher, dismissed amid molestation allegations and later convicted of child molestation (1974). He was interviewed by police in 1969 and 1971, searched under warrant three times across twenty years, investigated again in 1991 on an informant’s account, and never charged with any Zodiac crime; he died of a heart attack on August 26, 1992, denying he was the Zodiac. He is the only suspect law enforcement ever publicly named. His file is the case in miniature — and the two points wired to this one, his web and his exclusions, should be read together: the argument of the last forty years is entirely about which of them to believe.",
+      "status": "contested",
+      "sources": [
+        "Vallejo PD, SFPD and California DOJ files; standard case record"
+      ]
+    },
+    {
+      "id": "allen-web",
+      "ring": "named",
+      "title": "The case for Allen — the circumstantial web",
+      "text": "ADVOCACY — assembled chiefly by Robert Graysmith, and labelled as his assembly. In 1971 Allen’s friend Don Cheney told police that in 1968 — before any letter was published — Allen had described wanting to hunt couples at lovers’ lanes, to tape a flashlight to a gun barrel so he could aim at night, and to call himself “Zodiac.” The flashlight detail was then a holdback known to police and the killer. Allen wore a Zodiac-brand watch bearing the crossed-circle logo. He lived in Vallejo, minutes from the first two scenes. He was questioned in October 1969 after being reported near Lake Berryessa on the day of the stabbing — he said he had been scuba diving on the coast; bloody knives found in his car he attributed to killing chickens. In 1991 Michael Mageau, shown a photo lineup twenty-two years after being shot, picked Allen’s picture — an identification police themselves treated as weak. A 1991 search of his home found pipe-bomb components. His December 18 birthday sits two days before the pleading Belli letter arrived on the first anniversary of the first murders.",
+      "status": "contested",
+      "sources": [
+        "Cheney’s statements to police, 1971; Graysmith, Zodiac (1986) and Zodiac Unmasked (2002)"
+      ]
+    },
+    {
+      "id": "allen-exclusions",
+      "ring": "named",
+      "title": "The record’s answer — the exclusions",
+      "text": "THE RECORD’S ANSWER — to be read in the same breath as the web. Against Allen stands the most complete forensic exclusion set in the case. The 2002 partial DNA profile from the letter stamps: not Allen. The bloody partial fingerprints from Stine’s cab: not Allen. The palm print from the Berryessa payphone: not Allen. His handwriting — sampled from both hands, against the ambidexterity theory — matched nothing; documents examiner Lloyd Cunningham recalled being given “banana boxes full of Allen’s writing” and finding no match. Witness descriptions fit him poorly (balder and heavier than the Presidio man). Two decades of searches produced no incriminating evidence. In 2010 Dave Toschi, who had hunted him for years, concluded that all the evidence against Allen “turned out to be negative.” SFPD had effectively abandoned him by the mid-1970s — a generation before the DNA. The exclusions are why he was never charged; the caveat on the DNA is why he was never forgotten.",
+      "status": "settled",
+      "sources": [
+        "SFPD, Napa County and California DOJ comparison records; Toschi interview, 2010"
+      ]
+    },
+    {
+      "id": "cheney",
+      "ring": "named",
+      "title": "Don Cheney — the tip that built the case",
+      "text": "The central candidacy began as one man’s account of another. Don Cheney, Allen’s friend and former roommate, came to police in 1971 and reported conversations from 1968 in which Allen allegedly described the crimes before they happened — the lovers’ lanes, the flashlight on the gun, the name “Zodiac.” Cheney’s account, given after his own daughter’s alleged encounter with Allen gave him a grievance, was never corroborated by a second witness, and its details grew across retellings. Cheney himself later entered the comparison file: in 2002 his DNA was tested against the partial profile and he was excluded as its source — investigators had considered the possibility that the tipster had licked the envelopes. The brain files him exactly there: the case’s most consequential witness, whose testimony is uncorroborated, motivated, and — on the one physical test ever run on him — not matched to the letters either.",
+      "status": "contested",
+      "sources": [
+        "Cheney’s statements, 1971 onward; SFPD DNA comparison, 2002"
+      ]
+    },
+    {
+      "id": "kane",
+      "ring": "named",
+      "title": "CANDIDACY — Lawrence Kane, the lineup and the casino",
+      "text": "CANDIDACY — excluded on handwriting and prints per investigators; carried for decades by one investigator’s reports. Lawrence Kane (1924–2010) was championed by investigator Harvey Hines. For him: Kathleen Johns picked his photograph from a lineup as the man who abducted her; Darlene Ferrin’s sister said Kane had harassed Darlene; Officer Fouke said Kane resembled the man he saw near the Stine scene; and Kane worked at the Sahara Tahoe casino — Donna Lass’s workplace. He carried a 1962 diagnosis of impulse-control disorder following a brain injury. Against him: handwriting experts excluded him as the letters’ author, fingerprint comparisons were negative, and retired SFPD Lieutenant Tom Bruton stated he was also excluded by DNA comparison. His case leans hardest on the two weakest pillars in the archive — Johns’s identification and a workplace coincidence — and both of its load-bearing scenes (Johns, Lass) are themselves contested attributions.",
+      "status": "contested",
+      "sources": [
+        "Hines’s investigative reports; SFPD and DOJ comparison records as reported"
+      ]
+    },
+    {
+      "id": "gaikowski",
+      "ring": "named",
+      "title": "CANDIDACY — Richard Gaikowski, the untested man",
+      "text": "CANDIDACY — a researcher’s case; never forensically tested. Richard Gaikowski (1936–2004), a Bay Area underground-press journalist, is researcher Tom Voigt’s number-one suspect. For him, per Voigt: he resembled the sketch; a co-worker accused him at the time; dispatcher Nancy Slover, played a recording of his voice decades later, said it matched the “Good-bye” caller she remembered; he claimed to have been in Northern Ireland during the Lake Herman Road murders yet had lost his passport; he was committed to Napa State Hospital in 1971, after which the letters’ rhythm changed. Against him: the FBI investigated and dismissed him, accepting the out-of-country account — a dismissal Voigt treats as the scandal rather than the answer. The defining fact of the Gaikowski file is negative space: despite requests, police never compared his DNA to the 2002 profile. He is the suspect the system declined to test, which is why his file can neither close nor open.",
+      "status": "contested",
+      "sources": [
+        "Voigt’s published research; FBI file references"
+      ]
+    },
+    {
+      "id": "sullivan",
+      "ring": "named",
+      "title": "CANDIDACY — Ross Sullivan, the library assistant",
+      "text": "CANDIDACY — resting entirely on the contested Bates attribution. Ross Sullivan (1941–1977) worked at the Riverside City College library — Cheri Jo Bates’s library. Co-workers reported him to police in 1966: he resembled what would later be the Zodiac sketch, favoured military-style dress and boots, wrote morbid verse (the poem found carved under a library desk surfaced in his workplace), and vanished for days after the murder. He later moved north to the Bay Area. Against him: Riverside police said he had an alibi for the night Bates died; he was never investigated in the Zodiac inquiry proper; no forensic comparison of any kind exists; he died in Santa Cruz in 1977 after years of institutionalisation for schizophrenia and bipolar disorder. His entire case hangs from the Bates attribution — and Riverside, which owns Bates, has since rejected the attribution itself. If Bates was not a Zodiac crime, Sullivan is a troubled library worker whom his colleagues feared, and nothing else.",
+      "status": "contested",
+      "sources": [
+        "Riverside PD statements, 1966 onward; researcher accounts"
+      ]
+    },
+    {
+      "id": "kaczynski",
+      "ring": "named",
+      "title": "EXCLUDED — Ted Kaczynski, investigated and ruled out",
+      "text": "EXCLUDED — by both the FBI and SFPD, on comparisons actually run. The Unabomber was the most credentialed suspect ever checked: a mathematics PhD who had taught at Berkeley in 1967–69, lived in the Bay Area during the murders, loved codes and bombs, and would later coerce newspapers into printing his words under threat — the closest behavioural rhyme in American crime. The FBI investigated him as a Zodiac suspect in 1996, after his arrest. He was ruled out on fingerprint and handwriting comparisons, and because he was absent from California on dates of known Zodiac activity; the gun-and-knife method also never resembled his bombing campaign. He denied any involvement and died in prison in 2023. His file is the investigation’s control experiment: when the system ran its full comparisons on a famous name, the comparisons worked — and said no.",
+      "status": "settled",
+      "sources": [
+        "FBI and SFPD investigation records, 1996"
+      ]
+    },
+    {
+      "id": "poste",
+      "ring": "claims",
+      "title": "CLAIM (2021) — Gary Francis Poste, the Case Breakers’ answer",
+      "text": "CLAIM — a private team’s identification, rejected or unanswered by every agency asked. In October 2021 the Case Breakers — a private team of some forty former law-enforcement officers, prosecutors, journalists and intelligence specialists founded by Thomas Colbert — announced that the Zodiac was Gary Francis Poste, an Air Force veteran and house painter who had been stationed at Vandenberg and died in 2018. Their evidence: photographs from Poste’s darkroom, forehead scars said to match lines in the composite sketch, anagrams of his name in the letters, and a claimed link to the Bates murder. The response was a wall: FBI San Francisco stated the case “remains open and unsolved” with no new information; Riverside PD’s spokesman rejected the Bates link outright; other agencies called the evidence entirely circumstantial. Colbert’s later claims of a partial DNA match and an FBI whistleblower remain unverified claims by the claimant. No agency has adopted the identification.",
+      "status": "contested",
+      "sources": [
+        "Case Breakers announcement, October 2021; FBI San Francisco statement, October 2021; Riverside PD response"
+      ]
+    },
+    {
+      "id": "van-best",
+      "ring": "claims",
+      "title": "CLAIM (2014) — Earl Van Best Jr., the son’s book",
+      "text": "CLAIM — a son’s memoir, dismantled by researchers within the year of its publication. Gary L. Stewart’s 2014 HarperCollins memoir The Most Dangerous Animal of All argued that his biological father, Earl Van Best Jr. (1934–1984), was the Zodiac: a resemblance to the sketch, his name supposedly recoverable from the Z13 cipher, a document examiner’s opinion that handwriting on Best’s marriage certificate matched the letters, and a scar-like mark. The dismantling: the certificate handwriting was the officiating minister’s, not Best’s; the fingerprint mark matches only if reversed; the cipher method was judged unsound; and, as Butterfield observed, a crew cut with horn-rimmed glasses was hardly a unique look in the 1960s. Stewart alleges SFPD refused to test his DNA because his mother later married an SFPD officer — an unproven allegation of cover-up that does the work evidence would otherwise have to do. Mainstream researchers reject the identification.",
+      "status": "contested",
+      "sources": [
+        "G. L. Stewart, The Most Dangerous Animal of All (2014); Butterfield’s published rebuttal"
+      ]
+    },
+    {
+      "id": "tarrance",
+      "ring": "claims",
+      "title": "CLAIM (2007) — Jack Tarrance, the stepfather’s archive",
+      "text": "CLAIM — a stepson’s archive, dismissed by law enforcement; its one professional endorsement collapsed with its examiner’s credibility. In 2007 Dennis Kaufman announced that his late stepfather, Jack Tarrance (died 2006), was the Zodiac. Kaufman produced what he called a stash: rolls of film said to depict victims, a knife, handwriting samples, and a hooded costume resembling the Berryessa hood. A document examiner, Nanette Barto, said on a Discovery Channel documentary that Tarrance’s handwriting matched the letters; the FBI’s head document examiner at Quantico later graded the comparison “inconclusive,” the FBI’s DNA testing of Kaufman’s items was likewise inconclusive in 2010, and officials dismissed the material as nonsense — the costume cruder than the one Hartnell described, the “victim” photographs unidentifiable smears. Kaufman then claimed Tarrance had also been the Black Dahlia killer, the Texarkana Phantom and the Lipstick Killer, and the claim’s credibility ended there. Tarrance’s file is the accusation economy at its most archival: real objects, real television, no comparison that ever landed.",
+      "status": "contested",
+      "sources": [
+        "Kaufman’s 2007 announcement and documentary record; FBI assessments as reported"
+      ]
+    },
+    {
+      "id": "hendrickson",
+      "ring": "claims",
+      "title": "CLAIM (2009) — Guy Ward Hendrickson, the daughter’s press conference",
+      "text": "CLAIM — a daughter’s press conference; police examined her one physical exhibit and closed the matter. In April 2009, Deborah Perez, a Southern California real-estate agent, stood before reporters in San Francisco and named her late stepfather, Guy Ward Hendrickson (died 1983), as the Zodiac. She said she had recognised him from the composite sketch on television; that as a seven-year-old she had ridden along on his crimes, embroidered his hood, and herself written the pleading Belli letter of December 1969; and she produced a pair of glasses she believed were Paul Stine’s. Police met with her, examined the glasses, and determined they were not Stine’s and the claims did not warrant further investigation. Her stepsister publicly repudiated the accusation and threatened a defamation suit; Perez had also previously claimed to be an illegitimate daughter of President Kennedy. Researcher Michael Butterfield’s account of the episode dwells on its cost: a man who in 2008 drew no search results at all became, overnight and permanently, a “Zodiac suspect” in the public record. The brain carries the claim because the claim happened — and carries its answer in the same breath, as it does for every man in this ring.",
+      "status": "contested",
+      "sources": [
+        "Perez press conference, April 2009; SFPD response; Butterfield’s account"
+      ]
+    },
+    {
+      "id": "tarbox",
+      "ring": "claims",
+      "title": "CLAIM (2009) — the confessor nobody can name",
+      "text": "CLAIM — a lawyer’s thirty-seven-year-old confidence, unverifiable by design. In 2009, retired attorney Robert Tarbox revealed that in 1972 a merchant mariner had walked into his Vallejo office, confessed in detail to being the Zodiac, and paid a fee — making the confession a privileged communication Tarbox kept secret until the client, he said, was long past prosecution’s reach; he never named the man and took the name’s protection as the point. Tarbox said he believed the confession, and he bought a full-page advertisement in the Vallejo Times-Herald arguing that the evidence cleared Arthur Leigh Allen — the mariner, on his account, was the killer, not Allen. Nothing in the claim can be checked: no name, no evidence, no second witness, and its teller had been disbarred in 1975 in an unrelated matter. It survives in the record as the case’s purest assertion — a confession with the confessor redacted by law — and the brain files it as what it is: a story told by one man about another man neither the police nor history can examine.",
+      "status": "contested",
+      "sources": [
+        "Tarbox’s 2009 advertisement and interviews"
+      ]
+    },
+    {
+      "id": "doerr",
+      "ring": "claims",
+      "title": "CANDIDACY (2022) — Paul Doerr, the fanzine man",
+      "text": "CANDIDACY — a writer’s circumstantial case, built entirely from the suspect’s own published words; never investigated by police; no forensic comparison has ever been run. Paul Doerr (1927–2007) was a North Bay man with a Vallejo post-office box, a member of the Minutemen, and a prolific fanzine publisher, named in Jarett Kobek’s 2022 book How to Find Zodiac. Kobek’s web is bibliographic: Doerr’s fanzine Pioneer printed the same ANFO bomb formula the Zodiac later used; his Tolkien fanzine published a cipher in Tolkien’s Cirth days after the Z13 arrived, and Kobek argues its solution is one of only three possible readings of the Z13; he praised the Society for Creative Anachronism, whose medieval costume world rhymes with the Berryessa hood; a 1974 letter of his, printed in full by the magazine Green Egg against his intention, hinted he had killed before; his book-sale list included a passage about headhunters collecting slaves for the afterlife — the ciphers’ own doctrine; he had urged the use of only one-cent stamps to spite the postal service, a practice the Zodiac employed on some letters; and the Halloween card’s phrase “By Fire, By Gun, By Knife, By Rope” traces to a 1952 Tim Holt comic — the reading matter of the small collector world Doerr lived in. He was forty-two in 1969 and stood five feet nine. Doerr’s daughter read the book intending to sue for libel and instead told interviewers her father had at times been violent and abusive. Kobek sent a nineteen-page summary to SFPD’s Major Crimes Division and received no response. The candidacy stands exactly there: the most literate brief ever assembled against a Zodiac suspect, resting on parallels in print — and print, in this case, has convicted no one.",
+      "status": "contested",
+      "sources": [
+        "J. Kobek, How to Find Zodiac (2022); interviews with the Doerr family"
+      ]
+    },
+    {
+      "id": "seawater",
+      "ring": "claims",
+      "title": "CLAIM (2024) — the Seawater testimony, televised",
+      "text": "CLAIM — family testimony presented in a Netflix docuseries; not a finding, and no agency has adopted it. David, Connie, and Don Seawater grew up with Arthur Leigh Allen as a father figure: their mother Phyllis was his close friend. In This Is the Zodiac Speaking (Netflix, October 2024) the siblings state that Allen took them on trips to places where Zodiac-era murders later occurred — including, they believe, the Gaviota shore and a 1966 motel trip near Riverside, from which Connie carries a memory of being unable to wake her brother after drinking juice; their inference is that Allen drugged the children and killed nearby. Connie states that in 1991 she asked Allen directly whether he was the Zodiac, and that he answered: if he told her, he would have to kill her — a remark she took at the time as a joke. David states that in 1992, near Allen’s death, Allen telephoned him in tears and, asked directly, confessed to being the Zodiac. After their mother’s death in 2017 the siblings found Allen’s letters to her, excerpted in the series. The record’s answer stands in the same point: the confession claim is one man’s uncorroborated account of a call with a man dead thirty years; the letters have had no published forensic authentication; the producers described them as material law enforcement had not reviewed, and no agency has announced any action on them. The testimony adds weight to the web. It does not move a single entry in the exclusions — and this brain wires it to both.",
+      "status": "contested",
+      "sources": [
+        "This Is the Zodiac Speaking, Netflix (October 2024); the siblings’ on-camera testimony"
+      ]
+    },
+    {
+      "id": "margolis",
+      "ring": "claims",
+      "title": "CLAIM (2025) — Marvin Margolis, the Z13 read as a name",
+      "text": "CLAIM — a codebreaker’s identification joining two famous cases; unconfirmed by every agency asked, and rejected by the man’s family. In December 2025, Alex Baber, a self-taught codebreaker who runs Cold Case Consultants of America, announced — reported by the Los Angeles Times on December 23, 2025 — that he had solved the Z13 and that it reads “Marvin Merrill,” which he says Social Security records show was an alias of Marvin Margolis (1925–1993), a World War II Navy medic who had been a suspect in Los Angeles’s 1947 Black Dahlia murder and who died in Santa Barbara in 1993. Baber’s method, by his account: AI-assisted generation of some seventy-one million candidate names, filtered against census, military and marriage records and the witness descriptions. A former NSA chief codebreaker, Ed Giorgio, was reported to have found the work sound, and the claim became a Michael Connelly podcast, Killer in the Code, and a January 2026 television documentary. In May 2026 an LAPD cold-case detective said he would examine a 1943 fingerprint card of Margolis’s that Baber’s team had obtained, and Baber states LAPD approached the family for DNA in the Dahlia case; Margolis’s family rejects the theory. The record’s answer: a thirteen-symbol cipher can be fitted to a very large number of names — the standing objection to every Z13 reading, this one included; no Zodiac agency has confirmed anything, SFPD did not respond and the FBI declined to weigh in; “could not exclude” on a 1947 package print is not a match; and Margolis was never charged with any crime. The claim is the accusation economy’s newest layer, filed as a claim.",
+      "status": "contested",
+      "sources": [
+        "Los Angeles Times, December 23, 2025; Fox News Digital reporting, 2026; Killer in the Code podcast (2025–26)"
+      ]
+    },
+    {
+      "id": "jurisdictions",
+      "ring": "investigation",
+      "title": "Five jurisdictions, no owner",
+      "text": "The case was never one investigation. Lake Herman Road and Blue Rock Springs belonged to Vallejo and Solano County; Berryessa to the Napa County Sheriff; Stine to SFPD; Bates to Riverside. The FBI supported — cryptanalysis, laboratory work, files — but the murders were state crimes and the Bureau never owned the case. The consequences were structural: the first two attacks sat unconnected in separate files for seven months until the killer himself connected them by letter; evidence, suspects, and theories accumulated in five custodies; and no single agency ever held the whole picture. The Zodiac did not defeat a manhunt so much as route around a federation.",
+      "status": "settled",
+      "sources": [
+        "Agency records across the five jurisdictions"
+      ]
+    },
+    {
+      "id": "detectives",
+      "ring": "investigation",
+      "title": "Narlow and Toschi — the men who carried it",
+      "text": "Two detectives personify the long investigation. Napa County’s Ken Narlow took the Berryessa case in 1969 and worked it until his retirement in 1987 — eighteen years on one stabbing. SFPD’s Dave Toschi (with Bill Armstrong) took Stine’s murder and filled eight filing cabinets with suspects; he told the AP in 1976 that the letters were an “ego game” and the killer a local man, “well thought of,” blending into crowds. Their tenures bracket the case’s active life — and Toschi’s ends inside this story, destroyed in 1978 by a letter he was accused, and cleared, of writing. The investigation’s memory was personal, not institutional: when the detectives went, the continuity went with them.",
+      "status": "settled",
+      "sources": [
+        "Agency records; Toschi’s AP interview, 1976"
+      ]
+    },
+    {
+      "id": "dispatch-error",
+      "ring": "investigation",
+      "title": "The dispatch error — the wrong man described",
+      "text": "The teenagers who watched Stine die described a white man. The broadcast that went out described a Black man — a dispatcher’s error, repeated into the night’s decisive minutes. Officers Fouke and Zelms, hunting a Black suspect, passed the white man walking toward the Presidio without arresting him; the search then combed the Presidio grounds for a man who, on the killer’s own account, had simply walked home through the neighbourhood. It is the case’s clearest mechanical failure: not a forensic limit or an offender’s genius, but a garbled sentence on a radio net, in the two minutes when the net mattered most.",
+      "status": "settled",
+      "sources": [
+        "SFPD records of the night of October 11–12, 1969"
+      ]
+    },
+    {
+      "id": "toschi-fall",
+      "ring": "investigation",
+      "title": "The fall of Toschi — 1978",
+      "text": "In 1976 Inspector Dave Toschi, the public face of the Zodiac hunt, began sending columnist Armistead Maupin anonymous fan letters praising the fictionalised Toschi in Maupin’s Tales of the City — signed with fictitious names, an admitted act of vanity. When the “I am back with you” letter arrived in April 1978 naming Toschi personally (“that city pig Toschi is good — but I am smarter”), Maupin saw the same margins and letterforms and reported him. Toschi was suspended from the case in July 1978 and demoted to pawn-shop detail. He denied writing any Zodiac letter — “I wrote no Zodiac letter. I don’t need another letter, it only brings me tons of extra work” — and was officially cleared of the forgery. His reputation never recovered. The case thus consumed its own lead investigator through the same medium the killer had weaponised: anonymous letters.",
+      "status": "settled",
+      "sources": [
+        "SFPD personnel record as reported, 1978; Maupin’s account; Toschi’s denials"
+      ]
+    },
+    {
+      "id": "vallejo-first",
+      "ring": "investigation",
+      "title": "Lynch and Mulanax — Vallejo’s first pass at Allen",
+      "text": "The case’s central suspect entered the file through Vallejo, and the entry was never explained. On October 6, 1969 — nine days after Berryessa, five days before Stine — Vallejo detective John Lynch, who was working the Blue Rock Springs shooting, interviewed Arthur Leigh Allen at the elementary school where he taught. Allen said he had meant to go to Lake Berryessa that day and had gone scuba diving at Salt Point instead; Lynch’s one-paragraph report never says how Allen came to his attention, and Butterfield’s history flags the omission as unexplained to this day. Two years later, after Don Cheney’s tip, Vallejo sergeant Jack Mulanax built the background file — the Navy’s other-than-honourable discharge in 1958, the 1968 teaching dismissal — gathered Allen’s handwriting from an anonymous source, sat in on the joint August 1971 interview with Toschi and Armstrong, and discovered he could not locate Lynch’s 1969 report in his own department’s files. The investigation’s most important interview was a paragraph, its origin unrecorded, its paper trail lost inside two years: the federation’s record-keeping failing at exactly the point the case would turn on for fifty years.",
+      "status": "settled",
+      "sources": [
+        "Vallejo PD reports, 1969–1971; Butterfield, Zodiac Killer Facts"
+      ]
+    },
+    {
+      "id": "fbi",
+      "ring": "investigation",
+      "title": "The FBI — the permanent supporting actor",
+      "text": "The Bureau’s role was real but bounded: its cryptanalysts worked the ciphers from 1969 (and lost the Z408 race to two schoolteachers), its laboratory handled comparisons, its files (the Vault releases) became the case’s public archive, and its Cryptanalysis and Racketeering Records Unit verified the citizens’ Z340 solution in December 2020. In October 2021 it performed the role again — declining the Case Breakers’ identification and restating that the case “remains an open and unsolved investigation.” Because the murders were never federal crimes, the FBI could assist, verify, and announce — but never own. The most famous manhunt in its files was always somebody else’s case.",
+      "status": "settled",
+      "sources": [
+        "FBI statements, 2020 and 2021; FBI Vault releases"
+      ]
+    },
+    {
+      "id": "archive",
+      "ring": "investigation",
+      "title": "The archive — files, vaults, and the public record",
+      "text": "What the public knows of this case, it knows largely from paper the state released: the FBI’s Vault file postings, agency reports obtained by researchers, the letters as published by the newspapers that received them, and court and warrant records from the Allen searches. The archive is uneven — five jurisdictions kept five standards of file, one key 1969 interview report was lost inside its own department within two years, and some custodial records remain unreleased — but it is deep enough that the modern researcher community works from substantially the same documents as the detectives did. That is the archive’s double edge: it democratised the investigation, and it fixed the accusation economy’s raw material in permanent, searchable form. Every claim in this brain can be traced to a document in it; claims that cannot be, are labelled accordingly.",
+      "status": "settled",
+      "sources": [
+        "FBI Vault; agency records as obtained and published by researchers"
+      ]
+    },
+    {
+      "id": "inactive-pulse",
+      "ring": "investigation",
+      "title": "Inactive 2004, reopened 2007 — the case’s pulse",
+      "text": "In April 2004, citing caseload pressure, SFPD marked the Zodiac case “inactive” — the closest the investigation has come to an official end. In March 2007, the year of the Fincher film, SFPD reactivated it. The California Department of Justice, the FBI, Vallejo, and the Napa and Solano sheriffs have maintained the case as open throughout. The pulse matters because it governs the evidence: inactive years are years in which envelopes are not re-tested and files are not re-read. The case’s modern advances — a cipher solved by citizens in 2020, a victim identified by DNA in 2023 — happened around the institutions as much as through them.",
+      "status": "settled",
+      "sources": [
+        "SFPD case-status record, 2004 and 2007"
+      ]
+    },
+    {
+      "id": "signal-problem",
+      "ring": "investigation",
+      "title": "The signal problem — hoaxes, impostors, and the accusation economy",
+      "text": "From the third week of the correspondence, the case drowned in its own noise: a mental patient performing the Zodiac on live television (1969); unauthenticated letters in 1974; a forged return in 1978 that destroyed the lead detective; a fake card from 1990 found in a newspaper’s files in 2007; copycat killers in New York and Japan who took the name; and a permanent public suspect economy proposing fifty to a hundred new names a year — its latest layers a private team’s televised identification in 2021, a family’s in 2024, and a codebreaker’s two-case claim in 2025, each announced to cameras, none adopted by any agency. Authentication became a discipline of its own, and investigative hours burned on forgeries are hours the real file never got. The killer designed this, deliberately or not: a persona famous enough to imitate is a smokescreen that renews itself forever.",
+      "status": "settled",
+      "sources": [
+        "The correspondence’s authentication history, 1969–2026"
+      ]
+    },
+    {
+      "id": "graysmith-effect",
+      "ring": "investigation",
+      "title": "The Graysmith effect — the case’s second author",
+      "text": "Robert Graysmith was the Chronicle’s cartoonist while the letters arrived at his newspaper. His books Zodiac (1986) and Zodiac Unmasked (2002), and David Fincher’s 2007 film drawn from them, did more than popularise the case: they selected its canon. Graysmith (writing Allen as “Robert Hall Starr” in 1986) built the public case against Arthur Leigh Allen; he originated the theory that Darlene Ferrin knew her killer; his suspect became the suspect for two generations of readers, and the film’s Allen-centred ending fixed the identification in popular culture. Researchers such as Butterfield have spent decades annotating his claims — some documented, some dramatised, some (per police) scenes that never occurred. Any honest brain of this case must wire Graysmith in as what he is: not a source about the investigation, but one of its causes.",
+      "status": "settled",
+      "sources": [
+        "Graysmith, Zodiac (1986) and Zodiac Unmasked (2002); Zodiac, dir. Fincher (2007); Butterfield’s annotations"
+      ]
+    },
+    {
+      "id": "modern-phase",
+      "ring": "investigation",
+      "title": "The modern phase — laboratories, citizens, and cameras",
+      "text": "Since 2018 the case has advanced, when it advances, on three non-police tracks. Citizens: three hobbyist cryptographers solved the Z340 in 2020 after fifty-one years of institutional failure, and the researcher community — Voigt, Butterfield, Grinell and others — now maintains the public record more actively than any agency. Laboratories: DNA identified Donna Lass’s skull in 2023, closing a fifty-three-year-old missing-person file without answering how she died; Vallejo’s genealogy attempt produced a profile that turned out, by the department’s own 2025 account, to be somebody else’s. Cameras: the Case Breakers’ 2021 announcement, Netflix’s 2024 Seawater series, and the 2025 Margolis podcast-and-documentary claim were the decade’s largest Zodiac events, and all three were claims, not results — through this brain’s authoring in late 2026, no agency has announced a new forensic finding. The pattern is the likely future: genealogy databases, re-tested envelopes, and archives, worked by a mixture of cold-case units and obsessed amateurs, while the witness generation dies. The case will be solved by a molecule or not at all.",
+      "status": "settled",
+      "sources": [
+        "The public record, 2018–2026"
+      ]
+    },
+    {
+      "id": "small-canon",
+      "ring": "theories",
+      "title": "The small canon — five dead, four attacks, full stop",
+      "text": "The conservative theory of the case: the Zodiac is exactly what the proof supports — four attacks, five dead, two wounded, letters through January 1974 — and everything beyond it (Bates, Domingos & Edwards, Johns, Lass, Radetich, the claimed thirty-seven) is inflation supplied by a lying killer, his hoaxers, and fifty years of pattern-hunger. Its strength is discipline: every element is anchored in physical proof or self-authenticating correspondence. Its weakness is that the killer’s own hand claims more (Riverside, in writing), and the desk poem’s examiner agreed with him. The small canon is less a theory than a refusal — and in a case built from claims, refusal is a position with evidence behind it.",
+      "status": "contested",
+      "sources": [
+        "The confirmed record; the attribution literature"
+      ]
+    },
+    {
+      "id": "large-canon",
+      "ring": "theories",
+      "title": "The large canon — a longer, younger killer",
+      "text": "The expansionist theory: the Zodiac began before 1968 — Domingos & Edwards in 1963 (pre-cut rope, a .22, a sheriff’s public “high degree of probability”), Bates in 1966 (the Confession letter, the desk poem, Morrill’s opinion, his own “Riverside activity” boast) — and ranged wider and longer than the confirmed map, perhaps to Tahoe (Lass) and beyond. Its exhibits are real but each is individually contested: Riverside’s 2021 hoax finding and stated position wound the Bates leg; Domingos rests on method’s resemblance; Johns and Lass on claims and a postcard. The large canon’s deepest problem is arithmetic: it makes the killer a teenager or very young man in 1963 and still writing in 1974 — possible, but a different man from the 35-to-45-year-old Fouke described in 1969.",
+      "status": "contested",
+      "sources": [
+        "The attribution literature; agency statements"
+      ]
+    },
+    {
+      "id": "stopped-force",
+      "ring": "theories",
+      "title": "Why the letters stopped I — death, prison, the asylum",
+      "text": "The commonest explanation for the silence after 1974 is that the man was removed from circulation: dead, imprisoned for another crime, or institutionalised. Each major suspect’s advocates bend his timeline into this shape — Allen was imprisoned for child molestation from 1974, the year of the last letter; Gaikowski was committed in 1971, after which the letters thinned; the pattern fits anyone whose life broke in the early seventies, which is precisely its weakness as evidence for any one of them. A stopped correspondence is a fact; every specific stopper is a story told about a suspect already chosen.",
+      "status": "contested",
+      "sources": [
+        "The suspects’ documented timelines"
+      ]
+    },
+    {
+      "id": "stopped-audience",
+      "ring": "theories",
+      "title": "Why the letters stopped II — the audience left",
+      "text": "The rival reading: nothing happened to the man; something happened to his stage. After 1971 the Chronicle printed less of him; the terror of 1969 faded into nostalgia; an offender whose crimes were half correspondence may simply have lost his readership and stopped writing the way cancelled performers stop touring. The 1974 letters support the shape — a film review, a verse quotation, a score nobody was checking any more — the persona idling. Under this theory he may have lived ordinarily for decades, which is the version the 1990 Eureka card briefly made imaginable before an examiner called it fake. The theory is unfalsifiable, and the brain marks it so: it explains the silence by the silence.",
+      "status": "contested",
+      "sources": [
+        "The correspondence’s publication history"
+      ]
+    },
+    {
+      "id": "insider",
+      "ring": "theories",
+      "title": "The insider readings — boots, bases, and Vallejo",
+      "text": "A family of profiles reads the case’s physical traces as a biography: military-style boot prints at Berryessa; an ammunition lot sold at Vandenberg Air Force Base in the Domingos file; pre-cut bindings and a knife suggesting training; Vallejo, a Navy town, as his home ground; the disciplined escape through a police search. On this reading the killer was a serviceman or ex-serviceman of the Mare Island milieu — which has been used, at various times, to decorate Allen (Navy-trained), Poste (Air Force, Vandenberg), and dozens of unnamed others. No service record has ever been tied to the crimes by a forensic comparison; the insider reading is a shape that fits the traces and has never once been cashed.",
+      "status": "contested",
+      "sources": [
+        "The scene record; the candidacy literature"
+      ]
+    },
+    {
+      "id": "ferrin-theory",
+      "ring": "theories",
+      "title": "Did Ferrin know him? — the micro-theory",
+      "text": "CONTESTED — a theory whose chief source is the case’s most partisan author. A persistent sub-theory holds that Darlene Ferrin knew her killer: Graysmith built it from interviews with her friends; a 1966 photograph shows Ferrin with an unidentified man resembling the composite; Mageau at one point said the attacker’s name was “Richard,” and a boyfriend of Ferrin’s was named Richard; Mageau elsewhere said he did not know the man. Kelleher and Van Nuys dismantle Graysmith’s version piece by piece, and the Zodiac’s letters only ever call her “the girl.” If true, the case’s centre shifts from stranger-killings to a Vallejo social circle — which is why the theory survives: it would make the case solvable by acquaintance. It has never been proven.",
+      "status": "contested",
+      "sources": [
+        "Graysmith’s books; Kelleher & Van Nuys, \"This Is the Zodiac Speaking\" (2002)"
+      ]
+    },
+    {
+      "id": "hoax-theory",
+      "ring": "theories",
+      "title": "The hoax reading — was the persona manufactured?",
+      "text": "CONTESTED — a minority position in the literature, carried because it exists and argues from the record. In The Myth of the Zodiac Killer (2014), Thomas Horan argues that the Zodiac persona was substantially a construction — that the letter-writer and the murderer may not have been the same person, and that police, press, and later authors assembled separate crimes and opportunistic correspondence into one character. The reading leans on real stresses in the record: the attacks share no single weapon; the linkage of the first two attacks is the writer’s own claim; authentication of several letters rests on handwriting opinion; and the shirt swatches, its hardest problem, it answers by proposing insider access to evidence. No agency and few researchers accept it, and the Berryessa car door — the killer’s tally written at the scene, before any letter — stands against its strong form. The brain files it as the canon’s outer sceptical bound: the claim that the case’s centre itself is an artefact.",
+      "status": "contested",
+      "sources": [
+        "T. Horan, The Myth of the Zodiac Killer (2014)"
+      ]
+    },
+    {
+      "id": "solution-road",
+      "ring": "theories",
+      "title": "The only road left — DNA and genealogy",
+      "text": "Every living line of the case converges on one instrument. Witnesses are dying; handwriting is opinion; the ciphers that remain are too short to verify; every named suspect is dead. What is left is physical: a fuller DNA profile from the envelopes or bindings, searched genealogically the way the Golden State Killer was found in 2018. Vallejo’s 2018 attempt produced a profile that turned out to be somebody else’s, and the 2002 partial profile’s provenance is disputed — so the road exists and is, for now, blocked at its first mile. The realistic assessment, shared by most current researchers: if this case is ever solved, it will be solved by a molecule and a family tree, announced in a press conference nobody can yet schedule.",
+      "status": "open",
+      "sources": [
+        "The testing record, 2002–2025; researcher consensus as published"
+      ]
+    },
+    {
+      "id": "unknown",
+      "ring": "theories",
+      "title": "What remains unknown — plainly",
+      "text": "The inventory of ignorance, without decoration. His name. His face, beyond a contested sketch and four incompatible descriptions. Whether he wrote every accepted letter, and whether anything after 1974 is his. Whether Bates, Domingos & Edwards, Johns, Lass, or Radetich are his work or his borrowings. Whether the 2002 DNA profile is even his saliva. What the Z13 and Z32 say — possibly unknowable in principle. Whether he died in 1970 or 2020. And whether the right name is sitting in the 2,500-name suspect pool, excluded by a caveat, or was never spoken to police at all. This brain leaves the space empty on purpose.",
+      "status": "open",
+      "sources": [
+        "The whole record, read for its gaps"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "faraday",
+      "to": "lake-herman",
+      "why": "Faraday was killed at the Lake Herman Road turnout; the attack point carries the scene."
+    },
+    {
+      "from": "jensen",
+      "to": "lake-herman",
+      "why": "Jensen was killed fleeing the car at Lake Herman Road; the attack point carries the scene."
+    },
+    {
+      "from": "ferrin",
+      "to": "blue-rock",
+      "why": "Ferrin died of the Blue Rock Springs shooting; the attack point carries the scene."
+    },
+    {
+      "from": "ferrin",
+      "to": "ferrin-theory",
+      "why": "The theory that Ferrin knew her killer is carried, contested, in the theories ring."
+    },
+    {
+      "from": "mageau",
+      "to": "blue-rock",
+      "why": "Mageau was shot at Blue Rock Springs and lived; the attack point carries the scene."
+    },
+    {
+      "from": "mageau",
+      "to": "descriptions",
+      "why": "His description is the first of the four that never quite agree."
+    },
+    {
+      "from": "shepard",
+      "to": "berryessa",
+      "why": "Shepard was stabbed at Lake Berryessa and died two days later; the attack point carries the scene."
+    },
+    {
+      "from": "hartnell",
+      "to": "berryessa",
+      "why": "Hartnell survived the Berryessa stabbing; the attack point carries the scene."
+    },
+    {
+      "from": "hartnell",
+      "to": "voice",
+      "why": "His account of the attacker’s manner feeds the voice point in the man ring."
+    },
+    {
+      "from": "stine-person",
+      "to": "stine-murder",
+      "why": "Stine was killed in his cab in Presidio Heights; the attack point carries the scene."
+    },
+    {
+      "from": "survivors-after",
+      "to": "mageau",
+      "why": "Mageau’s half of this point is carried in his own person point."
+    },
+    {
+      "from": "survivors-after",
+      "to": "hartnell",
+      "why": "Hartnell’s half of this point is carried in his own person point."
+    },
+    {
+      "from": "lake-herman",
+      "to": "faraday",
+      "why": "Faraday is carried as a person in the people ring."
+    },
+    {
+      "from": "lake-herman",
+      "to": "jensen",
+      "why": "Jensen is carried as a person in the people ring."
+    },
+    {
+      "from": "lake-herman",
+      "to": "ballistics",
+      "why": "The .22 used here matches no other confirmed scene’s weapon."
+    },
+    {
+      "from": "blue-rock",
+      "to": "ferrin",
+      "why": "Ferrin is carried as a person in the people ring."
+    },
+    {
+      "from": "blue-rock",
+      "to": "mageau",
+      "why": "Mageau is carried as a person in the people ring."
+    },
+    {
+      "from": "blue-rock",
+      "to": "voice",
+      "why": "The payphone call is one of three times the killer spoke to the state."
+    },
+    {
+      "from": "berryessa",
+      "to": "shepard",
+      "why": "Shepard is carried as a person in the people ring."
+    },
+    {
+      "from": "berryessa",
+      "to": "hartnell",
+      "why": "Hartnell is carried as a person in the people ring."
+    },
+    {
+      "from": "berryessa",
+      "to": "car-door",
+      "why": "Before leaving, the killer wrote his tally on Hartnell’s car door."
+    },
+    {
+      "from": "berryessa",
+      "to": "berryessa-trace",
+      "why": "Berryessa left the richest physical trace of any scene — and no match."
+    },
+    {
+      "from": "car-door",
+      "to": "berryessa",
+      "why": "The door belonged to Hartnell’s car at the Berryessa scene."
+    },
+    {
+      "from": "car-door",
+      "to": "wingwalker",
+      "why": "The walk back left the Wing Walker boot prints."
+    },
+    {
+      "from": "car-door",
+      "to": "handwriting",
+      "why": "The door is a handwriting specimen produced at a crime scene."
+    },
+    {
+      "from": "stine-murder",
+      "to": "stine-person",
+      "why": "Stine is carried as a person in the people ring."
+    },
+    {
+      "from": "stine-murder",
+      "to": "sketch",
+      "why": "The teenagers’ account produced the composite sketch."
+    },
+    {
+      "from": "stine-murder",
+      "to": "cab-prints",
+      "why": "The cab held the case’s best conventional forensic evidence."
+    },
+    {
+      "from": "stine-murder",
+      "to": "stine-letter",
+      "why": "The shirt piece arrived at the Chronicle two days later."
+    },
+    {
+      "from": "fouke",
+      "to": "dispatch-error",
+      "why": "The encounter happened because the broadcast described the wrong man."
+    },
+    {
+      "from": "fouke",
+      "to": "seven-page",
+      "why": "The killer’s own version of the stop is in the seven-page letter."
+    },
+    {
+      "from": "timeline",
+      "to": "small-canon",
+      "why": "The timeline is the small canon stated as dates."
+    },
+    {
+      "from": "timeline",
+      "to": "claimed-37",
+      "why": "Against these five dead stands the killer’s claimed thirty-seven."
+    },
+    {
+      "from": "bates",
+      "to": "bates-letters",
+      "why": "The three Bates paper trails are separated in the next point."
+    },
+    {
+      "from": "bates",
+      "to": "bates-today",
+      "why": "Riverside’s current position and the case’s status are carried there."
+    },
+    {
+      "from": "bates",
+      "to": "timex",
+      "why": "A man’s Timex watch was found beside Bates’s body."
+    },
+    {
+      "from": "bates-letters",
+      "to": "bates",
+      "why": "These papers are the bridge between Bates and the Zodiac; the murder point carries the attribution fight."
+    },
+    {
+      "from": "bates-letters",
+      "to": "handwriting",
+      "why": "The poem’s attribution rests on handwriting opinion — the era’s softest instrument."
+    },
+    {
+      "from": "bates-today",
+      "to": "bates",
+      "why": "The attribution this department rejects is carried in the Bates point."
+    },
+    {
+      "from": "bates-today",
+      "to": "sullivan",
+      "why": "The one Zodiac candidacy built on Bates collapses if Riverside is right."
+    },
+    {
+      "from": "domingos-edwards",
+      "to": "large-canon",
+      "why": "The large canon reaches back to Gaviota as its first scene."
+    },
+    {
+      "from": "domingos-edwards",
+      "to": "insider",
+      "why": "The Vandenberg ammunition lot feeds the insider readings."
+    },
+    {
+      "from": "johns",
+      "to": "little-list",
+      "why": "The written claim on Johns is in the July 24, 1970 letter."
+    },
+    {
+      "from": "johns",
+      "to": "kane",
+      "why": "Johns later picked Lawrence Kane from a lineup — the load-bearing identification of his candidacy."
+    },
+    {
+      "from": "lass",
+      "to": "pines-card",
+      "why": "The whole of the paper claim on Lass is the Peek Through the Pines card."
+    },
+    {
+      "from": "lass",
+      "to": "modern-phase",
+      "why": "The 2023 identification is the modern phase’s clearest laboratory result."
+    },
+    {
+      "from": "radetich",
+      "to": "z32",
+      "why": "The claim rides in the same letter as the Z32 cipher and the map."
+    },
+    {
+      "from": "radetich",
+      "to": "claimed-37",
+      "why": "Radetich is one of the names researchers spend the claimed thirty-seven on."
+    },
+    {
+      "from": "watson",
+      "to": "car",
+      "why": "Watson’s attacker also drove a light-coloured car."
+    },
+    {
+      "from": "watson",
+      "to": "detectives",
+      "why": "Narlow’s belief is part of his long tenure’s record."
+    },
+    {
+      "from": "claimed-37",
+      "to": "timeline",
+      "why": "The confirmed shape — five dead — is the other side of this number."
+    },
+    {
+      "from": "claimed-37",
+      "to": "exorcist",
+      "why": "The thirty-seven appears in the last accepted letter."
+    },
+    {
+      "from": "santa-rosa",
+      "to": "signal-problem",
+      "why": "Santa Rosa shows the persona’s gravity pulling other cases out of their own light."
+    },
+    {
+      "from": "santa-rosa",
+      "to": "large-canon",
+      "why": "The large canon’s outermost reach — and its clearest abandonment."
+    },
+    {
+      "from": "first-letters",
+      "to": "z408",
+      "why": "The cipher mailed in pieces is the Z408."
+    },
+    {
+      "from": "first-letters",
+      "to": "debut",
+      "why": "The chief’s doubt produced the persona’s formal debut four days later."
+    },
+    {
+      "from": "debut",
+      "to": "first-letters",
+      "why": "The debut answers the doubt the first letters met."
+    },
+    {
+      "from": "debut",
+      "to": "allen-web",
+      "why": "The flashlight detail later became the centre of Don Cheney’s tip against Allen."
+    },
+    {
+      "from": "debut",
+      "to": "name-symbol",
+      "why": "The name and symbol arrive together in this letter."
+    },
+    {
+      "from": "stine-letter",
+      "to": "shirt",
+      "why": "The swatch is the self-authenticating evidence at the case’s centre."
+    },
+    {
+      "from": "stine-letter",
+      "to": "stine-murder",
+      "why": "The letter claims the Stine murder two days after it happened."
+    },
+    {
+      "from": "belli-letter",
+      "to": "shirt",
+      "why": "The Belli letter is the second shirt-swatch letter."
+    },
+    {
+      "from": "belli-letter",
+      "to": "tv-caller",
+      "why": "Belli entered the case through the television caller two months earlier."
+    },
+    {
+      "from": "belli-letter",
+      "to": "performance",
+      "why": "Pleading or performing — the letter is the persona’s hardest text to read."
+    },
+    {
+      "from": "seven-page",
+      "to": "fouke",
+      "why": "The postscript is one side of the disputed Fouke encounter."
+    },
+    {
+      "from": "seven-page",
+      "to": "z340",
+      "why": "The Z340 cipher arrived the day before, in the Dripping Pen card."
+    },
+    {
+      "from": "tv-caller",
+      "to": "z340-solved",
+      "why": "The Z340’s plaintext comments on this broadcast."
+    },
+    {
+      "from": "tv-caller",
+      "to": "signal-problem",
+      "why": "Weill is the signal problem’s first exhibit."
+    },
+    {
+      "from": "dragon-card",
+      "to": "performance",
+      "why": "The buttons demand is the performance motive at its plainest."
+    },
+    {
+      "from": "dragon-card",
+      "to": "seven-page",
+      "why": "The bus-bomb diagram the card invokes was drawn in the seven-page letter."
+    },
+    {
+      "from": "halloween-card",
+      "to": "bates",
+      "why": "The anonymous tip to Avery is what joined Bates to the canon publicly."
+    },
+    {
+      "from": "halloween-card",
+      "to": "pines-card",
+      "why": "Avery received the Lass card five months later."
+    },
+    {
+      "from": "punch-card",
+      "to": "performance",
+      "why": "The collage is the performance motive in paper form."
+    },
+    {
+      "from": "little-list",
+      "to": "johns",
+      "why": "The July 24 letter is the written claim on the Johns ride."
+    },
+    {
+      "from": "little-list",
+      "to": "z32",
+      "why": "The radians explanation belongs to the Z32 and the Mount Diablo map."
+    },
+    {
+      "from": "little-list",
+      "to": "doctrine",
+      "why": "The afterlife torture passage extends the slaves doctrine of the ciphers."
+    },
+    {
+      "from": "la-times",
+      "to": "bates",
+      "why": "The Riverside sentence is the Bates attribution’s strongest paper."
+    },
+    {
+      "from": "la-times",
+      "to": "exorcist",
+      "why": "After this letter the silence lasts until the Exorcist letter of 1974."
+    },
+    {
+      "from": "exorcist",
+      "to": "claimed-37",
+      "why": "The final score of thirty-seven is this letter’s closing line."
+    },
+    {
+      "from": "exorcist",
+      "to": "letters-1974",
+      "why": "Three further 1974 letters sit outside the accepted canon."
+    },
+    {
+      "from": "letters-1974",
+      "to": "handwriting",
+      "why": "Post-1974 authentication is handwriting opinion and nothing else."
+    },
+    {
+      "from": "letters-1974",
+      "to": "letter-1978",
+      "why": "The next claimed letter, in 1978, did real damage."
+    },
+    {
+      "from": "letter-1978",
+      "to": "toschi-fall",
+      "why": "The letter destroyed the lead detective; his fall is carried in the investigation ring."
+    },
+    {
+      "from": "letter-1978",
+      "to": "dna-2002",
+      "why": "SFPD’s DNA work classed the 1978 letter’s DNA as not the sender’s profile."
+    },
+    {
+      "from": "eureka-card",
+      "to": "signal-problem",
+      "why": "The Eureka card is the signal problem’s latest dated exhibit."
+    },
+    {
+      "from": "eureka-card",
+      "to": "stopped-audience",
+      "why": "For a few weeks the card made the stopped-audience theory’s version imaginable."
+    },
+    {
+      "from": "pines-card",
+      "to": "lass",
+      "why": "The card is the entire paper link between the Zodiac and Donna Lass."
+    },
+    {
+      "from": "pines-card",
+      "to": "halloween-card",
+      "why": "The card was addressed to Avery, as the Halloween card had been."
+    },
+    {
+      "from": "z408",
+      "to": "hardens",
+      "why": "Two schoolteachers, not the federal cryptanalysts, solved it."
+    },
+    {
+      "from": "z408",
+      "to": "doctrine",
+      "why": "The Z408’s text is the slaves doctrine’s first statement."
+    },
+    {
+      "from": "hardens",
+      "to": "z408",
+      "why": "The Hardens solved the Z408; the cipher point carries its construction."
+    },
+    {
+      "from": "hardens",
+      "to": "cipher-community",
+      "why": "The Hardens began the citizen-solver tradition the Z340 ended in."
+    },
+    {
+      "from": "z340",
+      "to": "z340-solved",
+      "why": "The locked room opened in December 2020."
+    },
+    {
+      "from": "z340",
+      "to": "dna-2002",
+      "why": "The stamp on this card later yielded the 2002 partial DNA profile."
+    },
+    {
+      "from": "z340-solved",
+      "to": "z340-method",
+      "why": "How the cipher hid its text for fifty-one years is the next point."
+    },
+    {
+      "from": "z340-solved",
+      "to": "tv-caller",
+      "why": "“That wasn’t me on the TV show” answers the October 1969 broadcast."
+    },
+    {
+      "from": "z340-solved",
+      "to": "fbi",
+      "why": "The Bureau’s role here — verify and announce — is its permanent one."
+    },
+    {
+      "from": "z340-method",
+      "to": "z340-solved",
+      "why": "The method explains the December 2020 solution."
+    },
+    {
+      "from": "z340-method",
+      "to": "z13",
+      "why": "The Z13’s defenders and doubters both cite the Z340’s fall."
+    },
+    {
+      "from": "z340-method",
+      "to": "z32",
+      "why": "The Z32 may likewise hide a construction nobody has guessed."
+    },
+    {
+      "from": "cipher-community",
+      "to": "hardens",
+      "why": "The relay began with the Hardens in August 1969."
+    },
+    {
+      "from": "cipher-community",
+      "to": "margolis",
+      "why": "The 2025 Z13 claim is the community standard’s newest test case."
+    },
+    {
+      "from": "z13",
+      "to": "van-best",
+      "why": "The Van Best claim rests partly on a reading of the Z13."
+    },
+    {
+      "from": "z13",
+      "to": "doerr",
+      "why": "Kobek’s Doerr candidacy argues one of the Z13’s few constrained readings."
+    },
+    {
+      "from": "z13",
+      "to": "margolis",
+      "why": "The 2025 Margolis claim rests on a claimed Z13 reading."
+    },
+    {
+      "from": "z32",
+      "to": "radian-claim",
+      "why": "Gareth Penn’s radian geometry is an interpretation layered on this map."
+    },
+    {
+      "from": "z32",
+      "to": "radetich",
+      "why": "The parked-car claim in this letter is the Radetich claim."
+    },
+    {
+      "from": "radian-claim",
+      "to": "z32",
+      "why": "The radian theory glosses the Z32 and its map."
+    },
+    {
+      "from": "descriptions",
+      "to": "sketch",
+      "why": "One of these descriptions hardened into the famous sketch."
+    },
+    {
+      "from": "descriptions",
+      "to": "pool",
+      "why": "Every candidacy in the pool is measured against this spread."
+    },
+    {
+      "from": "sketch",
+      "to": "stine-murder",
+      "why": "The sketch’s source witnesses watched the Stine murder."
+    },
+    {
+      "from": "sketch",
+      "to": "descriptions",
+      "why": "The sketch is one description, frozen; the others disagree with it."
+    },
+    {
+      "from": "voice",
+      "to": "gaikowski",
+      "why": "The voice-memory match is an exhibit in the Gaikowski candidacy."
+    },
+    {
+      "from": "voice",
+      "to": "blue-rock",
+      "why": "The Vallejo call reported the Blue Rock Springs shooting."
+    },
+    {
+      "from": "performance",
+      "to": "profilers",
+      "why": "The professional profiles are largely drawn from this pattern."
+    },
+    {
+      "from": "performance",
+      "to": "belli-letter",
+      "why": "The pleading Belli letter is the performance question in its hardest form."
+    },
+    {
+      "from": "handwriting",
+      "to": "allen-exclusions",
+      "why": "Handwriting is one of the four exclusion lines against Allen."
+    },
+    {
+      "from": "handwriting",
+      "to": "bates-letters",
+      "why": "The desk poem’s attribution is a handwriting opinion and nothing more."
+    },
+    {
+      "from": "handwriting",
+      "to": "letters-1974",
+      "why": "After 1974, authentication is handwriting alone."
+    },
+    {
+      "from": "name-symbol",
+      "to": "allen-web",
+      "why": "Allen’s Zodiac-brand watch is a strand of the circumstantial web."
+    },
+    {
+      "from": "name-symbol",
+      "to": "debut",
+      "why": "The name and symbol debut together in the August 4, 1969 letter."
+    },
+    {
+      "from": "doctrine",
+      "to": "z408",
+      "why": "The doctrine’s first statement is the Z408’s text."
+    },
+    {
+      "from": "doctrine",
+      "to": "z340-solved",
+      "why": "The Z340 repeats the doctrine fifty-one years later."
+    },
+    {
+      "from": "doctrine",
+      "to": "doerr",
+      "why": "A book-sale list with the same doctrine is a strand of the Doerr candidacy."
+    },
+    {
+      "from": "profilers",
+      "to": "performance",
+      "why": "The profiles are drawn from the performance pattern."
+    },
+    {
+      "from": "profilers",
+      "to": "cheney",
+      "why": "The named suspect came from a friend’s tip — this man’s."
+    },
+    {
+      "from": "car",
+      "to": "watson",
+      "why": "The Watson attacker’s light-coloured car is part of her attribution’s pull."
+    },
+    {
+      "from": "car",
+      "to": "descriptions",
+      "why": "The car, like the face, is a pattern too loose to spend."
+    },
+    {
+      "from": "shirt",
+      "to": "stine-letter",
+      "why": "The first swatch arrived with the Stine letter."
+    },
+    {
+      "from": "shirt",
+      "to": "belli-letter",
+      "why": "The second arrived with the Belli letter."
+    },
+    {
+      "from": "cab-prints",
+      "to": "allen-exclusions",
+      "why": "The cab prints are one of the four exclusion lines against Allen."
+    },
+    {
+      "from": "cab-prints",
+      "to": "kaczynski",
+      "why": "Kaczynski was excluded in part on fingerprint comparison."
+    },
+    {
+      "from": "palm-print",
+      "to": "berryessa",
+      "why": "The print was lifted from the payphone that reported Berryessa."
+    },
+    {
+      "from": "palm-print",
+      "to": "allen-exclusions",
+      "why": "The palm print is one of the exclusion lines against Allen."
+    },
+    {
+      "from": "ballistics",
+      "to": "lake-herman",
+      "why": "The .22 at Lake Herman matches no other confirmed scene."
+    },
+    {
+      "from": "ballistics",
+      "to": "jurisdictions",
+      "why": "Separate weapons in separate counties helped keep the attacks unconnected."
+    },
+    {
+      "from": "wingwalker",
+      "to": "berryessa-trace",
+      "why": "The boot prints are part of the Berryessa trace."
+    },
+    {
+      "from": "wingwalker",
+      "to": "insider",
+      "why": "The military-issue boots feed the insider readings."
+    },
+    {
+      "from": "berryessa-trace",
+      "to": "berryessa",
+      "why": "The trace belongs to the Berryessa scene."
+    },
+    {
+      "from": "berryessa-trace",
+      "to": "pool",
+      "why": "The comparisons ran against a pool of some 2,500 names."
+    },
+    {
+      "from": "timex",
+      "to": "bates",
+      "why": "The watch belongs to the contested Bates scene."
+    },
+    {
+      "from": "envelopes",
+      "to": "dna-2002",
+      "why": "The 2002 profile was developed from these envelopes’ stamps."
+    },
+    {
+      "from": "envelopes",
+      "to": "custody",
+      "why": "The envelopes’ handling history is part of the custody problem."
+    },
+    {
+      "from": "custody",
+      "to": "jurisdictions",
+      "why": "Custody follows the federation that ran the case."
+    },
+    {
+      "from": "custody",
+      "to": "inactive-pulse",
+      "why": "The inactive years froze parts of the evidence in place."
+    },
+    {
+      "from": "dna-2002",
+      "to": "dna-caveat",
+      "why": "The objection to this profile is the next point, and it is load-bearing."
+    },
+    {
+      "from": "dna-2002",
+      "to": "allen-exclusions",
+      "why": "The DNA comparison is the heaviest line in Allen’s exclusions."
+    },
+    {
+      "from": "dna-2002",
+      "to": "cheney",
+      "why": "Cheney was also compared against the profile, and excluded as its source."
+    },
+    {
+      "from": "dna-caveat",
+      "to": "dna-2002",
+      "why": "The caveat attaches to the 2002 profile."
+    },
+    {
+      "from": "dna-caveat",
+      "to": "allen",
+      "why": "The caveat is why the Allen file never fully closes."
+    },
+    {
+      "from": "genealogy-2018",
+      "to": "vallejo-2025",
+      "why": "The sequel to this attempt arrived in September 2025."
+    },
+    {
+      "from": "genealogy-2018",
+      "to": "solution-road",
+      "why": "Genealogy is the road every living line of the case converges on."
+    },
+    {
+      "from": "vallejo-2025",
+      "to": "genealogy-2018",
+      "why": "This is the 2018 genealogy attempt’s reported outcome."
+    },
+    {
+      "from": "vallejo-2025",
+      "to": "dna-caveat",
+      "why": "The ruled-out donor is the caveat’s warning made real."
+    },
+    {
+      "from": "pool",
+      "to": "allen",
+      "why": "Of the 2,500, exactly one was publicly named by police."
+    },
+    {
+      "from": "pool",
+      "to": "signal-problem",
+      "why": "The pool’s growth is the accusation economy at work."
+    },
+    {
+      "from": "allen",
+      "to": "allen-web",
+      "why": "The circumstantial web for Allen is the next point."
+    },
+    {
+      "from": "allen",
+      "to": "allen-exclusions",
+      "why": "The record’s answer — the exclusions — is the point after."
+    },
+    {
+      "from": "allen",
+      "to": "seawater",
+      "why": "The newest layer of the web is the Seawater family’s 2024 testimony."
+    },
+    {
+      "from": "allen-web",
+      "to": "cheney",
+      "why": "The web’s first strand is Cheney’s tip; his own file is in this ring."
+    },
+    {
+      "from": "allen-web",
+      "to": "allen-exclusions",
+      "why": "Read against the exclusions, in the same breath."
+    },
+    {
+      "from": "allen-web",
+      "to": "debut",
+      "why": "The flashlight detail Cheney reported appears in the August 4, 1969 letter."
+    },
+    {
+      "from": "allen-exclusions",
+      "to": "dna-2002",
+      "why": "The DNA line of the exclusions, with its caveat attached."
+    },
+    {
+      "from": "allen-exclusions",
+      "to": "cab-prints",
+      "why": "The fingerprint line of the exclusions."
+    },
+    {
+      "from": "allen-exclusions",
+      "to": "palm-print",
+      "why": "The palm-print line of the exclusions."
+    },
+    {
+      "from": "allen-exclusions",
+      "to": "handwriting",
+      "why": "The handwriting line of the exclusions."
+    },
+    {
+      "from": "cheney",
+      "to": "allen-web",
+      "why": "Cheney’s tip is the web’s foundation strand."
+    },
+    {
+      "from": "cheney",
+      "to": "dna-2002",
+      "why": "Cheney was compared against the 2002 profile and excluded as its donor."
+    },
+    {
+      "from": "kane",
+      "to": "johns",
+      "why": "Johns’s identification of Kane is his candidacy’s first pillar."
+    },
+    {
+      "from": "kane",
+      "to": "lass",
+      "why": "The Sahara Tahoe workplace link is his candidacy’s second pillar."
+    },
+    {
+      "from": "gaikowski",
+      "to": "voice",
+      "why": "The voice-memory match is this candidacy’s signature exhibit."
+    },
+    {
+      "from": "gaikowski",
+      "to": "dna-2002",
+      "why": "The test never run on Gaikowski is a comparison to this profile."
+    },
+    {
+      "from": "sullivan",
+      "to": "bates",
+      "why": "Sullivan’s candidacy hangs entirely from the Bates attribution."
+    },
+    {
+      "from": "sullivan",
+      "to": "bates-today",
+      "why": "Riverside’s current position removes the candidacy’s foundation."
+    },
+    {
+      "from": "kaczynski",
+      "to": "cab-prints",
+      "why": "Fingerprint comparison was one of the tests that excluded him."
+    },
+    {
+      "from": "kaczynski",
+      "to": "handwriting",
+      "why": "Handwriting comparison was another."
+    },
+    {
+      "from": "poste",
+      "to": "bates",
+      "why": "The claim’s Bates link was rejected by the department that owns Bates."
+    },
+    {
+      "from": "poste",
+      "to": "wingwalker",
+      "why": "The claim cited the Berryessa boot print, as candidacies do."
+    },
+    {
+      "from": "van-best",
+      "to": "z13",
+      "why": "The claim’s cipher leg is a reading of the Z13."
+    },
+    {
+      "from": "van-best",
+      "to": "sketch",
+      "why": "The resemblance leg is the sketch, again."
+    },
+    {
+      "from": "tarrance",
+      "to": "signal-problem",
+      "why": "Tarrance is the accusation economy’s archival exhibit."
+    },
+    {
+      "from": "hendrickson",
+      "to": "belli-letter",
+      "why": "The claim includes authorship of this letter by a seven-year-old."
+    },
+    {
+      "from": "hendrickson",
+      "to": "sketch",
+      "why": "The recognition that launched the claim was of the sketch."
+    },
+    {
+      "from": "tarbox",
+      "to": "allen",
+      "why": "The claim’s practical function was to argue Allen’s innocence."
+    },
+    {
+      "from": "doerr",
+      "to": "z13",
+      "why": "The Cirth cipher argument is the candidacy’s cipher leg."
+    },
+    {
+      "from": "doerr",
+      "to": "doctrine",
+      "why": "The slaves-for-the-afterlife passage is the candidacy’s doctrine leg."
+    },
+    {
+      "from": "seawater",
+      "to": "allen-web",
+      "why": "The testimony adds strands to the Allen web."
+    },
+    {
+      "from": "seawater",
+      "to": "allen-exclusions",
+      "why": "It moves nothing in the exclusions."
+    },
+    {
+      "from": "margolis",
+      "to": "z13",
+      "why": "The claim stands or falls on a reading of this thirteen-character box."
+    },
+    {
+      "from": "margolis",
+      "to": "cipher-community",
+      "why": "The citizen solvers’ verdict discipline is the standard this claim must meet."
+    },
+    {
+      "from": "margolis",
+      "to": "signal-problem",
+      "why": "The claim arrived by podcast and documentary — the modern signal path."
+    },
+    {
+      "from": "jurisdictions",
+      "to": "custody",
+      "why": "The federation’s evidence custody is the custody problem."
+    },
+    {
+      "from": "jurisdictions",
+      "to": "fbi",
+      "why": "The Bureau’s bounded role is its own point."
+    },
+    {
+      "from": "detectives",
+      "to": "toschi-fall",
+      "why": "Toschi’s destruction is carried in its own point."
+    },
+    {
+      "from": "detectives",
+      "to": "watson",
+      "why": "Narlow’s Watson belief belongs to his tenure’s record."
+    },
+    {
+      "from": "dispatch-error",
+      "to": "fouke",
+      "why": "The error is the frame of the Fouke encounter."
+    },
+    {
+      "from": "toschi-fall",
+      "to": "letter-1978",
+      "why": "The letter that felled him is set aside as a forgery."
+    },
+    {
+      "from": "toschi-fall",
+      "to": "detectives",
+      "why": "Toschi’s tenure is carried in the detectives point."
+    },
+    {
+      "from": "vallejo-first",
+      "to": "allen",
+      "why": "This is how the central candidacy entered the file."
+    },
+    {
+      "from": "vallejo-first",
+      "to": "cheney",
+      "why": "Cheney’s tip reached Mulanax two years after Lynch’s interview."
+    },
+    {
+      "from": "fbi",
+      "to": "z340-solved",
+      "why": "The Bureau verified and announced the Z340 solution."
+    },
+    {
+      "from": "fbi",
+      "to": "archive",
+      "why": "The Vault releases are the public archive’s spine."
+    },
+    {
+      "from": "archive",
+      "to": "vallejo-first",
+      "why": "The lost Lynch report is the archive’s most consequential gap."
+    },
+    {
+      "from": "archive",
+      "to": "signal-problem",
+      "why": "The same archive feeds the accusation economy."
+    },
+    {
+      "from": "inactive-pulse",
+      "to": "custody",
+      "why": "The inactive years froze evidence in place."
+    },
+    {
+      "from": "inactive-pulse",
+      "to": "modern-phase",
+      "why": "The modern advances happened around the pulse."
+    },
+    {
+      "from": "signal-problem",
+      "to": "tv-caller",
+      "why": "The first impostor arrived within three months."
+    },
+    {
+      "from": "signal-problem",
+      "to": "pool",
+      "why": "The suspect pool is the signal problem counted."
+    },
+    {
+      "from": "graysmith-effect",
+      "to": "allen-web",
+      "why": "The web is substantially Graysmith’s assembly."
+    },
+    {
+      "from": "graysmith-effect",
+      "to": "ferrin-theory",
+      "why": "The Ferrin-knew-him theory is Graysmith’s construction."
+    },
+    {
+      "from": "modern-phase",
+      "to": "vallejo-2025",
+      "why": "The genealogy attempt’s outcome is the modern phase’s hardest fact."
+    },
+    {
+      "from": "modern-phase",
+      "to": "lass",
+      "why": "The Lass identification is its clearest laboratory result."
+    },
+    {
+      "from": "modern-phase",
+      "to": "margolis",
+      "why": "The 2025 claim is its newest camera event."
+    },
+    {
+      "from": "small-canon",
+      "to": "timeline",
+      "why": "The small canon stated as dates is the timeline point."
+    },
+    {
+      "from": "small-canon",
+      "to": "large-canon",
+      "why": "The rival reading is the large canon."
+    },
+    {
+      "from": "large-canon",
+      "to": "domingos-edwards",
+      "why": "Gaviota is the large canon’s earliest exhibit."
+    },
+    {
+      "from": "large-canon",
+      "to": "bates",
+      "why": "Bates is its central exhibit, and its most damaged."
+    },
+    {
+      "from": "stopped-force",
+      "to": "stopped-audience",
+      "why": "The rival explanation needs no stopper at all."
+    },
+    {
+      "from": "stopped-force",
+      "to": "allen",
+      "why": "Allen’s 1974 imprisonment is the shape’s most-used fit."
+    },
+    {
+      "from": "stopped-audience",
+      "to": "exorcist",
+      "why": "The idling persona is visible in the last accepted letter."
+    },
+    {
+      "from": "stopped-audience",
+      "to": "eureka-card",
+      "why": "The Eureka card briefly made this theory’s version imaginable."
+    },
+    {
+      "from": "insider",
+      "to": "wingwalker",
+      "why": "The boots are the insider reading’s first exhibit."
+    },
+    {
+      "from": "insider",
+      "to": "domingos-edwards",
+      "why": "The Vandenberg ammunition lot is its second."
+    },
+    {
+      "from": "ferrin-theory",
+      "to": "ferrin",
+      "why": "The theory is about Ferrin; her person point carries what the record supports."
+    },
+    {
+      "from": "ferrin-theory",
+      "to": "graysmith-effect",
+      "why": "The theory’s author is the case’s second author."
+    },
+    {
+      "from": "hoax-theory",
+      "to": "car-door",
+      "why": "The car-door tally is the hoax reading’s hardest exhibit."
+    },
+    {
+      "from": "hoax-theory",
+      "to": "ballistics",
+      "why": "The unshared weapons are one of its premises."
+    },
+    {
+      "from": "hoax-theory",
+      "to": "small-canon",
+      "why": "The hoax reading sits beyond even the small canon’s scepticism."
+    },
+    {
+      "from": "solution-road",
+      "to": "genealogy-2018",
+      "why": "The road’s first mile is the 2018 attempt and its 2025 sequel."
+    },
+    {
+      "from": "solution-road",
+      "to": "dna-caveat",
+      "why": "The road is blocked partly by the caveat."
+    },
+    {
+      "from": "unknown",
+      "to": "pool",
+      "why": "The pool may or may not contain the name."
+    },
+    {
+      "from": "unknown",
+      "to": "z13",
+      "why": "Two of the unknowns are thirteen and thirty-two characters long."
+    },
+    {
+      "from": "core",
+      "to": "faraday",
+      "why": "The core claim begins with the people: the first victim, a seventeen-year-old on a Friday-night date."
+    },
+    {
+      "from": "core",
+      "to": "lake-herman",
+      "why": "The first confirmed attack: the murders were separate until the killer connected them himself."
+    },
+    {
+      "from": "core",
+      "to": "bates",
+      "why": "The penumbra’s largest fight: an attribution the owning department now rejects."
+    },
+    {
+      "from": "core",
+      "to": "first-letters",
+      "why": "The hinge of the case: two shootings become a named phenomenon in the mail."
+    },
+    {
+      "from": "core",
+      "to": "z408",
+      "why": "The first cipher: it promised his identity and delivered his doctrine."
+    },
+    {
+      "from": "core",
+      "to": "descriptions",
+      "why": "The man as the witnesses left him: four descriptions that never quite agree."
+    },
+    {
+      "from": "core",
+      "to": "shirt",
+      "why": "The gold-standard evidence: possession of the shirt could belong only to the man in the cab."
+    },
+    {
+      "from": "core",
+      "to": "allen",
+      "why": "The one man police ever named — and the file the whole argument turns on."
+    },
+    {
+      "from": "core",
+      "to": "margolis",
+      "why": "The newest claim layer: a 2025 reading of the Z13, unconfirmed by every agency asked."
+    },
+    {
+      "from": "core",
+      "to": "jurisdictions",
+      "why": "The investigation’s shape: five jurisdictions, no owner."
+    },
+    {
+      "from": "core",
+      "to": "unknown",
+      "why": "The frontier: the inventory of what the record does not hold, left empty on purpose."
+    }
+  ],
+  "genesis_sha256": "50384f1883303286040625a2fbed92c83497fd43e8ea2117392089756ca64e74",
+  "patches": []
+}
