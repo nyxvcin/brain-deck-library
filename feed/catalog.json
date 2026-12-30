@@ -90,6 +90,28 @@
    },
    "patches": [],
    "blurb": "A sphere brain on evolution: the question before Darwin and the deep time it required; a voyage, a sketch, and a twenty-year wait; the book of 1859 and the mechanism it named; the missing machinery of heredity and the synthesis that supplied it; the molecule’s testimony — clocks, fusions, captured viruses; the fossil staircase and its five great endings; the human branch, told without a ladder; evolution watched in real time, in moths, finches, flasks, and lizards; the widening river of evo-devo and borrowed genes; the makers; and the frontier that is still open."
+  },
+  {
+   "brain_id": "ed1571fe-6283-4c05-9111-ff96e0b73bc8",
+   "title": "Philosophy: The Big Questions",
+   "file": "philosophy.sbf2.brain",
+   "bytes": 202731,
+   "points": 138,
+   "synapses": 291,
+   "rings": 11,
+   "editions": 1,
+   "genesis_sha256": "98196ff30e78b8148ce9cea4ba06cb675b7a33d72157a005be25cb3b481c36c8",
+   "head_sha256": "98196ff30e78b8148ce9cea4ba06cb675b7a33d72157a005be25cb3b481c36c8",
+   "file_sha256": "bd542eab5659ab75128cc11c0c46fcb7e9914f4fae2895c068543562ad451f24",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "8s+Ur3H+/PUkxYNsCdys5APeDIAl5uKxiEMXoRkjBCZ8HoFLRHIjGqJeFDYX9DghF4Gwyw8uxDbfC9FbP7gqAw=="
+   },
+   "patches": [],
+   "blurb": "A sphere brain on philosophy: the questions that have outlived every answer offered to them in twenty-five centuries. What is real — the river that stays by flowing, the emptiness of things that stand alone, the one substance and the scraping of Ockham’s borrowed razor. What can we know — the cave and the white paper, the demon and the butterfly, and the three pages in 1963 that broke the definition of knowledge itself. What is a mind, and who is asking — the floating man, the bundle of perceptions, the room that seems to understand Chinese. What is good, and what is justice — flourishing and duty, the pond and the trolley, desert’s island and the restorative lens that asks who was harmed. What is beauty, and whether life has meaning — the standard of taste, the relish of rasa, the weathering of wabi-sabi; Sisyphus imagined happy, the useless tree standing in the sun. Every position is stated at its strongest, every disagreement is carried openly as contested, and the questions no one has answered are left standing in the frontier, where they belong. Open it anywhere; the rings are the questions, and the questions are the invitation."
   }
  ]
 }
