@@ -112,6 +112,28 @@
    },
    "patches": [],
    "blurb": "A sphere brain on philosophy: the questions that have outlived every answer offered to them in twenty-five centuries. What is real — the river that stays by flowing, the emptiness of things that stand alone, the one substance and the scraping of Ockham’s borrowed razor. What can we know — the cave and the white paper, the demon and the butterfly, and the three pages in 1963 that broke the definition of knowledge itself. What is a mind, and who is asking — the floating man, the bundle of perceptions, the room that seems to understand Chinese. What is good, and what is justice — flourishing and duty, the pond and the trolley, desert’s island and the restorative lens that asks who was harmed. What is beauty, and whether life has meaning — the standard of taste, the relish of rasa, the weathering of wabi-sabi; Sisyphus imagined happy, the useless tree standing in the sun. Every position is stated at its strongest, every disagreement is carried openly as contested, and the questions no one has answered are left standing in the frontier, where they belong. Open it anywhere; the rings are the questions, and the questions are the invitation."
+  },
+  {
+   "brain_id": "7afe39aa-4295-4507-bbb3-4a8902509af8",
+   "title": "The Weather",
+   "file": "the-weather.sbf2.brain",
+   "bytes": 188046,
+   "points": 151,
+   "synapses": 246,
+   "rings": 12,
+   "editions": 1,
+   "genesis_sha256": "9e859f1a563e1edb9b5f148f50639589fd23b65bb4288dd36cbd484b2e5a3054",
+   "head_sha256": "9e859f1a563e1edb9b5f148f50639589fd23b65bb4288dd36cbd484b2e5a3054",
+   "file_sha256": "d676c17a0d8072595369b1c1ff8deeada123de9a30e62d965e86b7080df7be7d",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "G5dwHfJXahL9W2LfsywHW0tYpR1GNdIjLOTtBG1ppT3tVrPwNaOfjZYq0SlBbJZJH8XG/BvrS72GRS+hdZEMCQ=="
+   },
+   "patches": [],
+   "blurb": "This brain is an invitation to look up. Inside it you will find the whole machinery of the sky, told as one connected story: what air is and how it is stacked; why it moves in belts, rivers, and fronts; how its water becomes cloud, rain, hail, and snow; how storms are born, spin, and die; how people learned first to read the sky by eye and rhyme, then to measure it, and finally to compute it; what the verified extremes of weather are — and which famous records did not survive checking; and where, at the end, weather hands over to climate, and knowledge hands over to honest uncertainty. Every point can be read alone, but the sphere is the argument: one sky, one system, endlessly turning. Start anywhere. The weather will meet you there."
   }
  ]
 }
