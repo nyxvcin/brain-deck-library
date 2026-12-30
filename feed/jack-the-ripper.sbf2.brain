@@ -1,0 +1,2487 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "bed1a8df-ffdf-4bbe-9c56-1bdbda9019f8",
+  "title": "Jack the Ripper",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "The Metropolitan Police Whitechapel Murders file at The National Archives (MEPO 3/140–142) and the Home Office file (HO 144/221): inquests, reports, correspondence",
+      "The officers’ own memoranda and memoirs — Macnaghten (1894, 1914), Anderson (1910), Swanson’s marginalia (surfaced 1987), Dew (1938) — each treated as a claim by its author, not a finding",
+      "The Casebook: Jack the Ripper archive’s transcriptions of the primary documents, inquests and press",
+      "Standard modern record: Evans & Skinner, The Ultimate Jack the Ripper Sourcebook (2000); Sugden, The Complete History of Jack the Ripper (1994); Begg, Jack the Ripper: The Facts (2004); Rubenhold, The Five (2019)",
+      "The forensic sequel: Louhelainen & Miller, Journal of Forensic Sciences 65(1) (2019), its published critiques, and the journal’s Expression of Concern (12 August 2024)",
+      "Research base: the Elsewhere case book for this subject (the live mystery-brains edition), corroborated and refreshed against the sources above"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the case: the police file and inquest record first, memoirs as claims, modern scholarship named per point. The victims are carried first, as people; the killer is the unknown. Contested items carry their status openly — a candidacy, a disputed attribution, a contested figure is filed as contested, with the rival readings named; unknowns are filed as open. No suspect is presented as identified; no private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "jEafM5ascp2stKeVrm1HpurRX+wZnokMHH+2cL+vp4lRIi/E/l2WTlJ94qQBWhRNj6ehUJYK0DAdyo5Gi3etCg=="
+  },
+  "preamble": "A sphere brain on the Whitechapel murders of 1888–91: a parish of the poor and the eleven killings of the police file; the women first — their lives, their work, and the fourpence-a-night arithmetic that put them in the street; the evidence the scenes actually left, and the absences that define it; the hunt — two police forces, bloodhounds, handbills, and the paper that did not survive; the letters that named a killer who may never have written; the suspects, every one a candidacy wired to the evidence for and against; and the open record — why the case endures, what the DNA claims do and do not show, and the questions that remain, a hundred and thirty-eight years on, exactly as open as the file left them.",
+  "core": {
+    "id": "core",
+    "title": "The case — one breath",
+    "text": "In the autumn of 1888, in the poorest quarter of London’s East End, five women — Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes and Mary Jane Kelly — were killed over ten weeks, their throats cut, most of them mutilated after death; the police file around them held eleven murders in all, and no one was ever charged with any of the five. Two police forces hunted; a name arrived in a letter the police themselves came to believe a journalist had written; and the trail of paper — inquests, memoranda, marginalia — outlived every witness. A century and more later the case stands exactly where the record leaves it: the women documented, the evidence thin and partly destroyed, every suspect a candidacy, and the central question — who — unanswered. This brain holds the record whole: the women as people first, the evidence as it survives, the hunt as it was run, the letters as the artefacts they are, and every accusation labelled with the evidence for it, the evidence against it, and the silence where the record ends."
+  },
+  "rings": [
+    {
+      "id": "timeline",
+      "name": "THE AUTUMN"
+    },
+    {
+      "id": "victims",
+      "name": "THE WOMEN"
+    },
+    {
+      "id": "evidence",
+      "name": "EVIDENCE"
+    },
+    {
+      "id": "investigation",
+      "name": "THE INVESTIGATION"
+    },
+    {
+      "id": "letters",
+      "name": "THE LETTERS"
+    },
+    {
+      "id": "suspects",
+      "name": "SUSPECTS"
+    },
+    {
+      "id": "theories",
+      "name": "THE OPEN RECORD"
+    }
+  ],
+  "memories": [
+    {
+      "id": "t-whitechapel",
+      "ring": "timeline",
+      "title": "A parish of the poor",
+      "text": "Whitechapel and Spitalfields in 1888: over two hundred common lodging houses sleeping some eight thousand people a night, a bed fourpence, paid in advance. Charles Booth’s survey coloured the district “very poor” and “semi-criminal”; in October the Metropolitan Police counted 62 brothels and 1,200 women working as prostitutes in Whitechapel alone. Casual work — charring, sewing, crochet, flower-selling, hop-picking in season — paid in pennies, and drink runs through every account of the district’s nights. It was here, among the lodging houses of Flower and Dean Street, Thrawl Street and Dorset Street, that the Metropolitan Police opened the file they called the Whitechapel Murders — eleven killings between April 1888 and February 1891. This brain follows the file, and the five women at its heart.",
+      "status": "settled",
+      "sources": [
+        "Charles Booth, Life and Labour of the People in London (survey from 1886); Metropolitan Police returns, October 1888; the Whitechapel Murders file, MEPO 3/140–142, The National Archives"
+      ]
+    },
+    {
+      "id": "t-prefile",
+      "ring": "timeline",
+      "title": "Before the file — Millwood and Wilson",
+      "text": "The Whitechapel file opens on 3 April 1888, but the year’s violence against women in the same streets began earlier. On 25 February 1888 Annie Millwood, a widow of 38 lodging at 8 White’s Row, Spitalfields, was admitted to the Whitechapel workhouse infirmary stabbed repeatedly in the legs and lower body with a clasp knife by a stranger she said she did not know. She recovered, was discharged on 21 March, and collapsed and died ten days later; Coroner Baxter’s inquest returned natural causes — a ruptured pulmonary artery — and formally separated her death from the attack. On 28 March Ada Wilson, a seamstress of 39 at 19 Maidman Street, Mile End, opened her door at half past midnight to a man of about thirty, sunburnt-faced and fair-moustached, who forced his way in, demanded money, and stabbed her twice in the throat when she refused. Neighbours chased him and lost him; Wilson lived, and described him. Neither attack entered the police file, and neither woman died of her wounds. Whether they belong to this case at all is a question the record cannot settle: a killer learning his trade, or a violent district being violent, months before it had a name.",
+      "status": "open",
+      "sources": [
+        "Inquest and press record for Millwood and Wilson, February–March 1888, as transcribed in the Casebook archive"
+      ]
+    },
+    {
+      "id": "t-smith",
+      "ring": "timeline",
+      "title": "Emma Smith — the file opens",
+      "text": "In the small hours of Tuesday 3 April 1888, Emma Elizabeth Smith, 45, a widow lodging at 18 George Street, was robbed and assaulted at the junction of Osborn Street and Brick Lane. She walked home and told the lodging-house deputy she had been attacked by two or three men, one of them a teenager; she would say no more. At the London Hospital her injuries were found to be grave — beaten, an ear cut, and an internal injury that ruptured the peritoneum. She died of peritonitis the next morning. The police learned of the case only on 6 April, from the newspapers. Her inquest returned wilful murder by persons unknown. The file opens with her — but her own account describes a gang, and her death is generally not laid to the hand the file would later hunt.",
+      "status": "settled",
+      "sources": [
+        "Emma Smith inquest, April 1888; London Hospital record; MEPO 3/140"
+      ]
+    },
+    {
+      "id": "t-tabram",
+      "ring": "timeline",
+      "title": "Martha Tabram — George Yard",
+      "text": "Martha Tabram, 39, spent the bank-holiday evening of 6 August 1888 drinking with a friend and two soldiers; toward midnight she went with one of them toward George Yard. At about two, a constable questioned a young Grenadier Guardsman loitering there, who said he was waiting for a friend who had “gone off with a girl.” At a quarter to five a labourer found Tabram dead on the first-floor landing of George Yard Buildings — stabbed thirty-nine times. The surgeon, Dr Killeen, thought most wounds came from an ordinary knife, but one through the breastbone needed a dagger or bayonet. Identification parades at the Tower and Wellington Barracks cleared every soldier picked out. No one was ever charged — and the method, stabbing without a cut throat, is why the canon later excluded her.",
+      "status": "settled",
+      "sources": [
+        "Martha Tabram inquest, August 1888; Dr Killeen’s evidence; MEPO 3/140"
+      ]
+    },
+    {
+      "id": "t-nichols",
+      "ring": "timeline",
+      "title": "Mary Ann Nichols — Buck’s Row",
+      "text": "Friday 31 August 1888. Turned away from her Thrawl Street lodging house at half past two for want of fourpence — “I’ll soon get my doss money. See what a jolly bonnet I’ve got now” — Mary Ann Nichols, 43, was found dead at about 3:40 in Buck’s Row, in front of a stable gateway, by two carmen on their way to work. Her throat had been cut twice and her abdomen cut after death; no organ was taken. Dr Llewellyn was called from Whitechapel Road; Coroner Baxter opened her inquest the next day and, by its end, expressly separated her death from Smith’s and Tabram’s. She is the first of the five the record would come to call canonical — the point where the file becomes a hunt for one hand.",
+      "status": "settled",
+      "sources": [
+        "Mary Ann Nichols inquest, September 1888; MEPO 3/140"
+      ]
+    },
+    {
+      "id": "t-chapman",
+      "ring": "timeline",
+      "title": "Annie Chapman — Hanbury Street",
+      "text": "Saturday 8 September 1888. Annie Chapman, 47, ill with lung disease and short of her bed money, left Crossingham’s in Dorset Street in the small hours telling the watchman she would not be long. She was found just before six in the back yard of 29 Hanbury Street, her throat cut, her abdomen opened, her uterus taken. Dr Phillips, who saw her at 6:30, judged she had been dead at least two hours and that the work showed anatomical knowledge; three witnesses — a man on the yard steps at 4:50 who saw no body, a neighbour who heard a voice and a fall against the fence, a woman who saw Chapman talking with a man at 5:30 — put her death an hour later. The inquest never reconciled the two clocks. The “Leather Apron” panic was at its height; the hunt doubled.",
+      "status": "settled",
+      "sources": [
+        "Annie Chapman inquest, September 1888 (five sittings); Dr Phillips’s evidence; MEPO 3/140"
+      ]
+    },
+    {
+      "id": "t-stride",
+      "ring": "timeline",
+      "title": "Elizabeth Stride — Berner Street",
+      "text": "Sunday 30 September 1888, about one in the morning. Louis Diemschutz, steward of the International Working Men’s Educational Club at 40 Berner Street, drove his pony and cart into Dutfield’s Yard and found Elizabeth Stride, 44, on the ground by the wall, her throat cut, the blood still flowing, a packet of cachous still in her hand — and no other wound. She had been seen in the street through the evening: with a man outside the Bricklayers’ Arms, at the Queen’s Head, and — on Israel Schwartz’s account, given that evening — thrown to the ground at the yard gate at 12:45 by a man who called out a slur to a second man across the street. Stride’s is the only canonical death with one wound and nothing after it, and everything about the night turns on why.",
+      "status": "settled",
+      "sources": [
+        "Elizabeth Stride inquest, October 1888; Dr Blackwell’s evidence; Swanson’s report of 19 October 1888, MEPO 3/140"
+      ]
+    },
+    {
+      "id": "t-eddowes",
+      "ring": "timeline",
+      "title": "Catherine Eddowes — Mitre Square",
+      "text": "The same night, three quarters of an hour later and three quarters of a mile west. Catherine Eddowes, 46, had spent the evening in a City police cell at Bishopsgate, arrested drunk in Aldgate High Street, giving her name as “Nothing.” Released at one o’clock as sober, she turned left toward Aldgate — away from home. At 1:35 Joseph Lawende and two companions passed a man and a woman talking at the Church Passage entrance to Mitre Square; Lawende would later identify the woman’s clothing as Eddowes’s. PC Edward Watkins, who had walked the square at 1:30 and found it empty, returned at 1:44 and found her body in its south-west corner: throat cut, abdomen opened, a kidney and most of her uterus taken, her face cut. Fourteen minutes, in a patrolled square, in a second police force’s territory.",
+      "status": "settled",
+      "sources": [
+        "Catherine Eddowes inquest (City), October 1888; PC Watkins’s and Dr Brown’s evidence; City of London Police record"
+      ]
+    },
+    {
+      "id": "t-double-event",
+      "ring": "timeline",
+      "title": "The double event",
+      "text": "Two women dead within the hour, in two jurisdictions, is the night the case became a sensation — and the night its most consequential assumption was laid down. The standing explanation joins the two scenes with one man: interrupted at Berner Street — Diemschutz’s pony arriving at the one moment that saved Stride’s body from what the others suffered — the killer crossed into the City and completed his work in Mitre Square, then carried a piece of Eddowes’s apron east into Whitechapel and left it under a chalked sentence in Goulston Street. The alternative is in the record too: Dr Phillips held Stride’s wound showed “very great dissimilarity” to Chapman’s, the work of a different and shorter knife, and Schwartz’s account may describe a street assault by another man entirely. If the second reading is right, the night’s architecture collapses into coincidence, and half the case’s famous evidence detaches from the other half. The record does not settle it; the brain wires the night to both readings.",
+      "status": "contested",
+      "sources": [
+        "Swanson’s report of 19 October 1888; Dr Phillips’s evidence at the Stride inquest; the Eddowes inquest record"
+      ]
+    },
+    {
+      "id": "t-kelly",
+      "ring": "timeline",
+      "title": "Mary Jane Kelly — Miller’s Court",
+      "text": "Friday 9 November 1888, Lord Mayor’s Day. Mary Jane Kelly, about 25, was found at a quarter to eleven in the morning on the bed of her own room — 13 Miller’s Court, off Dorset Street, the only one of the five killed indoors. The rent collector saw her through the broken window pane; she was six weeks behind on the rent. The room stayed locked until half past one, partly in expectation of bloodhounds that never came, and was then forced. She had been killed by a cut throat; what followed was the most extensive mutilation of the series, done at leisure behind a bolted door, and her heart was absent. Five weeks of quiet had preceded her death. After her, in the canon’s telling, the series stops.",
+      "status": "settled",
+      "sources": [
+        "Mary Jane Kelly inquest, 12 November 1888; Dr Bond’s post-mortem report; MEPO 3/140"
+      ]
+    },
+    {
+      "id": "t-farmer",
+      "ring": "timeline",
+      "title": "Annie Farmer — the attack that may not have been",
+      "text": "Wednesday 21 November 1888, two days after Kelly’s burial. Annie Farmer, 40, took a man she said she had known for a year to a double bed at Satchell’s lodging house, 19 George Street — the house Martha Tabram had lodged in. Two hours later the man ran out with blood on his hands and face, shouting at two cokemen as he passed; Farmer came down with her throat cut and bleeding, crying that Jack the Ripper had attacked her. The press had a new Ripper crime by evening. The police did not: her wound was superficial, seemingly made with a blunt blade, and coins were found hidden in her mouth. The police reading — never put to her in court, and never withdrawn by her — was that a theft discovered had become a staged cry of “murder” to cover her escape. The man never came forward to clear his name, and Farmer never recanted. The episode is carried here as the record holds it: an attack of some kind, on the file’s edge, doubted by the officers who examined it.",
+      "status": "contested",
+      "sources": [
+        "Press record of 21–24 November 1888 (The Times; Munster News, 24 November 1888), Casebook archive transcriptions; police scepticism as reported"
+      ]
+    },
+    {
+      "id": "t-mylett",
+      "ring": "timeline",
+      "title": "Rose Mylett — murder or accident",
+      "text": "Thursday 20 December 1888. Rose Mylett, 29, was found in Clarke’s Yard off Poplar High Street at a quarter past four in the morning, still warm, her clothes undisturbed, no sign of struggle. The divisional surgeon found a cord-like mark around her neck and concluded strangulation by another person. Robert Anderson believed she had accidentally choked herself on the stiff collar of her dress while drunk; Commissioner Monro agreed, and Dr Bond, called in by Anderson, agreed with them. Coroner Baxter told the jury the medical evidence of murder was strong, and the jury returned wilful murder — on which verdict she sits in the file. Whether Mylett was murdered at all is contested in the record itself. No authority in the record lays her death to the Ripper.",
+      "status": "contested",
+      "sources": [
+        "Rose Mylett inquest, December 1888–January 1889; correspondence of Anderson, Monro and Bond in the Home Office file"
+      ]
+    },
+    {
+      "id": "t-mckenzie",
+      "ring": "timeline",
+      "title": "Alice McKenzie — Castle Alley",
+      "text": "Wednesday 17 July 1889, eight months after Kelly. Alice McKenzie, about 40, known as Clay Pipe Alice, was found in Castle Alley just before one in the morning, her throat cut, her skirts raised, a long shallow wound below her left breast and scratches toward her genitals — the pattern of the autumn, in a smaller hand. Beat constables had passed the alley minutes apart; rain that began at 12:45 left the pavement beneath her dry, fixing her death within about twenty minutes. Dr Bond examined her and told Anderson he believed it a Ripper murder; Commissioner Monro inclined the same way. Dr Phillips and Inspector Abberline held the wounds different in character and insufficiently severe. A late Ripper murder, or a copycat staged to deflect suspicion — the file’s own officers split, and the record keeps their split.",
+      "status": "contested",
+      "sources": [
+        "Alice McKenzie inquest, July 1889; reports of Bond, Phillips, Abberline and Monro, MEPO 3/140"
+      ]
+    },
+    {
+      "id": "t-whitehall",
+      "ring": "timeline",
+      "title": "The Whitehall torso — a torso in the police’s own vault",
+      "text": "Tuesday 2 October 1888, at the height of the hunt. Workmen building the Metropolitan Police a new headquarters on the Victoria Embankment opened a parcel left in a dark vault of the unfinished building: a woman’s headless torso, wrapped in cloth and tied with string. Three weeks earlier, on 11 September, a woman’s arm had been found on the Thames shore at Pimlico; Dr Bond matched it to the torso. The head and remaining limbs were never found, and the woman was never identified. The parcel had been carried into a guarded building site, in the middle of the largest manhunt in the force’s history, sometime over that weekend. The police held the case apart from Whitechapel’s — a second series, running beside the first, in the same city, in the same weeks.",
+      "status": "settled",
+      "sources": [
+        "Whitehall Mystery inquest, October 1888; Dr Bond’s examination; press record, Casebook archive"
+      ]
+    },
+    {
+      "id": "t-pinchin",
+      "ring": "timeline",
+      "title": "The Pinchin Street torso",
+      "text": "Tuesday 10 September 1889. Under a railway arch in Pinchin Street, a short walk from Berner Street, a constable found the headless, legless torso of a woman wrapped in an old chemise. She was never identified; her age was put at thirty to forty, her hands said to show no sign of manual labour. Her abdomen had been mutilated — the feature that set the press comparing her to the Ripper cases — but the killing had plainly happened elsewhere, and almost no blood lay at the arch. Swanson and Monro argued the blood remaining in the torso showed death was not by throat-cutting; the pathologists argued the opposite. Her own officers grouped her not with the Ripper but with the Thames dismemberment cases — Rainham, Whitehall — a separate series the same years produced.",
+      "status": "settled",
+      "sources": [
+        "Pinchin Street torso inquest, September 1889; reports of Swanson and Monro; MEPO 3/140"
+      ]
+    },
+    {
+      "id": "t-jackson",
+      "ring": "timeline",
+      "title": "Elizabeth Jackson — the river gives up a name",
+      "text": "June 1889. On 4 June a woman’s torso was taken from the Thames at Horselydown; over the following week the river yielded the rest of one woman — at Battersea, Nine Elms, Wandsworth, Limehouse, Chelsea — everything but the head. The doctors judged her about eight months pregnant and dead only some two days when the first pieces were found. On 25 June she was conclusively identified: Elizabeth Jackson, 24, homeless, lately of Turk’s Row, Chelsea, recognised by her clothing and by marks on her body, among them vaccination marks and a scar. Her partner, John Faircloth, was traced to Devon and arrested; he had left London ten days before the remains were found, and Jackson had been seen alive after he left, and he was released. The coroner’s jury returned wilful murder against persons unknown. She is the torso series’ only named victim — the identification changed nothing, and no one was ever charged.",
+      "status": "settled",
+      "sources": [
+        "Elizabeth Jackson inquests, June–July 1889 (The Times, 4 July 1889); Thames Torso record, Casebook archive"
+      ]
+    },
+    {
+      "id": "t-coles",
+      "ring": "timeline",
+      "title": "Frances Coles — the file closes",
+      "text": "Friday 13 February 1891. Frances Coles was found under a railway arch in Swallow Gardens by PC Ernest Thompson, in his first weeks in the district, moments after the attack — he heard footsteps retreating but by standing orders stayed with her. She opened one eye as she was attended and died before help came. Her throat had been cut at least twice; there was no other mutilation. James Thomas Sadler, a ship’s fireman who had been drinking with her for days and had argued with her hours before, was arrested and charged — and the police quietly checked his movements against the murders of 1888, in case the file’s last name was also its first. He was discharged on 3 March for lack of evidence. The Whitechapel Murders file closes with her: eleven cases, no conviction in any of them.",
+      "status": "settled",
+      "sources": [
+        "Frances Coles inquest, February 1891; Sadler’s discharge, 3 March 1891; MEPO 3/142"
+      ]
+    },
+    {
+      "id": "v-nichols",
+      "ring": "victims",
+      "title": "Mary Ann Nichols — a life",
+      "text": "Mary Ann Walker was born in London on 26 August 1845, a locksmith’s daughter. At eighteen she married William Nichols, a printer’s machinist, and bore five children between 1866 and 1879. The marriage failed — each side blamed the other — and after the final separation in 1880 or 1881 her life narrowed to the circuit of the poor: workhouses at Lambeth, Mitcham and the Strand, her father’s rooms until a quarrel, charring, a place in domestic service at Wandsworth in the spring of 1888 that lasted two months. In August 1888 she was lodging at 18 Thrawl Street, Spitalfields, proud that night of a new black velvet jolly bonnet. Her estranged husband, brought to view her body, was reported to have said he forgave her everything. She was 43.",
+      "status": "settled",
+      "sources": [
+        "Nichols inquest testimony, September 1888; standard biographical record in Begg, Jack the Ripper: The Facts (2004)"
+      ]
+    },
+    {
+      "id": "v-chapman",
+      "ring": "victims",
+      "title": "Annie Chapman — a life",
+      "text": "Eliza Ann Smith was born in Paddington about 1840 — her birth year is given as 1840 and 1841 in different records — the daughter of a Life Guards trooper who became a valet. In 1869 she married John Chapman, a coachman and a relative of her mother’s, and raised three children at Windsor, where he drove for a farm bailiff. A daughter’s death in 1882 set both parents drinking; they separated by consent in 1884, and his ten shillings a week kept her until he died, on Christmas Day 1886. After that: a sieve-maker companion (she was called Annie Sivvey), crochet work and flower-selling, the infirmary for her lungs, and a bed at Crossingham’s, 35 Dorset Street. In the last week of her life she was bruised in a lodging-house quarrel. She was 47, and ill, and owed fourpence for her bed.",
+      "status": "settled",
+      "sources": [
+        "Chapman inquest testimony, September 1888; standard biographical record in Begg (2004)"
+      ]
+    },
+    {
+      "id": "v-stride",
+      "ring": "victims",
+      "title": "Elizabeth Stride — a life",
+      "text": "Elisabeth Gustafsdotter was born on a farm at Torslanda, west of Gothenburg, on 27 November 1843. She worked in domestic service in Gothenburg, where in 1865 the police registered her as a prostitute and she bore a stillborn daughter — the one part of her early life fixed in documents. She came to London in 1866 and in 1869 married John Thomas Stride, a ship’s carpenter; they kept a coffee house in Poplar before the marriage failed. From 1885 she lived on and off with a dock labourer, Michael Kidney, in Devonshire Street, earning by charring and sewing, appearing in court drunk under the name Annie Fitzgerald. London called her Long Liz. She was 44, and on her last evening she had earned sixpence cleaning at her lodging house in Flower and Dean Street.",
+      "status": "settled",
+      "sources": [
+        "Stride inquest testimony, October 1888; Swedish church and Gothenburg police record; standard biography in Begg (2004)"
+      ]
+    },
+    {
+      "id": "v-stride-story",
+      "ring": "victims",
+      "title": "The Princess Alice story — hers, and the record’s",
+      "text": "Stride told a story about herself — to the Swedish Church, to Kidney, to acquaintances: that she and her husband had worked aboard the pleasure steamer Princess Alice, sunk in the Thames on 3 September 1878 with more than six hundred lives; that her husband and two of her nine children drowned; that she escaped up the mast and was kicked in the mouth as she climbed, which marked her speech. The record contradicts every load-bearing part of it. John Stride was alive in 1878 and lived until 1884. Neither Stride appears in the Alice’s crew or victim lists. No birth of any child to the couple has been found. What remains genuinely open is only why she told it — the Swedish Church clerk repeated it to her inquest as her story, not as fact. The brain carries both: the tale she lived by, and the documents that will not hold it.",
+      "status": "contested",
+      "sources": [
+        "Swedish Church testimony at the Stride inquest, October 1888; Princess Alice crew and victim lists, 1878"
+      ]
+    },
+    {
+      "id": "v-eddowes",
+      "ring": "victims",
+      "title": "Catherine Eddowes — a life",
+      "text": "Catherine Eddowes was born in Wolverhampton on 14 April 1842, sixth of twelve children of a tinplate worker. She spent her young womanhood in Birmingham with Thomas Conway, a former soldier who later drew his pension under another name to avoid her; they had three children, and in 1880 or 1881 she left the family — he kept the sons from her ever after. From 1881 she lived with John Kelly, a casual labourer, mostly at Cooney’s in Flower and Dean Street, earning by hawking and charring and the Kent hop-picking each autumn; she had “TC” tattooed in blue on her forearm. On her last day she pawned Kelly’s boots so they could eat, and meant to ask her grown daughter in Bermondsey for money. She was 46. Her gravestone long said 43; the record says otherwise, and the brain follows the record.",
+      "status": "settled",
+      "sources": [
+        "Eddowes inquest testimony (City), October 1888; standard biographical record in Begg (2004)"
+      ]
+    },
+    {
+      "id": "v-kelly",
+      "ring": "victims",
+      "title": "Mary Jane Kelly — a life, mostly in her own words",
+      "text": "Of the five, Mary Jane Kelly is the one the record can least account for. Almost everything before 1887 is what she told Joseph Barnett, the fish porter she lived with for her last eighteen months: born in Limerick about 1863, raised in Wales, a father in the ironworks, seven brothers, a marriage at sixteen to a miner named Davies who was killed in an explosion, a Cardiff infirmary, a West End brothel, a fortnight in Paris from which she took the name Marie Jeanette. No document has ever confirmed any of it — and none has disproved it. What is documented: from April 1887, Barnett; from the spring of 1888, one small room at 13 Miller’s Court at four shillings and sixpence a week; a lost key, a broken window, a rent book six weeks in arrears. She was about 25 — the youngest of the five by nearly twenty years. No family ever came forward, then or since.",
+      "status": "settled",
+      "sources": [
+        "Kelly inquest testimony, 12 November 1888 (Barnett’s evidence); the documented record from 1887"
+      ]
+    },
+    {
+      "id": "v-smith",
+      "ring": "victims",
+      "title": "Emma Smith — a life",
+      "text": "Emma Elizabeth Smith left almost nothing behind her but her death. She was 45, a widow, lodging at 18 George Street, and her earlier life was obscure even to the friends who took her to hospital — she had broken with it more than ten years before and would not explain: “They would not understand now any more than they understood then. I must live somehow.” A police report records a son and a daughter; the files that might say more are largely missing. She is the file’s first name and its standing reminder of what the record does to the poor: a woman can be attacked in a public street, describe her attackers to a doctor, and still reach posterity as a paragraph.",
+      "status": "settled",
+      "sources": [
+        "Smith inquest, April 1888; police report in MEPO 3/140"
+      ]
+    },
+    {
+      "id": "v-tabram",
+      "ring": "victims",
+      "title": "Martha Tabram — a life",
+      "text": "Martha White was born in Southwark on 10 May 1849, youngest of five. She married Henry Tabram, a furniture warehouseman, in 1869 and had two sons; the marriage failed over her drinking and they separated about 1875 — he paid her an allowance, and reduced it when she lived with another man. For some nine years she lived on and off with Henry Turner, a hawker; by August 1888, three weeks after their final parting, she was at 19 George Street, Spitalfields, hawking menthol cones, matches and needles in the streets. Her last evening was a holiday — bank-holiday Monday, pub to pub with Pearly Poll and two soldiers. She was 39. The record remembers the thirty-nine wounds; it should also remember the nine years, the two sons, and the allowance that stopped.",
+      "status": "settled",
+      "sources": [
+        "Tabram inquest testimony, August 1888; standard biographical record in Begg (2004)"
+      ]
+    },
+    {
+      "id": "v-pearly-poll",
+      "ring": "victims",
+      "title": "Pearly Poll — the friend who walked away",
+      "text": "Mary Ann Connelly, called Pearly Poll, is the women’s ring’s survivor-witness: Tabram’s drinking companion on bank-holiday Monday, who went off with a corporal as Tabram went off with a private, and who met her again near midnight before they parted for the last time. Poll’s evidence put the soldiers at the centre of the Tabram enquiry; she picked men out at identification parades at the Tower and at Wellington Barracks, and every man she picked was cleared by his alibi. Her account shifted on times and details as she gave it, and Inspector Reid, who ran the enquiry, reported the parade evidence worthless in the end. She matters beyond her evidence: she is what survival looked like that August — a woman of the same streets, the same work, the same drink, who happened to walk the other way at midnight, and who then had to stand in barracks yards and try to name a killer for the police.",
+      "status": "settled",
+      "sources": [
+        "Tabram inquest testimony, August 1888 (Connelly’s evidence); Reid’s reports, MEPO 3/140"
+      ]
+    },
+    {
+      "id": "v-world",
+      "ring": "victims",
+      "title": "Fourpence a night — the women’s world",
+      "text": "The arithmetic that governed all their lives: a bed cost fourpence a night, paid in advance; a couple’s bed eightpence; the workhouse casual ward was free and stigmatised. Charring, sewing, crochet, flowers and hops paid pennies; a night without fourpence meant the street at whatever hour the deputy chose. The police and the press of 1888 called these women “prostitutes” — “unfortunates” in the respectable papers — and the file repeats the word. In our own time the word itself is disputed: Hallie Rubenhold’s The Five (2019) argues there is no evidence Nichols, Chapman or Eddowes worked as prostitutes in the assumed sense, and that what united the five was homelessness; her critics answer that evidence exists for all five at one time or another, and that the truth is a mix of casual survival work no single word holds. The brain carries the women’s work whole, and the dispute about the word with it.",
+      "status": "contested",
+      "sources": [
+        "Lodging-house and workhouse record of the district; Hallie Rubenhold, The Five (2019), and the published responses to it"
+      ]
+    },
+    {
+      "id": "v-mylett",
+      "ring": "victims",
+      "title": "Rose Mylett — a life",
+      "text": "Rose Mylett was born Catherine Milett, to Irish parents, and the record of her life is mostly the record of her names: she was also Lizzie Davis — “Drunken Lizzie” to those who knew her drinking — and “Fair Alice” Downey on the Poplar streets. She lodged at 18 George Street, Spitalfields, the house Emma Smith had lodged in before her; her mother, who identified her body, said she had borne a son in 1881, a fact the post-mortem disputed — even her maternity survives only as an argument. On the evening of 19 December 1888 she was seen in Poplar, sober, talking with two sailors near Clarke’s Yard; at half past two in the morning Alice Graves saw her on Commercial Road, drunk by then; at about a quarter past four, Sergeant Golding and PC Costello found her in the yard, her body still warm. There were no wounds of the kind the autumn had taught London to expect — a cord’s mark at her neck, and a case that would divide the doctors and the file itself. She is carried here, as the ring carries all of them, as a person first: a woman of twenty-nine whose life the record kept only in aliases, and whose death it could not agree how to name.",
+      "status": "settled",
+      "sources": [
+        "Mylett inquest testimony, December 1888–January 1889"
+      ]
+    },
+    {
+      "id": "v-mckenzie",
+      "ring": "victims",
+      "title": "Alice McKenzie — a life",
+      "text": "Alice McKenzie, born about 1849 — Peterborough, she said, though the record cannot confirm even that — was known on her streets as “Clay Pipe Alice” for the pipe she habitually smoked, and sometimes by the name Alice Bryant. For some six or seven years she had lived with John McCormack, a labourer; in 1889 they were at Tenpenny’s lodging house, 52 Gun Street, Spitalfields, and she worked as a charwoman and washerwoman, cleaning other people’s houses by day. McCormack gave her eightpence for her lodging on the evening of 16 July and went to bed; she was seen drinking in the evening, and at about twenty to one in the morning PC Walter Andrews found her in Castle Alley, her throat cut, the blood still flowing. She was forty, and the question of whose hand killed her split the doctors as the autumn’s questions had: Bond inclined to the Ripper, Phillips against, and Monro, Anderson and Macnaghten each left a leaning in the file. McCormack identified her body. Her friend Margaret Cheeks, missing that same night, was feared a second victim until she turned up alive — a small, plain measure of what the district expected by then.",
+      "status": "settled",
+      "sources": [
+        "McKenzie inquest testimony, July 1889; MEPO 3/140"
+      ]
+    },
+    {
+      "id": "v-coles",
+      "ring": "victims",
+      "title": "Frances Coles — a life",
+      "text": "Frances Coles — “Carrotty Nell” to the streets — was born in Bermondsey and worked as a young woman at a wholesale chemist’s in Whitechapel, a respectable job she hid her later life from: her family learned only after her death that she had left the work and gone on the streets, and she kept the two lives apart with care. In February 1891 she was lodging at 8 White’s Row, Spitalfields. On 11 February she met James Thomas Sadler, a ship’s fireman, and drank with him on and off for two days; they parted quarrelling on the night of the 12th. At 2:15 on the morning of 13 February PC Ernest Thompson found her under the railway arch in Swallow Gardens, her throat cut, still alive — he heard footsteps retreating as he came up — and she died before help reached her. Sadler was arrested the next day and charged with her murder; Swanson and Moore used the investigation to test his movements against every earlier murder in the file, and on 3 March he was discharged for want of evidence. Hers is the file’s last life: the police closed the Whitechapel murders with her name, three years after they had opened it with Emma Smith’s.",
+      "status": "settled",
+      "sources": [
+        "Coles inquest testimony, February 1891; MEPO 3/142"
+      ]
+    },
+    {
+      "id": "v-survivors",
+      "ring": "victims",
+      "title": "The two who lived — Millwood and Wilson",
+      "text": "Annie Millwood and Ada Wilson stand in this ring because the file’s first violence was done to them and they survived it — the only women in the timeline who could speak for themselves. Millwood, a widow of 38, told the workhouse infirmary that a stranger had stabbed her with a clasp knife in White’s Row; she recovered from the wounds, and when she died ten days after her discharge the inquest laid her death to a ruptured artery and formally separated it from the attack — she is a victim of the year’s violence whom the law declined to count even as that. Wilson, a seamstress of 39, did what no later witness managed: she faced her attacker in her own doorway, refused his demand, took two knife wounds in the throat, and lived to describe him — about thirty, sunburnt-faced, fair-moustached, in a dark coat and a light trousers-and-cap arrangement the reports render imperfectly. Her description is the earliest in the case and the only one given by the woman attacked. Whether either attack belongs to the story this brain tells is unsettled; that the women belong in its women’s ring is not.",
+      "status": "open",
+      "sources": [
+        "Millwood and Wilson inquest and press record, February–March 1888, Casebook archive transcriptions"
+      ]
+    },
+    {
+      "id": "v-jackson",
+      "ring": "victims",
+      "title": "Elizabeth Jackson — a life",
+      "text": "Elizabeth Jackson was 24, the daughter of Irish immigrants, raised in London, and by 1881 working as a domestic servant in Chelsea — cleaning other people’s homes for her own wages. By 1889 everything had collapsed: she was homeless and pregnant, sleeping on the Chelsea Embankment and in the common lodging houses of Turk’s Row, her father in the Chelsea workhouse, her partner John Faircloth — a former soldier — gone from London. In the first days of June 1889 the Thames gave her back in pieces over a week, from Horselydown to Chelsea, everything but her head. She was identified on 25 June by her clothing and by marks on her body — vaccination marks, a scar on her wrist — the one identification the whole torso series ever achieved. Faircloth was traced to Devon and arrested; two of her friends had seen her alive after he left London, and he was released. She is carried in this ring, and not only in the evidence, because she was a person before she was a series entry: the torso killer’s only named victim, named by the marks on her own skin.",
+      "status": "settled",
+      "sources": [
+        "Jackson inquests, June–July 1889 (The Times, 4 July 1889); Thames Torso record"
+      ]
+    },
+    {
+      "id": "v-funerals",
+      "ring": "victims",
+      "title": "The funerals — how the district buried them",
+      "text": "The dead were buried as the poor were buried, in common graves, at other people’s expense — with one exception that shows what the district felt. Nichols was buried on 7 September 1888 at the City of London Cemetery; Chapman on 14 September at Manor Park; Stride on 6 October at the East London Cemetery; Eddowes on 8 October at the City of London Cemetery — quiet, parish funerals, the costs met by family remnants, employers, or the parish. Kelly’s was different. No family came forward for her, and the sexton of St Leonard’s, Shoreditch, met the cost himself. On 19 November her coffin — its plate reading “Marie Jeanette Kelly, died 9th November 1888, aged 25 years” — was carried from Shoreditch mortuary through streets so crowded the traffic stopped; thousands lined the six-mile route, women calling “God forgive her” as it passed, and Barnett knelt at the graveside in St Patrick’s Roman Catholic Cemetery, Leytonstone. She was buried in a common grave, with strangers, under no stone of her own. The crowd is the record’s plainest verdict on the autumn: the women the newspapers called unfortunates were mourned, in their thousands, by the people who had actually known their lives.",
+      "status": "settled",
+      "sources": [
+        "Press record of the funerals, September–November 1888 (Daily News, 20 November 1888, for Kelly’s), Casebook archive transcriptions; cemetery records"
+      ]
+    },
+    {
+      "id": "e-nichols-scene",
+      "ring": "evidence",
+      "title": "Buck’s Row — the first scene",
+      "text": "Buck’s Row was a narrow street of warehouses and cottages by the London Hospital. Charles Cross — the name the carman Charles Lechmere gave the record — found Nichols lying in front of a stable gateway at about 3:40 and fetched Robert Paul; PC John Neil, arriving minutes later, found the throat wound by lantern light that the carmen had missed in the dark. Dr Llewellyn, called at about four, judged her dead half an hour. The abdominal injuries were identified at the mortuary, not in the street. No weapon, no blood trail, no witness to the killing itself: the pattern of every scene after — a body, a constable’s lantern, and a neighbourhood that heard nothing it could swear to.",
+      "status": "settled",
+      "sources": [
+        "Nichols inquest testimony (Neil, Llewellyn, the carmen), September 1888"
+      ]
+    },
+    {
+      "id": "e-chapman-scene",
+      "ring": "evidence",
+      "title": "Hanbury Street — the yard",
+      "text": "No. 29 Hanbury Street was a house of seventeen residents with a yard behind, its street door habitually unlatched. John Davis, a carman lodging at the top, found Chapman just before six, lying between the back steps and the fence, and ran into the street for help. Dr Phillips reached the yard at 6:30. Near her feet lay a piece of coarse muslin, a pocket comb in a paper case, part of a torn envelope and two pills — the small inventory of a poor woman’s pockets, arranged by hands unknown. The brass rings she had worn the night before were gone, with marks of forcible removal on a finger; every pawnbroker in the district was searched, and they were never found. A leather apron soaking in the yard panicked the press for a week; it belonged to a resident’s son and meant nothing.",
+      "status": "settled",
+      "sources": [
+        "Chapman inquest testimony (Davis, Phillips), September 1888"
+      ]
+    },
+    {
+      "id": "e-stride-scene",
+      "ring": "evidence",
+      "title": "Dutfield’s Yard — the interrupted scene",
+      "text": "Dutfield’s Yard ran beside the International Working Men’s Educational Club at 40 Berner Street, where a Saturday-night meeting had just ended and singing was still going on upstairs. Louis Diemschutz, the club steward, drove in at about one; his pony shied at something by the wall, and by matchlight he found Stride on the ground, blood still running from her throat into the gutter. Dr Blackwell arrived at 1:16 — he checked his watch — and put her death twenty to thirty minutes back. The wound was a single clean cut severing the left carotid; she still clutched a packet of cachous, breath-sweets, in her left hand. Nothing else had been done to her. That single wound is the case’s hinge: a killer disturbed mid-act, or a different act altogether.",
+      "status": "settled",
+      "sources": [
+        "Stride inquest testimony (Diemschutz, Blackwell), October 1888"
+      ]
+    },
+    {
+      "id": "e-eddowes-scene",
+      "ring": "evidence",
+      "title": "Mitre Square — fourteen minutes",
+      "text": "Mitre Square was a small City square of warehouses, dark at night, with three passages out. PC Edward Watkins walked it at about 1:30 and found it empty; at 1:44 he found Eddowes in its south-west corner. Between those passes she had been killed and mutilated: throat cut, abdomen opened, intestines drawn out, her left kidney and most of her uterus taken, her face cut — the tip of her nose, part of her right earlobe, the fragment later found folded in her clothes. City surgeon Dr Brown reckoned the work needed at least five minutes and considerable knowledge of where the organs lie; Drs Sequeira and Saunders, examining the same body, saw no great skill. Forty-five minutes earlier she had been a prisoner singing in a cell at Bishopsgate, released for sobriety. The square gave the hunt its tightest clock and its second police force.",
+      "status": "settled",
+      "sources": [
+        "Eddowes inquest testimony (City) (Watkins, Brown, Sequeira), October 1888"
+      ]
+    },
+    {
+      "id": "e-apron",
+      "ring": "evidence",
+      "title": "The apron piece",
+      "text": "At about 2:55 that morning PC Alfred Long, on his Goulston Street beat in Metropolitan territory, a third of a mile from Mitre Square, found a piece of dirty, bloodstained apron in the doorway of the Wentworth Model Dwellings. It was matched to the apron Eddowes had been wearing — a corner piece, with a string attached, cut from it. Long testified it had not been there at his previous pass at 2:20. It is the one physical object that traces a path away from any scene: whoever carried it went east from the City, back into Whitechapel, wiping or wrapping something as he went. Above it, chalked on the black brick jamb of the doorway, was a sentence that would cause the case’s most famous act of destruction.",
+      "status": "settled",
+      "sources": [
+        "PC Long’s evidence, Eddowes inquest and Swanson’s report of 19 October 1888"
+      ]
+    },
+    {
+      "id": "e-graffito",
+      "ring": "evidence",
+      "title": "The Goulston Street graffito — erased before dawn",
+      "text": "The chalked sentence above the apron piece was never photographed. Superintendent Arnold of H Division reached the doorway and judged it an incitement — anti-Jewish feeling was running high after the “Leather Apron” scare, the dwellings housed mostly Jewish families, and Sunday market crowds were hours away. City officers wanted it kept until daylight and photographed; their inspector had already ordered a photographer. Sir Charles Warren came in person and ordered the whole writing sponged off; it was gone by about 5:30. Warren’s letter to the Home Office gives his reason plainly: the building, he had been told, “was likely to be wrecked” if the writing became known. What it said survives only in copies that disagree — Long: “The Juwes are the men that will not be blamed for nothing”; Halse and others put the “not” elsewhere, and the sense turns on it. Whether the killer wrote it at all is unproven — only its place above the apron links it to him — and the wording is irrecoverable. Both facts are carried here as contested, because the record cannot carry them any other way.",
+      "status": "contested",
+      "sources": [
+        "Warren’s letter to the Home Office, 6 November 1888 (HO 144/221); PC Long’s and DC Halse’s copies of the wording"
+      ]
+    },
+    {
+      "id": "e-kelly-scene",
+      "ring": "evidence",
+      "title": "Miller’s Court — the room",
+      "text": "Thirteen Miller’s Court was a single room, ten by twelve feet, partitioned off the back of 26 Dorset Street, its door bolted from inside, its window broken in a quarrel ten days before. Thomas Bowyer, sent at 10:45 to collect the rent — six weeks owing — got no answer, pulled aside the coat hung as a curtain at the broken pane, and looked in. His employer McCarthy saw it too and sent him running for the police. The room then stayed locked for over two hours — the bloodhounds were expected, and did not come — until Superintendent Arnold ordered the door forced with a pickaxe. Inside, the police photographer took the case’s only in-situ photographs of a victim; two survive. Bond conducted the post-mortem in the room that afternoon. Her heart was absent; everything else the killer had done, he had done in that room, behind that bolted door, in his own time.",
+      "status": "settled",
+      "sources": [
+        "Kelly inquest testimony (Bowyer, McCarthy), 12 November 1888; Bond’s post-mortem report"
+      ]
+    },
+    {
+      "id": "e-medical-split",
+      "ring": "evidence",
+      "title": "The doctors disagree — Phillips and Bond",
+      "text": "The case’s central expert quarrel was between its own police surgeons. Phillips, who had examined Chapman in the yard and after, testified that her injuries showed “a certain amount of anatomical knowledge” — the organs removed cleanly, avoiding the rectum, in work he could not himself have done in under fifteen minutes. Bond, commissioned by Anderson on 25 October to review the inquest notes of the first four murders and reporting on 10 November after examining Kelly himself, concluded the opposite in terms: the mutilation “was inflicted by a person who had no scientific nor anatomical knowledge. In my opinion he does not even possess the technical knowledge of a butcher or horse slaughterer.” On Eddowes the City doctors split the same way — Brown for knowledge, Sequeira and Saunders against. The disagreement was never resolved, and it steered the hunt by turns toward medical students, slaughtermen, and neither.",
+      "status": "contested",
+      "sources": [
+        "Phillips’s inquest evidence, September–October 1888; Bond’s report to Anderson, 10 November 1888 (HO 144/221)"
+      ]
+    },
+    {
+      "id": "e-witnesses",
+      "ring": "evidence",
+      "title": "The witnesses — three descriptions and a fourth",
+      "text": "Three men probably saw the killer on the double-event night, and their descriptions roughly agree: Lawende, at the Church Passage entrance at 1:35 — a man of about thirty, five foot seven or eight, fair moustache, pepper-and-salt jacket, grey cap, red neckerchief, “the appearance of a sailor”; PC Smith, in Berner Street at 12:30 — about twenty-eight, five foot seven, respectable, in a deerstalker, carrying a parcel wrapped in newspaper; Schwartz, at the yard gate at 12:45 — about thirty, five foot five, broad-shouldered, dark hair, black cap. Ages 28 to 30, heights within two inches. The fourth description breaks the pattern: George Hutchinson’s man with Kelly, reported three days late — thirty-four or thirty-five, five foot six, astrakhan-trimmed coat, thick gold chain, horseshoe tie-pin, gaiter buttons counted under a pub lamp on a wet night. The three hang together. The fourth hangs by itself.",
+      "status": "settled",
+      "sources": [
+        "Inquest and police statements of Lawende, Smith and Schwartz, September–October 1888; Hutchinson’s statement, 12 November 1888"
+      ]
+    },
+    {
+      "id": "e-absences",
+      "ring": "evidence",
+      "title": "What the evidence never gave",
+      "text": "For all its scenes, the case is defined by absences. No weapon was ever recovered. No fingerprint science existed to consult, and no physical trace was ever tied to a named person by the standards of the day. The graffito was erased unphotographed; the “From Hell” kidney and its letter are both lost; the original “Saucy Jacky” postcard is missing from the files. Whole classes of paper — the house-to-house returns, any report of the Seaside Home identification, the suspect dossiers the memoirs mention — do not survive. What a modern investigator would reach for first is precisely what 1888 did not keep. The brain’s evidence ring is therefore short not by choice but by record: these are all the load-bearing objects there are.",
+      "status": "settled",
+      "sources": [
+        "The surviving file, MEPO 3/140–142 and HO 144/221, against the memoirs’ references to what it once held"
+      ]
+    },
+    {
+      "id": "e-hutchinson",
+      "ring": "evidence",
+      "title": "Hutchinson — the witness who described too much",
+      "text": "George Hutchinson, an unemployed labourer and former groom lodging at the Victoria Home in Commercial Street, did not come forward until the evening of 12 November 1888 — after Mary Kelly’s inquest had opened and closed. His statement, taken by Sergeant Badham, is the most detailed in the case: Kelly asking him for sixpence at about 2 a.m.; a man who tapped her on the shoulder and made her laugh; and then, under the Queen’s Head lamp, a face and an outfit rendered item by item — dark eyes and eyelashes, a heavy moustache curled up at the ends, an astrakhan-trimmed coat, white collar, black tie with a horseshoe pin, a massive gold chain with a red-stone seal, dark spats with light buttons over button boots, brown kid gloves, and a small parcel with a strap. Hutchinson said he followed the pair to Miller’s Court and waited across the street for three quarters of an hour. Abberline, who interrogated him, reported that he was of opinion the statement was true, and Hutchinson was taken out with constables to look for the man. Within days the police had cooled on him — a later press account said the statement was discounted, on grounds the record does not preserve — and Sarah Lewis’s sighting of a man watching the court at 2:30 that morning was never formally matched to him. The description stands in the evidence ring as the case’s great outlier: either the best look anyone had at the killer, or proof of how much a witness will supply when the whole country is asking. A modern candidacy (Hinton, 1998) makes Hutchinson himself the murderer, explaining his presence beside the court; it is built on the same detail that makes the statement suspect, and is filed with the suspects’ literature as contested.",
+      "status": "contested",
+      "sources": [
+        "Hutchinson’s statement, 12 November 1888; Abberline’s report; press accounts of its discounting"
+      ]
+    },
+    {
+      "id": "e-schwartz",
+      "ring": "evidence",
+      "title": "Schwartz — the witness the inquest never heard",
+      "text": "Israel Schwartz, a Jewish immigrant lately of 22 Ellen Street who spoke little or no English, gave his statement at Leman Street station on the evening of 30 September 1888, through an interpreter. At about 12:45 that morning, turning into Berner Street, he had seen a man stop and speak to a woman standing in the gateway of Dutfield’s Yard, then throw her to the ground; she screamed, but not very loudly. Across the street stood a second man, lighting a pipe. The first man called out “Lipski” — whether at Schwartz or at the second man, the record argues both ways; the word was the name of a poisoner hanged the year before, one street away, and had become a street slur. The second man started after Schwartz, who ran to the railway arch and saw no more. He later identified the woman as Elizabeth Stride. Swanson’s report of 19 October treats Schwartz’s evidence as strong and raises the “Lipski” question officially; Anderson’s correspondence speaks of the evidence Schwartz gave at the inquest. Yet no newspaper reports him testifying, and Coroner Baxter’s summing-up discusses three witnesses — Marshall, Brown, and PC Smith — without him. The likeliest reading is that the police kept their best witness back; the record simply never says. To The Star, Schwartz added a knife in the second man’s hand that his police statement does not mention — the one crack in an account the investigation otherwise prized.",
+      "status": "contested",
+      "sources": [
+        "Schwartz’s police statement, 30 September 1888; Swanson’s report of 19 October 1888; The Star’s interview, 1 October 1888"
+      ]
+    },
+    {
+      "id": "e-mortimer",
+      "ring": "evidence",
+      "title": "Fanny Mortimer — the woman at her door",
+      "text": "Fanny Mortimer lived at 36 Berner Street, a few doors from the club, and her evidence is the double-event night’s quietest and, in its way, most useful. She stood at her door at intervals through the half hour before one — she said she was on the step nearly the whole of it — and saw no one enter or leave Dutfield’s Yard, and heard nothing until the commotion after Diemschutz arrived. The one man she did see pass, at about 12:45, carried a black shiny bag; he came forward the next day as Leon Goldstein, a traveller whose bag held empty cigarette boxes, and was cleared. Mortimer also heard, she said, the cart’s wheels at about one — the pony that shied at Stride’s body. Her point in this ring is negative space: a watchful neighbour, awake, at her door, yards from the gate, across the very minutes in which a woman was killed at that gate — and the street gave her nothing to report. Whatever happened in Berner Street happened fast, and quietly, under the eyes of a street that was not asleep.",
+      "status": "settled",
+      "sources": [
+        "Mortimer’s inquest and press evidence, October 1888; Goldstein’s statement to police"
+      ]
+    },
+    {
+      "id": "e-packer",
+      "ring": "evidence",
+      "title": "Matthew Packer — the grapes",
+      "text": "Matthew Packer kept a fruit shop at 44 Berner Street, a few doors from Dutfield’s Yard, and his evidence is the case’s standing lesson in how a witness grows. Interviewed by Sergeant White on the day after the murder, Packer said he had seen nothing suspicious and had shut his shop at half past twelve because of the rain. Days later the Vigilance Committee’s private detectives, Le Grand and Batchelor, took him to view the body; he identified Stride, and now remembered selling grapes — four ounces of black grapes — to a man of twenty-five to thirty who had stood in the rain with a woman Packer took to be Stride, at about eleven that night. A grape stalk was reported to have been found in the yard. Against the story stands the mortuary: Dr Phillips found no grape skins or seeds in Stride’s stomach, and her hand held cachous, not fruit. Packer’s account kept growing for years — later versions added a second visit, an American customer, knowledge he could not have had — and the police, who had his first statement in writing, discounted the whole of it. The grapes survive in the literature because they are vivid; they survive in this brain as a warning, labelled with the stomach contents that answer them.",
+      "status": "contested",
+      "sources": [
+        "Packer’s police statement (Sgt White), 1 October 1888; his later statements via the Vigilance Committee’s detectives; Phillips’s post-mortem evidence"
+      ]
+    },
+    {
+      "id": "e-photographs",
+      "ring": "evidence",
+      "title": "The photographs — the case in images",
+      "text": "The case was photographed from the start, and the photographs are evidence with an afterlife. Each of the five was photographed at the mortuary — formal, frontal records made for identification, which survive in the file. Kelly alone was photographed where she lay: the police photographer who entered Miller’s Court after the door was forced took the series of which two prints survive, the only in-situ scene photographs of any victim, and among the earliest crime-scene photographs in British policing. Eddowes was photographed at the City’s Golden Lane mortuary, her injuries recorded by the camera as the surgeons recorded them in words. The images were working documents in 1888; their second life is the one everyone knows — reproduced in books, documentaries and exhibitions for half a century, they are how the world pictures the case, and they are carried in this brain as what they are: records made by officials for a file, whose circulation since has done as much as any letter to fix the case in the public mind. The brain holds their existence and their provenance; the looking, as in 1888, is the file’s business.",
+      "status": "settled",
+      "sources": [
+        "The mortuary and Miller’s Court photographs in MEPO 3/140; City of London Police photographic record"
+      ]
+    },
+    {
+      "id": "e-torso",
+      "ring": "evidence",
+      "title": "The Thames torsos — the other series",
+      "text": "While the Whitechapel file ran, a second series of women’s deaths ran beside it, and the police of the day kept the two apart. In May and June 1887 the Thames at Rainham gave up a woman’s body in pieces — the torso first, on 11 May — never identified, the dismemberment showing, Dr Bond thought, some medical knowledge. In the autumn of 1888, at the height of the Ripper panic, an arm was found on the Thames shore at Pimlico on 11 September, and on 2 October a headless torso in a vault of the new Scotland Yard building itself, rising on the Embankment — the Whitehall Mystery; the head was never found. In June 1889 the river yielded Elizabeth Jackson, a homeless Chelsea woman, and the only torso victim ever named. Pinchin Street, that September, was the fourth. Dr Charles Hebbert’s comparative report bound the four together: one method of dismemberment, the work — as The Times summarised it — of a butcher’s or knacker’s practical knowledge rather than a surgeon’s. Swanson and Monro filed Pinchin Street with this series and not with the Ripper’s, and the distinction has mostly held: the torso killer killed elsewhere and scattered the evidence in water and waste ground; the Ripper killed where the women stood and left them. Whether one man stood behind both series is argued still — the record holds two patterns, and the officers who saw both refused to merge them. The argument continues in our time: a 2024 study of the torso cases (Sarah Bax Horton’s Arm of Eve) proposes a named waterman, James Crick, for the river series — a candidacy for the other killer, carried here as the torso literature’s, not this brain’s verdict.",
+      "status": "contested",
+      "sources": [
+        "Hebbert’s comparative report; the Rainham, Whitehall, Jackson and Pinchin Street inquests; S. Bax Horton, Arm of Eve (2024)"
+      ]
+    },
+    {
+      "id": "i-two-forces",
+      "ring": "investigation",
+      "title": "Two forces, one autumn",
+      "text": "Whitechapel belonged to the Metropolitan Police — H Division, headquartered at Leman Street, answerable to the Home Secretary. The City of London, a square mile with its own force answerable to the Lord Mayor, began at Aldgate. Four of the five canonical murders were Met cases; Eddowes, killed in Mitre Square, was the City’s — investigated by its Detective Inspector James McWilliam, with Major Henry Smith prominent, alongside the Met’s men. The seam showed: over the Goulston Street graffito, found on Met ground but pointing at a City victim, the two forces argued in a doorway at five in the morning while the chalk waited. It shows still: most City Ripper files were destroyed in the Blitz, and the record that survives is overwhelmingly the Met’s.",
+      "status": "settled",
+      "sources": [
+        "Force orders and reports in MEPO 3/140 and HO 144/221; City of London Police record as surviving"
+      ]
+    },
+    {
+      "id": "i-abberline",
+      "ring": "investigation",
+      "title": "Frederick Abberline — the man on the ground",
+      "text": "Inspector Frederick George Abberline had spent fourteen years as H Division’s detective inspector before promotion to Scotland Yard in 1887 — he knew Whitechapel’s streets, lodging houses and criminals as no other senior officer did. After Nichols, the Yard sent him back, with Inspectors Moore and Andrews: Abberline interrogated, walked the scenes, reported upward, and was at Miller’s Court within the hour on the last morning. His judgment carried weight then and after — he believed Hutchinson’s statement and walked him through the district for days. Fifteen years later, retired, he told the Pall Mall Gazette his pick was a man no one had suspected in 1888 at all: the barber Klosowski, by then the convicted poisoner George Chapman. Abberline also dismissed Druitt outright — the only evidence, he said, was the timing of a suicide.",
+      "status": "settled",
+      "sources": [
+        "Abberline’s reports, MEPO 3/140; Pall Mall Gazette interview, 1903"
+      ]
+    },
+    {
+      "id": "i-swanson",
+      "ring": "investigation",
+      "title": "Donald Swanson — the eyes and ears",
+      "text": "If Abberline was the hunt’s legs, Chief Inspector Donald Swanson was its memory. Warren’s memo to the Home Office of 15 September 1888 gave him a room to himself at Scotland Yard and ordered that “every paper, every document, every report every telegram must pass through his hands” — “the eyes & ears of the Commissioner in this particular case.” His summary reports of 19 October and 6 November are the spine of what survives: Schwartz, the graffito, the state of every line of enquiry, digested for the Commissioner. Decades later his family found his pencil in the margins of Anderson’s memoir, finishing Anderson’s story with a name — Kosminski — and an identification at a seaside home that no surviving file records. The marginalia surfaced in 1987; it is evidence of what Swanson believed, written in retirement, and the brain files it as exactly that.",
+      "status": "settled",
+      "sources": [
+        "Warren’s memorandum, 15 September 1888; Swanson’s reports of 19 October and 6 November 1888; the marginalia in Anderson, The Lighter Side of My Official Life (1910), surfaced 1987"
+      ]
+    },
+    {
+      "id": "i-anderson",
+      "ring": "investigation",
+      "title": "Robert Anderson — the chief who was away",
+      "text": "Robert Anderson took up the post of Assistant Commissioner, head of the CID, on 1 September 1888 — the day after Nichols. A week later he was gone: sick leave in Switzerland from 7 September to 6 October, absent for Chapman, Stride and Eddowes, which is why Swanson held the centre. Returning, he took direct control, commissioned Bond’s report, and wrote to Warren on 23 October that five successive murders “without our having the slightest clue of any kind is extraordinary, if not unique, in the annals of crime.” Twenty-two years later, in his memoir, the same man announced the murderer had been identified — a Polish Jew, named by a witness who then refused to testify — “a definitely ascertained fact.” Macnaghten’s memorandum says no one was ever identified. The contradiction stands between the case’s two most senior surviving voices, and the record does not resolve it.",
+      "status": "contested",
+      "sources": [
+        "Anderson’s letter to Warren, 23 October 1888; Anderson, The Lighter Side of My Official Life (1910); Macnaghten’s memorandum, 23 February 1894"
+      ]
+    },
+    {
+      "id": "i-warren",
+      "ring": "investigation",
+      "title": "Charles Warren — the resignation",
+      "text": "Sir Charles Warren, a Royal Engineers general turned Commissioner, was already fighting the Home Office for control of his own force when the murders made him the most criticised man in London — “WAR ON WARREN,” the placards said. He tendered his resignation on 8 November 1888, the day before Kelly was killed; Parliament heard of it on the 12th. As to cause, the popular account says the Ripper forced him out. The documentary record — Hansard, his own letter — turns on something else: a Home Office rebuke, that same 8 November, for publishing an article on the police in Murray’s Magazine without permission, and Warren’s refusal to accept the rebuke. He said himself, on 13 November, that he did not resign over the Whitechapel murders. The murders were the weather; the article was the act. He is also the man who, six weeks earlier, had stood in a Goulston Street doorway and ordered the chalk washed away.",
+      "status": "contested",
+      "sources": [
+        "Hansard, November 1888; Warren’s correspondence with the Home Office; his statement of 13 November 1888"
+      ]
+    },
+    {
+      "id": "i-macnaghten",
+      "ring": "investigation",
+      "title": "Melville Macnaghten — the memorandum that made the canon",
+      "text": "Macnaghten never investigated the murders — he joined the Metropolitan Police in June 1889, seven months after Kelly. But his confidential memorandum of 23 February 1894, written to rebut a newspaper’s campaign for Thomas Cutbush, fixed the case’s shape for a century: “the Whitechapel murderer had 5 victims — & 5 victims only,” and three men “more likely than Cutbush” — Druitt, “Kosminski,” Ostrog. The Met’s own history warns the document “contains several odd factual errors”: Druitt was no doctor and not 41 but a 31-year-old barrister; Kosminski was not confined in March 1889; Ostrog was no doctor either. Macnaghten’s private leaning was Druitt, whose brain, he wrote, “gave way altogether after his awful glut in Miller’s Court.” He later claimed to have destroyed his Ripper papers so the dead killer’s name would stay secret — which is convenient, unverifiable, and part of the record too.",
+      "status": "settled",
+      "sources": [
+        "Macnaghten’s memorandum, 23 February 1894 (MEPO 3/141); Macnaghten, Days of My Years (1914)"
+      ]
+    },
+    {
+      "id": "i-leather-apron",
+      "ring": "investigation",
+      "title": "Leather Apron — the panic",
+      "text": "Before the killer had a famous name he had a trade costume. From the first days of September the Star and the streets traded a figure called Leather Apron — a local man, said the reports, who extorted money from Whitechapel women at knifepoint. When Chapman was found with a leather apron soaking in her yard, the panic had its proof; the apron belonged to a resident’s son, left out to dry by his mother, and meant nothing. The panic’s human cost fell on John Pizer, a Polish Jewish bootmaker arrested as “Leather Apron” on 10 September — Sergeant Thick, who took him, had believed him guilty of earlier assaults; the investigating inspector’s report already read “there is no evidence whatsoever against him.” Pizer’s alibis were verified for both murder nights, witnesses did not identify him, and he stood up at Chapman’s inquest to clear his name in public. The episode is the case’s first lesson in what a frightened district, an ambitious press and an old prejudice can build out of a nickname.",
+      "status": "settled",
+      "sources": [
+        "Pizer’s arrest and release record, 10–11 September 1888; Chapman inquest, 12 September 1888; The Star’s reporting, September 1888"
+      ]
+    },
+    {
+      "id": "i-vigilance",
+      "ring": "investigation",
+      "title": "The Vigilance Committee — George Lusk",
+      "text": "On 10 September 1888 the tradesmen of Whitechapel organised themselves: the Whitechapel Vigilance Committee, formed at the Crown in Mile End Road, chaired by George Akin Lusk, a builder. It did what citizens do when they judge the state insufficient: petitioned the Queen and the Home Office for a reward (refused), raised its own reward fund, printed posters, put civilian patrols on the streets, and hired two private detectives, Le Grand and Batchelor, to re-walk the ground — among other things re-interviewing the Berner Street fruiterer Matthew Packer, whose story of selling grapes to Stride is now widely doubted. Lusk’s prominence is why, five weeks later, a small cardboard box containing half a kidney was addressed to him personally, at his home, by someone signing from hell.",
+      "status": "settled",
+      "sources": [
+        "Vigilance Committee record and press coverage, September–October 1888; the Lusk correspondence"
+      ]
+    },
+    {
+      "id": "i-rewards",
+      "ring": "investigation",
+      "title": "The reward that wasn’t — and the pardon",
+      "text": "The money tells the constitutional story. Home Secretary Henry Matthews refused a government reward throughout — official rewards had been discontinued as policy, on the argument that they manufactured false evidence — and refused Lusk’s petition, and advised the Queen likewise. Private money moved anyway: Samuel Montagu, the local MP, offered a hundred pounds; the Vigilance Committee raised its fund; and the City of London, answerable to no Home Secretary, offered five hundred pounds within a day of the double event. The state’s one concession came too late to matter: on 10 November, the day after Kelly, Matthews offered a free pardon to any accomplice — expressly not the murderer — who would inform. He told the Commons that in the Kelly case circumstances “wanting in the earlier cases” suggested an accomplice existed. Whether the police truly had such evidence — Schwartz’s second man is the usual candidate — or whether the offer was a gesture to quiet the reward clamour, the record does not say. No one ever claimed it.",
+      "status": "contested",
+      "sources": [
+        "Hansard, autumn 1888; Home Office correspondence on rewards; the pardon proclamation, 10 November 1888"
+      ]
+    },
+    {
+      "id": "i-hunt",
+      "ring": "investigation",
+      "title": "The machinery — bloodhounds, handbills, house to house",
+      "text": "The hunt’s machinery was Victorian and earnest. Bloodhounds first: Barnaby and Burgho, Edwin Brough’s champion dogs, trialled in Regent’s Park on 8 October — they followed a man given fifteen minutes’ start for nearly a mile on frosty ground — and in Hyde Park the next morning, with Warren twice running as the quarry himself. Warren pronounced himself satisfied; the dogs were never bought, the terms disputed, and Brough took them home to Scarborough. They never worked a scene. Paper next: some eighty thousand handbills through the district’s doors. Then shoe leather: a systematic house-to-house search of a defined Whitechapel area in October, occupiers’ consent asked and — Warren publicly thanked the district for it — given; some 2,000 lodging-house residents questioned, 76 butchers and slaughtermen interviewed. It found nothing that survived. The machinery was not the failure; the evidence was.",
+      "status": "settled",
+      "sources": [
+        "Home Office and force reports on the bloodhound trials and the October house-to-house search, HO 144/221 and MEPO 3/140"
+      ]
+    },
+    {
+      "id": "i-inquests",
+      "ring": "investigation",
+      "title": "The inquests — three coroners",
+      "text": "The dead were processed by law through three coroners, and the contrast is part of the record. Wynne Baxter, for Nichols, Chapman and Stride, ran long, theatrical, multi-sitting inquests — Chapman’s took five sittings across sixteen days — pressing the surgeon for detail the surgeon wanted withheld, and summing up with a theory of his own, that the killer harvested uteri for an American buyer’s specimen jars, which the medical press deplored. Langham, the City coroner, ran Eddowes’s in two restrained sittings and let the City Solicitor keep Lawende’s full description out of the public record. Macdonald ran Kelly’s in a single day — jury sworn, body viewed, verdict returned — and was criticised in the press for it then, and since: Hutchinson’s statement reached police that same evening, too late for any jury to hear. Whether Macdonald’s brevity lost evidence or merely matched an inquest’s narrow legal purpose — cause of death — while Baxter’s length was the anomaly, is argued still. Both coroners’ records, full and thin, are what the case now stands on.",
+      "status": "contested",
+      "sources": [
+        "The inquest records: Baxter (Nichols, Chapman, Stride), Langham (Eddowes), Macdonald (Kelly), September–November 1888"
+      ]
+    },
+    {
+      "id": "i-reid",
+      "ring": "investigation",
+      "title": "Edmund Reid — the divisional man",
+      "text": "Edmund John James Reid (1846–1917) was the local inspector and head of CID in H Division — Whitechapel’s own detective chief, in the post Abberline had held before him. The file began on his desk: he ran the Smith enquiry in April 1888 and the Tabram enquiry in August, putting Pearly Poll and PC Barrett through identification parades of soldiers at the Tower and the Wellington Barracks, and reporting their evidence, in the end, “worthless.” When the Yard sent Abberline down to coordinate the hunt, Reid worked inside the arrangement without leaving the case — he was called to Miller’s Court on the morning of Kelly’s murder, and the file’s long tail was his: he headed the McKenzie investigation in 1889, the Pinchin Street torso enquiry, and the Coles investigation in 1891, alongside the division’s ordinary crime. He retired in 1896 — he was also, improbably, one of the force’s pioneer balloonists — and in a 1912 interview for Lloyd’s Weekly News he gave the divisional man’s verdict: the murders were all done after the public-houses closed, the victims all of the same class and living within a quarter of a mile of one another, every killing inside half a mile, all in the same manner — and that, he said, was all anyone knew for certain. His own opinion was a local man who drank, went home, and remembered nothing. No theory in the case comes from closer to the ground, and none is more austere.",
+      "status": "settled",
+      "sources": [
+        "Reid’s reports, MEPO 3/140–142; Lloyd’s Weekly News interview, 1912"
+      ]
+    },
+    {
+      "id": "i-press",
+      "ring": "investigation",
+      "title": "The press — the case’s second engine",
+      "text": "The murders were the first great case of the new cheap press, and the press was not a spectator. The Star, founded in January 1888 and fighting a circulation war, built “Leather Apron” out of street talk in the first week of September; the halfpenny papers and the illustrated sheets fed the district a daily diet of horror, theory and accusation, and sold the panic back to it. The relationship ran both ways: police placarded the Dear Boss facsimile hoping for a recognition and got a flood of hoax letters; reporters worked the same streets as the detectives, sometimes ahead of them; and the senior officers ended up believing the case’s very name was a newsroom invention, made to keep a story warm. What the press also did — and the case now depends on it — was print the inquests: long verbatim columns of testimony, taken down in shorthand, are a large part of why the record can still be checked at all. The engine that manufactured the legend also preserved the evidence. Both facts are in this point because both are true.",
+      "status": "settled",
+      "sources": [
+        "The Star and the London press, September–November 1888; inquest reporting as preserved in the Casebook archive; officers’ later statements on the letters"
+      ]
+    },
+    {
+      "id": "i-seaside",
+      "ring": "investigation",
+      "title": "The Seaside Home — the identification with no paper",
+      "text": "Somewhere behind Anderson’s memoir claim stands an event no file records. Anderson wrote that the suspect was taken, with difficulty, to an identification, and “unhesitatingly identified” by the one witness who had ever had a good view of the murderer — who then, on learning the suspect was a fellow Jew, refused to testify. Swanson’s marginalia adds the place: “the Seaside Home”, and the sequel: the suspect, watched by City detectives, was taken with his hands tied behind his back to Stepney Workhouse, then to Colney Hatch, and “died shortly afterwards” — “Kosminski was the suspect.” No report of any of it survives: no date, no witness’s name, no officer’s account, nothing in the workhouse or asylum papers that mentions an identification. Later research identifies the Seaside Home with the Convalescent Police Seaside Home at Hove, which opened in 1890 — which would put the identification some two years after the murders, not in their autumn. The witness has been guessed at — Lawende and Schwartz are the usual candidates — and guessed is the word: no surviving document names him. And the sequel’s details fail against the one Kosminski the asylum records hold: Aaron Kosminski was committed in February 1891, not 1889, and died in 1919, not shortly afterwards. The identification may have happened; something like it may stand behind two senior men’s certainty. As evidence it is unusable — an event attested only in a memoir and a margin, whose checkable details check out wrong.",
+      "status": "contested",
+      "sources": [
+        "Anderson, The Lighter Side of My Official Life (1910); Swanson’s marginalia (surfaced 1987); asylum and workhouse records for Aaron Kosminski; Convalescent Police Seaside Home, Hove, opened 1890"
+      ]
+    },
+    {
+      "id": "i-helson",
+      "ring": "investigation",
+      "title": "Joseph Helson — the other division’s inspector",
+      "text": "Buck’s Row stood in J Division, Bethnal Green, and the Nichols investigation on the ground belonged to its local inspector, Joseph Henry Helson — the counterpart, one division east, of Reid in H. Helson’s reports are among the file’s first: the scene, the mortuary, the neighbourhood enquiries, and the early elimination work, including the Winthrop Street horse-slaughterers — Tomkins, Britten and Mumford, whose night work and bloody trade made them the district’s first obvious suspects and whose hours and movements Helson checked and cleared. The slaughtermen strand mattered: it was the “butcher” reading of the wounds in institutional form, and its quiet collapse, in a divisional inspector’s paperwork, is the medical argument’s practical twin. Helson is little remembered beside Abberline, but the first canonical murder was investigated from his desk, and the file’s spine for August and September 1888 is substantially his handwriting.",
+      "status": "settled",
+      "sources": [
+        "Helson’s reports, MEPO 3/140; Nichols inquest record"
+      ]
+    },
+    {
+      "id": "i-dew",
+      "ring": "investigation",
+      "title": "Walter Dew — the constable who remembered",
+      "text": "Walter Dew was a young H Division constable in 1888, one of hundreds of uniformed men who walked the district that autumn; he later became famous as the detective who caught Dr Crippen in 1910. His memoir, I Caught Crippen (1938), gives the rank-and-file view half a century on: he describes the district, the lodging houses, and says he knew Mary Kelly by sight, and saw her body. He also promotes Emma Smith to first victim of the series and misremembers checkable details — which is precisely his point’s use here. Dew is the memoir problem at street level: a genuine participant, writing fifty years later, whose errors show why this brain treats every memoir — his, Anderson’s, Macnaghten’s — as a claim by its author rather than a finding. The officers’ books contradict each other because memory, rank and reputation all wrote them together. Dew, the least senior of the memoirists, is simply the easiest to catch at it.",
+      "status": "settled",
+      "sources": [
+        "Walter Dew, I Caught Crippen (1938); his service record (H Division, 1888; the Crippen arrest, 1910)"
+      ]
+    },
+    {
+      "id": "l-dearboss",
+      "ring": "letters",
+      "title": "Dear Boss — the letter that named him",
+      "text": "The letter arrived at the Central News Agency on 27 September 1888, addressed to “The Boss,” dated the 25th, written in red ink with a postscript in red pencil. It joked about “Leather Apron,” said the writer had saved blood from “the last job” in a ginger-beer bottle to write with but it had “went thick like glue,” and promised: “The next job I do I shall clip the ladys ears off and send to the police officers just for jolly.” The agency treated it as a joke and passed it to Scotland Yard on the 29th — the night of the double event, after which a portion of Catherine Eddowes’s earlobe was found detached in Mitre Square, and the joke stopped being one. Its signature made history: “Yours truly, Jack the Ripper.” Before this letter there was no such name. After it, there was nothing else.",
+      "status": "settled",
+      "sources": [
+        "The Dear Boss letter, received 27 September 1888 (The National Archives); Central News Agency record"
+      ]
+    },
+    {
+      "id": "l-saucy",
+      "ring": "letters",
+      "title": "Saucy Jacky — the postcard",
+      "text": "On the morning of 1 October the Central News Agency received a postcard, smeared with what looked like blood, in a hand closely matching Dear Boss: “I was not codding dear old Boss when I gave you the tip, you’ll hear about Saucy Jacky’s work tomorrow double event this time number one squealed a bit couldn’t finish straight off. Had not time to get ears off for police thanks for keeping last letter back till I got to work again.” For a century the card was the letters’ best claim to authenticity — it seemed to announce a double event before the press had one. On examination the claim fails as proof: the postmark is more than a day after the killings, the East End had talked of nothing else all Sunday, and London’s Sunday collections would deliver a card posted on the 30th on the 1st as a matter of routine. The original is missing; a police facsimile survives.",
+      "status": "contested",
+      "sources": [
+        "The Saucy Jacky postcard (police facsimile; original missing); Central News Agency receipt, 1 October 1888"
+      ]
+    },
+    {
+      "id": "l-fromhell",
+      "ring": "letters",
+      "title": "From Hell — the Lusk parcel",
+      "text": "On 16 October George Lusk opened a small cardboard box posted the day before: half a human kidney in spirits of wine, and a letter headed “From hell” — “I send you half the Kidne I took from one woman and prasarved it for you tother piece I fried and ate it was very nise.” It was not signed Jack the Ripper; it closed “Catch me when you Can, Mishter Lusk,” in a hand unlike Dear Boss, its misspellings studied yet keeping the silent letters — “knif,” “whil.” Lusk thought it a hoax and put it in a drawer; his committee made him have it examined. Dr Openshaw of the London Hospital, after microscopic examination, would say only this: half of a left human kidney; he could not say a woman’s, nor how long since removal. The newspapers printed far more in his name — a woman of 45, a drinker’s kidney, three weeks removed, matching Eddowes point for point — and Openshaw corrected them the same day. The kidney is lost. Of all the letters, this is the one serious students still argue might be real.",
+      "status": "contested",
+      "sources": [
+        "The From Hell letter, 16 October 1888; Dr Openshaw’s examination and his correction of the press reports"
+      ]
+    },
+    {
+      "id": "l-openshaw",
+      "ring": "letters",
+      "title": "The Openshaw letter — fame’s echo",
+      "text": "A fortnight after the kidney, Dr Openshaw received his own letter, postmarked 29 October, a direct product of the press coverage that had made him briefly famous: “Old boss you was rite it was the left kidny i was goin to hoperate agin close to your ospitle just as i was going to dror mi nife along of er bloomin throte them cusses of coppers spoilt the game…” — with a verse postscript about the devil with his microscope and scalpel looking at a kidney. It confirmed the left kidney only after every newspaper had printed that detail. Few researchers credit it. Its afterlife is modern: Patricia Cornwell used its envelope in her case against Walter Sickert — the paper a widely available brand, the stamp’s mitochondrial DNA a sequence matching hundreds of thousands of people. The letter survives, in a hospital museum, as an exhibit in how the case manufactures its own evidence.",
+      "status": "settled",
+      "sources": [
+        "The Openshaw letter, postmarked 29 October 1888 (Royal London Hospital museum); Cornwell’s published testing claims and their critiques"
+      ]
+    },
+    {
+      "id": "l-flood",
+      "ring": "letters",
+      "title": "The flood — hundreds of letters",
+      "text": "Dear Boss was one letter among hundreds. After the police placarded its facsimile at every station — hoping someone would recognise the hand — the letters came in a flood: to Scotland Yard, to the press, to the Home Office, to private citizens; the Met at one stage estimated a thousand. They came from cranks, hoaxers, the frightened, the cruel, and — on the police’s own later theory — from newspapermen keeping a story warm. Over two hundred survive in the National Archives file, and modern linguists mine them as a corpus. Almost all were treated as hoaxes at the time, and the brain treats them so: the flood is not evidence about a killer. It is evidence about 1888 — about what a city does when it is frightened and a name has been given to the fear.",
+      "status": "settled",
+      "sources": [
+        "The correspondence files, MEPO 3/142 and HO 144/221; the surviving letters at The National Archives"
+      ]
+    },
+    {
+      "id": "l-journalist",
+      "ring": "letters",
+      "title": "The journalist theory — the officers’ own verdict",
+      "text": "The men who ran the hunt ended up believing the name was a newsroom invention. Anderson wrote in 1910 that the Jack the Ripper letter was “the creation of an enterprising London journalist” — and, in the serialised version, that he knew who. Macnaghten, in his 1914 memoir, thought he could “discern the stained forefinger of the journalist” in Dear Boss and had “shrewd suspicions as to the actual author” — it was “certain to my mind that it was not the mad miscreant who had committed the murders.” Littlechild, writing privately to the journalist George Sims in 1913, recorded that police suspicion centred on Tom Bulling of the Central News Agency — the very man who had forwarded Dear Boss to Scotland Yard. A 1931 report has Star journalist Fred Best confessing that he and a colleague wrote the letters “to keep the business alive” — a reported confession, uncorroborated. Modern linguistics (Nini, 2018) finds Dear Boss and Saucy Jacky share one author’s constructions. Contested in detail; in outline, the single-hoaxer reading is where the record leans.",
+      "status": "contested",
+      "sources": [
+        "Anderson (1910); Macnaghten, Days of My Years (1914); the Littlechild letter, 23 September 1913; A. Nini, stylometric analysis of the Ripper letters (2018)"
+      ]
+    },
+    {
+      "id": "l-name",
+      "ring": "letters",
+      "title": "The name itself",
+      "text": "Consider what the signature did. Before 29 September 1888 the case was the Whitechapel murders — a file, a district, a set of inquests. After it, the case was a person with a name like a music-hall turn, and the name was almost certainly invented — by the killer, if the letter is his; by a journalist, if the officers were right. The press adopted it universally within days, because a named devil sells what an unnamed file cannot. The police themselves placarded the letter that carried it, hoping for a recognition, and Macnaghten judged the step “most unwise” — it gave the letters “an official imprimatur.” Everything since — the tours, the films, the industry, this brain’s title — runs on a brand coined in red ink by an unknown hand. The name is the case’s most successful artefact and its least reliable document.",
+      "status": "settled",
+      "sources": [
+        "The Dear Boss letter and its police placarding, September–October 1888; Macnaghten, Days of My Years (1914)"
+      ]
+    },
+    {
+      "id": "l-returns",
+      "ring": "letters",
+      "title": "The letter that came back",
+      "text": "The original Dear Boss letter disappeared from the police files sometime before the 1920s — one of many papers pilfered, weeded, or lost across a century of clear-outs. In November 1987 it came back: posted anonymously from Croydon to Scotland Yard, in an envelope with other missing papers, including Dr Bond’s original post-mortem report on Kelly. No sender was ever identified. The letter now rests at the National Archives with the rest of the surviving file. Its round trip is the archive’s own parable: the single most famous document of the case spent sixty years in unknown hands, and what else left the files in those years — and never returned — no inventory can say. The brain’s open questions begin in that gap.",
+      "status": "settled",
+      "sources": [
+        "The letter’s return, November 1987; its present custody, The National Archives (MEPO 3/142)"
+      ]
+    },
+    {
+      "id": "s-pool",
+      "ring": "suspects",
+      "title": "The pool — thousands of names",
+      "text": "No one was ever charged with any of the Whitechapel murders. That sentence governs this whole ring. In 1888 the police investigated hundreds of men — butchers, slaughtermen, sailors, medical students, lodging-house keepers, men denounced by neighbours, wives and cranks — and the memoirs added more. Since then the public has proposed thousands: a new name every few years, usually a relative, a patient, a man in a family story. The candidacies in this ring are the ones with followings, and each is wired the same way: who proposed him, when, on what basis — and what the record says back. A candidacy is not a charge, and this brain makes none. Every man named here is long dead; several were demonstrably elsewhere; one was cleared by the police of his own day. The ring’s discipline is the case’s: the evidence for, the evidence against, and the silence where the record simply ends.",
+      "status": "settled",
+      "sources": [
+        "The suspect files and reports, MEPO 3/140–142; the published candidacy literature"
+      ]
+    },
+    {
+      "id": "s-druitt",
+      "ring": "suspects",
+      "title": "Montague Druitt — the memorandum’s favourite",
+      "text": "Montague John Druitt, 31, was a barrister and a Blackheath schoolmaster, dismissed from his school post on 30 November 1888 for reasons the record does not clearly state. On the last day of the year his body was taken from the Thames at Chiswick — stones in his pockets, a season ticket, cheques for fifty and sixteen pounds — and an inquest called it suicide while of unsound mind. His candidacy rests on one document: Macnaghten’s 1894 memorandum, which calls him “a doctor, about 41,” “sexually insane,” and reports “private information” that his family believed him the murderer. The errors are the record’s own warning: he was no doctor (his father was a surgeon) and not 41. The private information was never produced; Macnaghten later said he destroyed his papers. No witness, no document of 1888, no physical fact connects Druitt to any scene — only the timing of a drowning, three weeks after the last canonical murder. Proposed by Macnaghten, 1894; doubted by Abberline, who called the timing the whole of it.",
+      "status": "contested",
+      "sources": [
+        "Macnaghten’s memorandum, 23 February 1894; Druitt’s inquest, January 1889; Abberline’s 1903 interview"
+      ]
+    },
+    {
+      "id": "s-kosminski",
+      "ring": "suspects",
+      "title": "Aaron Kosminski — the “ascertained fact”",
+      "text": "Aaron Kosminski, a Polish Jewish barber in Whitechapel, is the suspect with the strongest paper trail — and the trail is made of paper. The documented man: born in Kłodawa in 1865; admitted to Mile End Old Town workhouse in July 1890 and released to his brother’s care; fined in the City in December 1889, under the name Abrahams — at liberty, in no asylum; readmitted to the workhouse on 4 February 1891 after threatening his sister with a knife, certified insane, and sent to Colney Hatch on 7 February 1891, his committal papers recording him as not dangerous to others; transferred to Leavesden on 19 April 1894; died there on 24 March 1919, having spent his asylum years largely docile and incoherent. The candidacy: Anderson’s 1910 assertion that an unnamed Polish Jew was “unhesitatingly identified” by the one witness who had a good view, who then refused to testify — “a definitely ascertained fact” — and Swanson’s pencilled marginalia naming that suspect “Kosminski” and an identification at a seaside home no file records. Against it: no contemporary document of any identification survives; the witness is never named; Macnaghten’s “about March 1889” confinement misses Aaron’s by two years; Swanson’s “died shortly afterwards” misses his death by twenty-eight years. Proposed by Anderson and Swanson in retrospect; disputed in print by the City’s Major Smith in 1910; unproven.",
+      "status": "contested",
+      "sources": [
+        "Workhouse, asylum and court records for Aaron Kosminski (1890–1919); Anderson (1910); Swanson’s marginalia (surfaced 1987); Macnaghten’s memorandum (1894)"
+      ]
+    },
+    {
+      "id": "s-cohen",
+      "ring": "suspects",
+      "title": "David Cohen — the other man in the asylum",
+      "text": "When Martin Fido searched the asylum records in 1987 for the police’s “Kosminski,” he found Aaron — and beside him a problem: Aaron’s dates fit the police story badly, and another patient’s fit it well. David Cohen, a Polish Jewish shoemaker of the East End, was taken up in Whitechapel in December 1888 and committed to Colney Hatch on 21 December, within weeks of the last canonical murder. Where Aaron was recorded as harmless, Cohen was violent and destructive in the asylum, restrained and force-fed, and he died there on 20 October 1889 — “shortly afterwards,” as Swanson’s margin requires, and near enough to Macnaghten’s “about March 1889” to argue from. Fido’s proposal was not that Cohen was proved the killer, but that the police’s suspect may have been Cohen, his name confused with or replaced by Kosminski’s in the retelling — the two men were contemporaries in the same asylum system, and Cohen’s real name was itself uncertain in the records. The proposal has serious adherents and serious critics; what it demonstrates, whichever way it falls, is that the Anderson–Swanson story and the asylum registers cannot both be read straight. One of them has to bend.",
+      "status": "contested",
+      "sources": [
+        "Colney Hatch records for David Cohen (1888–1889); M. Fido, The Crimes, Detection and Death of Jack the Ripper (1987), and the literature answering it"
+      ]
+    },
+    {
+      "id": "s-tumblety",
+      "ring": "suspects",
+      "title": "Francis Tumblety — the American doctor",
+      "text": "Francis Tumblety, an Irish-born American “Indian herb doctor” of flamboyant dress and long legal troubles, was actually arrested in London in the murder autumn — on 7 November 1888, two days before Kelly — but not for murder: the charge was gross indecency. He skipped his bail, fled to France on 20 November under another name, and sailed for New York; American papers reported the arrest as Ripper-connected at the time. His candidacy rests on a private letter written in 1913 by ex-Chief Inspector Littlechild — Special Branch, not a lead Ripper investigator — calling a “Dr T.” “to my mind a very likely one,” with feelings toward women “remarkable and bitter in the extreme.” Littlechild also wrote that Tumblety was never heard of again and believed a suicide; he lived openly in America for fifteen more years. The famous collection of preserved uteri rests on one witness, Colonel Dunham, a convicted forger and perjurer. And the bail record puts Tumblety in custody on paper when Kelly died — an earlier release than the documented 16 November has been argued, never evidenced. One senior officer’s retrospective opinion, a tainted anecdote, and a flight that proves bail-jumping, not murder.",
+      "status": "contested",
+      "sources": [
+        "The Littlechild letter, 23 September 1913; Tumblety’s bail and flight record, November 1888; the Dunham anecdote and its source’s record"
+      ]
+    },
+    {
+      "id": "s-ostrog",
+      "ring": "suspects",
+      "title": "Michael Ostrog — the candidacy that collapsed",
+      "text": "Michael Ostrog, a Russian-born thief and confidence man with a long English prison record, is the third name in Macnaghten’s memorandum — “a homicidal maniac” who carried surgical knives, and whose whereabouts in the autumn of 1888, Macnaghten conceded, “could never be ascertained.” The candidacy was, in essence, an absence. Research closed it: Philip Sugden found the French police and court records — Ostrog was arrested in Paris on 26 July 1888 for stealing a microscope, under an alias, and convicted there on 14 November. He was in French custody across the whole canonical series. His documented crimes are theft and fraud; no homicide, no violence against women, appears in his long file. He was last traced in 1904; even his death year is unrecorded. On the record as it stands, mainstream research treats Ostrog as effectively eliminated — the brain keeps him as the type specimen of a candidacy built on not knowing where a man was.",
+      "status": "contested",
+      "sources": [
+        "Macnaghten’s memorandum (1894); French police and court records as published by P. Sugden, The Complete History of Jack the Ripper (1994)"
+      ]
+    },
+    {
+      "id": "s-chapman",
+      "ring": "suspects",
+      "title": "Severin Klosowski — “George Chapman”",
+      "text": "Severin Klosowski was a Polish junior surgeon turned Whitechapel barber who later took the name George Chapman — no relation to Annie Chapman — and poisoned three women who lived with him as his wives, slowly, with antimony, for control and gain. He was hanged for the third in 1903, a proved serial killer of a wholly different kind. His Ripper candidacy belongs to Abberline, who told Chapman’s arresting officer “You’ve got Jack the Ripper at last!” and argued it in print: surgical training, arrival in England as the murders began, a George Yard lodging, the murders’ end when Chapman sailed for America. Abberline himself conceded he had never suspected the man in 1888. The standard counter is method: serial killers rarely trade the frenzied street mutilation of strangers for the patient domestic poisoning of intimates — the FBI’s Douglas ruled Chapman out on exactly that ground — and no document of 1888 names Klosowski at all. A great detective’s hindsight against the behavioural record.",
+      "status": "contested",
+      "sources": [
+        "Chapman’s trial record, 1903; Abberline’s Pall Mall Gazette interview, 1903; J. Douglas’s centenary analysis, 1988"
+      ]
+    },
+    {
+      "id": "s-pizer",
+      "ring": "suspects",
+      "title": "John Pizer — the cleared man",
+      "text": "John Pizer belongs in this ring precisely because he does not belong among the accused. A Polish Jewish bootmaker of Mulberry Street, he was arrested on 10 September 1888 as “Leather Apron” at the height of the panic — while the investigating inspector’s own report already read that there was no evidence whatsoever against him. His alibis were then verified, night by night: for Nichols’s, a Holloway Road lodging house, where he had stood talking with a police officer watching a dock fire; for Chapman’s, indoors at relatives’ since the 6th, hiding — on his brother’s advice — for fear of the mob. Witnesses shown him did not identify him. He was released on the 11th, stood up at Chapman’s inquest on the 12th to vindicate his name in public, denied he was ever called Leather Apron, and later won libel damages from a newspaper that had named him the murderer. The brain keeps him as the record’s control case: this is what an investigated-and-cleared man looks like, and how close the autumn came to hanging a nickname on him.",
+      "status": "settled",
+      "sources": [
+        "Pizer’s arrest, release and inquest appearance, 10–12 September 1888; the libel record"
+      ]
+    },
+    {
+      "id": "s-cutbush",
+      "ring": "suspects",
+      "title": "Thomas Cutbush — the man the memorandum answered",
+      "text": "Thomas Cutbush, a clerk committed to Broadmoor in 1891 after stabbing two women in Kennington — superficial wounds, no deaths — became a suspect by newspaper: in February 1894 The Sun campaigned for him as the Ripper. The campaign is the reason the case’s most famous official document exists: Macnaghten wrote his memorandum on 23 February 1894 to rebut it, arguing Cutbush less likely than Druitt, Kosminski and Ostrog. Modern candidacies for Cutbush have been published since (Wolf, 1993; Bullock, 2016), resting on opportunity and temperament. No document of 1888 names him, and the one official document that does was written to dismiss him. He is kept here because without Cutbush there is no memorandum, and without the memorandum there is no canon of five and no famous three.",
+      "status": "contested",
+      "sources": [
+        "The Sun’s campaign, February 1894; Macnaghten’s memorandum, 23 February 1894; the modern candidacy literature"
+      ]
+    },
+    {
+      "id": "s-maybrick",
+      "ring": "suspects",
+      "title": "James Maybrick — the diary",
+      "text": "James Maybrick, a Liverpool cotton merchant and arsenic addict who died in May 1889 — his wife Florence was convicted of poisoning him, in a famous trial of its own — had no connection to Whitechapel for a century. On 9 March 1992 a former scrap dealer named Michael Barrett offered a literary agency the diary of Jack the Ripper: sixty-three pages in a Victorian scrapbook with its first pages torn out, in which a diarist identifiable as Maybrick claims the five murders and two more in Manchester, signing “what love can do to a gentleman born.” The provenance came in two irreconcilable versions from Barrett and his estranged wife. Document examiners found the hand unlike Maybrick’s authenticated writing and the details tracking published books rather than the primary record; ink tests contradicted each other; in 1995 Barrett swore affidavits that he had dictated the forgery to his wife, then repudiated them, then withdrew the repudiation. A gold watch surfaced in 1993 with “I am Jack” scratched inside — its engravings dated only to “several tens of years” old. Mainstream verdict: a hoax. The diary is evidence about the 1990s Ripper industry, not about 1888.",
+      "status": "contested",
+      "sources": [
+        "The diary and its examination record, 1992–1995; Barrett’s affidavits and retractions; the watch’s metallurgical report, 1993"
+      ]
+    },
+    {
+      "id": "s-sickert",
+      "ring": "suspects",
+      "title": "Walter Sickert — one painter, two theories",
+      "text": "Walter Sickert, the German-born painter who died in 1942, carries two candidacies that must not be merged. In the first (Stephen Knight, 1976, from Joseph Gorman’s story) he is not the killer at all but an unwilling accomplice who knew a royal secret; Gorman retracted the whole tale in 1978 — “It was a hoax; I made it all up” — then partly un-retracted it in 1991. In the second (Patricia Cornwell, 2002) Sickert is the killer himself, argued from his paintings, a claimed childhood operation whose evidence critics find lacking, and mitochondrial DNA from a Ripper letter that matched a sequence shared by up to a tenth of the population — a non-exclusion, on a letter of unproved authenticity, which scientists at the time said could not identify anyone. Family correspondence places Sickert in France across much of the murder period. Both candidacies stand rejected by the Sickert scholarly establishment; the first was retracted by its own source.",
+      "status": "contested",
+      "sources": [
+        "S. Knight, Jack the Ripper: The Final Solution (1976) and Gorman’s retraction (1978); P. Cornwell, Portrait of a Killer (2002) and the published scientific responses"
+      ]
+    },
+    {
+      "id": "s-royal",
+      "ring": "suspects",
+      "title": "The royal conspiracy — Eddy and Gull",
+      "text": "The most famous theory of all needs the fewest facts to state and the most to survive. Dr Thomas Stowell launched it in 1970 with a suspect called only “S,” drawn, he said, from Sir William Gull’s papers — which were never produced, and which Stowell’s son burned after his death. Stephen Knight built it out in 1976: Prince Albert Victor, the Queen’s grandson, secretly married a Catholic shopgirl, Annie Crook; their daughter was an heir; the five women knew and blackmailed the Crown; Gull, the Queen’s physician, killed them with a coachman, inside a Masonic protection. The record answers with paper of its own: Court Circulars, the Queen’s journal and family letters place the Prince in Yorkshire, York, Scotland and Sandringham on every canonical murder date, hundreds of miles away; Gull was 71 and had retired after a stroke; no marriage or birth record supports the Crook story. Donald Rumbelow’s verdict stands for the field: “not a shred of evidence.” Yet the theory drives Murder by Decree and From Hell — the case’s most successful fiction, filed here as fiction’s source, not as a candidacy with evidence.",
+      "status": "contested",
+      "sources": [
+        "T. Stowell, The Criminologist (1970); S. Knight (1976); Court Circulars and the royal record for the Prince’s movements, autumn 1888; D. Rumbelow, The Complete Jack the Ripper (1975)"
+      ]
+    },
+    {
+      "id": "s-tail",
+      "ring": "suspects",
+      "title": "The long tail — how to read it",
+      "text": "Beyond the named candidacies runs a tail that never ends, and this point is its reading rule rather than its catalogue. Its members arrive by every road the case offers: a prison boast reported second-hand; a hospital patient who could not have left his ward at night; an escaped asylum patient unaccounted for in the autumn; a witness accused, a century on, of bluffing beside a body he reported. Four of the tail’s stronger names have their own points in this ring — Deeming, James Kelly, Lechmere, Stephenson — and the rest are a population, not a list: the tail adds a name every few years and has never yet subtracted one by evidence. The discipline the ring applies to all of them is the discipline of the pool point: who proposed him, when, on what basis, and what the record says back. Where the record says nothing, the candidacy is the silence, dressed.",
+      "status": "settled",
+      "sources": [
+        "The candidacy literature as a whole, against the file, MEPO 3/140–142"
+      ]
+    },
+    {
+      "id": "s-lechmere",
+      "ring": "suspects",
+      "title": "Charles Lechmere — the man who found Nichols",
+      "text": "Charles Allen Lechmere (1849–1920), a Pickfords carman of 22 Doveton Street, Bethnal Green, was walking to the Broad Street depot in the small hours of 31 August 1888 when, in Buck’s Row at about 3:40, he saw a woman lying across the pavement — Mary Ann Nichols. He waited for the next man along, fellow carman Robert Paul; together they felt her hands and face, pulled her skirts down, and went on to find a constable. At the inquest he gave his name as Charles Cross — the surname of a stepfather, a policeman, dead twenty years; he had been recorded as Cross once, in the 1861 census, as a boy, and used Lechmere in every other record of his life. For a century he was a witness and nothing more. The candidacy is modern: raised by Derek Osborne in 2000, carried to television in 2014 by Christer Holmgren, with criminologist Gareth Norris, it argues that Paul interrupted the killing, that Lechmere bluffed his way onward as the finder, that his timings against PC Mizen’s differ, and that his mother’s home and his work route put the other scenes on his daily map. The answers stand in the same record: he gave his true home and work addresses, stayed to fetch a constable, and no document, witness, or physical fact places him at any other scene. The name he testified under is a fact; everything built on it is inference.",
+      "status": "contested",
+      "sources": [
+        "Nichols inquest testimony, September 1888 (as Charles Cross); the census and civil record for Lechmere; the 2014 documentary and the published responses"
+      ]
+    },
+    {
+      "id": "s-bury",
+      "ring": "suspects",
+      "title": "William Henry Bury — the Dundee hanging",
+      "text": "William Henry Bury (1859–1889), a sawdust merchant lately of Bow, took his wife Ellen — a former prostitute with a small inheritance, spent within the year — to Dundee in January 1889, on the strength of a jute job that did not exist. On the night of 4–5 February he strangled her with a rope and cut at her abdomen with a penknife, then packed her body into a wooden crate. On 10 February he walked into the Bell Street police office, told Lieutenant Parr that Ellen had hanged herself, and said he feared being arrested as Jack the Ripper; chalk found at the house read “Jack Ripper is at the back of this door.” He was tried, convicted, and hanged on 24 April 1889 — the last execution in Dundee — confessing to Ellen’s murder and to nothing else. The Ripper link was investigated at the time and set aside: Ellen was strangled, and her wounds were slight beside Whitechapel’s; no evidence put Bury at any London scene. The claim’s loudest voice was the hangman, James Berry, who promoted Bury as the Ripper for years afterward; later books by Euan Macpherson and William Beadle built on the timing and the mutilation. A wife-murderer of the same season and the same city, promoted chiefly by his executioner; the police who examined him discounted him.",
+      "status": "contested",
+      "sources": [
+        "Bury’s trial and execution record, Dundee, February–April 1889; Berry’s later claims; the modern candidacy literature"
+      ]
+    },
+    {
+      "id": "s-deeming",
+      "ring": "suspects",
+      "title": "Frederick Deeming — the Melbourne gallows",
+      "text": "Frederick Bailey Deeming (1853–1892) — gasfitter, swindler, and bigamist — murdered his first wife Marie and their four children at Rainhill in July 1891 and buried them under a freshly concreted floor; that December, in Melbourne, he cut his second wife Emily Mather’s throat and entombed her under a hearthstone. Her body was found on 3 March 1892; he was arrested within days and hanged at Melbourne Gaol on 23 May 1892, one of the fastest capital passages of the century. The Ripper claim arrived with the publicity: Australian and British papers linked him to Whitechapel, a boast to that effect in prison was reported and its sincerity never verified, and Scotland Yard kept one of his death masks for its museum. The record gives the claim nothing to stand on. In 1888 Deeming was traced to Cape Town, where he had been swindling under the name Henry Lawson since January of that year; his movements across the murder months are unproven either way, and no document places him in London that autumn. His known murders — wives, children, concealment under floors — follow a domestic pattern the Whitechapel killings do not share. Proposed by the press of 1892 on the strength of a reported boast and a body count; the geography, as far as it survives, points away.",
+      "status": "contested",
+      "sources": [
+        "Deeming’s trial and execution record, Melbourne, 1892; the Cape Town record as traced in the literature; press claims of 1892"
+      ]
+    },
+    {
+      "id": "s-jkelly",
+      "ring": "suspects",
+      "title": "James Kelly — the Broadmoor escapee",
+      "text": "James Kelly (1860–1929), a Preston-born upholsterer, married Sarah Brider on 4 June 1883 and cut her throat seventeen days later, in the delusion that she had been unfaithful; she died, he was sentenced to death, reprieved as insane, and sent to Broadmoor. On 23 January 1888 he walked out of the asylum with a key he had fashioned himself, and vanished. He was still at large through the whole of the murder autumn — and the police knew it: on 10 November 1888, the day after Mary Jane Kelly’s murder (no relation), officers searched his in-laws’ house for him and did not find him. Nothing else connects him to Whitechapel: no witness, no document of 1888, no sighting in the East End. In February 1927, half-starved, he presented himself at Broadmoor’s gate and asked to be taken back; he died there in 1929. The candidacy is archival and modern: first proposed by Terence Sharkey in 1987, and built into a book — Prisoner 1167 — by Jim Tully in 1997, it rests on the escape’s timing, the knife killing of 1883, and Kelly’s own later writings as Tully read them. An escaped wife-murderer unaccounted for in 1888 — opportunity is the whole of the evidence, and opportunity is not evidence of presence.",
+      "status": "contested",
+      "sources": [
+        "Broadmoor record for James Kelly (1883–1929); the police search of 10 November 1888; J. Tully, Prisoner 1167 (1997)"
+      ]
+    },
+    {
+      "id": "s-barnett",
+      "ring": "suspects",
+      "title": "Joseph Barnett — the man who was cleared",
+      "text": "Joseph Barnett (1858–1926), a Billingsgate fish porter, met Mary Jane Kelly in Commercial Street on Good Friday 1887 and lived with her for eighteen months, the last eight in 13 Miller’s Court. He lost his market licence that autumn; she went back on the streets; on 30 October 1888, after a quarrel over her sheltering another woman, he moved out — leaving, as both of them had done since the key was lost, by reaching through the broken window to draw the bolt. He called on her between seven and eight on the evening of 8 November, apologised that he had no money for her, and left on good terms. The next morning her body was found; Barnett identified it, in his words, by the ear and the eyes. Abberline questioned him for four hours and had his clothes examined for blood before releasing him without charge — the investigation’s own verdict, delivered at the time. The candidacy came a century later: Bruce Paley’s The Simple Truth (1995) proposes that Barnett killed the other women to frighten Kelly off the streets, and killed her when the fright failed. It is a motive built from the relationship alone; no evidence of 1888 supports it, and the man who ran the inquiry had already asked the questions. The suspect the police of the day examined hardest, and cleared.",
+      "status": "contested",
+      "sources": [
+        "Kelly inquest testimony (Barnett), 12 November 1888; Abberline’s examination as recorded; B. Paley, The Simple Truth (1995)"
+      ]
+    },
+    {
+      "id": "s-stephenson",
+      "ring": "suspects",
+      "title": "Robert Donston Stephenson — the patient who denounced a doctor",
+      "text": "Robert Donston Stephenson — he also wrote as Roslyn D’Onston — was an occult journalist and customs officer who spent the murder months as a patient in the London Hospital in Whitechapel, admitted in July 1888 for neurasthenia and discharged that December. From his ward he wrote to Scotland Yard denouncing a hospital doctor, Morgan Davies, whose pantomime of the murders at a ward demonstration had struck him as a confession; the police investigated Stephenson himself, and the hospital’s account of his confinement — a private ward, his movements known — satisfied them, and the matter closed. He then wrote on the case for years, with the insider’s manner of a man who had been near it, and proposed his own theories of black magic. The candidacy is modern: Melvin Harris’s Jack the Ripper: The Bloody Truth (1987) made Stephenson the killer — a patient slipping out at night, versed in the occult, writing his knowledge into his articles. Against it stands the investigation of his own day, which had the ward, the staff and the man himself to check, and cleared him; for it, chiefly, his proximity and his prose. The record holds both, and the checking of 1888 outweighs the reading of 1987 in this brain’s weighing.",
+      "status": "contested",
+      "sources": [
+        "Stephenson’s correspondence with Scotland Yard, 1888; London Hospital record; M. Harris, Jack the Ripper: The Bloody Truth (1987), and its critics"
+      ]
+    },
+    {
+      "id": "s-sadler",
+      "ring": "suspects",
+      "title": "James Sadler — the only man charged",
+      "text": "James Thomas Sadler, a ship’s fireman, holds a distinction no other name in this ring holds: he was actually charged with one of the file’s murders. He had met Frances Coles on 11 February 1891 and drank with her, on and off and quarrelling, for two days; when she was found dying in Swallow Gardens in the small hours of the 13th, Sadler was arrested within the day, his face scratched, his account of the night shifting. He was charged with her murder — and the police, Swanson and Moore among them, used the arrest as the file’s last instrument: they tested Sadler’s movements, from his ship’s papers and his own statements, against every earlier murder in the Whitechapel file. The test failed him as a Ripper and failed to hold him even for Coles: his ship’s record placed him at sea across parts of the series, and on 3 March 1891 he was discharged for want of evidence. A later candidacy (in the literature since the 1990s) keeps him in the tail on the strength of the charge itself. The charge is a fact; what it proves is that the police of 1891, given a man in hand for the file’s last murder, checked him against all the others — and let him go.",
+      "status": "contested",
+      "sources": [
+        "Coles investigation and Sadler’s discharge, February–March 1891, MEPO 3/142; the later candidacy literature"
+      ]
+    },
+    {
+      "id": "s-hyams",
+      "ring": "suspects",
+      "title": "Hyam Hyams — the medical-records candidacy",
+      "text": "The newest full-length candidacy is built from a different archive: not memoirs but medical files. Hyam Hyams, a Whitechapel cigar maker, was 35 in 1888, five foot seven and a half, stout and broad-shouldered; he suffered severe epilepsy and alcoholism, attacked his wife and, in the asylum, medical officers and fellow patients, becoming — his notes say — dangerously violent after his fits. In February 1888 he broke his left arm; the injury left him unable to bend or extend it, and his records describe an irregular gait, knees he could not straighten, a foot that dragged. Sarah Bax Horton’s One-Armed Jack (2023) matches that record, point by point, against the physical details scattered through the witness descriptions — a stiff arm, a peculiar gait — and against his decline’s timing: the arm broken in February 1888, permanent committal in September 1889, after which he never left the asylum system. Horton came to the case as a descendant of a sergeant of the hunt itself. The candidacy’s strength is its paper: the medical files, released in 2013 and 2015, are contemporary documents, not memoirs. Its weakness is the join: no document of 1888 names Hyams in connection with any scene, the descriptions he is matched against are the case’s most generic property, and the gait-and-arm details rest on a small number of disputed witness reports. A candidacy of fit, not of presence — filed as such.",
+      "status": "contested",
+      "sources": [
+        "Hyams’s medical and asylum records (released 2013, 2015); S. Bax Horton, One-Armed Jack (2023), and the published responses to it"
+      ]
+    },
+    {
+      "id": "th-canon",
+      "ring": "theories",
+      "title": "Five, or eleven? — the shape of the case",
+      "text": "Before any theory of the killer there is a prior dispute about the crime. Macnaghten’s memorandum of 1894 fixes five victims “and 5 victims only”; Bond’s letter of November 1888 links the same five. But the police file itself held eleven, and its own officers argued the edges for years: Tabram in or out (Macnaghten out; most modern writers in, as the likeliest sixth); Stride in or out (the interruption theory against Phillips’s “very great dissimilarity”); McKenzie in or out (Bond and Monro against Phillips and Abberline); Mylett a murder at all; the Pinchin torso filed here but grouped by its own investigators with a different series entirely. Every suspect theory silently chooses its canon first — a Druitt needs the series to end with Kelly; a later candidacy needs it not to. The brain holds the file’s eleven and the canon’s five side by side, because the record does.",
+      "status": "contested",
+      "sources": [
+        "Macnaghten’s memorandum, 23 February 1894; Bond’s report, 10 November 1888; the Whitechapel Murders file, MEPO 3/140–142"
+      ]
+    },
+    {
+      "id": "th-name-five",
+      "ring": "theories",
+      "title": "“Canonical five” — the label is modern",
+      "text": "The five women at the case’s heart now travel under a label — “the canonical five” — that belongs to the modern literature, not to 1888 or to Macnaghten. He wrote “5 victims — & 5 victims only”; the adjective, and the set phrase, are the later field’s coinage, naturalised by repetition until it sounds like a finding. The label does quiet argumentative work: to call five canonical is to demote six other files’ worth of dead women to apocrypha before the evidence for either set is opened, and to hand every candidacy its preferred shape of the series in advance. This brain uses the word as the field uses it — it is the only name the grouping answers to — and flags it here, once, as what it is: a construction laid over the record in the century after, useful exactly insofar as it is remembered to be one.",
+      "status": "settled",
+      "sources": [
+        "Macnaghten’s memorandum (1894) for the five; the modern literature for the phrase “canonical five”"
+      ]
+    },
+    {
+      "id": "th-local",
+      "ring": "theories",
+      "title": "The local man — geography’s answer",
+      "text": "The one conclusion several independent methods share: he was local. The canonical murders cluster inside a square mile, in the small hours, on weekends and a holiday — the pattern of a man hunting on foot from a nearby base and returning to it. Kim Rossmo’s geographic profile, built from the five sites, peaks over Flower and Dean Street, Thrawl Street and Fashion Street — the lodging-house streets where Stride and Eddowes themselves lived; a 2008 Scotland Yard profile by Rossmo and Le Comber concluded he most probably lived on Flower and Dean Street itself. David Canter’s circle theory reaches the same shape from psychology: a “marauder,” based inside the circle of his crimes, centred near Middlesex Street. Rossmo himself cautions that a cold case cannot grade the profile. Geography can draw a circle of a few streets. It cannot put a name inside it — and the brain files it as a circle, not a name.",
+      "status": "settled",
+      "sources": [
+        "K. Rossmo, geographic profiling of the Whitechapel sites; Rossmo & Le Comber profile for Scotland Yard (2008); D. Canter, circle theory studies"
+      ]
+    },
+    {
+      "id": "th-stride",
+      "ring": "theories",
+      "title": "Was Stride his? — the hinge",
+      "text": "The double event is the case’s most consequential assumption. If Stride’s killer was interrupted — Diemschutz’s pony and cart arriving at the one moment that saved her body from what the others suffered — then one man killed twice that night across two police jurisdictions, and the Eddowes evidence, the apron and the graffito all belong to the same trail. If not — if Phillips was right that her wound showed “very great dissimilarity” to Chapman’s, a different and shorter knife, and if Schwartz’s account describes a street assault by another man entirely — then the night’s architecture collapses into coincidence, and half the case’s famous evidence detaches from the other half. Macnaghten counted her in; some historians count her out. The brain wires her to both readings, because the record holds both, and everything downstream of that night depends on which is true.",
+      "status": "contested",
+      "sources": [
+        "Phillips’s evidence at the Stride inquest; Schwartz’s statement; Macnaghten’s memorandum; the modern literature on both sides"
+      ]
+    },
+    {
+      "id": "th-shawl",
+      "ring": "theories",
+      "title": "The shawl — an object with no provenance",
+      "text": "In 2014 the case appeared to end: a silk shawl said to have been taken from Catherine Eddowes’s body, tested by Dr Jari Louhelainen for its owner Russell Edwards, was announced to carry mitochondrial DNA matching descendants of Eddowes and of Kosminski’s sister — “case closed,” at 99.2 and 100 per cent. Before the genetics, the object: the shawl has no contemporary documentation. Eddowes’s property was itemised by the City Police on the night, and no such shawl appears in the list; the officer said to have taken it, Acting Sergeant Amos Simpson, was a Metropolitan man with no record of presence at a City scene; the family story that carries it from 1888 to a 2007 auction is a letter, not a chain of custody; and the textile — eight feet of screen-printed silk — is an unlikely possession for a woman who had pawned her partner’s boots that day. Hallie Rubenhold’s verdict stands for the historical side: there is no documentation linking the shawl to Eddowes at all. Whatever the laboratory found, it was found on an object never shown to have been there. The paper that published the laboratory’s work has its own point; the object’s failure is prior to it, and fatal in a different way.",
+      "status": "contested",
+      "sources": [
+        "The City Police property list for Eddowes, 30 September 1888; the Simpson family account; R. Edwards, Naming Jack the Ripper (2014); Rubenhold’s published response"
+      ]
+    },
+    {
+      "id": "th-dna-paper",
+      "ring": "theories",
+      "title": "The 2019 paper — DNA, its critics, and an expression of concern",
+      "text": "The claim’s scientific form is a paper: Jari Louhelainen and David Miller, “Forensic Investigation of a Shawl Linked to the ‘Jack the Ripper’ Murders,” Journal of Forensic Sciences, published online on 12 March 2019. It reported that mitochondrial DNA from stains judged to be blood matched a female-line descendant of Eddowes, and DNA from other stains matched a female-line relative of Kosminski, and argued the combination fortified the link. The published critiques came from within forensic genetics, and they are specific. The suspect profile the paper reports appears in about two in every hundred people in its own European reference database; two stretches of the suspect sequence “could not be determined with high confidence”; the sequences were published as coloured blocks rather than data, the authors citing data protection — a presentation Walther Parson, of the Innsbruck institute whose scientists led the critique, publicly wondered at. Behind the paper stood the 2014 announcement’s central error: a variant trumpeted as vanishingly rare, “314.1C,” proved to be a misnomer for 315.1C, carried by over 99 per cent of Europeans. The specialists’ principle is plain, and Turi King states it for the field: mitochondrial DNA can exclude a suspect; it cannot identify one. Then the journal spoke. On 12 August 2024 the Journal of Forensic Sciences published an Expression of Concern: third parties had raised the conclusions’ soundness; the publisher had sought the original raw data; the authors stated the data were “no longer available, due to instrument data failure and other complications”; the concerns therefore could not be resolved. A 2025 correction added a funding statement and left the notice standing. The legal sequel ran in parallel: an application to the Attorney General for a fresh inquest into Eddowes’s death, backed by her descendant Karen Miller and by a relative of Kosminski, was lodged in January 2025 — an earlier application had been refused in 2023 for want of sufficient new evidence — and in August 2025 the press reported the new application refused as well; no inquest has been ordered. In November 2026 the headlines announced the unmasking again, every detail drawn from the 2019 paper, the expression of concern nowhere mentioned. The brain files the whole sequence as the record holds it: a claim, a paper, a profession’s rebuttal, a journal’s unresolved doubt, and a name still not named.",
+      "status": "contested",
+      "sources": [
+        "Louhelainen & Miller, Journal of Forensic Sciences 65(1), 295–303 (online 12 March 2019); the Innsbruck Letters to the Editor and authors’ replies (2019–2020); Expression of Concern, Journal of Forensic Sciences, 12 August 2024; press record of the inquest applications, 2023–2025"
+      ]
+    },
+    {
+      "id": "th-profile",
+      "ring": "theories",
+      "title": "The profilers — 1888 and 1988",
+      "text": "The case has been profiled twice, a century apart, and the two profiles disagree about the man in instructive ways. Bond, in 1888, working from the bodies: middle-aged, quiet and inoffensive-looking, respectably dressed, solitary, eccentric, subject to periodical attacks of homicidal mania, no accomplice, no anatomical knowledge. The FBI’s John Douglas, in a centenary analysis dated 6 July 1988: a white man of 28 to 36, local to Whitechapel, unmarried and inadequate, from a home with a domineering mother, in solitary work, who drank in local pubs, hunted on foot, and would likely have been interviewed by police without remark; he would not have written the letters, and would not simply have stopped after Kelly without an external cause. On the centenary programme the expert panel picked Kosminski; by 2000 Douglas himself had moved to David Cohen — the asylum patient whose dates fit Anderson’s story better than Aaron Kosminski’s do. Two centuries of method, one conclusion in common: a local nonentity. It fits hundreds of men. That is its use and its limit.",
+      "status": "settled",
+      "sources": [
+        "Bond’s profile in his report of 10 November 1888; J. Douglas, centenary analysis (6 July 1988) and The Cases That Haunt Us (2000)"
+      ]
+    },
+    {
+      "id": "th-files",
+      "ring": "theories",
+      "title": "The files — what survives, what vanished",
+      "text": "The case’s archive is a ruin with good bones. The core survives at the National Archives — MEPO 3/140, 141 and 142, the Home Office papers, the inquest transcripts the Casebook project has made public — enough to check most claims ever printed. Around it, absence: decades of routine weeding destroyed whole classes of paper; officers and others pilfered souvenirs; the City force’s files largely burned in the Blitz. The original Dear Boss letter vanished before the 1920s and was posted back, anonymously, in 1987 — with Bond’s Kelly post-mortem report, also missing for decades. No report of the Seaside Home identification survives, if one was ever written; no Tumblety dossier, though Littlechild remembered a large one; no house-to-house returns in full. This is why the candidacies rest so heavily on memoirs written twenty years on: the men who might have settled the arguments in 1889 took, kept, lost, or burned the paper that could have.",
+      "status": "settled",
+      "sources": [
+        "The surviving files, MEPO 3/140–142 and HO 144/221, The National Archives; the record of losses in the literature"
+      ]
+    },
+    {
+      "id": "th-five",
+      "ring": "theories",
+      "title": "The Five — the victims reclaimed",
+      "text": "In 2019 Hallie Rubenhold published The Five, a life of each canonical victim that deliberately omits the murders’ details and the killer altogether, and argued the case’s founding assumption was wrong: that there is no evidence Nichols, Chapman and Eddowes worked as prostitutes in the sense the record assumes; that what united the five was poverty, alcoholism and homelessness; and that several were most likely killed asleep, in the street, for want of fourpence. The book won the Baillie Gifford Prize and reached readers no Ripper study had reached. The field’s response was a history war: researchers answered that evidence for all five exists in inquest and police testimony, charged selective quotation in particular instances, and rejected “sleeping rough” as proved rather than possible. The historiography is contested and stays contested here — and the brain’s own position is the one its women ring already takes: the women first, their whole working lives, the contemporary label shown as the contemporary label, and the dispute carried openly.",
+      "status": "contested",
+      "sources": [
+        "H. Rubenhold, The Five (2019); the published responses in the Ripper literature, 2019–2020"
+      ]
+    },
+    {
+      "id": "th-walkowitz",
+      "ring": "theories",
+      "title": "The case as a story London told itself",
+      "text": "Judith Walkowitz’s City of Dreadful Delight (1992) moved the question. Working from the press coverage, the pamphlets, the music-hall and melodrama echoes, she read the autumn of 1888 as a cultural production as much as a crime: the new mass press assembled “Jack the Ripper” out of older scripts of sexual danger — the dangerous male stranger, the labyrinthine East End, the fallen woman — and London consumed its own fears in daily instalments. On her reading, the case’s real historical weight lies in what the telling did: it sharpened a vocabulary of male violence and female vulnerability that ran forward into the new century’s politics, and it fixed Whitechapel in the metropolitan imagination as a place apart. Later scholarship has argued with her emphases — the East End’s own voices, the women’s agency, the Jewish community’s experience of the panic all complicate the script — but the turn she made is permanent: the case is now studied as an event in the history of media and gender as well as in the history of crime, and any honest account has to work on both levels at once. This brain attempts exactly that double working.",
+      "status": "settled",
+      "sources": [
+        "J. Walkowitz, City of Dreadful Delight: Narratives of Sexual Danger in Late-Victorian London (1992), and the scholarship answering it"
+      ]
+    },
+    {
+      "id": "th-museum",
+      "ring": "theories",
+      "title": "The museum — the argument in brick",
+      "text": "In August 2015 a museum opened at 12 Cable Street, in the East End, under the name Jack the Ripper Museum — a recreation of a Leman Street police station, of Mitre Square, of Mary Kelly’s room, with mortuary photographs among its exhibits. Its planning application, approved the year before, had described something else: a Museum of Women’s History, “the first women’s museum in the UK,” celebrating the women of the East End who shaped history — suffragettes and equal-pay campaigners in the illustrations. The change of subject was revealed only when the building’s covers came off. Protests followed at the opening and after; the founder, a former Google diversity head, answered that the museum told the story from the victims’ perspective; the council pursued the unauthorised shopfront, and the frontage was eventually redesigned. The episode is carried here because it is the case’s modern argument in its purest form: whose story the murders are — the women’s, or the name invented in red ink — fought over a shopfront, in the streets where it happened, a hundred and twenty-seven years on. The brain’s own answer is its ring order: the women first.",
+      "status": "settled",
+      "sources": [
+        "Tower Hamlets planning record, 2014–2018; Museums Association and press coverage of the opening and protests, August 2015"
+      ]
+    },
+    {
+      "id": "th-ripperology",
+      "ring": "theories",
+      "title": "Ripperology — the field that never closes",
+      "text": "The study of this case has a name, half-ironic and wholly earned: Ripperology. Its cathedral is an archive — Casebook: Jack the Ripper, founded in 1996, which transcribes the primary documents, the inquests, the press, free to anyone — beside the journal Ripperologist and a walking-tour industry that leads crowds nightly past Buck’s Row and Mitre Square. The ecosystem does two things at once, and the brain depends on both being seen clearly: it preserves the record better than the state did, and it manufactures a new solution every few years, each launched with the confidence of the last. The discipline this brain applies to the whole field is the one the field’s best practitioners apply to each other: every solution is a candidacy; every candidacy carries its evidence and its rebuttal; and the file, not the following, decides what is known.",
+      "status": "settled",
+      "sources": [
+        "Casebook: Jack the Ripper (founded 1996); Ripperologist journal; the published candidacy cycle"
+      ]
+    },
+    {
+      "id": "th-open",
+      "ring": "theories",
+      "title": "What remains unknown",
+      "text": "The standing questions, stated plainly, because a record’s honesty is measured by its gaps. Who killed the five — and how many of the eleven are his? Is any surviving letter genuine — and if the name-making letters are a journalist’s work, did the killer ever write at all? Was the graffito his, and what did it say before the sponge? Who was the witness Anderson and Swanson relied on, and whom did he identify, and where is the paper? Did Aaron Kosminski’s file ever hold more than a name pencilled in a margin? What left the official files across a century of weeding, theft and war, and in whose hands did it end? And the smallest question, which is not small: who was Mary Jane Kelly, before she told Joseph Barnett a story no document has ever confirmed? The brain ends where the record ends: with the questions open, labelled, and wired to everything that bears on them.",
+      "status": "open",
+      "sources": [
+        "The file as a whole, MEPO 3/140–142 and HO 144/221"
+      ]
+    },
+    {
+      "id": "th-why",
+      "ring": "theories",
+      "title": "Why this case",
+      "text": "Other murder series of the century are footnotes; this one became the template. The reasons are in the record, not in any single horror: it was the first great media murder case, fed daily by a new cheap press; it received, in a red-ink letter, the first famous killer’s brand — a name better than any the police could have given it; it happened in gaslight in the capital of an empire, in streets a mile from the Bank of England; its investigators wrote memoirs that contradict each other, so the argument never lacked fuel; and it was never solved, which meant it could never be finished. Every later hunt for a serial killer has been reported in its grammar. The brain’s final discipline is therefore also its first: to keep the women, the evidence and the open questions in front of the legend the name created — because the legend is the one artefact in the case that was certainly manufactured.",
+      "status": "settled",
+      "sources": [
+        "The record as a whole; the press of autumn 1888"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "t-whitechapel",
+      "to": "v-world",
+      "why": "The lodging-house arithmetic that governed the women’s nights is the women ring’s ground note."
+    },
+    {
+      "from": "t-whitechapel",
+      "to": "i-two-forces",
+      "why": "The district belonged to the Metropolitan Police — the first fact of the investigation."
+    },
+    {
+      "from": "t-prefile",
+      "to": "v-survivors",
+      "why": "The two women have their own point in the women’s ring — they survived, and one of them described her attacker."
+    },
+    {
+      "from": "t-prefile",
+      "to": "t-smith",
+      "why": "The file proper opens six days after Wilson’s attack, with a death."
+    },
+    {
+      "from": "t-smith",
+      "to": "v-smith",
+      "why": "Her life — what little of it the record kept — is carried in the women’s ring."
+    },
+    {
+      "from": "t-smith",
+      "to": "i-reid",
+      "why": "The Smith enquiry was the divisional detective Edmund Reid’s: the file began on his desk."
+    },
+    {
+      "from": "t-tabram",
+      "to": "v-tabram",
+      "why": "Tabram’s life — two sons, nine years with Henry Turner, the allowance that stopped — is in the women’s ring."
+    },
+    {
+      "from": "t-tabram",
+      "to": "th-canon",
+      "why": "Whether Tabram belongs to the series is one of the canon argument’s live edges."
+    },
+    {
+      "from": "t-nichols",
+      "to": "v-nichols",
+      "why": "Nichols’s life — the locksmith’s daughter, the printer’s machinist, the workhouse circuit — is in the women’s ring."
+    },
+    {
+      "from": "t-nichols",
+      "to": "e-nichols-scene",
+      "why": "The scene itself: a gateway, a lantern, and a neighbourhood that heard nothing."
+    },
+    {
+      "from": "t-nichols",
+      "to": "s-lechmere",
+      "why": "One of the two carmen who found her would be accused of her murder a century and a quarter later."
+    },
+    {
+      "from": "t-chapman",
+      "to": "v-chapman",
+      "why": "Chapman’s life — Windsor, the coachman, the ten shillings that stopped at Christmas 1886 — is in the women’s ring."
+    },
+    {
+      "from": "t-chapman",
+      "to": "e-chapman-scene",
+      "why": "The yard, the seventeen residents, and the small inventory of her pockets."
+    },
+    {
+      "from": "t-chapman",
+      "to": "e-medical-split",
+      "why": "Phillips’s “anatomical knowledge” opened the case’s central expert quarrel."
+    },
+    {
+      "from": "t-stride",
+      "to": "v-stride",
+      "why": "Stride’s life — Gothenburg, the coffee house in Poplar, the sixpence she earned cleaning that evening — is in the women’s ring."
+    },
+    {
+      "from": "t-stride",
+      "to": "e-stride-scene",
+      "why": "The yard, the singing upstairs, and the single cut that makes this scene the case’s hinge."
+    },
+    {
+      "from": "t-stride",
+      "to": "e-schwartz",
+      "why": "Schwartz, the witness who saw the assault and never testified, has his own point."
+    },
+    {
+      "from": "t-eddowes",
+      "to": "v-eddowes",
+      "why": "Eddowes’s life — Wolverhampton, the tinplate worker’s daughter, the pawned boots — is in the women’s ring."
+    },
+    {
+      "from": "t-eddowes",
+      "to": "e-eddowes-scene",
+      "why": "The square’s tight clock and the City doctors’ split over skill."
+    },
+    {
+      "from": "t-eddowes",
+      "to": "i-two-forces",
+      "why": "Mitre Square made the case two forces’ property, with a seam that shows to this day."
+    },
+    {
+      "from": "t-double-event",
+      "to": "th-stride",
+      "why": "The hinge argued at length: was Stride his?"
+    },
+    {
+      "from": "t-double-event",
+      "to": "e-apron",
+      "why": "The apron piece is the one object that traces a path away from either scene."
+    },
+    {
+      "from": "t-double-event",
+      "to": "e-graffito",
+      "why": "Above the apron, the chalked sentence the Commissioner had washed away before dawn."
+    },
+    {
+      "from": "t-kelly",
+      "to": "v-kelly",
+      "why": "Kelly’s life — almost all of it in her own telling, none of it ever confirmed — is in the women’s ring."
+    },
+    {
+      "from": "t-kelly",
+      "to": "e-kelly-scene",
+      "why": "The room: ten feet by twelve, a bolted door, and the case’s only scene photographs."
+    },
+    {
+      "from": "t-kelly",
+      "to": "s-barnett",
+      "why": "The man who identified her by “the ear and the eyes” was questioned for four hours and cleared."
+    },
+    {
+      "from": "t-farmer",
+      "to": "t-kelly",
+      "why": "The panic Farmer’s cry landed in was the one Kelly’s death and funeral had just made."
+    },
+    {
+      "from": "t-farmer",
+      "to": "i-press",
+      "why": "The evening papers had a new Ripper crime before the police had finished doubting it — the press as the case’s second engine."
+    },
+    {
+      "from": "t-mylett",
+      "to": "v-mylett",
+      "why": "Mylett’s life — kept by the record mostly in aliases — is in the women’s ring."
+    },
+    {
+      "from": "t-mylett",
+      "to": "th-canon",
+      "why": "Mylett is one of the file’s eleven whose membership in the series the officers themselves disputed."
+    },
+    {
+      "from": "t-mckenzie",
+      "to": "v-mckenzie",
+      "why": "McKenzie’s life — the charwoman of Gun Street, the eightpence for her lodging — is in the women’s ring."
+    },
+    {
+      "from": "t-mckenzie",
+      "to": "i-reid",
+      "why": "The McKenzie investigation was Reid’s, the divisional man, two years into the file."
+    },
+    {
+      "from": "t-whitehall",
+      "to": "e-torso",
+      "why": "The torso series whole — Rainham, Whitehall, Jackson, Pinchin Street — and the officers’ refusal to merge it with the Ripper’s."
+    },
+    {
+      "from": "t-whitehall",
+      "to": "t-pinchin",
+      "why": "The series’ last case landed in the Ripper’s own streets, under a railway arch in Pinchin Street."
+    },
+    {
+      "from": "t-pinchin",
+      "to": "e-torso",
+      "why": "Her case belongs, on her own investigators’ filing, to the torso series."
+    },
+    {
+      "from": "t-pinchin",
+      "to": "t-whitehall",
+      "why": "The Whitehall torso, found in the new Scotland Yard’s own vault the previous October."
+    },
+    {
+      "from": "t-jackson",
+      "to": "v-jackson",
+      "why": "Jackson’s life — Chelsea, the workhouse father, the embankment — is in the women’s ring."
+    },
+    {
+      "from": "t-jackson",
+      "to": "e-torso",
+      "why": "Her series: four women, one name, and a method the Ripper’s officers kept separate from theirs."
+    },
+    {
+      "from": "t-coles",
+      "to": "v-coles",
+      "why": "Coles’s life — the chemist’s shop, the two lives she kept apart — is in the women’s ring."
+    },
+    {
+      "from": "t-coles",
+      "to": "s-sadler",
+      "why": "Sadler, the only man charged with any murder in the file, has his own point among the candidacies."
+    },
+    {
+      "from": "t-coles",
+      "to": "th-files",
+      "why": "The file that closes here is the same archive whose losses shape everything the case can still claim."
+    },
+    {
+      "from": "v-nichols",
+      "to": "t-nichols",
+      "why": "Her death in Buck’s Row opened the canonical series."
+    },
+    {
+      "from": "v-nichols",
+      "to": "v-world",
+      "why": "Her last night ran on the lodging-house arithmetic every woman in this ring lived by."
+    },
+    {
+      "from": "v-chapman",
+      "to": "t-chapman",
+      "why": "Her death in the Hanbury Street yard, and the two clocks the inquest never reconciled."
+    },
+    {
+      "from": "v-chapman",
+      "to": "v-world",
+      "why": "The ten shillings’ end is the women’s-world arithmetic in one life: when the money stopped, the street began."
+    },
+    {
+      "from": "v-stride",
+      "to": "t-stride",
+      "why": "Her death at the Dutfield’s Yard gate, and the single wound that makes her case the hinge."
+    },
+    {
+      "from": "v-stride",
+      "to": "v-stride-story",
+      "why": "She told a story about herself that the record contradicts at every load-bearing point — carried beside this life, as she carried it."
+    },
+    {
+      "from": "v-stride-story",
+      "to": "v-stride",
+      "why": "The documented life the story was told over."
+    },
+    {
+      "from": "v-stride-story",
+      "to": "th-files",
+      "why": "Stride’s tale is the small, human version of the case’s large problem: a good story outruns its documents."
+    },
+    {
+      "from": "v-eddowes",
+      "to": "t-eddowes",
+      "why": "Her death in Mitre Square, fourteen minutes after a constable found it empty."
+    },
+    {
+      "from": "v-eddowes",
+      "to": "th-shawl",
+      "why": "A silk shawl said to be hers became, a century and a quarter later, the case’s most argued-over object."
+    },
+    {
+      "from": "v-kelly",
+      "to": "t-kelly",
+      "why": "Her death in her own room, the only one of the five killed indoors."
+    },
+    {
+      "from": "v-kelly",
+      "to": "v-funerals",
+      "why": "Her funeral drew thousands into the street — the district burying its own."
+    },
+    {
+      "from": "v-kelly",
+      "to": "th-open",
+      "why": "Who she was before Barnett is one of the case’s standing open questions."
+    },
+    {
+      "from": "v-smith",
+      "to": "t-smith",
+      "why": "Her attack opened the Whitechapel Murders file."
+    },
+    {
+      "from": "v-smith",
+      "to": "th-files",
+      "why": "The missing files that might have said more about her are the archive’s general condition."
+    },
+    {
+      "from": "v-tabram",
+      "to": "t-tabram",
+      "why": "Her death in George Yard, and the parades that cleared every soldier picked out."
+    },
+    {
+      "from": "v-tabram",
+      "to": "v-pearly-poll",
+      "why": "Pearly Poll — the friend who drank with her that night and walked away alive — has the next point."
+    },
+    {
+      "from": "v-pearly-poll",
+      "to": "t-tabram",
+      "why": "The night she and Tabram divided between two soldiers."
+    },
+    {
+      "from": "v-pearly-poll",
+      "to": "i-reid",
+      "why": "Reid ran her parades and filed his verdict on them: worthless — the divisional man’s austerity applied to a witness, not a theory."
+    },
+    {
+      "from": "v-world",
+      "to": "v-nichols",
+      "why": "Nichols’s last night turned on the fourpence she did not have."
+    },
+    {
+      "from": "v-world",
+      "to": "v-chapman",
+      "why": "Chapman went out at half past one to earn the fourpence she owed."
+    },
+    {
+      "from": "v-world",
+      "to": "th-five",
+      "why": "The dispute about the word is the historiography point, argued at length."
+    },
+    {
+      "from": "v-mylett",
+      "to": "t-mylett",
+      "why": "Her death — murder or accident — split the Commissioner, the CID chief, and the coroner’s jury."
+    },
+    {
+      "from": "v-mylett",
+      "to": "v-smith",
+      "why": "She lodged in Emma Smith’s old house: the file’s geography is a few streets, endlessly revisited."
+    },
+    {
+      "from": "v-mckenzie",
+      "to": "t-mckenzie",
+      "why": "Her death in Castle Alley, and the officers’ split over whose work it was."
+    },
+    {
+      "from": "v-mckenzie",
+      "to": "v-world",
+      "why": "Eightpence for a couple’s bed: her last evening ran on the same arithmetic as all the others."
+    },
+    {
+      "from": "v-coles",
+      "to": "t-coles",
+      "why": "Her death closed the file — eleven cases, no conviction in any of them."
+    },
+    {
+      "from": "v-coles",
+      "to": "s-sadler",
+      "why": "Sadler, charged with her murder and discharged, stands among the candidacies as the file’s only charged man."
+    },
+    {
+      "from": "v-survivors",
+      "to": "t-prefile",
+      "why": "Their attacks stand at the timeline’s head, before the file opened."
+    },
+    {
+      "from": "v-survivors",
+      "to": "e-witnesses",
+      "why": "Wilson’s description of her own attacker predates the double-event night’s three descriptions by seven months."
+    },
+    {
+      "from": "v-jackson",
+      "to": "t-jackson",
+      "why": "Her identification — the river, the week of finds, the cleared partner."
+    },
+    {
+      "from": "v-jackson",
+      "to": "e-torso",
+      "why": "Her series: Rainham, Whitehall, Jackson, Pinchin Street — four women, three of them never named."
+    },
+    {
+      "from": "v-jackson",
+      "to": "v-world",
+      "why": "A domestic servant’s wages to the embankment in eight years: the women’s-world arithmetic again, on the river’s side of the city."
+    },
+    {
+      "from": "v-funerals",
+      "to": "v-kelly",
+      "why": "The woman the crowd followed to Leytonstone is the ring’s least documented life."
+    },
+    {
+      "from": "v-funerals",
+      "to": "t-farmer",
+      "why": "Two days after that funeral, Annie Farmer’s cry of “murder” in George Street found a district still at the pitch the funeral had set."
+    },
+    {
+      "from": "v-funerals",
+      "to": "th-five",
+      "why": "The mourning crowd of 1888 is the fact the modern victims-first literature builds on: the district never did treat them as the legend treats them."
+    },
+    {
+      "from": "e-nichols-scene",
+      "to": "t-nichols",
+      "why": "The timeline entry for the first canonical murder."
+    },
+    {
+      "from": "e-nichols-scene",
+      "to": "i-helson",
+      "why": "The scene was J Division ground; the local investigation was Inspector Helson’s."
+    },
+    {
+      "from": "e-chapman-scene",
+      "to": "t-chapman",
+      "why": "The timeline entry — and the two clocks, the surgeon’s and the witnesses’, that never agreed."
+    },
+    {
+      "from": "e-chapman-scene",
+      "to": "i-leather-apron",
+      "why": "The apron in the yard fed the panic that arrested an innocent bootmaker within two days."
+    },
+    {
+      "from": "e-stride-scene",
+      "to": "t-stride",
+      "why": "The timeline entry for the first half of the double event."
+    },
+    {
+      "from": "e-stride-scene",
+      "to": "th-stride",
+      "why": "The hinge argued: interruption, or a different hand."
+    },
+    {
+      "from": "e-stride-scene",
+      "to": "e-mortimer",
+      "why": "Across the street, Fanny Mortimer stood at her door through the same minutes and saw almost nothing — which is itself evidence."
+    },
+    {
+      "from": "e-eddowes-scene",
+      "to": "t-eddowes",
+      "why": "The timeline entry for the second half of the double event."
+    },
+    {
+      "from": "e-eddowes-scene",
+      "to": "e-medical-split",
+      "why": "Brown against Sequeira and Saunders is the medical quarrel in miniature."
+    },
+    {
+      "from": "e-eddowes-scene",
+      "to": "l-dearboss",
+      "why": "The detached earlobe fragment is why a joke letter stopped being one: it had promised ears."
+    },
+    {
+      "from": "e-apron",
+      "to": "e-graffito",
+      "why": "The sentence above the apron, erased before it could be photographed."
+    },
+    {
+      "from": "e-apron",
+      "to": "th-local",
+      "why": "The eastward path is one of the strands the geographic profiles are built from."
+    },
+    {
+      "from": "e-graffito",
+      "to": "e-apron",
+      "why": "The object beneath the writing is the case’s one traced path."
+    },
+    {
+      "from": "e-graffito",
+      "to": "i-warren",
+      "why": "The man who ordered the sponge is the same man the article affair forced out six weeks later."
+    },
+    {
+      "from": "e-graffito",
+      "to": "th-open",
+      "why": "What it said, and whether he wrote it, stand on the list of questions the record leaves open."
+    },
+    {
+      "from": "e-kelly-scene",
+      "to": "t-kelly",
+      "why": "The timeline entry for the last canonical murder."
+    },
+    {
+      "from": "e-kelly-scene",
+      "to": "e-photographs",
+      "why": "The photographs taken in that room are the case’s only scene images — and its most reproduced."
+    },
+    {
+      "from": "e-kelly-scene",
+      "to": "i-hunt",
+      "why": "The bloodhounds that never came are the hunt’s machinery at its most poignant."
+    },
+    {
+      "from": "e-medical-split",
+      "to": "e-chapman-scene",
+      "why": "Phillips’s judgment was formed in the Hanbury Street yard."
+    },
+    {
+      "from": "e-medical-split",
+      "to": "e-eddowes-scene",
+      "why": "The City doctors’ split over the same body in Mitre Square."
+    },
+    {
+      "from": "e-medical-split",
+      "to": "i-hunt",
+      "why": "Seventy-six butchers and slaughtermen were interviewed on one side of this argument; medical students were listed on the other."
+    },
+    {
+      "from": "e-witnesses",
+      "to": "e-schwartz",
+      "why": "Schwartz’s sighting is the strongest of the three — and the one the inquest never heard."
+    },
+    {
+      "from": "e-witnesses",
+      "to": "e-hutchinson",
+      "why": "The fourth description, and the witness who supplied it, at length."
+    },
+    {
+      "from": "e-witnesses",
+      "to": "s-hyams",
+      "why": "A modern candidacy is built by matching one asylum patient’s medical notes against these descriptions — the match is only as strong as they are."
+    },
+    {
+      "from": "e-absences",
+      "to": "th-files",
+      "why": "The archive’s ruin is argued at length in the open record."
+    },
+    {
+      "from": "e-absences",
+      "to": "i-seaside",
+      "why": "The missing identification report is the absence the whole Kosminski question hangs on."
+    },
+    {
+      "from": "e-hutchinson",
+      "to": "e-witnesses",
+      "why": "His is the fourth description — the one that does not hang with the other three."
+    },
+    {
+      "from": "e-hutchinson",
+      "to": "i-inquests",
+      "why": "His statement reached the police the evening Kelly’s one-day inquest closed: no jury ever heard it."
+    },
+    {
+      "from": "e-schwartz",
+      "to": "e-stride-scene",
+      "why": "What he saw happened at the gate of the yard where Stride was found minutes later."
+    },
+    {
+      "from": "e-schwartz",
+      "to": "i-rewards",
+      "why": "His second man is the usual candidate for the accomplice the November pardon was aimed at."
+    },
+    {
+      "from": "e-schwartz",
+      "to": "th-stride",
+      "why": "If Schwartz watched a different assault, the double event’s architecture changes — the hinge again."
+    },
+    {
+      "from": "e-mortimer",
+      "to": "e-stride-scene",
+      "why": "Her doorway faced the same street, minutes and yards from the yard gate."
+    },
+    {
+      "from": "e-mortimer",
+      "to": "e-schwartz",
+      "why": "Her empty street is the frame Schwartz’s crowded account has to fit inside — the two were never reconciled either."
+    },
+    {
+      "from": "e-packer",
+      "to": "i-vigilance",
+      "why": "The detectives who developed his story were the Vigilance Committee’s hires — the citizens’ hunt and the official one did not always pull together."
+    },
+    {
+      "from": "e-packer",
+      "to": "e-stride-scene",
+      "why": "The yard he pointed into is the hinge scene: his grapes would put Stride with a man an hour before Schwartz did."
+    },
+    {
+      "from": "e-photographs",
+      "to": "e-kelly-scene",
+      "why": "The room they were taken in — the bolted door, the two hours’ wait, the pickaxe."
+    },
+    {
+      "from": "e-photographs",
+      "to": "th-ripperology",
+      "why": "Their reproduction is one of the industry’s foundations: the field preserves the record and trades on it at once."
+    },
+    {
+      "from": "e-torso",
+      "to": "t-whitehall",
+      "why": "The Whitehall torso — found in the police’s own new vault, mid-hunt."
+    },
+    {
+      "from": "e-torso",
+      "to": "t-jackson",
+      "why": "The series’ one identification: Elizabeth Jackson, named on 25 June 1889."
+    },
+    {
+      "from": "e-torso",
+      "to": "t-pinchin",
+      "why": "Pinchin Street, the fourth case, filed by its own officers with this series and not the Ripper’s."
+    },
+    {
+      "from": "i-two-forces",
+      "to": "e-graffito",
+      "why": "The doorway argument is the seam made visible."
+    },
+    {
+      "from": "i-two-forces",
+      "to": "th-files",
+      "why": "The Blitz’s share of the archive’s losses fell on the City’s files — one reason the record leans Met."
+    },
+    {
+      "from": "i-abberline",
+      "to": "e-hutchinson",
+      "why": "His belief in Hutchinson is the statement’s strongest credential — and the cooling that followed is recorded too."
+    },
+    {
+      "from": "i-abberline",
+      "to": "s-chapman",
+      "why": "His 1903 pick, Klosowski, is a candidacy made entirely of hindsight, and is filed as one."
+    },
+    {
+      "from": "i-abberline",
+      "to": "s-druitt",
+      "why": "His dismissal of Druitt is the candidacy’s standing contemporary answer."
+    },
+    {
+      "from": "i-swanson",
+      "to": "i-seaside",
+      "why": "The identification his pencil describes — and the report that does not survive — has its own point."
+    },
+    {
+      "from": "i-swanson",
+      "to": "s-kosminski",
+      "why": "His margin is the strongest paper any candidacy has, and it is still only paper."
+    },
+    {
+      "from": "i-anderson",
+      "to": "i-seaside",
+      "why": "The identification he announced, in the detail the record allows."
+    },
+    {
+      "from": "i-anderson",
+      "to": "i-macnaghten",
+      "why": "The memorandum that contradicts him was written by a man who joined the force after the murders ended."
+    },
+    {
+      "from": "i-anderson",
+      "to": "s-kosminski",
+      "why": "His unnamed Polish Jew is the candidacy’s foundation stone."
+    },
+    {
+      "from": "i-warren",
+      "to": "e-graffito",
+      "why": "The doorway, the photographer who was coming, and the sponge."
+    },
+    {
+      "from": "i-warren",
+      "to": "i-press",
+      "why": "The placards against him were the new press’s weather-making at full strength."
+    },
+    {
+      "from": "i-macnaghten",
+      "to": "th-canon",
+      "why": "The memorandum is where “five, and five only” comes from — the canon’s birth certificate."
+    },
+    {
+      "from": "i-macnaghten",
+      "to": "s-cutbush",
+      "why": "The newspaper campaign the memorandum answered is Cutbush’s whole claim on the case."
+    },
+    {
+      "from": "i-macnaghten",
+      "to": "s-druitt",
+      "why": "His favourite: a candidacy resting on private information never produced."
+    },
+    {
+      "from": "i-leather-apron",
+      "to": "s-pizer",
+      "why": "Pizer is kept among the candidacies precisely as the control case: investigated, and cleared."
+    },
+    {
+      "from": "i-leather-apron",
+      "to": "i-press",
+      "why": "“Leather Apron” was largely a newspaper construction before it was a police problem."
+    },
+    {
+      "from": "i-leather-apron",
+      "to": "e-chapman-scene",
+      "why": "The apron that fed the panic was drying in the Hanbury Street yard."
+    },
+    {
+      "from": "i-vigilance",
+      "to": "l-fromhell",
+      "why": "The parcel addressed to Lusk is the letters ring’s darkest exhibit."
+    },
+    {
+      "from": "i-vigilance",
+      "to": "e-packer",
+      "why": "His detectives developed the Packer grape story the police had already filed as nothing."
+    },
+    {
+      "from": "i-vigilance",
+      "to": "i-rewards",
+      "why": "The Committee’s refused petition is where the reward argument begins."
+    },
+    {
+      "from": "i-rewards",
+      "to": "i-vigilance",
+      "why": "The petition that started the argument was the Committee’s."
+    },
+    {
+      "from": "i-rewards",
+      "to": "e-schwartz",
+      "why": "The second man at the yard gate is the pardon’s likeliest referent — and he was never found either."
+    },
+    {
+      "from": "i-hunt",
+      "to": "e-kelly-scene",
+      "why": "The locked room at Miller’s Court waited two hours for dogs that were no longer London’s to call."
+    },
+    {
+      "from": "i-hunt",
+      "to": "e-medical-split",
+      "why": "The 76 butchers were interviewed on one side of the doctors’ argument; the medical students were listed on the other."
+    },
+    {
+      "from": "i-inquests",
+      "to": "e-hutchinson",
+      "why": "The statement that arrived the evening Kelly’s inquest closed."
+    },
+    {
+      "from": "i-inquests",
+      "to": "e-schwartz",
+      "why": "Baxter’s summing-up at Stride’s inquest discusses three witnesses and not the fourth — Schwartz."
+    },
+    {
+      "from": "i-reid",
+      "to": "t-smith",
+      "why": "His first case in the file was Emma Smith’s."
+    },
+    {
+      "from": "i-reid",
+      "to": "t-mckenzie",
+      "why": "His 1889 case: McKenzie, and the officers’ split he worked inside."
+    },
+    {
+      "from": "i-reid",
+      "to": "th-local",
+      "why": "His 1912 verdict — a local man, inside half a mile — is the geographic conclusion in a divisional accent."
+    },
+    {
+      "from": "i-press",
+      "to": "i-leather-apron",
+      "why": "The panic the Star built, and the bootmaker it arrested."
+    },
+    {
+      "from": "i-press",
+      "to": "l-journalist",
+      "why": "The officers’ verdict on the name — an enterprising journalist’s creation — is the letters ring’s argument."
+    },
+    {
+      "from": "i-press",
+      "to": "th-why",
+      "why": "The cheap press is the first reason this case, and not another, became the template."
+    },
+    {
+      "from": "i-seaside",
+      "to": "s-kosminski",
+      "why": "The man the margin names, and the chronology that will not fit him."
+    },
+    {
+      "from": "i-seaside",
+      "to": "s-cohen",
+      "why": "The alternative reading: the details fit another Colney Hatch patient, who did die shortly after committal."
+    },
+    {
+      "from": "i-seaside",
+      "to": "e-absences",
+      "why": "The missing report heads the evidence ring’s list of absences."
+    },
+    {
+      "from": "i-helson",
+      "to": "e-nichols-scene",
+      "why": "His scene: the gateway in Buck’s Row."
+    },
+    {
+      "from": "i-helson",
+      "to": "e-medical-split",
+      "why": "The slaughtermen he cleared were one side of the doctors’ quarrel, tested on the ground."
+    },
+    {
+      "from": "i-helson",
+      "to": "i-reid",
+      "why": "The two divisional men — Reid in H, Helson in J — held the case between them before the Yard’s men arrived."
+    },
+    {
+      "from": "i-dew",
+      "to": "i-anderson",
+      "why": "The chief’s memoir and the constable’s make the same kind of claim and deserve the same handling."
+    },
+    {
+      "from": "i-dew",
+      "to": "th-files",
+      "why": "The candidacies rest on memoirs written decades on because the paper that could settle them is gone — Dew shows why that is a problem, not a solution."
+    },
+    {
+      "from": "l-dearboss",
+      "to": "l-name",
+      "why": "What the signature did — the case’s most successful artefact."
+    },
+    {
+      "from": "l-dearboss",
+      "to": "l-journalist",
+      "why": "The officers ended up believing a journalist wrote it; the argument is the letters ring’s centre."
+    },
+    {
+      "from": "l-dearboss",
+      "to": "e-eddowes-scene",
+      "why": "The earlobe fragment in Mitre Square is what made the letter’s promise look kept."
+    },
+    {
+      "from": "l-saucy",
+      "to": "l-dearboss",
+      "why": "The hand matches Dear Boss — modern linguistics agrees the two share an author."
+    },
+    {
+      "from": "l-saucy",
+      "to": "t-double-event",
+      "why": "The “double event” it boasts of is the night the case turned on."
+    },
+    {
+      "from": "l-fromhell",
+      "to": "i-vigilance",
+      "why": "It was addressed to the Vigilance Committee’s chairman because he was the citizens’ hunt made visible."
+    },
+    {
+      "from": "l-fromhell",
+      "to": "v-eddowes",
+      "why": "The kidney it claimed to be half of was Eddowes’s — the claim is the letter’s whole stake."
+    },
+    {
+      "from": "l-fromhell",
+      "to": "e-absences",
+      "why": "Kidney and letter are both lost: the absences again."
+    },
+    {
+      "from": "l-openshaw",
+      "to": "l-fromhell",
+      "why": "The fame it echoes was the kidney parcel’s — the echo arrived a fortnight later, knowing only what the papers knew."
+    },
+    {
+      "from": "l-openshaw",
+      "to": "s-sickert",
+      "why": "Its envelope became an exhibit in the Sickert candidacy — a non-exclusion dressed as a match."
+    },
+    {
+      "from": "l-flood",
+      "to": "l-name",
+      "why": "The name the flood was answering had existed for a fortnight."
+    },
+    {
+      "from": "l-flood",
+      "to": "i-press",
+      "why": "The placard that started the flood was a police decision the press amplified past anyone’s control."
+    },
+    {
+      "from": "l-journalist",
+      "to": "l-dearboss",
+      "why": "The letter the theory is about."
+    },
+    {
+      "from": "l-journalist",
+      "to": "i-press",
+      "why": "The newsroom the officers suspected was the same engine that preserved the inquests — the press again, both ways."
+    },
+    {
+      "from": "l-journalist",
+      "to": "l-saucy",
+      "why": "The postcard shares the letter’s author on the linguistic evidence — one hoaxer, two artefacts."
+    },
+    {
+      "from": "l-name",
+      "to": "l-dearboss",
+      "why": "The letter that carried the name into the world."
+    },
+    {
+      "from": "l-name",
+      "to": "th-why",
+      "why": "The brand is one of the named reasons this case, of all cases, endures."
+    },
+    {
+      "from": "l-returns",
+      "to": "th-files",
+      "why": "The archive’s losses, of which this is the one that came home."
+    },
+    {
+      "from": "l-returns",
+      "to": "e-medical-split",
+      "why": "Bond’s Kelly report travelled with it — the doctors’ quarrel lost and regained its second voice in the same envelope."
+    },
+    {
+      "from": "s-pool",
+      "to": "i-hunt",
+      "why": "The hundreds investigated in 1888 passed through the machinery — the interviews, the house-to-house, the clearances."
+    },
+    {
+      "from": "s-pool",
+      "to": "th-ripperology",
+      "why": "The field that keeps proposing them has its own point in the open record."
+    },
+    {
+      "from": "s-druitt",
+      "to": "i-macnaghten",
+      "why": "The memorandum that proposed him gets its facts about him wrong in its own text."
+    },
+    {
+      "from": "s-druitt",
+      "to": "th-canon",
+      "why": "His candidacy needs the series to end with Kelly — a Druitt is one reason the canon’s shape matters."
+    },
+    {
+      "from": "s-kosminski",
+      "to": "i-seaside",
+      "why": "The identification at the Seaside Home — the event the candidacy stands on, and the paper that does not exist."
+    },
+    {
+      "from": "s-kosminski",
+      "to": "s-cohen",
+      "why": "The details that will not fit Aaron fit another Colney Hatch patient — the alternative reading of the same police story."
+    },
+    {
+      "from": "s-kosminski",
+      "to": "th-dna-paper",
+      "why": "The modern attempt to settle him by DNA, and what the journal that published it later said about its own paper."
+    },
+    {
+      "from": "s-cohen",
+      "to": "s-kosminski",
+      "why": "The man Fido was looking for when he found Cohen."
+    },
+    {
+      "from": "s-cohen",
+      "to": "i-seaside",
+      "why": "The identification story whose dates Cohen fits and Aaron does not."
+    },
+    {
+      "from": "s-tumblety",
+      "to": "l-journalist",
+      "why": "The letter that carries his candidacy is the same 1913 letter that names the journalist theory’s suspect — one document, two candidacies."
+    },
+    {
+      "from": "s-tumblety",
+      "to": "s-pool",
+      "why": "He is the pool’s most travelled member: actually arrested in the autumn, and still only a candidacy."
+    },
+    {
+      "from": "s-ostrog",
+      "to": "i-macnaghten",
+      "why": "The memorandum listed him third; the memorandum’s author admitted he could not place him in 1888 at all."
+    },
+    {
+      "from": "s-ostrog",
+      "to": "s-pool",
+      "why": "The pool’s cautionary tale: an absence of whereabouts is not a presence at a scene."
+    },
+    {
+      "from": "s-chapman",
+      "to": "i-abberline",
+      "why": "The candidacy is his — made fifteen years on, about a man he never suspected at the time."
+    },
+    {
+      "from": "s-chapman",
+      "to": "th-profile",
+      "why": "The profilers’ objection to him is method’s: poisoners and mutilators are different animals, on the record of both trades."
+    },
+    {
+      "from": "s-pizer",
+      "to": "i-leather-apron",
+      "why": "The panic that arrested him, and the inspector’s report that cleared him before the arrest had cooled."
+    },
+    {
+      "from": "s-pizer",
+      "to": "s-pool",
+      "why": "Every candidacy in this ring should be measured against his file: this is what the record looks like when it actually clears someone."
+    },
+    {
+      "from": "s-cutbush",
+      "to": "i-macnaghten",
+      "why": "The memorandum exists because of him — the canon’s accidental godfather."
+    },
+    {
+      "from": "s-cutbush",
+      "to": "i-press",
+      "why": "A newspaper made this candidacy, as it had made Leather Apron’s: the press as suspect-maker."
+    },
+    {
+      "from": "s-maybrick",
+      "to": "th-ripperology",
+      "why": "The diary is the industry’s type specimen: a solution manufactured a century on, sold on provenance that changed with the teller."
+    },
+    {
+      "from": "s-maybrick",
+      "to": "l-returns",
+      "why": "The real Dear Boss also vanished and returned — the diary’s makers worked in a market the genuine article’s round trip had priced."
+    },
+    {
+      "from": "s-sickert",
+      "to": "l-openshaw",
+      "why": "The letter Cornwell tested is the Openshaw letter — a fame-echo most researchers do not credit in the first place."
+    },
+    {
+      "from": "s-sickert",
+      "to": "s-royal",
+      "why": "Knight’s version of Sickert is the royal conspiracy’s machinery: the painter as the secret’s keeper."
+    },
+    {
+      "from": "s-royal",
+      "to": "s-sickert",
+      "why": "The conspiracy’s second version makes the painter its accomplice — retracted by its source in 1978."
+    },
+    {
+      "from": "s-royal",
+      "to": "th-why",
+      "why": "That the least evidenced theory is the most filmed is one of the endurance point’s exhibits."
+    },
+    {
+      "from": "s-tail",
+      "to": "s-pool",
+      "why": "The pool point states the rule this point applies."
+    },
+    {
+      "from": "s-tail",
+      "to": "s-deeming",
+      "why": "A tail member with his own point: the Melbourne gallows and a reported boast."
+    },
+    {
+      "from": "s-tail",
+      "to": "s-stephenson",
+      "why": "A tail member with his own point: the patient who denounced a doctor."
+    },
+    {
+      "from": "s-lechmere",
+      "to": "e-nichols-scene",
+      "why": "The scene he walked into — and reported, and stayed at."
+    },
+    {
+      "from": "s-lechmere",
+      "to": "s-pool",
+      "why": "The tail’s modern end: a candidacy built from a witness’s paperwork, a century and a quarter later."
+    },
+    {
+      "from": "s-bury",
+      "to": "s-pool",
+      "why": "His candidacy’s engine is proximity — same season, same city, a worse crime’s shadow."
+    },
+    {
+      "from": "s-bury",
+      "to": "th-canon",
+      "why": "His case needs the series to end where his begins: timing is the whole argument, again."
+    },
+    {
+      "from": "s-deeming",
+      "to": "s-tail",
+      "why": "The tail point’s reading rule, applied: a boast is a claim, and geography is a check."
+    },
+    {
+      "from": "s-deeming",
+      "to": "s-bury",
+      "why": "The other hanged wife-murderer of the tail — the pair show how the gallows attracted the name."
+    },
+    {
+      "from": "s-jkelly",
+      "to": "s-ostrog",
+      "why": "The other candidacy built on an absence — Ostrog’s collapsed when the absence was filled; Kelly’s survives because his never was."
+    },
+    {
+      "from": "s-jkelly",
+      "to": "s-tail",
+      "why": "The tail’s purest form: timing plus one prior killing, and nothing else at all."
+    },
+    {
+      "from": "s-barnett",
+      "to": "v-kelly",
+      "why": "The life he shared with her is the women’s ring’s least documented — most of it is his evidence about hers."
+    },
+    {
+      "from": "s-barnett",
+      "to": "s-pizer",
+      "why": "The ring’s other cleared man: Pizer by alibi, Barnett by examination — the record’s two control cases."
+    },
+    {
+      "from": "s-stephenson",
+      "to": "s-tail",
+      "why": "A tail member promoted to his own point: the candidacy is a literature, and the literature has a rebuttal in the file."
+    },
+    {
+      "from": "s-stephenson",
+      "to": "i-hunt",
+      "why": "The police investigated the denouncer as readily as the denounced — the machinery’s thoroughness, and its limit."
+    },
+    {
+      "from": "s-sadler",
+      "to": "t-coles",
+      "why": "The death he was charged with — the file’s last case."
+    },
+    {
+      "from": "s-sadler",
+      "to": "v-coles",
+      "why": "The woman: the chemist’s shop, the two lives, the two days of drinking that ended in Swallow Gardens."
+    },
+    {
+      "from": "s-sadler",
+      "to": "s-pizer",
+      "why": "Charged is not convicted, and discharged is the record’s word: Sadler stands between Pizer’s clearance and the pool’s silence."
+    },
+    {
+      "from": "s-hyams",
+      "to": "e-witnesses",
+      "why": "The descriptions his medical notes are matched against — three that hang together, and their limits."
+    },
+    {
+      "from": "s-hyams",
+      "to": "s-pool",
+      "why": "The pool’s newest arrival shows the form evolving: the archive searched now is the asylum register, not the memoir shelf."
+    },
+    {
+      "from": "th-canon",
+      "to": "th-name-five",
+      "why": "The label the five now travel under is younger than the argument — the next point."
+    },
+    {
+      "from": "th-canon",
+      "to": "t-tabram",
+      "why": "The likeliest sixth: stabbed, not cut, and excluded on method."
+    },
+    {
+      "from": "th-canon",
+      "to": "t-mylett",
+      "why": "The file member whose murderhood itself is disputed."
+    },
+    {
+      "from": "th-name-five",
+      "to": "th-canon",
+      "why": "The construction the label names — five against the file’s eleven."
+    },
+    {
+      "from": "th-name-five",
+      "to": "v-world",
+      "why": "The women the label gathers were first of all people of fourpence-a-night arithmetic; the ring order of this brain is its own argument about priority."
+    },
+    {
+      "from": "th-local",
+      "to": "i-reid",
+      "why": "The divisional man reached the same shape in 1912 from shoe leather: inside half a mile, a local man who drank."
+    },
+    {
+      "from": "th-local",
+      "to": "e-apron",
+      "why": "The apron’s eastward path is one of the strands the profiles are built from."
+    },
+    {
+      "from": "th-stride",
+      "to": "t-double-event",
+      "why": "The night itself, wired to both readings."
+    },
+    {
+      "from": "th-stride",
+      "to": "e-stride-scene",
+      "why": "The single wound the whole argument turns on."
+    },
+    {
+      "from": "th-stride",
+      "to": "e-schwartz",
+      "why": "The assault Schwartz saw is either the murder beginning or a different crime entirely."
+    },
+    {
+      "from": "th-shawl",
+      "to": "v-eddowes",
+      "why": "The woman whose documented possessions — itemised that night, shawl-less — are the claim’s first obstacle."
+    },
+    {
+      "from": "th-shawl",
+      "to": "th-dna-paper",
+      "why": "The 2019 paper, its critics, and its journal’s expression of concern."
+    },
+    {
+      "from": "th-shawl",
+      "to": "s-kosminski",
+      "why": "The man the shawl was said to name — whose own candidacy stands or falls on 1888’s paper, not on the cloth."
+    },
+    {
+      "from": "th-dna-paper",
+      "to": "th-shawl",
+      "why": "The object the paper tested — unprovenanced before it was sampled."
+    },
+    {
+      "from": "th-dna-paper",
+      "to": "s-kosminski",
+      "why": "The candidacy the claim was meant to settle returns to its own paper: Anderson, Swanson, and the asylum registers."
+    },
+    {
+      "from": "th-dna-paper",
+      "to": "th-ripperology",
+      "why": "The November 2026 headlines are the field’s cycle in miniature: a solution relaunched, its rebuttal unmentioned."
+    },
+    {
+      "from": "th-profile",
+      "to": "e-medical-split",
+      "why": "Bond the profiler is Bond the dissenter: his profile’s “no anatomical knowledge” is his side of the doctors’ quarrel."
+    },
+    {
+      "from": "th-profile",
+      "to": "s-cohen",
+      "why": "Douglas’s final landing — Cohen — is the asylum-dates argument wearing a profiler’s coat."
+    },
+    {
+      "from": "th-profile",
+      "to": "th-local",
+      "why": "The profilers and the geographers converge on the same small circle and the same absence inside it."
+    },
+    {
+      "from": "th-files",
+      "to": "l-returns",
+      "why": "The one famous loss that came home, in an envelope from Croydon."
+    },
+    {
+      "from": "th-files",
+      "to": "i-dew",
+      "why": "What fills the gaps when the paper is gone: memoirs — and Dew shows what memoirs are worth unexamined."
+    },
+    {
+      "from": "th-files",
+      "to": "e-absences",
+      "why": "The evidence ring’s absences are this point’s, seen from the scenes instead of the shelves."
+    },
+    {
+      "from": "th-five",
+      "to": "v-world",
+      "why": "The dispute about the word “prostitute” is stated where it belongs: in the women’s own ring."
+    },
+    {
+      "from": "th-five",
+      "to": "v-funerals",
+      "why": "The district’s own verdict predates the argument by 131 years: thousands mourned Kelly in the street."
+    },
+    {
+      "from": "th-five",
+      "to": "th-shawl",
+      "why": "Rubenhold’s other intervention in the case — the shawl has no documentation — is the historians’ half of that argument."
+    },
+    {
+      "from": "th-walkowitz",
+      "to": "i-press",
+      "why": "The engine she studied: the cheap press building the legend while it preserved the record."
+    },
+    {
+      "from": "th-walkowitz",
+      "to": "th-museum",
+      "why": "The argument’s modern exhibit: a museum of women’s history that opened as a museum of their murderer."
+    },
+    {
+      "from": "th-museum",
+      "to": "th-five",
+      "why": "The reclamation the museum’s application promised and its opening abandoned — done properly, three years later, in a book."
+    },
+    {
+      "from": "th-museum",
+      "to": "l-name",
+      "why": "The name over the door is the Dear Boss signature, still doing its work."
+    },
+    {
+      "from": "th-ripperology",
+      "to": "s-pool",
+      "why": "The pool is the field’s product, generation by generation."
+    },
+    {
+      "from": "th-ripperology",
+      "to": "e-photographs",
+      "why": "The images the tours and books trade on are the file’s own records — preservation and commerce in one object."
+    },
+    {
+      "from": "th-ripperology",
+      "to": "th-dna-paper",
+      "why": "The cycle’s latest turn: a 2019 paper, a 2024 expression of concern, and 2026 headlines that mentioned only the first."
+    },
+    {
+      "from": "th-open",
+      "to": "v-kelly",
+      "why": "The smallest open question is a person: Kelly before 1887."
+    },
+    {
+      "from": "th-open",
+      "to": "i-seaside",
+      "why": "The identification with no paper is the largest."
+    },
+    {
+      "from": "th-open",
+      "to": "l-journalist",
+      "why": "Whether the killer ever wrote at all turns on the newsroom theory."
+    },
+    {
+      "from": "th-why",
+      "to": "l-name",
+      "why": "The manufactured artefact: a signature in red ink."
+    },
+    {
+      "from": "th-why",
+      "to": "i-press",
+      "why": "The medium that made it the template."
+    },
+    {
+      "from": "th-why",
+      "to": "th-museum",
+      "why": "The legend’s current premises, at 12 Cable Street."
+    },
+    {
+      "from": "core",
+      "to": "t-nichols",
+      "why": "The core’s first thread: the night the file became a hunt for one hand."
+    },
+    {
+      "from": "core",
+      "to": "v-kelly",
+      "why": "The women stand around the centre; Kelly, the least documented of them, carries the core’s human question."
+    },
+    {
+      "from": "core",
+      "to": "e-graffito",
+      "why": "The evidence’s most famous object lesson: the case’s centre holds its absences as well as its facts."
+    },
+    {
+      "from": "core",
+      "to": "i-swanson",
+      "why": "The investigation’s memory — the man through whose hands every paper passed."
+    },
+    {
+      "from": "core",
+      "to": "l-dearboss",
+      "why": "The letter that named the case is wired to the centre because everything since runs on its signature."
+    },
+    {
+      "from": "core",
+      "to": "s-pool",
+      "why": "The suspects’ governing sentence — no one was ever charged — is the core’s own discipline."
+    },
+    {
+      "from": "core",
+      "to": "th-open",
+      "why": "The open questions are not the brain’s edge; they are its centre, stated plainly."
+    },
+    {
+      "from": "core",
+      "to": "th-canon",
+      "why": "The prior dispute — five, or eleven — shapes every other point in the sphere."
+    }
+  ],
+  "genesis_sha256": "052131de08a56971b729dacd80ac62f4b466261fff3bd6e89e316ff1f74b9800",
+  "patches": []
+}
