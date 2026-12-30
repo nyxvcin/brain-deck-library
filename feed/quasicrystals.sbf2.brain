@@ -1,0 +1,1646 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "b8e881e6-5237-4cdc-b608-1b98ae358715",
+  "title": "Quasicrystals",
+  "preamble": "The sphere of the solid that was not supposed to exist. In April 1982, in a Maryland laboratory, an electron microscope produced a diffraction pattern with tenfold symmetry — sharp, ordered, and forbidden by the crystallography of the day, which held that order in a solid meant repetition, and that fivefold symmetry could never repeat. This brain walks the whole record in seven rings. The Discovery holds the notebook entry with its three question marks, the two years to publication, and the 1984 paper that claimed exactly what the data showed and nothing more. The Geometry holds the mathematics that was already waiting — Penrose's tilings, de Bruijn's algebra, Mackay's optical transform, the golden ratio, and the projection from six dimensions that explains what quasiperiodicity is. The Heresy Years carry the resistance at its honest strength: Linus Pauling's twinning model stated in full, the “quasi-scientists” sentence labelled as reported speech, the cost to the discoverer in his own documented telling, and the laboratory verdicts that closed the argument by 1989. The Vindication holds the stable quasicrystals, the 1991 adoption and 1992 publication of the IUCr's new definition of “crystal”, and the 2011 Nobel. From the Sky holds the natural quasicrystals: icosahedrite from the Khatyrka meteorite, the Florence museum drawer's road to Princeton, the Siberian expedition, and the second phases nature made before any laboratory. Made by Hands holds synthesis, the quasicrystals born in the Trinity fireball and in a Nebraska fulgurite, soft-matter and magnetic firsts, and the uses. Still Open keeps what is genuinely undecided — growth, stability, phasons, the definition's next revision. Fact and framing are kept apart throughout: readings are labelled as readings, claims at claim strength, and the losing side is stated as strongly as the record allows.",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "The parent Elsewhere book, “Quasicrystals” (SBF 1.0), fetched live from the mystery-brains repository on 2026-12-30 — its 71 points carried whole, refreshed where the record is more exact or has moved.",
+      "D. Shechtman, I. Blech, D. Gratias & J. W. Cahn, “Metallic Phase with Long-Range Orientational Order and No Translational Symmetry,” Physical Review Letters 53 (1984) 1951–1953; the companion paper in Metallurgical Transactions A (1985).",
+      "Shechtman’s own accounts: “Quasi-Periodic Crystals — The Long Road from Discovery to Acceptance” (2012); the APS and Lindau interviews; the Haaretz interview as carried by the Technion President’s Report; NIST’s account of the discovery.",
+      "L. Pauling, Nature 317 (1985) 512–514; W. Steurer & S. Deloudi, “Crystallography of Quasicrystals,” Acta Crystallographica A64 (2008) 1–11.",
+      "International Union of Crystallography, Report of the Executive Committee for 1991, Acta Crystallographica A48 (1992) 922–946 — the definition of “crystal”, adopted April 1991, published 1992.",
+      "A. L. Mackay (1981, 1982); N. G. de Bruijn (1981); R. Penrose (1974); D. Levine & P. J. Steinhardt, Physical Review Letters 53 (1984) 2477–2480; P. Kramer & R. Neri (1984).",
+      "A.-P. Tsai, A. Inoue & T. Masumoto (1987); W. Ohashi & F. Spaepen (1987); P. A. Bancel and colleagues (1989).",
+      "L. Bindi, P. J. Steinhardt, N. Yao & P. J. Lu, Science 324 (2009) 1306–1309; Bindi et al., PNAS 109 (2012) (the isotope verdict); the Khatyrka mineral descriptions (American Mineralogist 2011–2015; Scientific Reports 2015, 2016).",
+      "P. D. Asimow et al., PNAS 113 (2016) 7077–7081; L. Bindi et al., PNAS 118 (2021) e2101350118 (Trinity); PNAS 120 (2023) e2215484119 (the fulgurite); H. Takakura et al., IUCrJ 12 (2025) 435–443; R. Tamura et al., Nature Physics (2025); X. Zeng et al., Nature 428 (2004) 157–160.",
+      "The reference record (the Quasicrystal and Dan Shechtman articles and the Nobel Foundation’s 2011 Chemistry pages) as corroboration, never as sole carrier of a load-bearing figure."
+    ],
+    "method": "SBF 2.0 genesis minted from the live-fetched 1.0 parent under the Library Expansion pipeline (PLAN.md): research, build, thorough check, personal-data sweep. Parent points carried in the parent’s rings; texts refreshed where the primary record is more exact (the 1984 paper’s reception dates and pagination; the textbook incident in the discoverer’s own words; Mackay’s prediction split into its 1981 and 1982 papers; Pauling’s 1985 model given its full dimensions and its 19,400-atom sequel; the IUCr definition dated to its April 1991 adoption and its 1992 publication; the Khatyrka record completed with catalogue numbers, compositions and citations) and extended where the record has moved (the 2016 shock synthesis, the 2025 synchrotron study, the 2025 magnetic first, the 2023 monotile). Eleven new points added. Points that named the parent edition’s author in the first person are rewritten nameless, per the clean-brain law. Contested points carry both readings or the claim’s provenance; open points are the genuinely undecided. Signing is a separate act and has NOT been done."
+  },
+  "rings": [
+    {
+      "id": "discovery",
+      "name": "The Discovery"
+    },
+    {
+      "id": "geometry",
+      "name": "The Geometry"
+    },
+    {
+      "id": "heresy",
+      "name": "The Heresy Years"
+    },
+    {
+      "id": "vindication",
+      "name": "The Vindication"
+    },
+    {
+      "id": "sky",
+      "name": "From the Sky"
+    },
+    {
+      "id": "hands",
+      "name": "Made by Hands"
+    },
+    {
+      "id": "open",
+      "name": "Still Open"
+    }
+  ],
+  "core": {
+    "id": "core",
+    "title": "THE PATTERN — order without repetition",
+    "text": "For a century, crystallography held a clean law: a solid is ordered if its atoms repeat — the same arrangement, shifted, forever — and from that law it followed that only twofold, threefold, fourfold and sixfold symmetry could exist. Fivefold was forbidden, the way pentagons are forbidden from tiling a floor. On the morning of 8 April 1982, one man's electron microscope returned a diffraction pattern of ten bright dots, and the law had a hole in it. What followed is the whole of this sphere: a discoverer who spent his first afternoon trying to disprove himself; a geometry — Penrose's tilings, the golden ratio — that had been waiting a decade for its atoms; the most decorated chemist of the century calling the discoverer a quasi-scientist; a field that ended the argument not by explaining the dots away but by rewriting its own central word; and, at the end of the search, the forbidden pattern sitting in a meteorite that formed before the Earth did. That is the floor this brain stands on: a thing can be fully ordered and never once repeat itself — and when the record and the definition fight, it is the definition that is negotiable. Everything on the seven rings is an unpacking of that one claim."
+  },
+  "memories": [
+    {
+      "id": "dis-notebook",
+      "ring": "discovery",
+      "title": "“10 Fold???” — the notebook entry",
+      "text": "The doorway point of the whole brain, because the discovery begins as three question marks. On the morning of 8 April 1982, Dan Shechtman — an Israeli materials scientist on sabbatical from the Technion, working at the U.S. National Bureau of Standards in Gaithersburg, Maryland — examined a rapidly cooled aluminium–manganese alloy in an electron microscope and recorded the diffraction pattern of sample 1725 in his notebook. The entry reads, in full: “(10 fold ???)”. Beside it, in his own recollection, the words he said to himself in Hebrew: Eyn chaya kazo — “there can be no such creature.” He has told the next beat ever since: he went out into the corridor looking for someone to show it to, found no one there, and went back to the microscope alone. The notebook is the first draft of a Nobel Prize, written by a man who did not believe his own instrument. The brain begins here because the question marks are load-bearing: he wrote the impossible thing down exactly as it appeared, instead of tidying it into the nearest respectable explanation.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "National Institute of Standards and Technology, “The Nobel Moment” (the notebook entry as NIST preserves it)"
+      ]
+    },
+    {
+      "id": "dis-morning",
+      "ring": "discovery",
+      "title": "The morning — sample 1725",
+      "text": "The setting, stated plainly. The alloy was aluminium with about fourteen percent manganese, melt-spun — squirted onto a spinning wheel and frozen almost instantly — by Frank Biancaniello, a colleague at the Bureau. Rapid cooling was the trick: it locked the melt's structure in place before the atoms could settle into anything ordinary. Shechtman put the ribbon under the electron microscope as part of a program studying rapidly solidified alloys, routine work with no heresy intended. What the microscope returned was not routine. Nothing in the morning's design aimed at a revolution; the revolution was in the sample, and it had been there since the metal froze.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "dis-pattern",
+      "ring": "discovery",
+      "title": "The pattern — ten bright dots",
+      "text": "What he actually saw. A crystal examined by diffraction throws its inner order outward as a pattern of bright spots: the spots are the solid's fingerprint, their arrangement dictated by the symmetry of the atoms inside. Shechtman's pattern showed concentric rings of ten bright dots each — tenfold symmetry. Ten is the shadow of five: a fivefold axis, doubled by the way diffraction mirrors a structure, presents as ten. And fivefold symmetry was the one thing the science of crystals forbade outright — not rare, not unlikely, but geometrically impossible in any solid whose atoms repeat. The dots were sharp, which meant the order was real and long-ranged. The pattern was not noise. It was a law, broken, in focus.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "dis-law",
+      "ring": "discovery",
+      "title": "The law it broke — why fivefold was forbidden",
+      "text": "The old law, stated at its full strength, because the discovery is only as large as what it broke. A periodic crystal is built by shifting one arrangement of atoms — a unit cell — through space, the way a floor is tiled. Geometry then restricts the rotations that can survive the tiling: a pattern that repeats by shifting can turn by halves, thirds, quarters or sixths of a circle, and by nothing else. Fivefold rotation cannot tile a plane — regular pentagons leave gaps, as anyone who has tried to pave with them learns in an afternoon. So the crystallography texts and the International Tables carried no entry for fivefold order in a solid. It was not a gap in the catalogue. It was a theorem. The ten dots were a photograph of a theorem failing.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "dis-afternoon",
+      "ring": "discovery",
+      "title": "The afternoon — hunting the twins",
+      "text": "The discoverer's first move, and the reason the discovery can be trusted. The respectable explanation for a forbidden pattern was twinning: several ordinary crystals, grown together at angles, can conspire to fake a symmetry none of them has. Shechtman spent that whole afternoon — and the weeks after — hunting the twins with every electron-microscopy technique he commanded, wanting, in his own words, to “find the twins, record them and forget about it.” He found none. The point stands early in the brain because it sets the epistemic price of everything after: the claim that survived was not the claim of a man eager to be right. It was the claim of a man who had done his professional best to be wrong, and failed.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "dis-cahn",
+      "ring": "discovery",
+      "title": "John Cahn's two sentences",
+      "text": "The mentor's arc, in the sentences Shechtman has repeated ever since — and the brain flags that provenance once, here: both sentences survive in his telling. John Cahn, the Bureau's senior metallurgist, whose programme Shechtman was visiting, first reacted the way the field would: the pattern, he said, was twins, and not terribly interesting. Then Cahn looked longer, and turned, and became the discovery's first champion, with the sentence preserved in Shechtman's own published account: “Danny, this material is telling us something and I am challenging you to find out what it is.” Between the dismissal and the challenge is the whole honest drama of the heresy years in miniature: dismissal first, because dismissal was rational; then attention, because the data would not sit down. Cahn's name stands on the 1984 paper, fourth of four — and it was Cahn who urged the fast, short paper to Physical Review Letters while the long one was meeting its refusals.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "D. Shechtman, “Quasi-Periodic Crystals — The Long Road from Discovery to Acceptance” (2012), the challenge sentence in his own account"
+      ]
+    },
+    {
+      "id": "dis-blech",
+      "ring": "discovery",
+      "title": "Ilan Blech's model — icosahedra and matching rules",
+      "text": "The first model — and it was wrong in the most useful way. Ilan Blech, Shechtman's colleague, proposed that the alloy's atoms were arranged in icosahedral clusters — balls of atoms with the forbidden symmetry built in — joined at their corners and edges in an oriented glass: each cluster icosahedral, the whole assembly sharing one orientation without ever settling into a lattice. Diffraction computed from that model reproduced the sharp fivefold pattern, which proved something crucial and limited: the dots did not require periodicity. What it did not prove was the true structure — the real arrangement, when it came, was quasiperiodic order, stricter and stranger than Blech's glass. The point is preserved on the discovery ring as a matter of honour: the first bridge across was built by a collaborator reaching for the boldest structure he could defend, and even a wrong model, if it diffracts correctly, can hold the door until the right one arrives. The model had a second life of its own: taken up by Peter Stephens and Alan Goldman in 1986, Blech's aggregate of icosahedra became the “icosahedral glass” model — a rival account in which the clusters join without strict quasiperiodic order. The field eventually told the two apart by the quality of the diffraction, but the episode stands: the discovery's own first model did not survive unchanged either.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "National Institute of Standards and Technology, “Research on the Icosahedral Phase” (the icosahedral-glass lineage: Shechtman & Blech, developed by Stephens)"
+      ]
+    },
+    {
+      "id": "dis-paper",
+      "ring": "discovery",
+      "title": "The paper — 12 November 1984",
+      "text": "The claim enters the record — by two doors, one of them shut. The long paper, “The Microstructure of Rapidly Solidified Al6Mn” by Shechtman and Blech, was sent first to the Journal of Applied Physics, whose editor rejected it without sending it out for review; it went instead to Metallurgical Transactions A (submitted October 1984, published 1985). The short paper is the famous one: “Metallic Phase with Long-Range Orientational Order and No Translational Symmetry”, by Shechtman, Blech, Denis Gratias and John Cahn, received by Physical Review Letters on 9 October 1984 and published on 12 November 1984 (volume 53, pages 1951–1953) — two and a half years after the notebook entry. The interval was not idleness: it was checks, re-checks, and the slow work of making a forbidden claim referee-proof. The title is itself a piece of honesty: it claims exactly what the data showed — a metallic solid, aluminium with fourteen atomic percent manganese, with orientational order and icosahedral symmetry, inconsistent with lattice translations — and nothing more. Everything the next three rings argue about is inside that title: order, yes; repetition, no.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "D. Shechtman, I. Blech, D. Gratias & J. W. Cahn, “Metallic Phase with Long-Range Orientational Order and No Translational Symmetry,” Phys. Rev. Lett. 53 (1984) 1951–1953",
+        "D. Shechtman, APS interview (the Journal of Applied Physics rejection, in his words)"
+      ]
+    },
+    {
+      "id": "dis-name",
+      "ring": "discovery",
+      "title": "The name — “quasicrystal,” within six weeks",
+      "text": "The theory arrives, fast. Within six weeks of the paper, Dov Levine and Paul Steinhardt published the framework the discovery needed: solids whose order is quasiperiodic — a precise, deterministic order that is not periodic — and gave the things their permanent name: quasicrystals, short for quasiperiodic crystals. Steinhardt had been working the mathematics of such structures without knowing nature had already made one. The speed matters to the map: the metallurgists' anomaly and the theorists' construction met within weeks, which is why the fight that followed was never about whether the pattern could be described. It could be, beautifully. The fight was about whether the description was true of the metal — or whether the metal was twins, all the way down.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "dis-open",
+      "ring": "discovery",
+      "title": "Open: seeing is not understanding",
+      "text": "The discovery ring's open point, left open on purpose. On 8 April 1982 Shechtman possessed a complete fact and no interpretation: the dots were ten, sharp and undeniable, and for two years no one — including him — could say with certainty what kind of thing threw them. The map records the gap because the rest of the brain lives in it: the geometry ring will show the pattern was describable, the heresy ring that describability settled nothing, the vindication ring what finally did. What a discoverer owes the record in the gap is what the notebook shows: the observation, written down at full strength, question marks and all, before there is a theory to protect it. The dots came first. Everything else is commentary that had to earn its way back to them.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "geo-order",
+      "ring": "geometry",
+      "title": "Order without periodicity — the third thing",
+      "text": "The ring's doorway, and the brain's founding distinction. Before 1982, solids came in two kinds: crystals, ordered and repeating; and glasses, disordered and random. The quasicrystal is a third thing. Its atoms are not arranged at random — the diffraction spots are sharp, the orientations correlate across thousands of atoms — yet the arrangement never repeats, at any scale, in any direction. The technical word is quasiperiodic: a pattern determined by a rule as strict as repetition, but a different rule — one written, as the next points show, in an irrational number. The journal question that chose this subject — can something be fully ordered and never once repeat itself? — has, at this point on the ring, its hard answer: yes. The rest of the ring is how.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "geo-penrose",
+      "ring": "geometry",
+      "title": "Penrose tilings — 1974",
+      "text": "The mathematics that was waiting. In 1974, Roger Penrose — a mathematical physicist amusing himself, in part, with pattern — found that two simple tile shapes, governed by matching rules, could cover a plane completely with fivefold-symmetric order that never repeats: the Penrose tiling. Enlarge any region and its arrangement is similar to the whole; search forever and no patch recurs by simple shifting. Penrose's tilings were recreation and art before they were physics — Escher-adjacent, beautiful, useless-seeming. They are the geometry ring's central fact because of the order of events: the pattern existed as pure mathematics a decade before it existed as a claim about metal. When Shechtman's dots appeared, the shape they needed had already been drawn.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "geo-mackay",
+      "ring": "geometry",
+      "title": "Alan Mackay — the diffraction, predicted",
+      "text": "The prediction nobody was positioned to hear — in two papers, kept separate because the record keeps them separate. In 1981, in “De nive quinquangula: On the pentagonal snowflake” (Soviet Physics — Crystallography, volume 26, pages 517–522), the crystallographer Alan Mackay built a non-periodic pattern from pentagons, generalised Penrose's tiling toward three dimensions, and closed with a warning: such a pattern might well be found in nature, and might go unnoticed if not expected. In 1982, in “Crystallography and the Penrose pattern” (Physica, volume 114A, pages 609–613), he did the decisive computation: he put a Penrose pattern's points into an optical diffractometer and obtained sharp spots with tenfold symmetry — the forbidden pattern, derived on paper, months before Shechtman's microscope produced it in metal; he named such arrangements “quasi-lattices”. The point stands for a melancholy principle the heresy ring will meet again: a field can hold the correct prediction in its own literature and still refuse the observation when it arrives, because the prediction was filed under mathematics and the observation arrived under metallurgy. Mackay lived to see the whole vindication, and to be honoured for the prediction; he died in 2025.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "A. L. Mackay, “De nive quinquangula,” Sov. Phys. Crystallogr. 26 (1981) 517–522; “Crystallography and the Penrose pattern,” Physica 114A (1982) 609–613",
+        "International Union of Crystallography, farewell to Alan Mackay (1926–2025)"
+      ]
+    },
+    {
+      "id": "geo-fivefold",
+      "ring": "geometry",
+      "title": "Fivefold — the icosahedron's signature",
+      "text": "The shape at the centre of the story. An icosahedron — twenty triangular faces, twelve corners — is saturated with fivefold symmetry: six axes pass through its opposite corners, and around each, the solid turns in fifths. It is the natural way to pack a small cluster of atoms tightly, which is why Blech's model reached for it, and why liquids and metallic glasses are full of icosahedral tendencies at the smallest scale. The tragedy the old law encoded is real: the icosahedron is locally perfect and globally unbuildable — you cannot fill space with icosahedra without gaps or strain, any more than you can tile a floor with pentagons. The quasicrystal's solution, stated here and unpacked across the ring, is to keep the icosahedra and abandon the filling-by-repetition: order by rule instead of order by copy.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "geo-phi",
+      "ring": "geometry",
+      "title": "The golden ratio — the constant the order is written in",
+      "text": "φ ≈ 1.618, the golden ratio, is the quasicrystal's arithmetic signature, and it appears everywhere the structure is measured. In the diffraction pattern, the spacings between rings of spots stand in ratios of φ. In Penrose's tiling, the two tile shapes occur in the frequency ratio φ, and the pattern magnified by φ resembles itself — self-similar, scale after scale. In the alloy, the ratio of the two characteristic atomic spacings is φ. This is not numerology; it is what quasiperiodicity means when written down: a pattern governed by an irrational number can be perfectly determined and never repeat, because an irrational ratio never comes out even. The old law's patterns are written in integers — shift by one cell, two cells. The new order is written in φ, and φ never lands on a whole number. That is the entire trick, and it is enough to rebuild a science on.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "geo-projection",
+      "ring": "geometry",
+      "title": "The view from six dimensions — cut and project",
+      "text": "The bridge between the two worlds, stated plainly. Take an ordinary periodic lattice in six dimensions — a hypercubic grid, as lawful as graph paper. Now slice through it with a three-dimensional plane tilted at an irrational angle, one involving the golden ratio, and keep only the lattice points that fall inside a certain window around the plane. Project those points down into the plane. The result is not a lattice and not a mess: it is a quasicrystal — sharp in diffraction, icosahedral in symmetry, periodic nowhere. This cut-and-project construction — de Bruijn's 1981 algebra lifted into three dimensions by Peter Kramer and Reinhardt Neri, and independently by Levine and Steinhardt, in 1984 — is the field's standard account of what a quasicrystal is: a shadow of a higher-dimensional crystal, cast at an angle arithmetic cannot simplify. The point earns its place for one sentence worth memorising: a quasicrystal is not order that failed to be periodic; it is periodicity itself, seen from one dimension too few. Everything exotic about the subject — the golden ratio, the forbidden symmetries, the sharp spots — is a corollary of that single geometrical fact.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "P. Kramer & R. Neri, “On periodic and non-periodic space fillings of E^m obtained by projection,” Acta Crystallographica A40 (1984) 580–587"
+      ]
+    },
+    {
+      "id": "geo-girih",
+      "ring": "geometry",
+      "title": "Patterns before proofs — the girih tiles",
+      "text": "An honest antiquity, labeled at the strength of its evidence. Centuries before Penrose, Islamic artisans decorated shrines and madrasas with girih tiles — a set of five shapes whose strapwork generates decagonal, fivefold-flavoured patterns of great sophistication; the Darb-i Imam shrine in Isfahan, dated 1453, carries patterns that physicists Peter Lu and Paul Steinhardt showed in 2007 could be extended, by the artisans' own subdivision method, into a true quasiperiodic tiling. The careful wording matters: the claim is that the method could generate the pattern, not that medieval craftsmen held the theory. The brain includes the point because it extends the ring's theme backward: human beings were drawing order-without-repetition for beauty five hundred years before they could prove it for atoms. The eye found φ's pattern before the proof did.",
+      "status": "contested",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "geo-diffraction",
+      "ring": "geometry",
+      "title": "Diffraction — the witness that cannot lie politely",
+      "text": "Why the whole story turns on spots of light. A diffraction pattern is a solid's order made visible: a disordered material smears its scattering into halos; an ordered one concentrates it into discrete, sharp spots, whose geometry is a direct portrait of the symmetry inside. This is why Shechtman's ten dots could not be argued with as a photograph might be — diffraction does not render appearances, it renders structure, and tenfold sharp spots mean tenfold long-range order, in the metal, whatever the textbooks said. The point is placed late in the geometry ring because the vindication ring will need it: when the field finally rewrote its definition of crystal in 1992, it rebuilt the word on exactly this observable — the essentially discrete diffraction diagram — and on nothing else. The witness became the definition.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "geo-matching",
+      "ring": "geometry",
+      "title": "Matching rules — order enforced locally",
+      "text": "The mechanism, and the puzzle it plants. In a Penrose tiling, the tiles carry markings — arrows, coloured edges — and the rule is purely local: edges may meet only where markings agree. Obey that neighbourhood rule everywhere, and the global result is forced: fivefold order, quasiperiodicity, no repetition, out to any size. No tile ever sees the whole pattern; the order is an emergent consequence of local obedience. Blech's icosahedral clusters proposed the same architecture for atoms. But atoms are not tiles with markings — what, physically, plays the role of the arrows? How does a growing quasicrystal, atom by atom, keep a rule whose consequences span thousands of atoms? The geometry ring plants the question here, deliberately. The last ring of the brain is still trying to answer it.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "geo-open",
+      "ring": "geometry",
+      "title": "Open: one order, or a family?",
+      "text": "The geometry ring's open point. The icosahedral quasicrystal was the first, but the widened idea did not stop at fivefold: decagonal quasicrystals (tenfold, periodic along one axis, quasiperiodic in the plane), dodecagonal (twelvefold), octagonal (eightfold) — a whole family of aperiodic orders, each with its own geometry, several of them impossible under the old law and all of them now routine in laboratories. Whether 'quasiperiodic order' names one deep phenomenon with many faces, or a drawer of related curiosities, is a question the mathematics has not finished with. The ring closes where the discovery ring did: the pattern was larger than the first sighting of it, and the map refuses to shrink it back.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "her-doorway",
+      "ring": "heresy",
+      "title": "The establishment answers",
+      "text": "The ring's doorway: what it means for a field to resist. The 1984 paper did not land in a vacuum; it landed in a mature science whose textbooks, tables and instincts all said the reported thing could not exist. Resistance was therefore not a failure of character — it was the immune system of a discipline doing what immune systems do to the genuinely foreign. Some of it was the good kind: demands for better specimens, sharper diffraction, the twins excluded beyond doubt. Some of it was the other kind: ridicule, authority deployed as argument, a discoverer asked to leave his research group. The ring that follows keeps both kinds in view and labeled, because the vindication means little if the heresy years are caricatured. The establishment was wrong. It was not stupid, and the difference is the lesson.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "her-pauling",
+      "ring": "heresy",
+      "title": "Linus Pauling takes the other side",
+      "text": "The weight that fell against the claim. Linus Pauling was, by any measure, the century's commanding chemist: founder of the chemical bond as a quantitative science, Nobel laureate twice over — Chemistry in 1954, Peace in 1962 — and crystallography's elder statesman, a man whose structural intuitions had been right for fifty years. When Pauling decided the tenfold pattern was an artifact, the decision carried an authority no referee report could match. Junior researchers did the arithmetic that young scientists have always done: the most decorated chemist alive says the dots are twins; the dots' discoverer is a visiting metallurgist with one strange sample. The heresy years cannot be understood without this asymmetry, and the brain states it without mockery: Pauling's standing was earned. That is precisely what made it dangerous.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "her-nature85",
+      "ring": "heresy",
+      "title": "The 1985 Nature rebuttal — icosatwins",
+      "text": "The objection at its technical strongest. In October 1985 Pauling published in Nature (volume 317, pages 512–514) a complete alternative account of Shechtman's data: the pattern, he argued, came not from one impossible crystal but from many ordinary ones — cubic crystals twinned together in icosahedral orientations, twenty roughly tetrahedral crystals growing out from a central seed. His cubic crystal was a giant: a cube edge of about 26.7 ångströms, a unit cell of some 1,120 atoms. The model was elaborate, quantitative, and wrong — but it was not hand-waving: it made the diffraction come out close to what was observed, from entirely legal ingredients. Shechtman had visited Pauling at Caltech that summer; the rebuttal followed within months. The point is placed on this ring with respect on purpose: this is what a serious alternative looks like. Defeating it required not rhetoric but specimens so perfect that no conspiracy of twins could imitate them — and growing those specimens took years. The rebuttal set the standard the vindication had to meet.",
+      "status": "contested",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "L. Pauling, “Apparent icosahedral symmetry is due to directed multiple twinning of cubic crystals,” Nature 317 (1985) 512–514"
+      ]
+    },
+    {
+      "id": "her-quasi",
+      "ring": "heresy",
+      "title": "“Only quasi-scientists”",
+      "text": "The sentence the fight is remembered by — carried at its exact evidential strength: it is reported speech. No printed text of it exists. It survives because Shechtman, who was in the hall, has repeated it ever since: Pauling, opening a conference of the American Chemical Society as he customarily did, before an audience of thousands at Stanford, declared: “Danny Shechtman is talking nonsense. There is no such thing as quasicrystals, only quasi-scientists.” The Nobel Foundation's popular account of the 2011 prize repeats the sentence, and its wording varies slightly between retellings, as spoken sentences do. The brain quotes it because the record keeps it, and labels it because the record is a man's testimony, not a transcript. A pun is not a refutation, and everyone in that hall knew the difference; the pun was a signal about which side it was safe to stand on. The brain pairs this point, deliberately, with one on the vindication ring: the same community that heard “quasi-scientist” in 1985 would watch the quasi-scientist receive its highest honour in 2011. The interval between the two events is the heresy years, measured in one man's career.",
+      "status": "contested",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "D. Shechtman, Haaretz interview (the Stanford conference, in his telling), as carried by the Technion President’s Report",
+        "Nobel Foundation, popular information for the 2011 Chemistry prize"
+      ]
+    },
+    {
+      "id": "her-cost",
+      "ring": "heresy",
+      "title": "The cost — asked to leave his group",
+      "text": "What the resistance cost the discoverer, in his own documented telling. A colleague came to his office carrying a textbook, to show him the pattern was impossible. The administrative director of his research group placed a textbook of crystallography on his desk — “Please read what's written here” — and, when Shechtman answered that he taught his own students from that book but that the material exceeded it, returned a day later and asked him to leave the group, for bringing disgrace on its members. In Shechtman's own published words: “My group leader at the time called me a disgrace and asked me to leave his group.” He struggled to publish; the 1984 paper's two-year road ran through refusal. Invitations, collaborators, the ordinary oxygen of a scientific career — all were rationed by the suspicion that he had fooled himself. The brain records the cost without melodrama, because the cost is data about how science actually corrects itself: not by frictionless update, but by people paying for true claims in advance, at retail, for years, before the institution reimburses anyone.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "D. Shechtman, “Quasi-Periodic Crystals — The Long Road from Discovery to Acceptance” (2012)",
+        "D. Shechtman, Haaretz interview (the textbook on the desk), as carried by the Technion President’s Report"
+      ]
+    },
+    {
+      "id": "her-twinning",
+      "ring": "heresy",
+      "title": "Twinning — the respectable alternative",
+      "text": "The objection the whole ring turns on, given its due. Twinning is real and common: crystals of many kinds grow interpenetrated, sharing a lattice direction, and a cluster of twins in the right orientations produces a combined diffraction pattern of higher symmetry than any member has. Five twins can whisper fivefold. Every crystallographer of 1982 knew this the way every electrician knows a loose wire can mimic a ghost. So the field's first hypothesis was not prejudice — it was the statistically sane one, and Shechtman's own first afternoon was spent on it. Where the establishment erred was not in proposing twins but in refusing, some of it, to update when the twins failed to appear: when the microscopy showed single, untwinned grains; when the diffraction stayed sharp past anything twinning could counterfeit. A hypothesis is innocent. A hypothesis held past its evidence is the heresy years' true subject.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "her-persistence",
+      "ring": "heresy",
+      "title": "The lone figure — persistence as method",
+      "text": "How the claim was carried through the cold years. Shechtman's method in exile was unglamorous: he kept the data in order, answered objections with measurements rather than manifestos, found the collaborators — Blech, Gratias, Cahn — who would stand on the paper with him, and waited for the materials science to ripen: for other laboratories to reproduce the phase, and for growers to coax it into the large, slow, perfect specimens that would end the argument. There is a temptation, in telling this story, to make persistence a personality trait. The brain resists it: what the record shows is persistence as procedure — a man continuing to do checkable work in public while the checks accumulated. The claim survived the heresy years because it was, at every step, the kind of claim that could survive checking. That is not the same as saying checking is painless. The previous point is the receipt.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "her-specimens",
+      "ring": "heresy",
+      "title": "Better specimens — the argument turns",
+      "text": "Why the argument could not be settled by argument. Both sides could compute diffraction patterns that resembled the data — Shechtman's camp from quasiperiodic models, Pauling's from twinned cubic giants — and resemblance, at that resolution, was a draw. What breaks such a draw is not a better calculation but a better specimen: a single grain of the alloy so large and so perfect that its diffraction can be examined peak by peak, its chemistry measured exactly, its faces inspected for the geometry the twinning model says should not exist. Through the middle 1980s the growers — An-Pang Tsai's group in Japan above all — learned to make quasicrystals slowly: large, stable, beautifully ordered single grains of alloys such as aluminium–copper–iron; and the stable family grew, system after system, with the forbidden geometry on its face — pentagonal dodecahedra, the icosahedron's own solid, as the natural habit of the grown grains (first reported for gallium–magnesium–zinc in 1987). A twin conspiracy cannot grow a pentagonal dodecahedron. The specimen war is the heresy ring's quiet engine: every year the crystals got better, and every year the space for the respectable explanation got smaller.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "W. Ohashi & F. Spaepen, “Stable Ga-Mg-Zn quasi-periodic crystals with pentagonal dodecahedral solidification morphology,” Nature 330 (1987) 555–556"
+      ]
+    },
+    {
+      "id": "her-never",
+      "ring": "heresy",
+      "title": "Pauling never conceded",
+      "text": "The honest ending of the opposition. Linus Pauling held the twinning account to the end of his life; he died on 19 August 1994 still maintaining that quasicrystals did not exist. By then the definition of crystal had already been rewritten around the things he denied. The brain states this without triumph, because it is the heresy years' most instructive fact: the argument was never won by persuading its greatest opponent. It was won around him — by specimens, by redefinition, by a generation that learned the new order as undergraduates. Science's corrections are real, but they are not debates with verdicts; they are successions. The man who said 'quasi-scientists' was not refuted in his own hearing. He was outlived by the evidence, which is a colder and commoner ending than the storybooks suggest.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "her-open",
+      "ring": "heresy",
+      "title": "Open: what the resistance contributed",
+      "text": "The heresy ring's open point, and it is genuinely open. Strip the ridicule away and a hard question remains: did the resistance, at its rigorous best, improve the discovery? The two years of checks before publication, the demand for untwinned grains, the standard set by Pauling's thousand-atom alternative — the claim that finally stood in 1992 was far stronger than the claim of April 1982, and it was strong partly because its enemies had specified exactly what would refute it. Whether a field can have that benefit without the cost — the exile, the pun, the decade — is not a question this brain can answer from one case. It leaves the question standing, with the evidence for both readings on the ring behind it: the twins were hunted honestly, and the hunter was punished anyway. Both are true. The map keeps both.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "vin-stable",
+      "ring": "vindication",
+      "title": "Stable — the specimens that ended it",
+      "text": "The vindication's first exhibit. The early quasicrystals were metastable — frozen accidents of rapid cooling, liable to decay into ordinary crystals, which let sceptics file them as curiosities of haste. In 1987 An-Pang Tsai, Akihisa Inoue and Tsuyoshi Masumoto reported the change of category (Japanese Journal of Applied Physics, volume 26, pages L1505–L1507): aluminium–copper–iron, at the composition Al65Cu20Fe15, forms a quasicrystal that is thermodynamically stable — an equilibrium phase, growing on slow annealing into grains a fifth of a millimetre across, and staying. The same year, Walter Ohashi and Frans Spaepen reported a stable gallium–magnesium–zinc quasicrystal whose solidification morphology was a pentagonal dodecahedron: the forbidden solid, wearing its own symmetry as a shape. A stable quasicrystal cannot be dismissed as a quench artifact or a twin conspiracy; it is a state of matter that nature prefers, under the right conditions, to every periodic alternative. The vindication begins here because everything after — the redefinition, the prize — is the institution catching up to what the crucibles had already decided.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "A.-P. Tsai, A. Inoue & T. Masumoto, “A Stable Quasicrystal in Al-Cu-Fe System,” Jpn. J. Appl. Phys. 26 (1987) L1505–L1507"
+      ]
+    },
+    {
+      "id": "vin-redefinition",
+      "ring": "vindication",
+      "title": "1991–92 — the word “crystal” is rebuilt",
+      "text": "The institutional heart of the whole story, with its two dates kept separate because they are two different acts. In April 1991 the International Union of Crystallography's ad interim Commission on Aperiodic Crystals adopted a new definition of the discipline's central term; in 1992 the definition entered print, in the Union's Report of the Executive Committee for 1991 (Acta Crystallographica, volume A48, pages 922–946, the definition at page 928). A crystal was no longer a solid with a repeating structure. A crystal became, in the new wording, “any solid having an essentially discrete diffraction diagram” — and an aperiodic crystal, any crystal “in which three-dimensional lattice periodicity can be considered to be absent.” Read the two definitions side by side and the revolution is visible in miniature: the old word defined the thing by an assumed mechanism (periodicity); the new word defines it by the observable itself (sharp diffraction) — the very witness that testified in 1982. The field did not explain the ten dots away. It rebuilt its foundations so the dots could be true. The definition moved, not the data — and the fact itself needs no label.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "International Union of Crystallography, Report of the Executive Committee for 1991, Acta Crystallographica A48 (1992) 922–946, definition at p. 928"
+      ]
+    },
+    {
+      "id": "vin-commission",
+      "ring": "vindication",
+      "title": "The commission — aperiodic order gets a home",
+      "text": "How a revolution becomes a filing system. In April 1991 the International Union of Crystallography approved, on an ad interim basis, a Commission on Aperiodic Crystals — replacing an earlier ad interim commission on modulated structures, polytypes and quasicrystals — and wrote the new definition of “crystal” into the commission's very terms of reference: to exist, the body charged with the aperiodic family had first to say what a crystal now was. Around that act the family got its nomenclature and its mathematics: the higher-dimensional crystallography the geometry ring sketched, in which a quasicrystal is indexed from a periodic lattice in six dimensions as routinely as salt is indexed in three. Bureaucracy is the least poetic part of any vindication and the most conclusive: when the forbidden thing has a committee, a notation and a chapter in the tables, it is no longer forbidden. It is curriculum. The brain includes this unglamorous point deliberately — the measure of 1991–92 is not that the heretics were forgiven, but that their pattern got paperwork.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "International Union of Crystallography, Report of the Executive Committee for 1991, Acta Crystallographica A48 (1992) 922–946 (the commission’s terms of reference)"
+      ]
+    },
+    {
+      "id": "vin-nobel",
+      "ring": "vindication",
+      "title": "The Nobel Prize — 2011",
+      "text": "The verdict with a medal on it. On 5 October 2011, the Royal Swedish Academy of Sciences announced the Nobel Prize in Chemistry, awarded to Dan Shechtman alone, “for the discovery of quasicrystals.” Twenty-nine years separated the notebook entry from the announcement; the discoverer was seventy. The Academy's popular account, 'Crystals of golden proportions,' tells the story straight, mockery included — the 'quasi-scientist' sentence is in the Nobel Foundation's own telling now, preserved as the measure of what the claim survived. A solo prize is itself a statement: committees split honours among collaborators and theorists by default, and here the honour went to the man at the microscope, for the act of seeing and refusing to unsee. The brain places the prize fourth on this ring, after the specimens, the definition and the commission — because that is the order the vindication actually happened in. Stockholm was the last to know, and knew it.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "vin-lesson",
+      "ring": "vindication",
+      "title": "Shechtman's lesson — listen to the material",
+      "text": "The discoverer's own moral, drawn from his telling rather than imposed on it. In his Nobel-era lectures and interviews, Shechtman teaches the episode as a discipline: a good scientist is humble before the data, distinguishes a measurement from its interpretation, and is prepared — the phrase recurs — to stand alone against the consensus when the material insists. He has carried the lesson deliberately into science education, arguing that every young researcher should be trained for the day the room disagrees with their instrument. The brain records the lesson as his, not as the map's invention; it happens to be the same lesson the discovery ring opened with, in Cahn's second sentence: this material is telling us something. The vindication ring's quiet symmetry is that the establishment's own champion-by-the-end teaches the heretic's method as the establishment's ideal.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "vin-textbooks",
+      "ring": "vindication",
+      "title": "The textbooks turn",
+      "text": "The slowest and surest verdict. Within a generation of the notebook entry, the undergraduate curriculum changed sides: materials students now meet fivefold symmetry not as an impossibility but as a standard exhibit — the quasicrystal is the canonical proof that periodicity is a species of order, not its definition. The International Tables carry the aperiodic chapters; the diffraction practicals include the tenfold pattern. No ceremony marks this kind of vindication, and no single year can be put on it, so the point is dated by the century's turn and labeled as the summary it is. But it is the verdict that outlasts prizes: a discovery is fully vindicated when it stops being a story and becomes an exercise — when students are marked wrong for denying what their teacher's teachers were marked wrong for asserting.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "vin-family",
+      "ring": "vindication",
+      "title": "A family, not a freak",
+      "text": "What the vindicated thing turned out to be. The icosahedral alloy of 1982 was not a lone anomaly: by the time of the Nobel, researchers had identified quasicrystalline phases in well over a hundred alloy systems — icosahedral, decagonal, dodecagonal, octagonal — in binaries and ternaries, stable and metastable, each a small legal system of order the old law had no forms for. The vindication ring insists on the census because it reverses the heresy years' framing completely: the burden of the 1980s was that one sample was too strange to believe; the burden of the 2010s is that strangeness is a materials class. Shechtman did not find an exception to crystallography. He found its missing continent, and the continent turned out to be populated.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "vin-reading",
+      "ring": "vindication",
+      "title": "A reading, labelled: the definition moved",
+      "text": "A reading, labelled as a reading. This brain carries one interpretation openly, and files it here rather than letting it smuggle itself into the record: the field's correction is the rare, clean kind — the data never changed, the ten dots never softened, and so the thing that yielded was the word. The definition of crystal was rebuilt on the observable instead of on the assumption underneath it, and the assumption — order means repetition — turned out to have been a habit mistaken for a law. The reading is kept as a discipline: when the record and the definition fight, it is the definition that is negotiable. The brain files this as one reader's moral and distinguishes it from the record it stands on — the record is on the other rings; the reading is here, wearing its label.",
+      "status": "contested",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "vin-aftermath",
+      "ring": "vindication",
+      "title": "Aftermath — the discoverer, decorated and teaching",
+      "text": "The vindication's human coda. Shechtman received the prize in Stockholm in December 2011, and — the detail his audiences remember — used the platform the way he had used the cold years: to teach. The mockery is now part of his lecture, told by him, without bitterness on the record; the 'quasi-scientist' line survives because its target preserved it, as evidence. He remains, in his eighties, a working scientist and a campaigner for science education in Israel and beyond. The brain closes the vindication's narrative here, on the person, because the ring began with institutions and the story is finally about neither: it is about the interval between a notebook entry and a medal, and what a person does with twenty-nine years of being right early.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "vin-open",
+      "ring": "vindication",
+      "title": "Open: vindication is not completion",
+      "text": "The ring's open point. The Nobel settled the question the heresy years had asked — do quasicrystals exist? — and in settling it, promoted the harder questions it had been masking. Granted the pattern is real and stable: how does it grow, atom by atom, without a repeating template? Why does nature prefer it, in those alloys, to every periodic rival? What is the full census of aperiodic order? Acceptance is a door, not a destination, and the brain is honest that the vindication ring's triumph is partly a change of subject: from a fight about existence, which evidence could end, to a study of mechanism, which evidence has not ended yet. The last ring of this brain lives in the space the prize opened. The sky ring, next, shows how wide that space turned out to be.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "sky-florence",
+      "ring": "sky",
+      "title": "A museum drawer in Florence",
+      "text": "The ring's doorway: the second discovery begins, like the first, with someone looking closely at an unremarkable sample. In the mineral collection of the University of Florence sat a specimen — catalogue number 46407/G, labelled khatyrkite, one of some ten thousand minerals the museum had acquired from a private collector in Amsterdam — that had been gathered in 1979 near the Khatyrka river in Russia's far east. Luca Bindi, the collection's curator and a mineralogist, had joined Paul Steinhardt's long search for a natural quasicrystal; in the autumn of 2008 he brought this specimen to the search's attention, and on 2 January 2009, at Princeton, Steinhardt and Nan Yao found, inside its copper–aluminium alloy minerals, a structure no museum should have held: an icosahedral quasicrystal, made by no human hand. Every prior quasicrystal had been a laboratory product, born in a crucible or a melt-spinner. This one predated the laboratory. The question it carried — where in nature could such a thing form? — is the sky ring's whole road.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "Princeton University, “First natural quasicrystal discovered in Russian meteorite” (the specimen’s catalogue number and road to Princeton)",
+        "L. Bindi, P. J. Steinhardt, N. Yao & P. J. Lu, “Natural Quasicrystals,” Science 324 (2009) 1306–1309"
+      ]
+    },
+    {
+      "id": "sky-icosahedrite",
+      "ring": "sky",
+      "title": "Icosahedrite — the first natural quasicrystal",
+      "text": "The mineral itself. The Florence grain's composition is Al63Cu24Fe13 — aluminium, copper, iron — arranged in the same icosahedral quasiperiodic order as Shechtman's alloys, sharp in diffraction, fivefold in symmetry. Bindi, Steinhardt, Yao and Lu reported it in Science in June 2009 (volume 324, pages 1306–1309) as the first natural quasicrystal; the International Mineralogical Association approved it as a new mineral in 2010, named icosahedrite, with the formal description following in American Mineralogist in 2011. The naming matters to the map: a mineral name is geology's act of citizenship, the moment a substance stops being a curiosity and becomes part of the Earth's — or in this case, not the Earth's — official inventory. Note the composition's quiet rhyme with the vindication ring: Tsai's stable laboratory quasicrystal was aluminium–copper–iron too, and Al63Cu24Fe13 is that system's textbook optimum. Nature and the crucible, working the same system, had arrived at the same forbidden answer, four and a half billion years apart.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "L. Bindi, P. J. Steinhardt, N. Yao & P. J. Lu, “Natural Quasicrystals,” Science 324 (2009) 1306–1309"
+      ]
+    },
+    {
+      "id": "sky-khatyrka",
+      "ring": "sky",
+      "title": "Traced to Khatyrka — the Koryak Mountains",
+      "text": "The provenance hunt. The Florence specimen's label led back to the Listvenitovyi stream, in the Khatyrka river country of the Koryak Mountains, Kamchatka — among the most remote terrain in Russia. The original grains had been collected there in 1979 by V. V. Kryachko, who found the strange metallic minerals in clay along the stream and kept them, not knowing what they were. Provenance is usually bookkeeping; here it became the investigation, because a natural quasicrystal's address is half its meaning: terrestrial rocks do not casually contain copper–aluminium alloys, which on Earth are essentially always smelted — human things. Either the Khatyrka grains were contamination, or they had arrived from somewhere that is not Earth at all. The next points are how that fork was resolved.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "sky-isotopes",
+      "ring": "sky",
+      "title": "The isotope verdict — not from Earth",
+      "text": "The fingerprint that settled the provenance. In work published in 2012, the team measured the oxygen isotopes locked in the silicate minerals travelling with the quasicrystal grains. Isotope ratios are a birth certificate: Earth's rocks carry one signature, and the carbonaceous chondrite meteorites — the most primitive stones in the solar system — carry another, measurably different. The Khatyrka material matched the meteorites, not any terrestrial rock. The conclusion followed with the force the heresy years had taught everyone to require: the quasicrystal was extraterrestrial, a fragment of a meteorite that fell in the Koryak Mountains and weathered out into the stream clay. The brain keeps the method in the point, because the method is the vindication's standard applied to the sky: no appeals, no authority — a ratio, measured, that only one origin can explain.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "sky-stishovite",
+      "ring": "sky",
+      "title": "Stishovite — the shock's fingerprint",
+      "text": "The violence, preserved in the same grain. Inside the Khatyrka material, researchers found a quasicrystal inclusion sealed within stishovite — a dense form of silica that crystallizes only under enormous pressure, above roughly ten gigapascals, conditions no volcano or mountain-building supplies at a surface. On Earth, stishovite is known from meteorite craters: it is the mineral signature of impact, of rock shocked in a collision faster than it can melt. Its presence around the quasicrystal says the pattern was not merely old but forged — assembled in the pressure spike of an ancient collision, in space, and quenched as the shock passed. The point is the sky ring's hinge: the quasicrystal's birth certificate (the isotopes) and its birth trauma (the stishovite) are filed in the same few grains, and both point the same way — out.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "sky-birth",
+      "ring": "sky",
+      "title": "The birth — 4.5 billion years ago",
+      "text": "The age, stated with its basis. The Khatyrka meteorite's parent body formed about four and a half billion years ago, in the early solar system, among the first generation of planetesimals — older than the Earth as a finished planet. Somewhere in that body's history, collisions shocked its metal-bearing rock past five gigapascals and twelve hundred degrees, and cooled it fast: the recipe, as the hands ring will show, that every known natural and accidental quasicrystal shares. The forbidden pattern then sat in the dark, in a stone, through the entire biography of the Earth — through the formation of the Moon, the first oceans, the invention of eyes — and surfaced in a Siberian stream in 1979 to wait another thirty years in a drawer for someone to diffract it. The brain states the timescale flatly because flatness is its power: the 'impossible' structure is older than the planet that declared it impossible.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "sky-expedition",
+      "ring": "sky",
+      "title": "The expedition — back to the river, 2011",
+      "text": "The fieldwork that turned a drawer into a site. In the summer of 2011 an expedition — Steinhardt and Bindi among its members, guided by Valery Kryachko, the geologist who had collected the original grains in 1979 — travelled to the Listvenitovyi stream to find more of the meteorite in place. The journey was the kind science mythology understates: weeks in remote Chukotka, digging clay in bear country, panning the stream sediment grain by grain — a tonne and a half of clay dug and panned before the work was done. It succeeded: the team recovered further fragments of the Khatyrka meteorite, eight grains among them containing icosahedrite, confirming the Florence specimen was no freak — the fall had scattered more of itself along the stream. Later work dated the fall itself to roughly fifteen thousand years ago: the stone waited out most of human history in Siberian clay. The point stands for the completeness of the sky ring's evidence: provenance argued from isotopes was corroborated the old way, by going back to the river and digging. Theory, measurement, and a shovel: the map respects the full set.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "Princeton / Steinhardt expedition record (the 2011 field season; 1.5 tonnes of clay; the fall dated to about 15,000 years ago)"
+      ]
+    },
+    {
+      "id": "sky-decagonite",
+      "ring": "sky",
+      "title": "Decagonite — the second mineral, tenfold",
+      "text": "The second natural quasicrystal — and the symmetry the laboratory found first. Among the Khatyrka fragments, the team found grains of a decagonal quasicrystal: order quasiperiodic along one axis and periodic along the other, tenfold where icosahedrite is fivefold. The mineral — composition Al71Ni24Fe5 — was approved by the International Mineralogical Association as IMA2015-017, reported in Scientific Reports in March 2015 (volume 5, article 9111) and formally described in American Mineralogist the same year (volume 100, pages 2340–2343) under the name decagonite. Its host grain, catalogued as Grain 126, is at most sixty micrometres across; its measured stability band is a narrow 1120 to 1200 kelvin — a phase that exists only inside a sliver of temperature, preserved because the meteorite's quench froze it there. The point completes the sky ring's census honestly: the meteorite now holds both great families of the quasicrystal world, icosahedral and decagonal, made by the same violence. One rock, two forbidden symmetries, zero human hands.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "L. Bindi et al., “Natural quasicrystal with decagonal symmetry,” Scientific Reports 5 (2015) 9111; “Decagonite,” American Mineralogist 100 (2015) 2340–2343 (IMA2015-017)"
+      ]
+    },
+    {
+      "id": "sky-second",
+      "ring": "sky",
+      "title": "The second phase — nature ahead of the lab",
+      "text": "The detail that reverses the usual order of discovery. Among the Khatyrka fragments, the team identified a second natural icosahedral phase — composition Al62Cu31Fe7 — reported by Bindi and colleagues in 2016 (Scientific Reports, volume 6, article 38117) under a title that is itself the finding: collisions in outer space produced an icosahedral phase in the Khatyrka meteorite never observed before in nature. At the time of its finding, no laboratory had ever synthesised that composition as a quasicrystal. Read that again, slowly, because the brain does: for thirty years, quasicrystals were the things humans made in crucibles and nature merely permitted; here was a composition nature had made first, and the laboratories read about it in a mineralogy paper. The finding quietly demotes the hands ring before that ring begins: synthesis, for all its pride, is partly catch-up. The sky had a catalogue before the crucible did, and the catalogue is not fully read yet.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "L. Bindi et al., “Collisions in outer space produced an icosahedral phase in the Khatyrka meteorite never observed before in nature,” Scientific Reports 6 (2016) 38117"
+      ]
+    },
+    {
+      "id": "sky-census",
+      "ring": "sky",
+      "title": "The sky's census — how common is the forbidden?",
+      "text": "An inference point, labeled as inference. The Khatyrka meteorite is one stone, and it held at least two quasicrystal phases. If the recipe — metal-rich rock, violent shock, fast cooling — is the ordinary weather of the early solar system, then quasicrystals may be ordinary too: scattered through asteroids, comets and meteorites, in numbers no one has estimated, because until 2009 no one thought to look. The brain is careful here: 'may' is the operative word, and the census of natural quasicrystals stands at exactly one meteorite. But the direction of the evidence since 1982 has been one-way traffic — from impossible, to artificial, to natural, to possibly common — and the map records the trajectory as part of the fact pattern. Every decade has widened the pattern's jurisdiction. None has narrowed it.",
+      "status": "contested",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "sky-open",
+      "ring": "sky",
+      "title": "Open: what else is in the drawers?",
+      "text": "The sky ring's open point. The Khatyrka quasicrystal waited thirty years in a museum drawer, inside a specimen collected for other reasons, catalogued under another mineral's name. The world's collections hold millions of such specimens — meteorites sectioned for one mineral while their neighbours went unexamined, odd alloys filed as curiosities, grains too small for the instruments of their day. How many forbidden patterns are already in custody, mislabelled, awaiting a diffraction pattern and a person willing to write down three question marks? The question is unanswerable from one case, and the brain leaves it open with intent: it is the practical form of the whole story's moral. The record is larger than the reading of it. Somewhere in a drawer, the next ten dots are already waiting.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "hnd-synthesis",
+      "ring": "hands",
+      "title": "Synthesis — the discoverer's own method",
+      "text": "The ring's doorway: how human beings learned to make the things. The first quasicrystals were made the way Shechtman's sample was — melt-spinning, alloy squirted onto a spinning copper wheel and frozen in a thousandth of a second, the atoms arrested mid-decision. Rapid solidification remained the workhorse method, joined later by casting, annealing and vapour deposition as stable compositions were found that could be grown slowly and large. The point's plain fact carries the ring's theme: every human quasicrystal is a controlled catastrophe — a melt shocked out of equilibrium, or coaxed, in the stable alloys, to a state equilibrium itself prefers. The hands ring holds both registers: the accident and the art. And it begins, properly, with the discovery's own accident, repeated on purpose ten thousand times.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "hnd-trinity",
+      "ring": "hands",
+      "title": "Trinity — the fireball's grain, 16 July 1945",
+      "text": "The same physics, run by human hands at full scale. On 16 July 1945, at 05:29:45 Mountain War Time, the Trinity test detonated the first nuclear device over the New Mexico desert, and the fireball fused the sand and the tower's copper into a glass called trinitite. In 2021, Bindi, Steinhardt and colleagues reported (Proceedings of the National Academy of Sciences, volume 118, article e2101350118) that a grain of red trinitite — some ten micrometres across, composition Si61Cu30Ca7Fe2 — contains a dodecagonal quasicrystal: twelvefold quasiperiodic order, assembled in the fractions of a second while the shock wave passed, from ingredients that included the vaporised transmission lines of the test itself. The brain files the fact without garnish, because the fact needs none: the most violent event humans had ever staged produced, among its wreckage, a structure their crystallography said could not exist — and it sat in sample collections for seventy-six years before anyone diffracted it. The Trinity quasicrystal is the sky ring's argument repeated at human scale: shock makes these things. We just never looked.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "L. Bindi, P. J. Steinhardt et al., “Accidental synthesis of a previously unknown quasicrystal in the first atomic bomb test,” PNAS 118 (2021) e2101350118"
+      ]
+    },
+    {
+      "id": "hnd-fulgurite",
+      "ring": "hands",
+      "title": "The fulgurite — lightning's twelvefold tube",
+      "text": "The second accident, rhyming with the first. In the Nebraska Sand Hills near Hyannis, an electrical discharge in 2008 — lightning, or a downed power line; the paper keeps both candidates — fused the sand into a fulgurite, a glassy tube about two metres long, and inside it researchers later found a dodecagonal quasicrystal: twelvefold symmetry, a member of the family the geometry ring catalogued, of a composition never reported before or since — Mn72.3Si15.6Cr9.7Al1.8Ni0.6, manganese-rich, its metals drawn in part from the power line's own conductor. The finding was published by Bindi and colleagues in the Proceedings of the National Academy of Sciences (volume 120, article e2215484119; published 27 December 2022). The discharge's heat passed 1,710 degrees Celsius, and the whole event took minutes at most. In the laboratory, growing that symmetry takes at least a hundred and thirty hours of careful work. The sky makes it between one breath and the next. The point belongs beside Trinity deliberately: bomb and lightning are the same instrument at different scales — extreme energy, delivered all at once, then gone — and matter, shocked, keeps improvising the same forbidden answer.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "L. Bindi et al., “An electrically induced quasicrystal in a fulgurite,” PNAS 120 (2023) e2215484119 (published 27 December 2022)"
+      ]
+    },
+    {
+      "id": "hnd-recipe",
+      "ring": "hands",
+      "title": "The recipe nobody designed — a synthesis, labelled",
+      "text": "The recipe nobody designed — a synthesis, labelled as one. Lay the three births side by side: a meteorite collision in the infant solar system; a nuclear fireball in 1945; an electrical discharge in 2008. Different worlds, one recipe — extreme pressure and heat, then sudden cooling. Nobody designed it; it was noticed, afterward, by laying the cases in a row, and the shock laboratory's gun has since cooked it deliberately. The reading this brain draws, filed here as a reading: quasicrystals look less like a laboratory curiosity than like what matter does when it is shocked — it improvises an order the rulebooks forbade, and the improvisation holds, in the meteorite's case, for billions of years. The brain offers the synthesis at that strength and no stronger: a pattern across three cases and one experiment, suggestive, unfalsified, and — the open ring will note — not yet a theory of anything. But it is the hands ring's centre of gravity: our making and nature's making are the same making, and both are mostly accident, witnessed late.",
+      "status": "contested",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "hnd-surfaces",
+      "ring": "hands",
+      "title": "Surfaces — hard, slick, and strange",
+      "text": "What the structure does for a living. A quasicrystal's surface is an odd piece of physics: the material is hard, like a ceramic, yet its surface energy is low — things do not stick to it — and its friction is remarkably small, and anisotropic, sliding easier in some directions than others, as if the aperiodic pattern were a landscape with hidden grain. These properties follow from the structure: no periodic terraces for atoms to grip, an electronic structure that keeps the surface chemically aloof. The point is the bridge from wonder to use: the same φ-written order that broke a definition also makes a coating that behaves like nothing else on the shelf. The next points follow the uses honestly, including their modesty.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "hnd-uses",
+      "ring": "hands",
+      "title": "Uses — the honest catalogue",
+      "text": "The applications, stated at their true scale. Quasicrystal coatings — aluminium–copper–iron above all — were commercialised for non-stick cookware, where the coating is harder and more scratch-resistant than the polymers it competed with; the material's low thermal conductivity suits it to thermal-barrier and insulation roles; its hardness and low friction have been used in surgical needles, razor edges and precision parts; and its brittleness — the honest entry in the ledger — has kept it from structural work, confining it mostly to coatings and composites. The brain refuses the inflated version: quasicrystals did not conquer industry. They earned a shelf of niches where their exact strangeness is the requirement. A material, like a claim, is vindicated at the scale its evidence supports — no larger.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "hnd-electrons",
+      "ring": "hands",
+      "title": "The electrons — backwards conductivity",
+      "text": "The property that still startles physicists. In an ordinary metal, the purer and more perfect the crystal, the better it conducts. Quasicrystals invert the rule: the more perfect the quasiperiodic order, the worse the electrical conductivity — the material behaves almost like a semiconductor, its conductivity rising with temperature, its electrons moving as if through a landscape full of traps that the order itself maintains. Physicists trace this to a pseudogap — a dip in the available electronic states at the Fermi level — that the quasiperiodic structure carves. The point stands on the hands ring because the strangeness is practical as well as deep: a metal that insulates against heat and resists electricity in proportion to its perfection is a tool with no periodic equivalent, and a standing hint — the open ring will pick it up — that the electrons understand the pattern's stability better than we do.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "hnd-photonic",
+      "ring": "hands",
+      "title": "The pattern borrowed — photonic quasicrystals",
+      "text": "The structure, emigrated. Once the geometry existed, engineers began borrowing it for other waves: photonic quasicrystals — materials patterned aperiodically at the scale of light — exploit the same isotropy and rich symmetry to bend, trap and filter light in ways periodic photonic crystals cannot, with research applications in light extraction, sensing and solar-cell surfaces. The point is labeled research, not product: the field is young and its catalogue is mostly papers. But the emigration itself is a fact worth a point: Penrose's tiling began as mathematics, became a metal, and is now a design language — a pattern that has lived in three disciplines and been at home in each. Order without repetition turns out to be a general-purpose idea, and ideas, unlike alloys, diffuse without a crucible.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "hnd-census",
+      "ring": "hands",
+      "title": "The census — a materials class",
+      "text": "The hands ring's reckoning. Count what the making has produced: quasicrystalline phases in well over a hundred alloy systems; three independent accidental syntheses — meteorite, fireball, lightning — recognised after the fact; a shelf of coatings and niche products; a borrowed pattern propagating through optics. Set against the claim of 1982 — one ribbon of aluminium–manganese, one pattern of ten dots — the census is the hands ring's verdict: the forbidden thing is now a class of matter with a manufacturing base, however modest. The brain keeps the modesty in the sentence deliberately, because the census has a second column the next ring opens: for everything the making has mastered, it has not mastered why the pattern holds, or how it grows. We can make them. We cannot yet say, from first principles, why there is anything to make.",
+      "status": "settled",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "hnd-open",
+      "ring": "hands",
+      "title": "Open: a material still awaiting its work",
+      "text": "The hands ring's open point, honestly held. Quasicrystals have superb properties and, four decades on, a modest industrial footprint — the classic profile of a material whose defining application has not yet been found, or whose brittleness caps it forever at coatings. Both futures are consistent with the record, and the brain declines to pick. What can be said is that the pattern's career so far punishes forecasters: predicted impossible, it existed; predicted a curiosity, it filled a meteorite; predicted a laboratory art, it turned out to predate the laboratory by the age of the solar system. A material with that biography has earned the right to an open file. The ring closes, as the discovery ring did, with the observation unwritten: the next use, like the first sighting, will probably arrive as an accident somebody bothers to diffract.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "opn-growth",
+      "ring": "open",
+      "title": "How do they grow? — the central puzzle",
+      "text": "The final ring opens with the question the geometry ring planted. A quasicrystal grows atom by atom, each atom settling where the local chemistry invites it — yet the result is a pattern whose order spans thousands of atoms and never repeats. The tiles of a Penrose pattern need their matching-rule arrows to force that order; atoms carry no arrows. Proposed mechanisms — growth led by the energetics of icosahedral clusters, error-and-repair dynamics at the growth front, the higher-dimensional picture in which growth is a wandering cut — each explain part of the evidence and none commands the field. Stated flatly: we can grow beautiful quasicrystals, and we cannot yet write down, in full, the local rule the atoms are obeying. The discovery was a pattern nobody could explain; forty years on, the explanation is the part still missing. The brain leaves the puzzle at the head of the last ring because it is the largest honest thing left to say.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "opn-stability",
+      "ring": "open",
+      "title": "Why stable? — energy, entropy, and the unfinished account",
+      "text": "The second open question, twin to the first. Some quasicrystals are equilibrium phases — matter's preferred arrangement, not a frozen accident — and a complete science should be able to say why: what the quasiperiodic arrangement buys, energetically, that every periodic rival cannot match. The account remains unfinished. Electronic stabilisation (the pseudogap the hands ring described), configurational entropy unique to aperiodic structures, the special energetics of icosahedral clusters — each contributes, none closes the ledger, and the balance differs from alloy to alloy. The brain is precise about the shape of the ignorance: it is not that nothing is known, but that the known pieces have not yet summed to a proof. A pattern can be older than the Earth and still be waiting for its explanation. Both halves of that sentence are on this ring, and both are true.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "opn-phasons",
+      "ring": "open",
+      "title": "Phasons — the extra way to move",
+      "text": "The extra degree of freedom, still not understood. A periodic crystal's atoms can vibrate — phonons — and that much was always allowed. A quasicrystal's atoms can do something more: they can flip, collectively, between the two local configurations the quasiperiodic pattern keeps in near-balance, rearranging the tiling without breaking it. These flips are phasons, and they are the quasicrystal's native motion — impossible in a lattice, where no second configuration waits at the same energy. Whether phasons are a sideshow or the main event is unsettled: they scatter diffraction in characteristic ways, they may govern how quasicrystals grow and why they are brittle, and no complete dynamical theory of them exists. The newest measurement belongs here: the 2025 synchrotron study of the natural icosahedrite found a phasonic modulation frozen along its fivefold directions, twenty nanometres in wavelength — phasons are no longer only the laboratory's subtlety; the meteorite's grain carries them too, and the question now has a four-and-a-half-billion-year-old specimen to argue from. The open ring files the question in its working form: a solid whose atoms can rearrange without disordering is a solid whose physics is unfinished, and the unfinished part has a name and a wavelength.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)",
+        "H. Takakura et al., IUCrJ 12 (2025) 435–443 (the phasonic modulation in the natural grain)"
+      ]
+    },
+    {
+      "id": "opn-electrons",
+      "ring": "open",
+      "title": "The electronic clue — the pseudogap",
+      "text": "The strongest partial answer, labeled partial. Across many quasicrystalline alloys, the same signature recurs: a pseudogap — a deep dip in the density of electronic states exactly at the Fermi level, the energy where electrons do their conducting. The dip lowers the total electronic energy, which is a stabilising bargain, and it occurs when the electron count per atom falls in a particular range — an echo of the Hume-Rothery rules that govern ordinary alloy phases. This is the leading account of why certain compositions choose quasiperiodicity: the pattern is the one whose electronic shadow is cheapest. But 'leading' is not 'complete': the pseudogap explains which alloys, more readily than how the atoms arrange themselves to earn it, and the growth question on this ring stands untouched by it. The brain files the clue as a clue — the best-lit corner of an unfinished room.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "opn-definition",
+      "ring": "open",
+      "title": "What else the definition hides",
+      "text": "The forward edge of the definition lesson. The 1991–92 redefinition solved the crystallographers' problem by defining crystal through its diffraction — an observable, not a mechanism. But observables are instruments' outputs, and instruments change: what counts as “essentially discrete” at the resolution of 1982's film, of today's synchrotron, of some future probe that sees phason flips in real time? The definition was rebuilt once to fit the evidence; the evidence will not hold still. The moral filed on the vindication ring has its forward edge here: the next time a pattern appears that the current definition cannot file, the definition — not the pattern — is the negotiable term, and the negotiation will again be called a scandal before it is called a revision. The brain leaves the point open deliberately. It is the one prediction on the map that requires no new physics: only new data, and the same old human reflex to defend the word against the world.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "opn-search",
+      "ring": "open",
+      "title": "The search — drawers, rivers, and other worlds",
+      "text": "Where the open questions go looking for answers. The natural census stands at one meteorite, and the search for more is young: systematic diffraction surveys of meteorite collections, re-examination of museum specimens gathered for other minerals, field returns to Khatyrka's stream. Each new natural find would test the recipe the hands ring proposed — shock, heat, sudden cooling — against a fresh case; each failure to find would be information too. Beyond the collections, the search widens with the century: asteroids visited and sampled, comets' dust, the Moon's impact glasses. The brain states the search's honest position: it is a handful of people and a large universe of unexamined grains. The discovery began with one man and one ribbon of alloy. The census may turn on the same arithmetic — somebody, somewhere, diffracting the wrong sample on the right morning.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "opn-math",
+      "ring": "open",
+      "title": "The mathematics still open — growing perfection",
+      "text": "The puzzle in its purest form. Mathematicians can generate perfect quasiperiodic tilings — by projection, by substitution rules that inflate a patch into the whole — but a crystal does not inflate; it accretes. Whether any purely local growth rule, executed atom by atom with no view of the whole, can produce a flawless infinite quasicrystal — and how such a rule would correct its own mistakes, as real growth demonstrably does — remains an open problem at the border of tiling theory and statistical physics. The brain includes a mathematics point on the science ring deliberately: this subject began as a theorem (fivefold is impossible) and was refuted by a photograph; it is fitting that its deepest remaining question is again a theorem-shaped one, waiting for either a proof or a photograph. The map does not guess which arrives first.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "opn-marks",
+      "ring": "open",
+      "title": "“10 Fold???” — the question marks were the honesty",
+      "text": "The emblem this brain keeps, labelled as an emblem. Of everything on the seven rings, the artifact that repays the longest looking is the smallest: a notebook line — a sample number, two words, three question marks — written by a man who in the same breath said there can be no such creature. He wrote the impossible thing down anyway, at full strength, instead of tidying it into the nearest respectable explanation; the question marks were not doubt about the data but honesty about the interpretation, and the distinction carried a Nobel Prize. The record is on the other rings; this is what the map takes from it — write down what the instrument says, mark what you do not understand with punctuation, and let the years do the rest.",
+      "status": "contested",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "opn-third",
+      "ring": "open",
+      "title": "The third thing — the founding question, answered and reopened",
+      "text": "The founding question, revisited at the ring's end. This subject was chosen for a plain question: can something be fully ordered and never once repeat itself — a third thing, between the crystal that repeats and the noise that means nothing? The record answered it completely: yes, and the constant the order is written in is φ, and the proof is sitting in a meteorite. But an answered question of that size breeds its successor, and the brain records the successor as the true open point: how many other third things are currently filed under a two-box scheme — order and disorder, possible and impossible, signal and noise — waiting for their ten dots? The question is not rhetorical decoration; it is the working form of the definition lesson, the one this whole sphere was built to carry. It stays open. It is supposed to.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "opn-open",
+      "ring": "open",
+      "title": "Open: the next forbidden pattern",
+      "text": "The brain closes by leaving its own door open, in the pattern of the other Elsewhere brains. Somewhere, at this moment, there is presumably an observation being explained away as twins — a pattern in some instrument, filed under the nearest respectable artifact, its observer deciding whether to write it down with question marks. Nothing in this brain can name it; that is what makes it the open point rather than a prediction. What the seven rings can honestly hand that observer is the precedent, complete: the dots were real, the definition was negotiable, the cost was a decade, the vindication was total, and the pattern turned out to be older than the planet. The map ends where the discovery began — with an instrument saying something impossible, and the whole question being whether anyone writes it down. Begin again at the centre.",
+      "status": "open",
+      "sources": [
+        "The parent book, “Quasicrystals” (Elsewhere collection, fetched live from the mystery-brains repo, 2026-12-30)"
+      ]
+    },
+    {
+      "id": "dis-observer",
+      "ring": "discovery",
+      "title": "The observer, prepared",
+      "text": "Shechtman did not come to the microscope cold. He had worked with transmission electron microscopy since the Technion acquired its first instrument in the late 1960s, sitting beside the technician who assembled it until he could run it himself; he had spent three years on titanium aluminides at an American air-force research laboratory, and his sabbatical programme — split between Johns Hopkins University and the Bureau of Standards — was the study of rapidly solidified aluminium alloys, the exact materials class that produced sample 1725. The preparation matters to the file because it cuts both ways, honestly: he knew twinning intimately — his own earlier experiments had taught him that tenfold-looking patterns can come from twins — which is why twins were his first hypothesis, and why his failure to find them carried weight. The discovery was not a novice's misreading. It was an expert's anomaly, recorded by the person best placed to know what it was not.",
+      "status": "settled",
+      "sources": [
+        "D. Shechtman, “The Discovery of Quasicrystals” (APS / Lindau interviews)",
+        "National Institute of Standards and Technology, “The Nobel Moment”"
+      ]
+    },
+    {
+      "id": "geo-debruijn",
+      "ring": "geometry",
+      "title": "De Bruijn, 1981 — the algebra underneath",
+      "text": "The same year as Mackay's snowflake, the Dutch mathematician Nicolaas Govert de Bruijn published “Algebraic theory of Penrose's non-periodic tilings of the plane” (Indagationes Mathematicae, volume 43, pages 39–66), and gave the pattern its machinery. Lay down five families of evenly spaced parallel lines, one family in each of a pentagon's five directions — a pentagrid. Every mesh of the grid becomes a rhombus; the rhombi assemble themselves into a Penrose tiling, with no matching rules consulted. And de Bruijn showed why it works: each vertex of the tiling carries five integer coordinates — an address in the ordinary periodic lattice of five-dimensional space — and the tiling is that lattice's shadow, projected at an irrational angle. The point completes the geometry ring's trio of waiters: Penrose drew the pattern, de Bruijn explained it, Mackay diffracted it — all before Shechtman saw it in metal. When the metallurgists needed a language for the thing in the microscope, the mathematicians had already written it, twice over, in 1981.",
+      "status": "settled",
+      "sources": [
+        "N. G. de Bruijn, “Algebraic theory of Penrose’s non-periodic tilings of the plane,” Indagationes Mathematicae 43 (1981) 39–66"
+      ]
+    },
+    {
+      "id": "geo-fibonacci",
+      "ring": "geometry",
+      "title": "The smallest quasicrystal — the Fibonacci chain",
+      "text": "Strip the idea to its minimum and it still works. Take two spacings, a long one and a short one, standing in the golden ratio, and lay them end to end in the sequence the Fibonacci numbers dictate — long, short, long, long, short, long, short, long — a sequence generated by a strict substitution rule and by no period. The result is the Fibonacci chain: fully determined, never repeating, and — the point of the exhibit — it diffracts into sharp spots, indexed with integers in the ratio φ. Theorists used the chain from the beginning as the quasicrystal's laboratory animal: every mystery of the three-dimensional structure — the sharp diffraction, the irrational indices, the projection from a higher-dimensional lattice (here, an ordinary square lattice cut at a slope set by φ) — appears in it in miniature, small enough to hold in one line. The discovery ring's ten dots are this chain, grown into metal and three dimensions.",
+      "status": "settled",
+      "sources": [
+        "D. Levine & P. J. Steinhardt, “Quasicrystals: A New Class of Ordered Structures,” Phys. Rev. Lett. 53 (1984) 2477–2480"
+      ]
+    },
+    {
+      "id": "geo-approximants",
+      "ring": "geometry",
+      "title": "The respectable relatives — approximants",
+      "text": "Between the quasicrystal and the ordinary crystal stands a family that reconciles them: the approximants, true periodic crystals whose enormous unit cells are built from the same icosahedral clusters, arranged almost — but not quite — as the quasicrystal arranges them. An approximant is what you get when the irrational cut of the projection method is replaced by a rational one, a nearby fraction like 2/1 or 3/2 standing in for φ: the pattern locks into repetition, but only after hundreds or thousands of atoms. The family matters to this brain twice over. Scientifically, approximants are the control group — the same local order, with and without periodicity — against which the quasicrystal's special properties are measured. Historically, they are where the heresy ring's giant came from: the cubic structure Linus Pauling proposed in 1985, a cell of some 1,120 atoms, is kin to the approximants — his model reached, without knowing it, for the quasicrystal's nearest periodic relative. The objection was wrong about the metal. The structure it imagined is real, and has a drawer of its own.",
+      "status": "settled",
+      "sources": [
+        "W. Steurer & S. Deloudi, “Crystallography of Quasicrystals,” Acta Crystallographica A64 (2008) 1–11"
+      ]
+    },
+    {
+      "id": "her-bancel",
+      "ring": "heresy",
+      "title": "The laboratory verdict — by 1989",
+      "text": "Arguments end in journals; this one ended in instruments. Through the late 1980s the tests tightened past anything twinning could survive: electron diffraction taken from regions of metal too small to contain Pauling's twenty-crystal assembly still showed the fivefold pattern entire, and Peter Bancel's analyses of phason strain — the characteristic disorder of a true quasicrystal, which no mere aggregate of twins should show in that form — matched the quasiperiodic account and not the twinning one. By 1989 the experimental verdict was in, and it was not close. Pauling's response is filed as part of the same point, because it is the heresy years in miniature: as the data improved, his twinned cubic cells grew — from some 1,120 atoms in 1985 to a remarkable 19,400 atoms by 1989, the count Walter Steurer's 2008 review preserves — a model swelling to absorb every measurement it failed to predict. A hypothesis that must grow by an order of magnitude for each experiment has conceded, in the only currency that matters. The ring's next points record that its author never conceded in words.",
+      "status": "settled",
+      "sources": [
+        "J. W. Cahn & D. Gratias, “Shechtman’s brave new world,” and the analyses of P. A. Bancel and colleagues (1989), as carried in the standard histories",
+        "W. Steurer & S. Deloudi, Acta Crystallographica A64 (2008) 1–11"
+      ]
+    },
+    {
+      "id": "sky-steinhardtite",
+      "ring": "sky",
+      "title": "Steinhardtite — a mineral named for the searcher",
+      "text": "Khatyrka's inventory kept growing in the expedition's wake, and one entry records the search itself. In the same grains that carried decagonite, the team found a metallic alloy of aluminium, nickel and iron — its composition ranging around Al38–50Ni32–40Fe10–30 — that matched no known mineral; approved by the International Mineralogical Association in 2014 and described by Bindi and colleagues, it was named steinhardtite, for Paul Steinhardt: the theorist who had co-coined the word quasicrystal in 1984, organised the search for a natural one in 1999, and led the expedition that dug this stone out of a Siberian stream. The point is filed for the naming's symmetry. The sky ring began with a pattern named by the man who then spent a decade hunting it in nature; it is fitting that nature's own inventory now carries his name back — a mineral that exists, so far as anyone knows, only in one meteorite, in grains smaller than sand.",
+      "status": "settled",
+      "sources": [
+        "L. Bindi et al., “Steinhardtite, a new natural crystalline phase,” American Mineralogist 99 (2014)",
+        "L. Bindi et al., “Natural quasicrystal with decagonal symmetry,” Scientific Reports 5 (2015) 9111"
+      ]
+    },
+    {
+      "id": "sky-shocklab",
+      "ring": "sky",
+      "title": "The shock laboratory — Asimow, 2016",
+      "text": "If the Khatyrka quasicrystals were born in a collision, the birth should be repeatable. In 2016 Paul Asimow and colleagues reported the test (Proceedings of the National Academy of Sciences, volume 113, pages 7077–7081): thin discs of the meteorite's own starting materials — a copper–aluminium alloy and iron-bearing olivine, set against the steel of the recovery chamber — loaded into a target and struck by a projectile fired at nearly a kilometre a second from a four-metre propellant gun. The recovered specimen held numerous micron-scale grains of an icosahedral quasicrystal, of low phason strain — and of a composition, running from Al68–73 with iron and copper and traces of chromium and nickel picked up from the chamber walls, that no one had made before, by shock or otherwise. The experiment does not prove the meteorite's biography; the paper itself leaves open whether shock works by widening the quasicrystal's stability field at pressure, or by opening a kinetic path that exists only mid-collision. But it moves the sky ring's central claim from inference to demonstration: shock these ingredients, and the forbidden pattern assembles itself. Nature's recipe survived being cooked in a laboratory.",
+      "status": "settled",
+      "sources": [
+        "P. D. Asimow et al., “Shock synthesis of quasicrystals with implications for their origin in asteroid collisions,” PNAS 113 (2016) 7077–7081"
+      ]
+    },
+    {
+      "id": "sky-synchrotron",
+      "ring": "sky",
+      "title": "The natural grain, under the sharpest light — 2025",
+      "text": "For sixteen years the natural quasicrystal was characterised mostly by electron diffraction, grain by grain. In 2025 Takakura and colleagues published the first high-resolution synchrotron X-ray study of a single grain of icosahedrite (IUCrJ, volume 12, pages 435–443), and the result belongs on this ring because it closes the sky's oldest suspicion — that the natural material might be a poor, strained imitation of the laboratory's. It is not: the natural grain's quality is, in the accompanying commentary's words, just as good as the best-quality synthetic quasicrystal. The study also found structure inside the perfection: a phasonic modulation running along the fivefold directions, with a wavelength of twenty nanometres — the meteorite's quasicrystal carries, frozen in, the extra degree of freedom the open ring describes. Four and a half billion years after its making, the grain is still yielding new measurements. The drawer specimen of 2009 has become a specimen in the fullest sense: a standard the laboratory is measured against.",
+      "status": "settled",
+      "sources": [
+        "H. Takakura et al., IUCrJ 12 (2025) 435–443",
+        "Y. Ishii, commentary, IUCrJ 12 (2025)"
+      ]
+    },
+    {
+      "id": "hnd-soft",
+      "ring": "hands",
+      "title": "The pattern in soft matter — Zeng, 2004",
+      "text": "The widened definition had a consequence nobody had ordered: if a quasicrystal is known by its diffraction, then anything that diffracts that way qualifies — at any scale, in any substance. In 2004 Xiangbing Zeng and colleagues reported (Nature, volume 428, pages 157–160) that supramolecular dendrimers — tree-like organic molecules that gather themselves into spheres, each sphere thousands of atoms strong — self-assemble into a dodecagonal quasicrystal: twelvefold order, quasiperiodic, built not of atoms but of molecular clusters some ten nanometres across. Star-shaped polymers followed within a year. The point stands on the hands ring because it reverses the ring's direction: here the making is done by the material itself, in a beaker, at room temperature, with no shock and no crucible — self-assembly arriving at the same forbidden answer by the gentlest road on the map. The pattern, it turns out, is not a property of metals. It is a way matter organises when two length scales compete, and it scales from ångströms to micelles without asking permission.",
+      "status": "settled",
+      "sources": [
+        "X. Zeng et al., “Supramolecular dendritic liquid quasicrystals,” Nature 428 (2004) 157–160"
+      ]
+    },
+    {
+      "id": "hnd-magnetism",
+      "ring": "hands",
+      "title": "A new property for the census — magnetism, 2025",
+      "text": "The hands ring's catalogue of what quasicrystals do acquired a genuinely new entry in 2025. Magnetic order in quasicrystals had been hunted for decades: spins on a lattice that never repeats were expected to frustrate into glassiness, and mostly did. Ryuji Tamura's team reported in Nature Physics the first long-range antiferromagnetic order in a real icosahedral quasicrystal — a gold–indium–europium alloy whose magnetic moments settle, below 6.5 kelvin, into an ordered antiferromagnetic structure, proven by the sharp magnetic Bragg peaks in neutron diffraction: order answering order, in a pattern as exact, in its way, as Shechtman's ten dots. The point is filed plainly, as a census entry with a date on it. Forty-three years after the notebook entry, the class of matter is still producing firsts — not new specimens of known behaviour, but behaviour the periodic world does not have, found in the order that was not supposed to exist.",
+      "status": "settled",
+      "sources": [
+        "R. Tamura et al., “Discovery of long-range antiferromagnetic order in a quasicrystal,” Nature Physics (2025)"
+      ]
+    },
+    {
+      "id": "opn-monotile",
+      "ring": "open",
+      "title": "The mathematics moves again — the monotile, 2023",
+      "text": "The open ring's newest exhibit is pure tiling theory, and it arrived while this brain's subject was in its fifth decade. Penrose's pattern needs two tile shapes and matching rules to force aperiodicity. In 2023 David Smith — a retired print technician working the problem as an amateur — with Joseph Myers, Craig Kaplan and Chaim Goodman-Strauss, produced the “hat”: a single shape that tiles the plane only aperiodically, no matching rules, no second tile; a strictly chiral successor, the “Spectre”, followed within months, needing no mirror copies. Whether one tile or two is a question about the mathematics of order itself, and it is filed here because this subject began as a theorem — fivefold is impossible — and was refuted by a photograph; its frontier is still the same border country between proof and pattern. The monotile changes nothing about the metal in the meteorite. It changes what “aperiodic” can mean, and the definition's door, opened in 1991, is still swinging.",
+      "status": "open",
+      "sources": [
+        "D. Smith, J. S. Myers, C. S. Kaplan & C. Goodman-Strauss, “An aperiodic monotile,” Combinatorial Theory 4 (2024); arXiv:2303.10798 (2023)"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "dis-notebook",
+      "why": "The centre to the doorway: everything in this brain unpacks one morning's notebook entry."
+    },
+    {
+      "from": "core",
+      "to": "geo-order",
+      "why": "The centre to the distinction: the Core's claim — order without repetition — is this ring's doorway, defined."
+    },
+    {
+      "from": "core",
+      "to": "her-doorway",
+      "why": "The centre to the fight: a claim this large was always going to be answered by its field."
+    },
+    {
+      "from": "core",
+      "to": "vin-stable",
+      "why": "The centre to the verdict: the Core says the pattern is real; this point is where reality became undeniable."
+    },
+    {
+      "from": "core",
+      "to": "sky-florence",
+      "why": "The centre to the sky: the pattern outgrew the laboratory — the Core's claim, found in a drawer."
+    },
+    {
+      "from": "core",
+      "to": "hnd-synthesis",
+      "why": "The centre to the hand: what the Core describes, the crucible learned to repeat — except the repetition."
+    },
+    {
+      "from": "core",
+      "to": "opn-growth",
+      "why": "The centre to the open door: the Core states the pattern; this point states what we still cannot say about it."
+    },
+    {
+      "from": "core",
+      "to": "vin-redefinition",
+      "why": "The centre's moral, enacted: when record and definition fought, the definition moved — here is the act itself."
+    },
+    {
+      "from": "core",
+      "to": "sky-icosahedrite",
+      "why": "The centre in nature's hand: the Core's 'third thing,' certified as a mineral."
+    },
+    {
+      "from": "core",
+      "to": "opn-marks",
+      "why": "The centre to the emblem: the whole sphere, compressed into three question marks."
+    },
+    {
+      "from": "dis-notebook",
+      "to": "dis-morning",
+      "why": "Entry to setting: the notebook line belongs to a specific morning, alloy and microscope."
+    },
+    {
+      "from": "dis-morning",
+      "to": "dis-pattern",
+      "why": "Setting to sight: routine work, and then the pattern that was not routine."
+    },
+    {
+      "from": "dis-pattern",
+      "to": "dis-law",
+      "why": "Sight to law: ten dots mean fivefold, and fivefold was the theorem's exception that could not exist."
+    },
+    {
+      "from": "dis-law",
+      "to": "dis-afternoon",
+      "why": "Law to test: the forbidden pattern's first trial was the twins, hunted by its own discoverer."
+    },
+    {
+      "from": "dis-afternoon",
+      "to": "dis-cahn",
+      "why": "Test to mentor: the twins were not found; Cahn's second sentence is what a field sounds like turning."
+    },
+    {
+      "from": "dis-cahn",
+      "to": "dis-blech",
+      "why": "Challenge to model: Blech answered Cahn's challenge with icosahedra and matching rules."
+    },
+    {
+      "from": "dis-blech",
+      "to": "dis-paper",
+      "why": "Model to record: the structure that fit became the paper's claim, two years in the checking."
+    },
+    {
+      "from": "dis-paper",
+      "to": "dis-name",
+      "why": "Record to theory: within six weeks the claim had a framework and a name."
+    },
+    {
+      "from": "dis-name",
+      "to": "dis-open",
+      "why": "Name to gap: named and described, the thing was still not understood — the ring's honesty."
+    },
+    {
+      "from": "dis-open",
+      "to": "dis-notebook",
+      "why": "The ring closes: the open gap is measured from the notebook entry, where the seeing started."
+    },
+    {
+      "from": "geo-order",
+      "to": "geo-penrose",
+      "why": "Distinction to drawing: the third thing had been drawn, as recreation, a decade before it was seen."
+    },
+    {
+      "from": "geo-penrose",
+      "to": "geo-mackay",
+      "why": "Drawing to prediction: Mackay put atoms on the tiling and computed the forbidden diffraction."
+    },
+    {
+      "from": "geo-mackay",
+      "to": "geo-fivefold",
+      "why": "Prediction to shape: the fivefold at the pattern's heart is the icosahedron's signature."
+    },
+    {
+      "from": "geo-fivefold",
+      "to": "geo-phi",
+      "why": "Shape to constant: the icosahedron's geometry is written in φ, and so is everything it builds."
+    },
+    {
+      "from": "geo-phi",
+      "to": "geo-projection",
+      "why": "Constant to construction: φ's irrationality is why the six-dimensional slice never repeats."
+    },
+    {
+      "from": "geo-projection",
+      "to": "geo-girih",
+      "why": "Construction to antiquity: the projection explains the pattern; the girih tiles show hands found it first."
+    },
+    {
+      "from": "geo-girih",
+      "to": "geo-diffraction",
+      "why": "Antiquity to witness: artisans drew it; diffraction is how a solid testifies to it."
+    },
+    {
+      "from": "geo-diffraction",
+      "to": "geo-matching",
+      "why": "Witness to mechanism: the spots prove the order; matching rules propose how order enforces itself."
+    },
+    {
+      "from": "geo-matching",
+      "to": "geo-open",
+      "why": "Mechanism to family: local rules opened a zoo of aperiodic orders, not a single curiosity."
+    },
+    {
+      "from": "geo-open",
+      "to": "geo-order",
+      "why": "The ring closes: the family is still the third thing — order, everywhere, without repetition."
+    },
+    {
+      "from": "her-doorway",
+      "to": "her-pauling",
+      "why": "Resistance to its champion: the immune system found the heaviest antibody alive."
+    },
+    {
+      "from": "her-pauling",
+      "to": "her-nature85",
+      "why": "Authority to argument: Pauling did not merely object; he built the alternative, in Nature."
+    },
+    {
+      "from": "her-nature85",
+      "to": "her-quasi",
+      "why": "Argument to insult: when the model was not enough, the pun did the social work."
+    },
+    {
+      "from": "her-quasi",
+      "to": "her-cost",
+      "why": "Insult to cost: the signal about which side was safe was paid for by the discoverer, in his career."
+    },
+    {
+      "from": "her-cost",
+      "to": "her-twinning",
+      "why": "Cost to hypothesis: beneath the punishment sat a serious idea — the twins — which deserved its hearing."
+    },
+    {
+      "from": "her-twinning",
+      "to": "her-persistence",
+      "why": "Hypothesis to procedure: the answer to a serious objection is checkable work, continued in public."
+    },
+    {
+      "from": "her-persistence",
+      "to": "her-specimens",
+      "why": "Procedure to turn: persistence bought the years in which the crucibles could answer."
+    },
+    {
+      "from": "her-specimens",
+      "to": "her-never",
+      "why": "Turn to ending: the specimens ended the argument for everyone except the man who started it."
+    },
+    {
+      "from": "her-never",
+      "to": "her-open",
+      "why": "Ending to question: outlived, not persuaded — the ring asks what the resistance itself contributed."
+    },
+    {
+      "from": "her-open",
+      "to": "her-doorway",
+      "why": "The ring closes: the establishment's answer, judged whole — its rigor and its punishment, inseparable in the record."
+    },
+    {
+      "from": "vin-stable",
+      "to": "vin-redefinition",
+      "why": "Specimens to statute: once stability was undeniable, the definition itself had to move."
+    },
+    {
+      "from": "vin-redefinition",
+      "to": "vin-commission",
+      "why": "Statute to paperwork: the new word got its commission, its notation, its chapter."
+    },
+    {
+      "from": "vin-commission",
+      "to": "vin-nobel",
+      "why": "Paperwork to prize: Stockholm ratified, last, what crucibles and committees had already settled."
+    },
+    {
+      "from": "vin-nobel",
+      "to": "vin-lesson",
+      "why": "Prize to teaching: the medallist used the platform to teach the heretic's method."
+    },
+    {
+      "from": "vin-lesson",
+      "to": "vin-textbooks",
+      "why": "Teaching to curriculum: the lesson's final form is students marked wrong for the old denial."
+    },
+    {
+      "from": "vin-textbooks",
+      "to": "vin-family",
+      "why": "Curriculum to census: what the textbooks now teach is not one freak but a populated continent."
+    },
+    {
+      "from": "vin-family",
+      "to": "vin-reading",
+      "why": "Census to moral: with the record complete, one reader's reading can be filed — labeled — on top of it."
+    },
+    {
+      "from": "vin-reading",
+      "to": "vin-aftermath",
+      "why": "Moral to man: the definition moved; so, in the end, did the room — around the person who waited."
+    },
+    {
+      "from": "vin-aftermath",
+      "to": "vin-open",
+      "why": "Man to door: vindication complete, and the harder questions promoted in its place."
+    },
+    {
+      "from": "vin-open",
+      "to": "vin-stable",
+      "why": "The ring closes: the open questions begin exactly where the stable specimens left off."
+    },
+    {
+      "from": "sky-florence",
+      "to": "sky-icosahedrite",
+      "why": "Drawer to mineral: the unremarkable specimen held a new kind of matter with a name of its own."
+    },
+    {
+      "from": "sky-icosahedrite",
+      "to": "sky-khatyrka",
+      "why": "Mineral to address: a natural quasicrystal's meaning is half its provenance — the hunt began."
+    },
+    {
+      "from": "sky-khatyrka",
+      "to": "sky-isotopes",
+      "why": "Address to verdict: the river pointed outward, and the isotopes confirmed the direction."
+    },
+    {
+      "from": "sky-isotopes",
+      "to": "sky-stishovite",
+      "why": "Verdict to violence: the same grains that prove the origin preserve the shock that forged them."
+    },
+    {
+      "from": "sky-stishovite",
+      "to": "sky-birth",
+      "why": "Violence to age: the shock happened in the solar system's first generation — the pattern is older than Earth."
+    },
+    {
+      "from": "sky-birth",
+      "to": "sky-expedition",
+      "why": "Age to fieldwork: the claim was strong enough to send a team back to the river with shovels."
+    },
+    {
+      "from": "sky-expedition",
+      "to": "sky-second",
+      "why": "Fieldwork to reversal: the river gave back a phase the laboratories had never made."
+    },
+    {
+      "from": "sky-second",
+      "to": "sky-census",
+      "why": "Reversal to inference: if nature's catalogue exceeds the lab's, the census of the sky is barely begun."
+    },
+    {
+      "from": "sky-census",
+      "to": "sky-open",
+      "why": "Inference to drawers: the possibly-common pattern is certainly hiding in collections already gathered."
+    },
+    {
+      "from": "sky-open",
+      "to": "sky-florence",
+      "why": "The ring closes: the open question is the Florence drawer, multiplied by every museum on Earth."
+    },
+    {
+      "from": "hnd-synthesis",
+      "to": "hnd-trinity",
+      "why": "Method to accident: the deliberate craft began as a frozen accident — and the greatest accident was a fireball."
+    },
+    {
+      "from": "hnd-trinity",
+      "to": "hnd-fulgurite",
+      "why": "Fireball to lightning: two accidental syntheses, one recipe, scales apart."
+    },
+    {
+      "from": "hnd-fulgurite",
+      "to": "hnd-recipe",
+      "why": "Accidents to pattern: lay the births in a row and the recipe nobody designed becomes visible."
+    },
+    {
+      "from": "hnd-recipe",
+      "to": "hnd-surfaces",
+      "why": "Pattern to property: what shock improvises, surfaces express — hardness, slickness, aloofness."
+    },
+    {
+      "from": "hnd-surfaces",
+      "to": "hnd-uses",
+      "why": "Property to product: the honest catalogue of uses, at the scale the evidence supports."
+    },
+    {
+      "from": "hnd-uses",
+      "to": "hnd-electrons",
+      "why": "Product to puzzle: the uses rest on properties — conductivity backwards — that physics still finds strange."
+    },
+    {
+      "from": "hnd-electrons",
+      "to": "hnd-photonic",
+      "why": "Puzzle to emigration: the pattern left matter altogether and became a design for light."
+    },
+    {
+      "from": "hnd-photonic",
+      "to": "hnd-census",
+      "why": "Emigration to reckoning: the making's full census — a class of matter, a language of pattern."
+    },
+    {
+      "from": "hnd-census",
+      "to": "hnd-open",
+      "why": "Reckoning to modesty: mastered in the making, unmastered in the understanding — the ring's honest close."
+    },
+    {
+      "from": "hnd-open",
+      "to": "hnd-synthesis",
+      "why": "The ring closes: the next use, like the first sample, will arrive as an accident somebody diffracts."
+    },
+    {
+      "from": "opn-growth",
+      "to": "opn-stability",
+      "why": "Growth to stability: the two open questions are one ignorance seen from two sides."
+    },
+    {
+      "from": "opn-stability",
+      "to": "opn-phasons",
+      "why": "Stability to motion: the missing entropy may live in the phasons — the extra way atoms move."
+    },
+    {
+      "from": "opn-phasons",
+      "to": "opn-electrons",
+      "why": "Motion to electrons: the other partial answer glows at the Fermi level."
+    },
+    {
+      "from": "opn-electrons",
+      "to": "opn-definition",
+      "why": "Electrons to language: every partial answer widens the word the vindication rebuilt."
+    },
+    {
+      "from": "opn-definition",
+      "to": "opn-search",
+      "why": "Language to fieldwork: a wider definition sends the search back to the drawers and rivers."
+    },
+    {
+      "from": "opn-search",
+      "to": "opn-math",
+      "why": "Fieldwork to theorem: the search is empirical; the growth problem waits for mathematics too."
+    },
+    {
+      "from": "opn-math",
+      "to": "opn-marks",
+      "why": "Theorem to emblem: the last proof-shaped question meets the first question marks."
+    },
+    {
+      "from": "opn-marks",
+      "to": "opn-third",
+      "why": "Emblem to question: one reader's moral becomes her successor question — the third things still unfiled."
+    },
+    {
+      "from": "opn-third",
+      "to": "opn-open",
+      "why": "Question to door: the brain's last open point is the next observer's first morning."
+    },
+    {
+      "from": "opn-open",
+      "to": "opn-growth",
+      "why": "The ring closes: the open door leads back to the growth puzzle — the largest honest thing left."
+    },
+    {
+      "from": "dis-pattern",
+      "to": "geo-fivefold",
+      "why": "Dots to shape: the ten dots are the icosahedron's signature, read in diffraction."
+    },
+    {
+      "from": "dis-law",
+      "to": "geo-penrose",
+      "why": "Law to loophole: the tiling theorem assumed repetition; Penrose had drawn the exception ten years early."
+    },
+    {
+      "from": "dis-afternoon",
+      "to": "her-twinning",
+      "why": "The hunted twins became the establishment's theory: the discoverer's own first hypothesis, weaponised."
+    },
+    {
+      "from": "dis-blech",
+      "to": "geo-fivefold",
+      "why": "Blech's clusters are icosahedra: the model's atoms sit on the geometry ring's central shape."
+    },
+    {
+      "from": "dis-name",
+      "to": "geo-order",
+      "why": "The name names the geometry: quasiperiodic is the third thing, christened."
+    },
+    {
+      "from": "dis-paper",
+      "to": "her-nature85",
+      "why": "Publication opened the fight: the paper of November 1984 drew the rebuttal of 1985."
+    },
+    {
+      "from": "dis-cahn",
+      "to": "vin-lesson",
+      "why": "Cahn's challenge became Shechtman's curriculum: 'the material is telling us something' is the Nobel lesson, early."
+    },
+    {
+      "from": "geo-phi",
+      "to": "vin-nobel",
+      "why": "The constant reached Stockholm: the Academy titled its account 'Crystals of golden proportions.'"
+    },
+    {
+      "from": "geo-mackay",
+      "to": "dis-pattern",
+      "why": "The prediction preceded the photograph: Mackay computed these very spots in 1981."
+    },
+    {
+      "from": "geo-projection",
+      "to": "opn-phasons",
+      "why": "The projection explains the phason: the extra motion is the higher dimension, leaking."
+    },
+    {
+      "from": "geo-girih",
+      "to": "opn-search",
+      "why": "Patterns hid in shrines for five centuries: the search's lesson is that hiding places are ordinary."
+    },
+    {
+      "from": "geo-matching",
+      "to": "opn-growth",
+      "why": "Matching rules state the growth problem: tiles have arrows; atoms must manage without them."
+    },
+    {
+      "from": "geo-diffraction",
+      "to": "vin-redefinition",
+      "why": "The witness became the definition: 1992 rebuilt 'crystal' on the discrete diffraction diagram."
+    },
+    {
+      "from": "her-pauling",
+      "to": "vin-redefinition",
+      "why": "The definition moved over his objection: the statute book is where Pauling's defeat is filed."
+    },
+    {
+      "from": "her-quasi",
+      "to": "vin-nobel",
+      "why": "Insult to medal, same man: 'quasi-scientist,' 1985; Nobel laureate, 2011."
+    },
+    {
+      "from": "her-specimens",
+      "to": "vin-stable",
+      "why": "The heresy ring's turn is the vindication ring's first exhibit: Tsai's crucibles, entered as evidence twice."
+    },
+    {
+      "from": "her-never",
+      "to": "vin-textbooks",
+      "why": "Outlived, not persuaded: the textbooks turned in the generation after Pauling's refusal."
+    },
+    {
+      "from": "her-cost",
+      "to": "dis-notebook",
+      "why": "The cost began at the notebook: three question marks were the entire provocation."
+    },
+    {
+      "from": "sky-icosahedrite",
+      "to": "geo-fivefold",
+      "why": "Nature chose the icosahedron too: the meteorite's mineral wears the geometry ring's shape."
+    },
+    {
+      "from": "sky-birth",
+      "to": "hnd-recipe",
+      "why": "The meteorite is the recipe's first instance: shock, heat, sudden cooling — 4.5 billion years before Trinity."
+    },
+    {
+      "from": "sky-isotopes",
+      "to": "her-twinning",
+      "why": "The standard the heresy set: proof by fingerprint, beyond twins — the sky was held to the laboratory's bar."
+    },
+    {
+      "from": "sky-second",
+      "to": "hnd-census",
+      "why": "Nature's catalogue exceeds the lab's: the census must count a phase no crucible had made."
+    },
+    {
+      "from": "hnd-trinity",
+      "to": "sky-birth",
+      "why": "Two shocks, one recipe: the fireball of 1945 re-enacted the collision of the early solar system."
+    },
+    {
+      "from": "hnd-uses",
+      "to": "vin-family",
+      "why": "A class earns its uses: the populated continent of the vindication is the shelf the products sit on."
+    },
+    {
+      "from": "hnd-electrons",
+      "to": "opn-electrons",
+      "why": "Backwards conductivity is the electronic question's data: the hands measured what the open ring theorises."
+    },
+    {
+      "from": "opn-growth",
+      "to": "dis-blech",
+      "why": "Blech posed the growth question in 1983: matching rules for clusters are the puzzle's first draft."
+    },
+    {
+      "from": "dis-morning",
+      "to": "hnd-synthesis",
+      "why": "The discovery's method became the manufacturing method: melt-spinning, from accident to industry."
+    },
+    {
+      "from": "dis-open",
+      "to": "opn-open",
+      "why": "First gap to last door: the brain's opening uncertainty and its closing one are the same honesty, kept."
+    },
+    {
+      "from": "geo-open",
+      "to": "opn-definition",
+      "why": "The family question becomes the definition question: how many orders does the widened word hold?"
+    },
+    {
+      "from": "her-open",
+      "to": "vin-redefinition",
+      "why": "The resistance's rigor is inside the new definition's care: the observable, not the assumption."
+    },
+    {
+      "from": "vin-open",
+      "to": "opn-growth",
+      "why": "Vindication's leftover is growth: acceptance promoted the question the last ring opens with."
+    },
+    {
+      "from": "sky-open",
+      "to": "opn-search",
+      "why": "The sky's question is the search's charter: drawers first, then other worlds."
+    },
+    {
+      "from": "hnd-open",
+      "to": "opn-stability",
+      "why": "Uses wait on understanding: the material's future is mortgaged to the stability account."
+    },
+    {
+      "from": "opn-marks",
+      "to": "dis-notebook",
+      "why": "The emblem points home: the last ring's smallest artifact is the first ring's first point."
+    },
+    {
+      "from": "vin-family",
+      "to": "sky-census",
+      "why": "The family grows by one meteorite: the vindication's census and the sky's are the same list, still open."
+    },
+    {
+      "from": "hnd-recipe",
+      "to": "sky-stishovite",
+      "why": "The recipe's evidence is stishovite: shock's fingerprint in the grain is the recipe, caught in the act."
+    },
+    {
+      "from": "geo-phi",
+      "to": "dis-pattern",
+      "why": "The constant is in the first photograph: the rings of dots stand in ratios of φ."
+    },
+    {
+      "from": "geo-penrose",
+      "to": "hnd-photonic",
+      "why": "The tiling emigrated twice: drawn in 1974, metallised in 1982, and now a design language for light."
+    },
+    {
+      "from": "sky-icosahedrite",
+      "to": "sky-decagonite",
+      "why": "The first mineral to the second: the same meteorite held another natural quasicrystal — a different symmetry, a different metal system, a name of its own."
+    },
+    {
+      "from": "sky-khatyrka",
+      "to": "sky-decagonite",
+      "why": "The address holds more than one mineral: traced to Khatyrka, the stone yielded a second named quasicrystal, from Grain 126."
+    },
+    {
+      "from": "dis-pattern",
+      "to": "sky-decagonite",
+      "why": "The ten dots, in stone: the tenfold signature Shechtman saw in a melt-spun ribbon in 1982, nature had already stacked, layer on layer, in a meteorite grain."
+    },
+    {
+      "from": "sky-decagonite",
+      "to": "sky-second",
+      "why": "Mineral to phase: the named decagonal mineral (2015) came first; the unnamed icosahedral phase no laboratory had made (2016) followed — the catalogue grew in both directions."
+    },
+    {
+      "from": "sky-decagonite",
+      "to": "sky-census",
+      "why": "A longer list for the census: one meteorite now holds two named quasicrystal minerals and a third phase besides — 'how common is the forbidden?' starts from three."
+    },
+    {
+      "from": "dis-observer",
+      "to": "dis-afternoon",
+      "why": "The twin hypothesis was his first because his earlier work had taught it to him — the preparation explains both the suspicion and its failure."
+    },
+    {
+      "from": "dis-observer",
+      "to": "dis-notebook",
+      "why": "The observer’s preparation stands behind the notebook entry’s authority: an expert’s anomaly, not a novice’s misreading."
+    },
+    {
+      "from": "geo-debruijn",
+      "to": "geo-penrose",
+      "why": "De Bruijn gave Penrose’s pattern its algebra: the tiles assemble themselves from a grid of lines."
+    },
+    {
+      "from": "geo-debruijn",
+      "to": "geo-projection",
+      "why": "The pentagrid is the projection method in two dimensions; the six-dimensional picture is its heir."
+    },
+    {
+      "from": "geo-fibonacci",
+      "to": "geo-phi",
+      "why": "The chain is φ’s arithmetic in one dimension: two spacings in the golden ratio, sequenced by Fibonacci."
+    },
+    {
+      "from": "geo-fibonacci",
+      "to": "geo-order",
+      "why": "The third thing in its smallest possible form — order without repetition, small enough to hold in one line."
+    },
+    {
+      "from": "geo-approximants",
+      "to": "her-nature85",
+      "why": "Pauling’s giant cubic cell is now filed in this family — the objection’s structure survives as a concept."
+    },
+    {
+      "from": "geo-approximants",
+      "to": "geo-projection",
+      "why": "Approximants are the periodic neighbours of the projection’s irrational cut: replace φ by a near fraction and the pattern locks."
+    },
+    {
+      "from": "her-bancel",
+      "to": "her-nature85",
+      "why": "The measurements that closed the account the 1985 paper opened — small-volume diffraction and phason strain."
+    },
+    {
+      "from": "her-bancel",
+      "to": "her-never",
+      "why": "The evidence closed; the man did not — the two endings of the same argument."
+    },
+    {
+      "from": "sky-steinhardtite",
+      "to": "sky-decagonite",
+      "why": "Found in the same grains’ company; the meteorite’s inventory names the search itself."
+    },
+    {
+      "from": "sky-steinhardtite",
+      "to": "sky-florence",
+      "why": "Another citizen of the drawer’s inventory, recognised a decade into the search."
+    },
+    {
+      "from": "sky-shocklab",
+      "to": "sky-stishovite",
+      "why": "The laboratory test of the fingerprint the stishovite recorded: shock these ingredients and the pattern assembles."
+    },
+    {
+      "from": "sky-shocklab",
+      "to": "hnd-recipe",
+      "why": "The recipe, cooked deliberately: shock, heat, sudden cooling — the synthesis point’s pattern across cases, made an experiment."
+    },
+    {
+      "from": "sky-synchrotron",
+      "to": "opn-phasons",
+      "why": "The natural grain carries the modulation the open ring asks about — phasons in a four-and-a-half-billion-year-old specimen."
+    },
+    {
+      "from": "sky-synchrotron",
+      "to": "sky-icosahedrite",
+      "why": "The mineral, examined at last with the field’s sharpest light — and found as good as the laboratory’s best."
+    },
+    {
+      "from": "hnd-soft",
+      "to": "geo-penrose",
+      "why": "Penrose’s pattern, self-assembled by molecules thousands of atoms strong: the geometry at a new scale."
+    },
+    {
+      "from": "hnd-soft",
+      "to": "hnd-photonic",
+      "why": "The pattern borrowed twice over: once engineered for light, once arrived at by soft matter itself."
+    },
+    {
+      "from": "hnd-magnetism",
+      "to": "opn-electrons",
+      "why": "A second electronic surprise: the electrons align magnetically as well as energetically, on the lattice that never repeats."
+    },
+    {
+      "from": "hnd-magnetism",
+      "to": "hnd-census",
+      "why": "The census gains a property, not just a phase: long-range magnetic order, 2025."
+    },
+    {
+      "from": "opn-monotile",
+      "to": "geo-penrose",
+      "why": "Penrose needed two tiles; the monotile asks whether one suffices — the geometry’s newest open door."
+    },
+    {
+      "from": "opn-monotile",
+      "to": "opn-definition",
+      "why": "Another widened word: “aperiodic” now has a one-tile member, and the definition’s door is still swinging."
+    }
+  ],
+  "patches": [],
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "M7kus2VKAorRfFKL+t3nXNEXf0KfP0razBt7+mmgqKIGpt8XvZ1+qFjvLcQldhlJPPtHI6XnARyZqP1t1FPVCg=="
+  },
+  "genesis_sha256": "0edf642a0154865990053f086a74ace98e0efedac1c29f67a4d8ed808d9531cc"
+}
