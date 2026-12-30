@@ -68,6 +68,28 @@
    },
    "patches": [],
    "blurb": "A sphere brain on the Solar System: the star that holds nearly all of it, the cloud it was made from, the clockwork it runs on, the four rocky worlds and the four giants, the moons that turned out to be worlds, the dwarf planets and the belts of leftovers, the comets that fall out of the dark, the machines we have sent to see it all, and the questions it has not yet answered."
+  },
+  {
+   "brain_id": "9e96315f-d93d-410f-b052-5f90cc9fa574",
+   "title": "Evolution",
+   "file": "evolution.sbf2.brain",
+   "bytes": 211934,
+   "points": 166,
+   "synapses": 221,
+   "rings": 12,
+   "editions": 1,
+   "genesis_sha256": "a99802f8c8cedce757ab7b826e418c9db56219779c77a49ebe6c172a1788978d",
+   "head_sha256": "a99802f8c8cedce757ab7b826e418c9db56219779c77a49ebe6c172a1788978d",
+   "file_sha256": "4f8f8930ebbeb02c77c39741d17e580ef673e7f699ff933df9ba75ed52b11b51",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "7sdsx9Ak2aoaof2KRnV3UfnT9Yaj7SuPlLkPshrxwDX5gST2ws772kli5WpdvoUEhzYs8GZCRCyO8x6g0nCPBg=="
+   },
+   "patches": [],
+   "blurb": "A sphere brain on evolution: the question before Darwin and the deep time it required; a voyage, a sketch, and a twenty-year wait; the book of 1859 and the mechanism it named; the missing machinery of heredity and the synthesis that supplied it; the molecule’s testimony — clocks, fusions, captured viruses; the fossil staircase and its five great endings; the human branch, told without a ladder; evolution watched in real time, in moths, finches, flasks, and lizards; the widening river of evo-devo and borrowed genes; the makers; and the frontier that is still open."
   }
  ]
 }
