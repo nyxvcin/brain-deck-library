@@ -1,6 +1,28 @@
 {
  "catalog": "VCIN verified brain library",
  "version": 2,
- "generated": "2026-12-29",
- "brains": []
+ "generated": "2026-12-30",
+ "brains": [
+  {
+   "brain_id": "c039769c-0ff4-4d65-ba6c-cf681bf10435",
+   "title": "Mathematics",
+   "file": "mathematics.sbf2.brain",
+   "bytes": 206344,
+   "points": 158,
+   "synapses": 328,
+   "rings": 11,
+   "editions": 1,
+   "genesis_sha256": "0533abe86f278996ff6a09d384fcf9861bd5723df223280e36469153a535c484",
+   "head_sha256": "0533abe86f278996ff6a09d384fcf9861bd5723df223280e36469153a535c484",
+   "file_sha256": "d934ae6c987d74c5e03b404f8d5854a129b4e35a69319e5c51255ea040f0dc54",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "kK2VlHO42/GqUA9ZW+WVMkDoDpLxRfYMQdQSilxs6e6UqpdjxulrosbbBVImiOO7DP84zQ7j201LhtFfWnf6Aw=="
+   },
+   "patches": []
+  }
+ ]
 }
