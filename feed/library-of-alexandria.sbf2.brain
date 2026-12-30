@@ -1,0 +1,2090 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "5e2a11fb-ea27-4e3d-b1b2-3e4807a58116",
+  "title": "The Library of Alexandria",
+  "preamble": "A sphere brain on the Library of Alexandria: the royal collection the Ptolemies built inside the Mouseion — its founding under the first kings, its dockside confiscations and copying floors, the librarians who edited Homer and measured the Earth, the numbers the ancient world claimed for it and the conversions those numbers demand — and its dying, which was not a fire but six centuries of purge, dockside burning, abolished stipends, a ruined quarter, and a format change, with the one-fire legend kept in its own ring and labeled as legend. Every ancient claim is filed with its author's name and its author's distance from the event; every destruction wears its date and its evidence weight; the elegy and the audit both get their full say. Begin at the centre.",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "The Library of Alexandria — the SBF 1.0 parent brain (Elsewhere book alexandria-brain.html + alexandria.historical.brain), fetched live from github.com/VeritasO/mystery-brains on 2026-12-30",
+      "Strabo, Geography 17.1.8 and 2.5.7; Cleomedes, On the Circular Motions — the Mouseion described; the Earth measured",
+      "Galen, Commentary on Hippocrates’ Epidemics III — the ships, the tragedians, the forgeries",
+      "P.Oxy. 1241 (1914 edition) and the Suda — the librarians’ succession, and its modern challengers",
+      "Seneca, On Tranquillity of Mind 9.5 and Letters 88; Plutarch, Lives of Caesar and Antony; Cassius Dio 42.38; Aulus Gellius 7.17.3; Orosius 6.15 — the fire of 48 BC in its quarrelling witnesses",
+      "Tertullian, Apology 18.8; Ammianus Marcellinus 22.16; Rufinus, Socrates, Sozomen and Eunapius on 391; Socrates Scholasticus 7.15 on Hypatia",
+      "Abd al-Latif al-Baghdadi (c. 1200); Ibn al-Qifti (before 1248); Bar Hebraeus (before 1286); Pococke’s Latin editions (1650, 1663); Gibbon, Decline and Fall, ch. 51 — the bath-house story’s genealogy",
+      "Bagnall, “Alexandria: Library of Dreams”, Proceedings of the American Philosophical Society 146 (2002) 348–362; Blum, Kallimachos (1991); Fraser, Ptolemaic Alexandria; Canfora, The Vanished Library",
+      "The Bibliotheca Alexandrina’s own record — competition 1988–89, inauguration 16 October 2002"
+    ],
+    "method": "Genesis minted from the live SBF 1.0 parent: all 76 parent points carried in the parent's seven rings and all 141 parent edges carried; 10 carried texts refreshed where the record was thin or has moved — the librarians' list given its full succession (the Eidographus restored to his place) and the modern challenge to the list itself; Didymus given his exact witnesses (Athenaeus and the Suda for the 3,500, Seneca's Letter 88 for the 4,000, Quintilian's humiliation, the Berlin papyrus); Eratosthenes given his two transmitted figures; Seneca's 40,000 given Orosius' split manuscripts; Gellius given his own acquittal of the fire and Ammianus' Serapeum placement; the books-of-391 point given Orosius' empty book-chests; Hypatia given her sources' names (Peter the reader, the Caesareum, Cinaron) and Damascius named as the only ancient voice charging Cyril personally; the Omar story given its full genealogy (Abd al-Latif c. 1200, Ibn al-Qifti c. 1227, Bar Hebraeus copying him, Pococke's Latin of 1650 and 1663); the tale's career given Pococke as its bridge to Europe; the Bibliotheca given its exact figures (competition of 1988–89, construction from 1995, inaugurated 16 October 2002, shelves for eight million, opened with about half a million). 24 points added: the founding argued between the two kings; the Pharos; the Sema; the collection's Greek boundary; papyrus; the book trade; the Eidographus; Cydas the spear-bearer; Ammonius; the librarian-tutors; the list on trial; the two Apollonii; the logistics of the big numbers; Tertullian's daughter on display; the road to 391; Eunapius; Ammianus' conflation; Theophilus in proportion; Caesar's silence; Didymus' workload as evidence; the Palmyrene years; Agora; the shopping list of losses; and the metaphor's digital province. The parent's author field and its direction metadata did not carry into 2.0; no personal name stands anywhere in the file."
+  },
+  "rings": [
+    {
+      "id": "foundation",
+      "name": "The Foundation"
+    },
+    {
+      "id": "collecting",
+      "name": "The Collecting"
+    },
+    {
+      "id": "librarians",
+      "name": "The Librarians"
+    },
+    {
+      "id": "scale",
+      "name": "The Numbers"
+    },
+    {
+      "id": "serapeum",
+      "name": "The Serapeum"
+    },
+    {
+      "id": "fires",
+      "name": "The Losses"
+    },
+    {
+      "id": "legend",
+      "name": "The Legend"
+    }
+  ],
+  "core": {
+    "id": "core",
+    "title": "A library the world remembers wrong",
+    "text": "The Great Library of Alexandria was real: a royal collection inside the Mouseion, the Ptolemies' state institute of the Muses, assembled in the third century BC by dynastic money, dockside confiscation, and the finest editorial minds of the Greek world. It was never destroyed in a single famous fire. Across six centuries it was purged by a king, singed at the docks, starved by emperors, and finally orphaned in a ruined palace quarter — while the legend of one catastrophic burning grew up to replace the slower, stranger truth. This sphere holds both stories at once and refuses to merge them: the record, point by point, each with its source; the legend, in its own ring, labeled as legend. The Library's real history is not a bonfire. It is an institution — founded, staffed, catalogued, exaggerated, neglected — and institutions die the way this one did: by accumulation."
+  },
+  "memories": [
+    {
+      "id": "fnd-city",
+      "ring": "foundation",
+      "title": "Alexandria — a Greek city planted in Egypt",
+      "text": "Alexander the Great founded the city in 331 BC on the Egyptian coast opposite the island of Pharos; the Ptolemies made it their capital, and it became the Mediterranean's greatest port and its largest Greek city. The Library was a palace institution of this new foundation — Greek scholarship planted on Egyptian soil and funded by the wealth of the Nile. The geography matters to everything that follows: a royal quarter on a harbor, in a city that was 'Alexandria by Egypt', as the ancients said — adjoining it, never quite of it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-mouseion",
+      "ring": "foundation",
+      "title": "The Mouseion — a shrine that was a university",
+      "text": "The Mouseion was literally a shrine of the Muses, organised as a religious corporation with a priest at its head — and it functioned as a state research institute, the Library's parent body. Our fullest description is Strabo's (Geography 17.1.8), written around 20 BC, some three centuries after the founding: part of the royal palace, it had a covered walk, a seated hall for discussion, and a great dining room where the scholars took their meals in common; the community held funds in common, and its priest was appointed first by the king, in Strabo's day by the emperor. A temple that behaved like a university — the collection belonged to it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-ptolemy1",
+      "ring": "foundation",
+      "title": "Ptolemy I Soter — the soldier who founded a library",
+      "text": "Ptolemy, one of Alexander's generals, took Egypt in the division of the empire and founded the dynasty that ruled it for three centuries. He was a historian himself — his account of Alexander's campaigns was a principal source for Arrian — and tradition credits him with initiating the Mouseion and its library, the work carried forward under his son. The attribution is tradition, not document: no foundation charter survives, and the honour is shared, in the sources, between the first two kings. This brain files the founding exactly there — royal, early, and jointly credited.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-demetrius",
+      "ring": "foundation",
+      "title": "Demetrius of Phalerum — the exile in the story",
+      "text": "Demetrius of Phalerum, the philosopher-statesman who had governed Athens for a decade, fled to Ptolemy's court and became, in the later tradition, the Library's first organiser — the Letter of Aristeas shows him urging the king to collect the books of the whole world. The chronology trims the story: Demetrius backed the wrong heir and was exiled by Ptolemy II, so any real part he played belongs to the first king's final years and cannot have run the mature institution. Filed as the tradition gives him — prominently — with the seam in the chronology showing, as this brain's law requires.",
+      "status": "contested",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-ptolemy2",
+      "ring": "foundation",
+      "title": "Ptolemy II Philadelphus — the collector king",
+      "text": "Under the second Ptolemy (reigned 283–246 BC) the collection, in the tradition, reached its stride: his court is the setting of the Aristeas letter and the Septuagint story, the librarians' succession begins in his reign, and the great catalogue was compiled under his patronage. The dynasty's ambition under Philadelphus was explicit in everything it built: Alexandria was to be the capital of Greek letters as well as of Egypt — heir to Athens' culture as the Ptolemies were heirs to Alexander's world. The Library was that ambition in shelf form.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-brucheion",
+      "ring": "foundation",
+      "title": "The Brucheion — the royal quarter",
+      "text": "The Brucheion was the palace district on the Great Harbor: royal palaces, the Mouseion, the Sema with Alexander's tomb — and, the tradition places it here, the Great Library itself. No room of it has ever been identified. The quarter's fate is the collection's fate, which is why this point stands in the Foundation ring while its sequel stands in the Losses: when Ammianus Marcellinus writes, in the fourth century AD, that the Brucheion had long been ruined and deserted, he is very probably writing the Great Library's epitaph without naming it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-commons",
+      "ring": "foundation",
+      "title": "The scholars' commons — scholarship on salary",
+      "text": "The Mouseion's fellows were maintained by the crown: stipends, lodgings, exemption from taxes in the tradition, and the common table Strabo describes. It was the ancient world's nearest approach to the salaried research professorship — scholarship as a state office rather than a rich man's hobby. The arrangement's strength and fragility were the same fact: what a king's favour funded, a king's displeasure could scatter in a season, as the purge of 145 BC would prove. This brain keeps the commons in view throughout: the Library was not only shelves; it was the men the shelves fed.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-birdcoop",
+      "ring": "foundation",
+      "title": "The bird-coop of the Muses — a contemporary jab",
+      "text": "Timon of Phlius, a satirical poet writing within living memory of the founding, mocked the Mouseion's pensioners as bookish scribblers fattened 'in the bird-coop of the Muses' — the line survives because Athenaeus quoted it centuries later. The jab is evidence twice over: the commons existed, and its comforts were already proverbial enough to resent. This brain files the satire beside the stipends on principle: the record of the Library includes its hecklers, and a source sneering in about 270 BC is worth a shelf of later reverence for dating the institution's fame.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-prestige",
+      "ring": "foundation",
+      "title": "Books as statecraft — why kings collect",
+      "text": "Modern scholarship — P. M. Fraser's Ptolemaic Alexandria, Luciano Canfora's The Vanished Library — reads the collection as an instrument of rule: a universal library advertised the dynasty's claim to inherit Alexander's world entire, Athens' culture included. To collect everything was to make a political sentence: all knowledge, one address, ours. The motive explains the acquisition methods in the Collecting ring, including the disreputable ones, and it predicts the Numbers ring in advance — a prestige collection attracts prestige figures, in its own lifetime and ever after.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-two",
+      "ring": "foundation",
+      "title": "Two libraries, not one — the tradition's own distinction",
+      "text": "The later tradition — Epiphanius in the fourth century AD, Tzetzes in the twelfth — distinguishes the Great Library in the Brucheion from a second, smaller collection housed at the Serapeum, the 'daughter' library. The distinction is this brain's load-bearing wall: a fire that touched one collection did not necessarily touch the other, a count that covers both is not a count of either, and much of the legend's confusion is manufactured by treating 'the Library' as a single room. The Serapeum ring keeps the daughter's story; the Losses ring will need this point at every step.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-priest",
+      "ring": "foundation",
+      "title": "The priest of the Muses — membership as an honour",
+      "text": "The Mouseion outlived the dynasty that founded it by centuries. Under Rome its priest was an imperial appointee and its membership a distinction emperors could confer; the emperor Claudius added a wing of his own (the Losses ring has the record). The caution this point files cuts both ways, and the brain applies it in both directions: an institution can be alive on paper — priest appointed, members enrolled — long after its collection has thinned to a rumour. 'The Mouseion still existed' is never, by itself, proof that the Library did.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-strabo",
+      "ring": "foundation",
+      "title": "Strabo's floor plan — and his silence",
+      "text": "Strabo worked in Alexandria and described the Mouseion's walk, hall, and dining room in detail — without mentioning a library. Arguments from silence are weak evidence, and Strabo's subject was geography, not books; but the silence has been conscripted by both sides, to date the Great Library's death before his visit or to dismiss the question entirely. This brain files the silence as a silence: noted on the record, converted into proof by nobody. It will matter again in the Losses ring, where the fire of 48 BC is weighed — Strabo visited a generation after it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-agents",
+      "ring": "collecting",
+      "title": "Buying the world — royal agents in the book markets",
+      "text": "The tradition has the Ptolemies' agents buying across the Mediterranean's book markets — Athens and Rhodes are the names the sources give — with royal money and standing instructions behind them. The ancient book trade was small and copy-based: to collect a work was to obtain an exemplar and have it transcribed by scribes, so a royal purse could move the whole market. What the kings bought, in effect, was not books but texts — and the Collecting ring's other points show how far past buying the crown was willing to go.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-ships",
+      "ring": "collecting",
+      "title": "The books from the ships — confiscation at the dock",
+      "text": "Galen, the great physician, reports the practice in his commentary on Hippocrates: books found aboard ships docking at Alexandria were seized for the Library — the originals kept and shelved under the label 'from the ships', while the owners received copies transcribed on fine papyrus in exchange. It is the most vivid of all the collecting stories, and its date must be stated plainly: Galen writes in the second century AD, some four centuries after the early Ptolemies whose practice he describes. Filed as Galen's report of a royal practice — believed by most historians in substance, unverifiable in detail.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-tragedians",
+      "ring": "collecting",
+      "title": "The Athenian tragedians — a deposit forfeited",
+      "text": "Galen also reports that Ptolemy III borrowed from Athens the official state texts of Aeschylus, Sophocles, and Euripides — the city's authoritative exemplars — against a deposit of fifteen talents of silver. The king had splendid copies made and sent those back to Athens, keeping the originals for his Library and surrendering the deposit. It is state piracy in the service of scholarship, and Galen tells it with relish: the king valued the exemplars above the silver. Filed, like the ships, as Galen's report — one late, learned witness carrying much of this ring.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-forgeries",
+      "ring": "collecting",
+      "title": "The forgery market — demand invents supply",
+      "text": "The same Galen complains that because the kings of Alexandria and Pergamum paid premium prices for old books, the trade responded with fraud: sellers forged titles and attributions, dressing recent texts as ancient rarities to raise their price. The complaint is a backhanded census — the royal collecting race ran hot enough to corrupt the market it fed on — and a standing warning that reaches into the Numbers ring: some portion of any ancient royal collection was already fake in antiquity, and its catalogues counted the fakes too.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-galen",
+      "ring": "collecting",
+      "title": "Galen, our witness — four centuries late",
+      "text": "Stand back and count this ring's sources: the ships, the tragedians, and the forgeries all descend from one man — Galen of Pergamum, physician and polymath, writing around AD 180, roughly four and a half centuries after Ptolemy III. Galen is a careful, book-obsessed witness with a scholar's reverence for good exemplars, and there is no reason to think him a fabulist; but a single late source is a single late source, however good. This brain names its dependence in the open, here, so that no point in the ring borrows more certainty than its witness owns.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-septuagint",
+      "ring": "collecting",
+      "title": "The Septuagint — a translation wrapped in a letter",
+      "text": "The Greek translation of the Hebrew scriptures was genuinely made in Ptolemaic Alexandria — the Septuagint is real, and it is the collection's most consequential single product. The Letter of Aristeas, a Jewish-Alexandrian work of the second century BC, wraps the event in ceremony: Ptolemy II, advised by Demetrius, sends an embassy to Jerusalem; seventy-two elders translate on the island of Pharos in seventy-two days, agreeing word for word. This brain files the two at their separate standings: the translation, history; the letter's staging, reverent legend around a real event.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-pergamum",
+      "ring": "collecting",
+      "title": "The rival — Pergamum and the parchment story",
+      "text": "The Attalid kings of Pergamum built the ancient world's second great library, and the two courts bid against each other for books, scholars, and prestige for a century. Pliny the Elder, citing Varro, explains parchment's very name from the rivalry: Egypt, jealous of Pergamum's growing collection, embargoed papyrus exports — so Pergamum perfected writing on prepared skins. A fine story, and labeled here as Pliny's: Herodotus, centuries earlier, already describes writing on skins as an old practice. The rivalry is historical; the invention-by-embargo is the legend the rivalry attracted.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-antony",
+      "ring": "collecting",
+      "title": "Antony's gift — 200,000 scrolls for Cleopatra",
+      "text": "Plutarch (Life of Antony 58) reports that Antony gave Cleopatra the library of Pergamum — two hundred thousand scrolls — to swell the Alexandrian collection. The report's own framing is the point: Plutarch attributes the claim to Calvisius, Antony's enemy, listing it among the charges of a propaganda war, and modern historians largely doubt the gift ever happened. Filed as an accusation reported by Plutarch, not a delivery note. If it had happened, Alexandria's shelves would have been refilled wholesale a decade after Caesar's fire — which is precisely why the legend loves it and the record cannot use it.",
+      "status": "contested",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-scroll",
+      "ring": "collecting",
+      "title": "What a 'book' was — the scroll",
+      "text": "A biblion was a papyrus roll, and one roll held roughly one 'book' of a long work: a book of Thucydides, a single play, one treatise. A collected author might run to dozens of rolls, and a working library held each work in multiple copies besides. Every ancient figure in the Numbers ring therefore counts rolls, not works, titles, or authors — the single most important conversion in this brain, and the one the legend never performs. Keep this point in hand whenever a number in the next rings sounds impossible; several of them shrink to sense under it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-copying",
+      "ring": "collecting",
+      "title": "The copying floor — how a collection grows",
+      "text": "Acquisition meant transcription: exemplars — bought, borrowed, or confiscated — were copied by scribes, collated against other copies by the scholars of the Librarians ring, corrected, and shelved. The Library's growth was a workshop's output as much as a treasury's, and its growth had a consequence the Legend ring will draw out: a text held at Alexandria existed, in principle, wherever its copies travelled. The collection was a node in a copying network, not a vault — which is why the network, and not the building, is what ultimately carried the books through.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-editions",
+      "ring": "collecting",
+      "title": "Royal editions — the ekdosis program",
+      "text": "The court sponsored authoritative texts: the Homer that the librarians edited line by line, the tragedians in their state exemplars, the works the Pinakes registered. An 'Alexandrian edition' became a brand in the ancient book trade, and copies descended from the Library's texts carried its authority to readers across the Mediterranean. The collection's influence thus ran through its copies as much as through its shelves — a fact the Survival point in the Legend ring builds on: the Library exported its contents for centuries before it lost them.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-trade",
+      "ring": "collecting",
+      "title": "Alexandria, book city",
+      "text": "By the Roman period Alexandria was itself one of the Mediterranean's book cities: papyrus manufacture and export, scholarly publishing, and the famous schools of medicine, mathematics, and astronomy that drew students for six centuries. Whatever happened to the royal collection — and the Losses ring is honest that much did — the city's book culture persisted long past the Ptolemies. Conflating the city's culture with the palace's collection is one of the legend's favourite shortcuts; this brain declines it, here and everywhere.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-list",
+      "ring": "librarians",
+      "title": "The list on a papyrus — P.Oxy. 1241",
+      "text": "Our succession of chief librarians descends chiefly from a single fragmentary papyrus — P.Oxy. 1241, a second-century AD list of the Library's heads with brief notes on each man's work. Read in order it gives: Zenodotus of Ephesus; Apollonius of Rhodes; Eratosthenes of Cyrene; Aristophanes of Byzantium; Apollonius the Eidographus, 'the Classifier'; Aristarchus of Samothrace — and then, in its torn continuation, a Cydas described as one of the spear-bearers, a guardsman in the scholar's chair. It is a tattered roster written some four centuries after the first names on it: lacunae tear it, the Suda's rival tradition rearranges a name or two, and recent scholarship has asked whether it is a list of librarians at all, or a literary handbook's construction — a challenge this ring files in its own point. This ring follows the papyrus, flags where it tears, and treats 'chief librarian' as the office it describes — the Library's own memory of itself, preserved by accident in Egyptian sand, and now itself an exhibit in the history of evidence.",
+      "status": "settled",
+      "sources": [
+        "P.Oxy. 1241 (2nd c. AD), the librarians’ list, ed. Grenfell & Hunt, The Oxyrhynchus Papyri X (1914)",
+        "The Suda’s rival succession notices",
+        "“Burned after reading: the so-called list of Alexandrian librarians in P. Oxy. X 1241”, Aitia (recent scholarship challenging the list itself)",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-zenodotus",
+      "ring": "librarians",
+      "title": "Zenodotus of Ephesus — the first",
+      "text": "First name on the list: Zenodotus of Ephesus, tutor to the royal children and the Library's founding editor. His work was Homer: he produced the first critical edition of the Iliad and Odyssey — the poems divided into the twenty-four books we still use — collating copies, and marking lines he judged spurious rather than silently deleting them. The Library's founding act was thus editorial, not merely acquisitive: from its first librarian, the collection existed to fix texts, not just to hoard them. The obelos, the little spit-mark of doubt in the margin, is his era's gift to every reader since.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-callimachus",
+      "ring": "librarians",
+      "title": "Callimachus — the poet who catalogued everything",
+      "text": "Callimachus of Cyrene was the age's defining scholar-poet — the Aetia, the hymns, the epigrams, and the famous verdict that a big book is a big evil. Whether he ever held the chief librarianship is genuinely debated: the papyrus list omits him, and the older tradition that made him librarian may simply assume the Library's most famous worker held its highest post. This brain files him where the evidence puts him — the presiding genius of the place, title unresolved — and gives his catalogue the next point to itself, because the Pinakes, not the title, is why he is here.",
+      "status": "contested",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-pinakes",
+      "ring": "librarians",
+      "title": "The Pinakes — a catalogue in 120 books",
+      "text": "Callimachus' Pinakes — 'Tables of those who have distinguished themselves in every branch of learning, and of what they wrote' — was the ancient world's first great bibliography: authors arranged by genre and alphabet, with biographies, the opening words of each work, and its length in lines. The catalogue itself ran to one hundred and twenty books. It survives only in fragments and later citations — yet through its shadow we know of hundreds of lost authors and works. Every library catalogue since descends from it; the Legend ring will return to what its own loss cost.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-eratosthenes",
+      "ring": "librarians",
+      "title": "Eratosthenes of Cyrene — the man who measured the Earth",
+      "text": "Eratosthenes, librarian from about 245 BC, was the collection's range made flesh: he founded scientific geography, built the first chronology of Greek history from the Olympiads, wrote on comedy and mathematics, and measured the Earth's circumference from the difference of noon shadows at Alexandria and Syene — two hundred and fifty-two thousand stadia in Strabo's transmission of the figure, two hundred and fifty thousand in Cleomedes', the difference a rounding in the copying or the author's own tidying of the number to a round seven hundred stadia to the degree; either reading stands within a few percent of the true figure on the kindest conversion of his stadion. The wits nicknamed him 'Beta', second-best at everything; the record shows a librarian whose side projects founded disciplines. The golden age of the Library and the golden age of its librarian are the same years.",
+      "status": "settled",
+      "sources": [
+        "Strabo, Geography 2.5.7 — 252,000 stadia",
+        "Cleomedes, On the Circular Motions of the Celestial Bodies — 250,000 stadia",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-apollonius",
+      "ring": "librarians",
+      "title": "Apollonius of Rhodes — the epic poet",
+      "text": "Apollonius, author of the Argonautica — the age's one great epic, Jason's voyage retold in Homer's metre with a scholar's learning — stands in the papyrus list among the Library's heads. Later tradition embroiders a feud between the young epic poet and the ageing Callimachus, master of the small perfect poem: the quarrel of the big book and the big evil. Modern scholarship largely discounts the feud as biographical romance built from the poems' rival aesthetics. Filed accordingly: the epic is certain, the succession is the papyrus's, and the feud is garnish — labeled, not served as fact.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-aristophanes",
+      "ring": "librarians",
+      "title": "Aristophanes of Byzantium — the editor's editor",
+      "text": "Aristophanes of Byzantium, librarian around the turn of the second century BC, edited nearly everything the Library prized: Homer, Hesiod, Pindar, the tragedians, and his comic namesake. The tradition credits him with developing the Greek accent marks and punctuation — the breathings and accents that made a bare stream of letters legible at a glance, and that Greek print carries to this day. His point in this ring is the craft at its most granular: the Library's scholarship lives as much in these small diacritical inventions as in any catalogue.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-aristarchus",
+      "ring": "librarians",
+      "title": "Aristarchus of Samothrace — the Grammarian",
+      "text": "Aristarchus was the greatest of the line: his commentaries on Homer ran to hundreds of books, his critical signs — the obelos against a spurious line, the asteriskos beside a genuine one repeated elsewhere — set the method of textual criticism for two millennia, and his name became the byword for the exacting critic. His end is the institution's turning point: when Ptolemy VIII took sole power in 145 BC and purged the scholars, Aristarchus fled Alexandria for Cyprus, where he died. The Losses ring begins the Library's dying with that exile, a century before any famous fire.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-homer",
+      "ring": "librarians",
+      "title": "The Homer project — three centuries of one text",
+      "text": "Zenodotus began it, Aristophanes refined it, Aristarchus crowned it: the critical edition of Homer, pursued across the Library's whole golden age. The method was the invention — gather every copy worth having (city editions, earlier scholars' texts), compare them line by line, print the best reading in the text and the doubt in the margin, and argue each decision in a commentary. Much of what the world now calls classical scholarship was invented here, on this one poet; and the Homer we read today descends, through the medieval manuscripts, from the text these men argued into shape.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-didymus",
+      "ring": "librarians",
+      "title": "Didymus the Bronze-Guts — the last giant",
+      "text": "Didymus, working in Alexandria into the Roman age, digested three centuries of Alexandrian scholarship into commentaries on nearly every classical author. Athenaeus and the Suda credit him with some three thousand five hundred books; Seneca, in a letter against the acquisition of useless knowledge, says four thousand — and the same tradition calls him Chalcenterus, 'Bronze-Guts', for the stamina, and 'Book-Forgetter', for contradicting in later volumes what he had written in earlier ones. Quintilian preserves the humiliation complete: Didymus once dismissed a story as an idle fabrication, and someone produced a book of Didymus' own containing it. A papyrus of his commentary on Demosthenes' Philippics, published in 1904 and now in Berlin, shows the method at first hand — long quotations from historians lost to us, set beside the speeches. He is the Library's scholarly tradition in its late, encyclopaedic phase: no longer discovering, but preserving — the indispensable drudge through whom much of the golden age reaches us at all.",
+      "status": "settled",
+      "sources": [
+        "Athenaeus, Deipnosophistae 4.139c, and the Suda (s.v. Didymus) — 3,500 books",
+        "Seneca, Letters 88.37 — 4,000 books",
+        "Quintilian 1.9.19 — the book-forgetter anecdote",
+        "P.Berol. inv. 9780, Didymus’ commentary on Demosthenes’ Philippics (published 1904)",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-circle",
+      "ring": "librarians",
+      "title": "The wider circle — Euclid, Herophilus, Archimedes' letters",
+      "text": "The Mouseion's orbit held more than librarians. Euclid taught mathematics in Ptolemy I's Alexandria, if Proclus' report is trusted; Herophilus founded systematic human anatomy there a generation later; Ctesibius built his water-clocks and organs in the city's workshops. And Archimedes, from Syracuse, addressed his works to Alexandrian colleagues — the Method and the Cattle Problem to Eratosthenes himself. The Library stood at the centre of a correspondence network that was the ancient world's real republic of letters: the shelves were its capital, but the letters were its circulation.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-dionysius",
+      "ring": "librarians",
+      "title": "Dionysius Thrax — grammar becomes a textbook",
+      "text": "Dionysius Thrax, a pupil of Aristarchus, wrote the Technē Grammatikē — the first systematic grammar of Greek, the little book through which the Alexandrian method taught the whole Mediterranean world to parse a sentence. His own career is the diaspora in miniature: when the purge of 145 BC scattered the scholars, men of his training staffed the schools of Rhodes, Pergamum, Athens, and eventually Rome. The Library's most durable export was never a scroll. It was its people, carrying its method into exile — a loss to Alexandria that was a gift to everywhere else.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-seneca",
+      "ring": "scale",
+      "title": "40,000 — Seneca, quoting Livy",
+      "text": "The floor of this ring: Seneca, in On Tranquillity of Mind, deploring libraries as interior decoration, says that forty thousand books burned at Alexandria in Caesar's fire — citing Livy, who had called the collection 'a splendid monument of royal opulence and care'. Even this smallest figure arrives with a wobble: Seneca's manuscripts read forty thousand, but scholars — bent, in Bagnall's dry phrase, on gigantism — have suspected an error for four hundred thousand, on the strength of Orosius, whose own manuscripts split between the two readings for the same fire, the majority giving the larger. Filed as the tradition's minimum — with its textual instability attached, in a brain where the instability is part of the evidence.",
+      "status": "settled",
+      "sources": [
+        "Seneca, On Tranquillity of Mind 9.5, quoting Livy — 40,000 books",
+        "Orosius, Histories against the Pagans 6.15.31–32 — manuscripts split between 40,000 and 400,000",
+        "Bagnall, “Alexandria: Library of Dreams”, Proceedings of the American Philosophical Society 146 (2002)",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-gellius",
+      "ring": "scale",
+      "title": "700,000 — Gellius and Ammianus",
+      "text": "Aulus Gellius, in the second century AD, reports that nearly seven hundred thousand volumes were amassed at Alexandria under the Ptolemies — and then, compressing the whole story into its most famous scene, that they all burned in the first Alexandrine war, 'not deliberately or by design, but by chance, by auxiliary soldiers': even the compression's own witness acquits the fire of intention. Ammianus Marcellinus, in the fourth century, repeats the seven hundred thousand for the same fire — and plants the priceless libraries inside the Serapeum, welding the daughter's house to the mother's death, as the Serapeum ring's own point shows. Two respectable authors, one impossible bonfire: the figure is a claim about the collection's lifetime total, welded by later writers onto the fire of 48 BC. The welding, not the number, is the error this point exists to expose.",
+      "status": "settled",
+      "sources": [
+        "Aulus Gellius, Attic Nights 7.17.3 — nearly 700,000 volumes, burned “by chance, by auxiliary soldiers”",
+        "Ammianus Marcellinus 22.16.13 — the same figure, the libraries placed in the Serapeum",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-tzetzes",
+      "ring": "scale",
+      "title": "490,000 and 42,800 — Tzetzes' census",
+      "text": "John Tzetzes, a Byzantine scholar of the twelfth century AD, gives the only detailed breakdown in the whole tradition: four hundred thousand 'mixed' scrolls and ninety thousand 'unmixed' in the royal library, and forty-two thousand eight hundred in the outer library at the Serapeum. He writes some fourteen centuries after Ptolemy II, from intermediate sources we cannot inspect. Filed as the tradition's most precise claim and its least verifiable — in this ring, precision is not evidence, and the point wears its author's date like a warning label.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-epiphanius",
+      "ring": "scale",
+      "title": "54,800 — Epiphanius' founding figure",
+      "text": "Epiphanius of Salamis, in his treatise On Weights and Measures, gives a figure of a different kind: fifty-four thousand eight hundred books, gathered — in his account — under Ptolemy II, the king who founded the first library in the Brucheion before the second was formed at the Serapeum. A precise, modest, oddly unround number from a fourth-century bishop retelling a six-centuries-old foundation. It cannot be checked either; but its modesty is itself data about the tradition — not every ancient teller reached for the largest number in the room.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-scrolls",
+      "ring": "scale",
+      "title": "Scrolls are not works — the conversion",
+      "text": "The arithmetic this ring insists on before any awe is permitted. Every ancient figure counts rolls. A history in twelve books is twelve rolls; a famous author exists in the collection in many copies; a 'mixed' roll — Tzetzes' own word — binds several works into one physical unit. Divide the headline numbers by the copies and by the books-per-work, and the collection shrinks from the fabulous toward the plausible — still, on any honest division, the largest the ancient world ever assembled. The legend quotes the gross figure; the record performs the conversion.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-modern",
+      "ring": "scale",
+      "title": "The modern reckoning — smaller, and proud of it",
+      "text": "Modern scholarship's centre of gravity — stated most sharply in Roger Bagnall's 'Alexandria: Library of Dreams' (2002) — is that the ancient figures are literary, not archival: no census survives, the numbers grow with each retelling, and the logistics of ancient book production cannot have filled one building with half a million rolls. A working collection in the tens of thousands of scrolls fits the evidence — and would still dwarf every rival of its age. Filed as the current scholarly position: a deflation of the numbers, offered as an increase in the truth.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-catalogue",
+      "ring": "scale",
+      "title": "The catalogue's own scale — 120 books of index",
+      "text": "One number in this ring is anchored to a work we can almost touch: Callimachus' Pinakes ran to one hundred and twenty books. A bibliography that size — authors, biographies, incipits, line-counts — implies a literature, and a collection built to hold it, of an order no rival approached; you do not write a 120-scroll index to a pamphlet box. When this ring's figures quarrel among themselves, the Pinakes is the brain's tiebreaker: whatever the true scroll count, the catalogue was real, it was enormous, and it was compiled by the man in the Librarians ring.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-survival",
+      "ring": "scale",
+      "title": "What fraction survives — the few percent",
+      "text": "Of the literature the Pinakes catalogued, only a small share can be read today: seven of Sophocles' hundred-and-twenty-odd plays, a quarter of Livy's history, whole genres — the cyclic epics, most of Sappho, nearly all Hellenistic poetry — reduced to titles and quotations. The standard scholarly estimate is that a few percent of classical literature survived antiquity. The losses happened everywhere, across a thousand years, and mostly by the quiet route of non-copying. The Legend ring takes up that arithmetic; this point simply files the fraction, which no single fire, anywhere, is large enough to explain.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-pergamum",
+      "ring": "scale",
+      "title": "The rival's number — Pergamum's 200,000",
+      "text": "The comparison that disciplines this ring: Pergamum's library enters the record at two hundred thousand scrolls — the figure attached, in Plutarch, to Antony's alleged gift of it to Cleopatra. If both royal courts' numbers are inflated by the same rhetoric of prestige, the ratio between them may still be honest intelligence: Alexandria first, Pergamum second, the rest of the ancient world nowhere. Ancient numbers are often best read as rankings wearing costumes — and as a ranking, this ring's figures, for all their wobble, agree with everything else we know.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-nocensus",
+      "ring": "scale",
+      "title": "No census survives — every number is literature",
+      "text": "The methodological point on which the whole ring stands: not one figure in it descends from an inventory, a shelf-list, a customs record, or an accountant. Every number reaches us through historians, moralists, geographers, and scholiasts — men writing for effect, at distances from three decades to fourteen centuries. This brain therefore prints every number with its author's name and date attached, and asks the reader to hold the attribution as the fact and the figure as the claim. In the Numbers ring, unusually, the footnote is the text.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-god",
+      "ring": "serapeum",
+      "title": "Serapis — a god designed for a new city",
+      "text": "Serapis was a theological construction of the early Ptolemaic court: Osiris-Apis of Memphis given a Greek face and a Greek name, fused with Zeus, Hades, Dionysus, and the healing Asclepius, to stand over Greeks and Egyptians in one cult. Tacitus and Plutarch preserve the court's own foundation legend — the god's statue summoned from Sinope by the king's dream — and this brain files that story as the cult's legend, told by its promoters. The god's great temple, the Serapeum, would become the Library's second home and the setting of its most famous false ending.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-temple",
+      "ring": "serapeum",
+      "title": "The Serapeum — the city's wonder",
+      "text": "On the Rhacotis hill, in the old Egyptian quarter of the city, the Serapeum rose in its monumental form under Ptolemy III — the temple's foundation plaques, naming the king and Berenice, were recovered from its ruins. Ammianus Marcellinus, visiting its memory in the fourth century AD, judged it second in splendour only to the Capitol at Rome. By late antiquity it was Alexandria's emblem: the great pagan sanctuary of a Christianising city, a treasury of art, and — by the tradition in the Foundation ring — home of the daughter library.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-daughter",
+      "ring": "serapeum",
+      "title": "The daughter library — the tradition's second collection",
+      "text": "Epiphanius, and Tzetzes after him, preserve the distinction on which this brain insists: after the first collection in the Brucheion, a second and smaller library was formed in the Serapeum — the 'daughter', as the later tradition calls her. Whether she was a branch collection, an overflow, or something nearer a public library, the sources do not let us say, and this brain does not pretend otherwise. What the distinction buys is precision: when the temple falls in 391, it is the daughter's house that falls — and the record of what she still held by then is a silence, filed two points from here.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-image",
+      "ring": "serapeum",
+      "title": "The image of Serapis — the statue at the centre",
+      "text": "The cult image attributed by the tradition to the sculptor Bryaxis was a colossal seated Serapis, enthroned in the temple's heart; Clement of Alexandria describes its strange composite materials with a controversialist's fascination. In 391 the statue's destruction became the destruction's emblem: Rufinus recounts the bust hacked apart, dragged through the city, and burned in the amphitheatre, while the hands and head were paraded as trophies. The image's fall is the best-documented single moment of the temple's end — which is why the legend keeps mistaking the statue's biography for the library's.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-olympius",
+      "ring": "serapeum",
+      "title": "Olympius — the philosopher in the temple",
+      "text": "When the crisis of 391 came — imperial rescripts against sacrifice, street fighting between the city's Christians and pagans — the pagan party barricaded itself inside the Serapeum under the leadership of Olympius, a philosopher of the Alexandrian schools, holding the sanctuary as a fortress and, in the church historians' telling, raiding out of it. After the settlement he fled Egypt by night. His presence is the human hinge of this ring: by 391 the temple's defenders were the city's intellectuals, which is one reason the temple's fall was later misremembered as the Library's murder.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-391",
+      "ring": "serapeum",
+      "title": "AD 391 — the temple falls",
+      "text": "In 391 — some accounts give 392 — the patriarch Theophilus, armed with rescripts of the emperor Theodosius I, had the Serapeum demolished: the statue destroyed, the precinct razed, a church and monastery planted in the ruins. Our sources are partisans on both sides and this brain reads them as such: Rufinus, Socrates, and Sozomen write the church's triumph; Eunapius, the pagan philosopher, writes a desecration and spits at the monks who followed. That the temple was destroyed, utterly and deliberately, is certain. Almost everything beyond that sentence is advocacy.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-books391",
+      "ring": "serapeum",
+      "title": "Were there books in it? — the silence of 391",
+      "text": "Here is the point on which the popular story of the Library quietly breaks: no source for 391 — Christian or pagan, triumphant or grieving — says that a library burned. Eunapius mourns the temple and its gods, not a collection; the church historians celebrate a shrine's fall, not a book-fire; nobody inventories scrolls among the spoils. One near-contemporary does glance at temple books: Orosius, writing a generation after 391, remarks that the book-chests in the temples stood empty in his own day — evidence that temple collections had existed and had been emptied at some point, by hands he does not name, on a date he does not give. Emptied is not burned, and some point is not 391. The Serapeum may still have held the daughter library in 391, or may have ceased to generations earlier. This brain files the honest sentence: the destruction of the Serapeum is documented; the destruction of a library within it is not.",
+      "status": "contested",
+      "sources": [
+        "Rufinus, Socrates Scholasticus and Sozomen on 391 — no books named",
+        "Eunapius, Lives of the Philosophers 6.11 — mourns the temple, not a collection",
+        "Orosius, Histories 6.15.31–32 — the empty book-chests in the temples of his own day",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-theon",
+      "ring": "serapeum",
+      "title": "Theon — the last name on the Mouseion's roll",
+      "text": "Theon of Alexandria — mathematician, editor of Euclid's Elements in the recension the world used for fifteen centuries, commentator on Ptolemy's Almagest — is listed by the Suda among the members of the Mouseion: the last we can name, six centuries after the founding. What membership still meant by his day — stipend, dining rights, access to shelves — the record does not say, and this brain has already filed its caution about paper institutions. Theon's daughter closes the ring, and the record, next.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-hypatia",
+      "ring": "serapeum",
+      "title": "Hypatia — AD 415, and what her death was",
+      "text": "Hypatia, Theon's daughter, headed Alexandria's Neoplatonic school: a public teacher of mathematics, astronomy, and philosophy to the city's elite, Christian and pagan alike. In March 415, during Lent, amid the feud between the bishop Cyril and the prefect Orestes — a feud of seized synagogues, a stoned prefect, and a monk tortured to death — a mob led by Peter, a reader in the church, seized her on her way home. Socrates Scholasticus, himself a church historian, records with open shame that they dragged her to the Caesareum church, stripped her, killed her with tiles, tore her body in pieces, and burned the remains at a place called Cinaron — a victim, he says, of political jealousy, in an affair that brought opprobrium on Cyril and the whole Alexandrian church. The later sources divide as sources do: Damascius, the pagan philosopher writing a century on, is the only ancient author to charge Cyril with plotting the murder himself; John of Nikiu's hostile chronicle calls her a sorceress who beguiled the prefect with her magic. Three corrections this brain insists on, in the same breath as the fact: Hypatia was not a librarian, no ancient source connects her death to the burning of any library, and her killers' quarrel was with the prefect's adviser, not with a collection. The fusion is modern, and the Legend ring names its amplifiers.",
+      "status": "settled",
+      "sources": [
+        "Socrates Scholasticus, Ecclesiastical History 7.15 — March 415, Peter the reader, the Caesareum, Cinaron",
+        "Damascius, Life of Isidore, fragments via the Suda — the only ancient charge against Cyril personally",
+        "John of Nikiu, Chronicle — the hostile sorcery version",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-site",
+      "ring": "serapeum",
+      "title": "The site today — Pompey's Pillar",
+      "text": "The Serapeum's precinct is an archaeological park now, marked by the great granite column raised in AD 297 for Diocletian and misnamed for Pompey ever since, with sphinxes, subterranean galleries, and the temple's foundation deposits among its remains. Antiquarian tradition has placed the daughter library's rooms among the complex's porticoes; archaeology has recovered the temple's stones, not its shelves. The hill thus keeps the very distinction this brain was built to keep: the building certain, the books conjectural, and the difference between those two sentences is the whole subject.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-caesar",
+      "ring": "fires",
+      "title": "48 BC — Caesar's fire: the event",
+      "text": "In the Alexandrine War of 48–47 BC, Julius Caesar, trapped in the palace quarter with a small force, burned the Egyptian fleet in the Great Harbor — Plutarch and Cassius Dio both tell it — and the fire spread from the dockyards into the shore installations behind them. That a serious fire burned on the Alexandrian waterfront in 48 BC is as certain as anything in this ring. What stood in the buildings it reached is where certainty ends, and the next point prints the quarrel instead of settling it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-sources",
+      "ring": "fires",
+      "title": "The sources quarrel — what burned in 48 BC",
+      "text": "Seneca, quoting Livy: forty thousand books burned. Plutarch: the fire spread and 'destroyed the great library'. Cassius Dio: storehouses burned — of grain, and of books, in the plural and without totals. Orosius, four and a half centuries later: four hundred thousand books, in warehouses by the harbor. The accounts diverge in kind, not merely in number: a library destroyed, or royal storehouses in which books were one commodity among several. This brain prints the quarrel whole. Any retelling that quotes only Plutarch's sentence has chosen its conclusion before opening the evidence.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-standing",
+      "ring": "fires",
+      "title": "The standing of 48 BC — a wound, not the death",
+      "text": "The modern scholarly centre of gravity: books certainly burned in 48 BC, plausibly a dockside deposit — copies awaiting export, a storehouse of the collection, perhaps a substantial one. The Great Library's total destruction in that fire is not established: the Mouseion is attested in operation a generation later, emperors still endowed it a century later, and a palace-quarter collection across the harbor basin is hard to kill outright with a dock fire. Filed as the consensus it is — held by the standard modern accounts, with the dissenting reading (that Plutarch meant what he said) noted in the scholarship and left standing there.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-purge",
+      "ring": "fires",
+      "title": "145 BC — the purge: the wound before the fire",
+      "text": "A century before Caesar, the Library took its deepest documented wound without a single flame. Ptolemy VIII, seizing sole power, expelled Alexandria's intellectuals wholesale — Athenaeus preserves the charge, citing the historian Menecles of Barca: the king exiled the scholars who had served his brother, and 'filled the islands and cities' of the Greek world with grammarians, philosophers, geometers, and doctors. Aristarchus, the Library's greatest head, fled to Cyprus and died there. The golden age ended by decree, in a season. This ring therefore dates the dying from 145 BC — a date the legend never mentions, because no one burns in it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-after",
+      "ring": "fires",
+      "title": "After Caesar — the Mouseion attested",
+      "text": "Whatever 48 BC consumed, the institution's paper trail runs on. Strabo describes the Mouseion in working order — walk, hall, commons, priest — around 20 BC, a generation after the fire. Suetonius records that the emperor Claudius, in the first century AD, added an entire new wing to the Alexandrian Mouseion and endowed annual public readings of his own histories in it. Continuity of the institution is documented fact. Continuity of the collection — in what size, in what state — is not, and this brain's Foundation ring has already filed the caution that the two are not the same claim.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-caracalla",
+      "ring": "fires",
+      "title": "AD 215 — Caracalla abolishes the commons",
+      "text": "Cassius Dio reports that the emperor Caracalla, enraged with Alexandria after its satirists mocked him, struck at the Mouseion's material basis: he abolished the scholars' common meals and the stipends that went with them — the sussitia that had fed the fellows since before Strabo described them. An institution can survive a fire in its storehouses and a purge of its members and still be killed, in the end, by an accounting decision. The commons had outlasted the dynasty that founded it by four and a half centuries. It did not survive an angry emperor's audit.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-aurelian",
+      "ring": "fires",
+      "title": "AD 272 — Aurelian and the ruined quarter",
+      "text": "When the emperor Aurelian retook Alexandria from Palmyrene occupation in AD 272, the fighting wrecked the Brucheion — the palace quarter, the Mouseion's home since the founding. Ammianus Marcellinus, writing a century later, describes the quarter as having long been a desert of ruins, its walls levelled in Aurelian's war. If a Great Library, or its remnant, still stood anywhere in the city, it stood there. This is, in the modern scholarly telling, the likeliest end of the collection — and it went unrecorded in detail because, by then, there were few left whose business it was to record it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-decline",
+      "ring": "fires",
+      "title": "The long decline — funding, fashion, and format",
+      "text": "Between the purge and Aurelian stand four centuries of attrition, and this point names its three engines. Money: Roman emperors patronised the Mouseion more thinly than Ptolemaic kings had. Men: the scholarly world's centre of gravity drifted to Rome, Athens, and a dozen rival schools the diaspora itself had staffed. Format: between the second and fourth centuries AD the codex replaced the roll, and every work not re-copied into the new format quietly died wherever it was shelved — in Alexandria as everywhere. Libraries in the record rarely die by arson. They die by budget and by format change. This one did both.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-omar",
+      "ring": "fires",
+      "title": "The bath-house story — Caliph Omar and the books",
+      "text": "The most famous version of all: after the Arab conquest of Alexandria (AD 641–42), the scholar John the Grammarian begged the general Amr ibn al-As for the royal library's books; Amr wrote to the Caliph Omar, who replied that books agreeing with the Quran are superfluous and books disagreeing are pernicious — let them be destroyed; and the scrolls fed the furnaces of the city's four thousand bath-houses for six months. It is a perfect story, and its genealogy can be traced link by link, which is how we know it is late. It surfaces first around the year 1200, in a passing sentence of the Baghdad physician Abd al-Latif — the library 'which Amr burned with the permission of Omar' — some five and a half centuries after the conquest. A generation later, Ibn al-Qifti, in his history of learned men, tells the whole tale in his biography of John — the caliph's dilemma, the baths, the six months. Bar Hebraeus, the Syriac churchman who died in 1286, copied the story from al-Qifti into the history Europe would eventually read. And its John is John Philoponus, dead some seventy years before Amr was born. The near-contemporary chronicle of John of Nikiu describes the conquest in detail without it. Filed as legend: the last, and most durable, of the Library's fictional deaths.",
+      "status": "settled",
+      "sources": [
+        "Abd al-Latif al-Baghdadi, Account of Egypt (c. 1200) — the first, passing mention",
+        "Ibn al-Qifti, History of Learned Men (before 1248) — the full story, four thousand baths and all",
+        "Bar Hebraeus, Compendious History of the Dynasties (before 1286), copying Ibn al-Qifti",
+        "Edward Pococke’s Latin editions of Bar Hebraeus (excerpts 1650; the full History, 1663)",
+        "John of Nikiu, Chronicle — the conquest without the story",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-verdict",
+      "ring": "fires",
+      "title": "The verdict of the record — death by attrition",
+      "text": "Sum the ring. A purge in 145 BC that scattered the scholars. A dock fire in 48 BC that burned books — how many, and whose, the sources quarrel over. An emperor's abolition of the commons in AD 215. A palace quarter ruined in AD 272. A temple demolished in AD 391, with no library named among its losses. And underneath all of it, four centuries of thinning money and a format revolution that culled un-copied texts everywhere on earth. No single event in the record kills the Great Library; the accumulation does. The one-fire story survives because it is a story. The attrition survives because it is in the sources.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-single",
+      "ring": "legend",
+      "title": "The single burning — anatomy of a myth",
+      "text": "The popular story requires one fire, one villain, and one night: choose Caesar, or the Christians of 391, or the Caliph's order, and let a millennium of accumulation vanish in an evening's flames. Each candidate event is real, or at least really reported; none of them, in its own sources, does what the myth requires of it. The myth's function is moral rather than historical — it converts a slow institutional death into a parable about barbarism at the gates of knowledge, and parables outcompete records. This brain was built to retire the parable respectfully, with its appeal admitted and its evidence weighed.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-sagan",
+      "ring": "legend",
+      "title": "Cosmos, 1980 — the myth's great amplifier",
+      "text": "Carl Sagan's Cosmos closed its first episode at Alexandria, and for millions of viewers the Library's story is Sagan's telling: the great collection, and Hypatia — 'the last scientist who worked in the Library' — martyred as it fell. The passage is eloquent, televised, and beloved; it is also a fusion of three separate things — a Serapeum demolished in 391, a philosopher murdered in 415, and a collection dead, on most reckonings, long before either. Filed as the modern legend's most influential single telling, and the reason this brain takes such care with Hypatia's point in the Serapeum ring: she deserves her own facts, not the myth's.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-career",
+      "ring": "legend",
+      "title": "The tale's career — how Omar's story travelled",
+      "text": "The bath-house story reached European readers through Edward Pococke, Oxford's professor of Arabic, who printed excerpts of Bar Hebraeus in Latin in 1650 and the whole Compendious History of the Dynasties, Arabic text with Latin translation, in 1663. Edward Gibbon then retailed it in the Decline and Fall with his scepticism visible on the page — he retells it from 'the learned Abulpharagius' and notes the silence of every earlier witness — whereupon the scepticism was dropped and the story kept in a thousand retellings. Each age recruited the Library's death for its own argument: the Enlightenment against fanaticism, one empire against another's faith, lecturers against the present day. The legend, in short, has a bibliography of its own. This point is its shelf-mark: a reminder that a story's career is evidence about the storytellers, not about Alexandria.",
+      "status": "settled",
+      "sources": [
+        "Edward Pococke, Specimen Historiae Arabum (1650) and Historia Compendiosa Dynastiarum (1663)",
+        "Gibbon, The Decline and Fall of the Roman Empire, ch. 51 — the tale retailed with its scepticism attached",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-survived",
+      "ring": "legend",
+      "title": "What actually survived — the copies",
+      "text": "The Library's real legacy is that its texts were never only in the Library. Alexandrian editions were copied at Pergamum, Athens, and Rome; the works that survived antiquity are the ones that kept being copied — from roll to codex, into Constantinople's libraries, through the Arabic translation movement, and at last into print. Homer, Euclid, and Ptolemy's Almagest came through that relay, carrying Alexandrian editing in their bones. The building's loss was real and grievous; the literature's survival was a network effect, and the network — thinned, lossy, but unbroken — held. This is the Legend ring's one consoling point, and it is documented, not wished.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-school",
+      "ring": "legend",
+      "title": "The school that outlived the library",
+      "text": "Alexandrian scholarship did not end with any fire, because it had never lived in one room. Theon's school taught mathematics into the 380s; a century after Hypatia, Olympiodorus was still lecturing on Plato and Aristotle in the city, and John Philoponus was writing commentaries that Baghdad would later translate. Christian Alexandria argued with pagan Alexandria in the same streets, in the same disciplines, for two hundred years after the Serapeum fell. The Library died; Alexandria the practice — a city where the world's books are argued over — kept working. The distinction is this brain in miniature.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-catalogue",
+      "ring": "legend",
+      "title": "The second death — losing the catalogue",
+      "text": "The Pinakes is lost. What survives of Callimachus' catalogue is fragments and quotations — enough to name hundreds of works that no living person has read for two thousand years, authors who are now only names in someone else's index. Losing the Library cost the world its books; losing the catalogue cost the world the knowledge of what had been lost, which is a second and quieter catastrophe, and the reason the Numbers ring's survival fraction can never be made exact. Every open question in the next point is written in the Pinakes' shadow: we cannot even enumerate the absence.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-bibliotheca",
+      "ring": "legend",
+      "title": "The Bibliotheca Alexandrina — the afterlife in stone",
+      "text": "In October 2002 — on the sixteenth of the month, after construction that began in 1995 — Egypt and UNESCO inaugurated the Bibliotheca Alexandrina at Chatby on the Eastern Harbor, near where the royal quarter stood: designed by the Norwegian firm Snøhetta, winner of the UNESCO competition of 1988–89 against more than five hundred entries, its great granite wall carved with characters from some one hundred and twenty of the world's scripts, its terraced reading room — then the largest in the world — stepping down eleven levels under a tilted glass roof. The shelves were built for eight million volumes, four million on open shelves and the rest in compact storage; the library opened holding about half a million books, the money having gone, as money does, into the architecture. It is a working national library and research centre, an Aga Khan Award winner — and also a deliberate resurrection of a name, a commemoration and not a resurrection, built by a world that could not leave the old one buried. The ancient library's most solid modern monument is a building whose existence is itself the admission that the original is gone.",
+      "status": "settled",
+      "sources": [
+        "The Bibliotheca Alexandrina’s own record — UNESCO competition 1988–89 (524 entries), Snøhetta; construction from 1995; inaugurated 16 October 2002; shelf space for eight million volumes; Aga Khan Award for Architecture, 2004 cycle",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-archaeology",
+      "ring": "legend",
+      "title": "Where was it? — the archaeology of an absence",
+      "text": "The Brucheion lies beneath the modern city and its Eastern Harbor: divers have raised palaces, sphinxes, and Pharos masonry from the harbor floor, and the royal quarter's outline is slowly being mapped. But no room has ever been identified as the Great Library, and none may ever be — a library is shelving and perishables housed in a larger institution's halls, and perishables do not keep. The Mouseion has no certain footprint. The most famous library in human history is, archaeologically, an inference in a drowned quarter — and this brain, which exists to say what is known, ends its Legend ring by saying exactly that.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-open",
+      "ring": "legend",
+      "title": "The open questions",
+      "text": "How large was the collection, really — and can any ancient figure be salvaged by better arithmetic? Where exactly did the Mouseion stand, and did the Great Library have a building of its own? What precisely burned on the docks in 48 BC? Did the Serapeum still hold books in 391, and if so, whose hands took them? What did the Brucheion's shelves look like in their last decade? Each question here is live in the scholarship, and each is answerable in principle — by a papyrus not yet published, a text not yet read closely, a trench not yet dug. The brain ends where the record does: with the questions open, and labeled open.",
+      "status": "open",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-metaphor",
+      "ring": "legend",
+      "title": "'Alexandria' — the metaphor that ate the library",
+      "text": "The Library's largest afterlife is a word: 'Alexandria' now stands, in every language, for lost knowledge itself — invoked at each burned archive, each shuttered library, each dead link and lapsed format. The metaphor honours the institution and buries it in the same gesture, because the real Mouseion — with its stipends and satirists, its confiscations and forgeries, its quarrelling numbers and its patient cataloguers — is stranger, longer, and better than its symbol. This brain's closing point returns the metaphor to its owners: the librarians of the third ring, who did the work the symbol feeds on. Remember them accurately, and the metaphor can keep the change.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-founding",
+      "ring": "foundation",
+      "title": "Which king founded it? — an open attribution",
+      "text": "Who founded it — the first Ptolemy or the second? The tradition divides the honour, and the division is itself evidence. The Letter of Aristeas, our fullest foundation story, sets the work under Ptolemy II Philadelphus, with Demetrius of Phalerum advising; other strands give the initiative to Ptolemy I Soter, Alexander's general, himself a historian of the campaigns, who founded the Mouseion as he founded the dynasty. Rudolf Blum's standard study of the Library argued for the first king as the institute's founder and the second as the collection's great expander; other scholars read the same scraps and reverse the emphasis. No charter, no dedication inscription, no contemporary sentence settles it. This brain files the founding as the record leaves it — early Ptolemaic, royal, and jointly credited — and treats the argument as a standing lesson of the whole subject: for the most famous library in history, even its birthday is a reconstruction.",
+      "status": "contested",
+      "sources": [
+        "The Letter of Aristeas (2nd c. BC) — the founding under Ptolemy II, Demetrius advising",
+        "Rudolf Blum, Kallimachos: The Alexandrian Library and the Origins of Bibliography (1991) — the case for Ptolemy I as founder of the Mouseion",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-pharos",
+      "ring": "foundation",
+      "title": "The Pharos — the sibling in stone",
+      "text": "The Library had a sibling in stone. On the island of Pharos, joined to the city by the causeway thrown across the harbour mouth, the same court raised the great lighthouse — attributed to the architect Sostratus of Cnidus, completed under Ptolemy II around 280 BC, and counted by later ages among the seven wonders of the world. The pairing is the dynasty's program in two media: the tower that brought the world's ships safely to the harbour, and the collection that kept what the ships carried. The tower outlasted the library by a millennium — shaken by earthquakes across the medieval centuries, it stood in ruin until the Mamluk sultan Qaitbey built his citadel on its footprint in 1477 — which is why the world can still point to where the lighthouse stood, and cannot point to a single shelf of the Library. Stone files its own survival; papyrus needed copyists.",
+      "status": "settled",
+      "sources": [
+        "Lucian and the later tradition on Sostratus of Cnidus — the Pharos, completed under Ptolemy II, c. 280 BC",
+        "The Qaitbey Citadel (1477), standing on the lighthouse’s footprint",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-sema",
+      "ring": "foundation",
+      "title": "The Sema — the quarter’s other treasure",
+      "text": "The Brucheion held a second treasure: the Sema, the enclosure where Alexander's body lay, the city's founding relic, housed in the royal quarter a short walk from the Mouseion. The tomb drew the same pilgrims the Library drew scholars — Caesar visited it; Augustus laid a garland on the corpse and, in Cassius Dio's telling, knocked off a piece of its nose; Caracalla left his cloak and rings there as offerings. By the fourth century AD the tomb vanishes from the record as completely as the collection does: unburned, unlooted in any source we have — simply unmentioned, then gone. This brain keeps the Sema beside the shelves on purpose. The royal quarter lost both its treasures the same way, by the slow failure of anyone to keep recording them, and only one of the two acquired a famous fire to blame.",
+      "status": "settled",
+      "sources": [
+        "Suetonius, Augustus 18; Cassius Dio 51.16 — the emperors at Alexander’s tomb",
+        "Strabo, Geography 17.1.8 — the Sema in the royal quarter",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fnd-greekonly",
+      "ring": "foundation",
+      "title": "A Greek library in Egypt — the collection’s boundary",
+      "text": "One boundary of the collection is easy to miss because the sources share it: the Library was a Greek institution. Its shelves held Greek literature, edited by Greek scholars for a Greek-reading court; Egypt's own literature — the temple libraries, the demotic tales and teachings, three thousand years of writing in Egyptian scripts — stood largely outside its doors. What crossed the boundary crossed in translation or in Greek dress: the Septuagint rendered the Hebrew scriptures into Greek under the Library's own patronage, and Manetho, an Egyptian priest, wrote Egypt's history for the Ptolemies in Greek. The 'universal library' was universal within one language's world. The point matters to the Numbers ring — the counts, whatever they were, count Greek rolls — and to the Legend: what faded at Alexandria was a civilisation's Greek memory, while an older library culture went on in the temples a few streets away, unrecorded by the men who wrote our sources.",
+      "status": "settled",
+      "sources": [
+        "Manetho’s Aegyptiaca, written in Greek for the Ptolemaic court",
+        "The Letter of Aristeas and the Septuagint tradition — translation as the boundary-crossing",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-papyrus",
+      "ring": "collecting",
+      "title": "Papyrus — a library written on grass",
+      "text": "The collection's material base was a reed. Papyrus — the pith of a Nile sedge, sliced, layered crosswise, pressed, and dried — was Egypt's gift and near-monopoly, and a roll of it was a perishable: decades of ordinary use, a few generations of careful shelving, and the sheet went brittle and dark. Pliny's Natural History devotes a famous digression to its grades and manufacture, and the economics govern everything in this brain: a library of rolls is not a stock but a flow, maintained only by continuous recopying, so that a collection's size in any year measures its copying budget as much as its acquisitions. When the Losses ring speaks of decline, this is the mechanism underneath — a library written on grass dies of any pause, without anyone needing to strike a match.",
+      "status": "settled",
+      "sources": [
+        "Pliny the Elder, Natural History 13 — the grades and manufacture of papyrus",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "col-booktrade",
+      "ring": "collecting",
+      "title": "The book trade — the market the kings bought in",
+      "text": "The kings bought in a real market. By the second century BC the Mediterranean had a book trade: dealers in Athens and Rhodes, copyists' workshops, collectors with agents — and, at Rome a little later, the world Cicero's letters show, where Atticus ran a copying house staffed with trained slaves and an author's works could appear in something like an edition. Prices followed fame and scarcity, which is why the Collecting ring's frauds flourished at the royal end of it. The trade's scale disciplines the Numbers ring from below: every roll in any ancient library began as a scribe's day of work, and the ancient world's total scribal capacity was finite. Alexandria's achievement was to concentrate an outsized share of that capacity in one palace for two centuries — not to escape the arithmetic that bound everyone else.",
+      "status": "settled",
+      "sources": [
+        "Cicero’s Letters — Atticus’ copying house and the Roman book trade",
+        "Horace and the Sosii, his publishers — the trade’s famous firm",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-eidographus",
+      "ring": "librarians",
+      "title": "Apollonius the Eidographus — the classifier",
+      "text": "Between Aristophanes and Aristarchus, the papyrus list sets a name the legend never mentions: Apollonius the Eidographus — 'the Classifier' — head of the Library in the early second century BC. His work was taxonomy: he is credited with sorting the lyric poets into their kinds, the eidē, the genres by which Greek lyric is still shelved, and with ordering Pindar's poems for the edition the Library prized. He wrote little that anyone quotes and founded no discipline anyone names, which is precisely why this brain gives him a point: an institution is real exactly where its forgotten office-holders are, and the Library's middle age — between the measurer of the Earth and the Grammarian — was kept by men doing classification, the unglamorous labour on which every catalogue, including the Pinakes, silently depends.",
+      "status": "settled",
+      "sources": [
+        "P.Oxy. 1241 — Apollonius the Eidographus between Aristophanes and Aristarchus",
+        "The Pindar scholia — the Eidographus’ classification of the lyric kinds",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-cydas",
+      "ring": "librarians",
+      "title": "Cydas the spear-bearer — the chair after the purge",
+      "text": "After Aristarchus, the papyrus list tears — and what shows through the tear is a soldier. The next name the tradition preserves is Cydas, described as one of the spear-bearers: a guardsman, set over the Library in the years after the purge of 145 BC. The appointment is usually read as the office's demotion made visible — the headship become a court sinceure, handed to a loyalist of the king who had expelled the scholars. Whether Cydas could read what he guarded, the record does not say, and this brain does not invent it. What the name documents is institutional: after 145 the crown still filled the chair. The chair was no longer the point. The Foundation ring's caution — an institution alive on paper, its substance gone — has its first exhibit here.",
+      "status": "settled",
+      "sources": [
+        "P.Oxy. 1241, the torn continuation after Aristarchus — Cydas, “one of the spear-bearers”",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-ammonius",
+      "ring": "librarians",
+      "title": "Ammonius — the school stays",
+      "text": "The purge scattered the school; it did not empty the city. Ammonius, Aristarchus' own pupil, stayed in Alexandria and succeeded his master as head of the school there — the Suda preserves the succession — while Aristarchus ended his days in Cyprus. The distinction this point files is the one the whole Losses ring leans on: the office, the school, and the collection were three things, and they died at three different speeds. The office passed to a guardsman; the school passed to a pupil and taught on; the collection — unattested in the transaction either way — passed into the long silence the Fires ring maps. A purge, it turns out, can kill a golden age in a season and still leave a working scholarly city behind it, which is exactly what the record of the next two centuries shows.",
+      "status": "settled",
+      "sources": [
+        "The Suda (s.v. Ammonius) — Aristarchus’ pupil succeeds him in the school at Alexandria",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-tutors",
+      "ring": "librarians",
+      "title": "The librarians as tutors — scholarship at court",
+      "text": "The librarians had a second job, and it explains the first: they were the royal tutors. Zenodotus taught the children of the first Ptolemy; the papyrus list calls Apollonius of Rhodes a king's teacher; Eratosthenes tutored the future Ptolemy IV; Aristarchus taught the royal princes of his day. The headship of the Library and the education of the heirs were one appointment in two rooms — the dynasty educated its successors inside its collection, and the collection's keepers stood close enough to power to fall with its factions. The arrangement bought the golden age its budgets and its brilliance; it also meant that when a king purged his brother's men in 145 BC, the librarians were on the list by job description. Court office is a loan, and this ring is the record of its repayment.",
+      "status": "settled",
+      "sources": [
+        "P.Oxy. 1241 — Apollonius as a king’s teacher",
+        "The Suda — Zenodotus, Eratosthenes and Aristarchus as tutors of royal children",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-listdoubt",
+      "ring": "librarians",
+      "title": "The list on trial — is P.Oxy. 1241 a list of librarians?",
+      "text": "The roster itself has lately been put on trial. A recent study of P.Oxy. 1241 — reading the whole papyrus, not just its famous column — argues that the so-called list of librarians may be nothing of the kind: the document mixes catalogues of artists, of grammarians, and of the inventors of weapons in a learned handbook's miscellany, its chronology errs where it can be checked, and the 'succession' may be a literary construction rather than an archive's extract. The challenge is published, argued, and not yet answered in full; the mainstream continues to use the list, now with a caution it did not carry before. This brain files the dispute at the door of the ring it governs: the Librarians ring stands on the papyrus, and the papyrus now stands, like everything else in this subject, at one remove from certainty — labeled, as this brain's law requires.",
+      "status": "contested",
+      "sources": [
+        "“Burned after reading: the so-called list of Alexandrian librarians in P. Oxy. X 1241”, Aitia — the list read whole and challenged",
+        "Grenfell & Hunt, The Oxyrhynchus Papyri X (1914) — the original editors’ confidence",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "lib-apollonius-debate",
+      "ring": "librarians",
+      "title": "Two Apollonii, two traditions — where the poet stands",
+      "text": "Where does Apollonius of Rhodes stand in the succession? The witnesses fight. The Suda makes him Eratosthenes' successor as head of the Library — a generation after Callimachus, contemporary with Euphorion. The papyrus list puts him before Eratosthenes, Callimachus' own pupil, teacher in the first king's house. Grenfell and Hunt, publishing the papyrus in 1914, declared that it 'at last determines the order of the holders of the office' and corrected the Suda; yet the papyrus itself contains two Apollonii — the Rhodian and the Eidographus — keeping the door open to confusion in both directions. Modern scholarship mostly follows the papyrus, and this brain files Apollonius where the papyrus puts him — but the point of the point is the spectacle: the second name in the Library's own roster reaches us through two authorities in open disagreement, and every tidy list of librarians ever printed has silently chosen a side.",
+      "status": "contested",
+      "sources": [
+        "P.Oxy. 1241 — Apollonius before Eratosthenes",
+        "The Suda (s.v. Apollonius) — Apollonius as Eratosthenes’ successor",
+        "Hunter, Apollonius of Rhodes, Argonautica Book III (Cambridge, 1989), introduction — the two traditions weighed",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "num-shelf",
+      "ring": "scale",
+      "title": "The logistics — what the big numbers would require",
+      "text": "Run the logistics, as Bagnall's 'Library of Dreams' insists. A roll is a scribe's copying before it is a shelf's burden: even at a practised hand's pace, half a million rolls represent centuries of copyist-labour concentrated in a few reigns' budgets, and the papyrus, the shelving, and the staff to maintain them all scale with the count. Then house them: no room, hall, or annex identified with the Library — in the Brucheion or anywhere — offers storage on the order the great figures demand, and the archaeology of comparable ancient libraries, Pergamum's excavated rooms among them, speaks in thousands of rolls, not hundreds of thousands. The argument does not fix the true figure; nothing can. It fixes the burden of proof: a number that requires an impossible building and an impossible copying industry is a literary number, and this ring reads it as one.",
+      "status": "settled",
+      "sources": [
+        "Bagnall, “Alexandria: Library of Dreams”, Proceedings of the American Philosophical Society 146 (2002) — the logistics argument",
+        "The excavated library rooms of Pergamum — the ancient scale in thousands of rolls",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-tertullian",
+      "ring": "serapeum",
+      "title": "Tertullian, c. AD 197 — the daughter on display",
+      "text": "The daughter library has one early, businesslike witness. Tertullian, writing his Apology around AD 197, remarks in passing — arguing about scripture, not about libraries — that 'today at the Serapeum the libraries of Ptolemy are exhibited, together with the Hebrew writings themselves': the Serapeum in his day displayed a Ptolemaic collection, the Hebrew originals of the Septuagint story among its sights. It is the kind of evidence this brain trusts most: incidental, uninterested in the point it proves, and dated two centuries after the fire of 48 BC. Whatever the daughter was in Tertullian's lifetime, she was open for viewing in the temple a full two hundred years after Caesar — and a hundred and ninety-four years before the temple fell, into a silence about her contents that the next points in this ring must not paper over.",
+      "status": "settled",
+      "sources": [
+        "Tertullian, Apology 18.8 (c. AD 197) — “today at the Serapeum the libraries of Ptolemy are exhibited, with the Hebrew writings themselves”",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-road",
+      "ring": "serapeum",
+      "title": "The road to 391 — provocation, riot, rescript",
+      "text": "The fall of 391 had a road, and the sources pave it. Theophilus, patriarch since 385, obtained imperial leave to convert a derelict temple into a church, and in the works a hidden shrine's cult objects came to light; he had them paraded through the forum in mockery — Rufinus names the phallic emblems of the mysteries among them. The city's pagans rioted, killed Christians in the streets, and barricaded themselves in the Serapeum under Olympius, dragging prisoners in to sacrifice. The emperor's answer was a settlement of terrible evenness: the Christian dead were declared martyrs, the pagan killers pardoned — and the temples that had sheltered the violence were to be destroyed. The Serapeum's demolition was therefore not a riot that escaped control but a sentence carried out under rescript, the state's answer to a sanctuary used as a fortress. The distinction matters to this brain's whole method: 391 was policy, executed in daylight, and its perpetrators wrote it down proudly — which is why their silence about books is evidence, and not an oversight.",
+      "status": "settled",
+      "sources": [
+        "Rufinus, Ecclesiastical History 11.22–30 — the paraded cult objects, the riot, the settlement",
+        "Socrates Scholasticus 5.16–17; Sozomen 7.15 — the imperial rescripts",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-eunapius",
+      "ring": "serapeum",
+      "title": "Eunapius — the pagan lament, and what it mourns",
+      "text": "The pagan side has one great voice, and it is not grieving for books. Eunapius of Sardis, in his Lives of the Philosophers, tells how Antoninus, the last pagan holy man of nearby Canopus, foretold the Serapeum's end — that the great temples would become tombs — and then spits his famous contempt at the settlement that followed: men in black robes, monks, installed in the holy places, venerating as martyrs the preserved heads of executed criminals. It is magnificent, partisan prose from a writer close to the events, and its catalogue of losses is gods, rites, and holy men — never scrolls. This brain reads Eunapius the way it reads Rufinus: as advocacy of the first quality, whose silences are as load-bearing as its sentences. If a famous library had burned in 391, the age's most eloquent pagan mourner would not have left the detail out.",
+      "status": "settled",
+      "sources": [
+        "Eunapius, Lives of the Philosophers 6.11 — Antoninus’ prophecy at Canopus; the men in black",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-ammianus",
+      "ring": "serapeum",
+      "title": "Ammianus’ conflation — the legend forming in an honest man",
+      "text": "Ammianus Marcellinus, the last great Roman historian, describes the Serapeum with a traveller's awe — second in splendour only to the Capitol — and then writes the sentence this brain treats as the tradition's self-contradiction in one breath: in this temple, he says, were libraries beyond price, and the unanimous testimony of ancient records declares that seven hundred thousand volumes, gathered by the Ptolemaic kings' unremitting care, were burned in the Alexandrine war, when the city was sacked under the dictator Caesar. A library inside the Serapeum, burned by Caesar in 48 BC — in a temple that stood, with its cult and its armed defenders, until AD 391. Ammianus has fused the two collections and both their fates into a single gorgeous error, and he is the most careful historian in this entire brain. Filed contested, not as a verdict on Ammianus, but as the record's own demonstration of how the legend forms: not by lying, but by compression, in the work of an honest man summarising what everyone knew.",
+      "status": "contested",
+      "sources": [
+        "Ammianus Marcellinus 22.16.12–13 — the Serapeum’s priceless libraries and the 700,000 burned under Caesar; 22.16.15 — the ruined Bruchion",
+        "Bagnall, “Alexandria: Library of Dreams” (2002) — the conflation named",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "ser-theophilus",
+      "ring": "serapeum",
+      "title": "Theophilus — the patriarch in proportion",
+      "text": "The man who demolished the Serapeum deserves his own point, because the legend makes him a vandal and the record shows something more formidable: an institution-builder of the new order. Theophilus, patriarch of Alexandria from 385 to 412, was the most powerful churchman of his generation in the East — he raised churches across the city, broke the Origenist monks of his own church when they ceased to suit him, presided over the synod that deposed John Chrysostom, and trained his nephew Cyril, Hypatia's bishop, as his successor. The Serapeum's destruction sits in that career as one act of a systematic transfer of the city's sacred geography from the old gods to the church. None of this acquits or convicts him of a library's death; the sources that celebrate him and the sources that damn him agree in not charging him with one. The point is proportion: to the men of 391, the temple was the prize. The books, if any remained, were not what the fight was about.",
+      "status": "settled",
+      "sources": [
+        "The church historians on Theophilus’ career (385–412) — builder, breaker of the Origenists, president of the Synod of the Oak (403), Cyril’s uncle",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-caesarsilence",
+      "ring": "fires",
+      "title": "Caesar’s silence — the fire grows in the telling",
+      "text": "Begin the fire's dossier with the man who set it. Caesar's own account of the Alexandrine War — the last chapters of his Civil War and the continuation ascribed to his officer Hirtius — describes the fighting on the harbour, the burning of the Egyptian fleet, the struggle for the Pharos causeway, in operational detail. It never mentions a library: not burned, not saved, not present. The first voice to put books in the fire is Livy's, lost to us and quoted by Seneca a century later; Plutarch's flat 'destroyed the great library' comes a hundred and fifty years after the event. Arguments from silence are weak, and this brain has filed Strabo's silence as a silence elsewhere; but a commander's own campaign narrative, silent about the most famous cultural catastrophe of the ancient world supposedly unfolding inside his battle, is a silence with weight. The fire grew in the telling. This point keeps the growth chart.",
+      "status": "settled",
+      "sources": [
+        "Caesar, Civil War 3, and the Alexandrine War ascribed to Hirtius — the campaign narrative, silent on any library",
+        "Seneca, On Tranquillity of Mind 9.5 — Livy’s books, a century later",
+        "Plutarch, Life of Caesar 49 — the flat sentence, a century and a half later",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-didymus",
+      "ring": "fires",
+      "title": "The compiler’s evidence — a workload as a witness",
+      "text": "The strongest evidence that a great working collection survived 48 BC is not a statement but a workload. Didymus — whose own point stands in the Librarians ring — compiled, in the decades after Caesar's fire, commentaries digesting the whole Alexandrian critical tradition: Aristarchus on Homer, the lyric critics, the tragedians' editors, author by author. Such digestion is impossible from memory or from a private shelf; it presupposes the critics' books, in bulk, in one place, consultable day after day. Modern scholars draw the inference plainly: a library adequate to Didymus' industry existed in Alexandria in the generation after the fire — whether the Great Library wounded, the daughter collection grown, or the city's scholarly holdings in some combination, the sources do not distinguish. Filed as an inference, and labeled one: the compiler's thousands of books are the smoke that proves a fire of a different kind — the copying and consulting that never stopped.",
+      "status": "settled",
+      "sources": [
+        "Didymus’ surviving fragments and the Berlin papyrus of his Demosthenes commentary — the workload itself",
+        "The modern inference, standard in the scholarship: compilation on Didymus’ scale presupposes a great working collection in post-fire Alexandria",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "fir-palmyra",
+      "ring": "fires",
+      "title": "The Palmyrene years — a city fought over, AD 270–272",
+      "text": "Before Aurelian could ruin the Brucheion, Alexandria had changed hands. In AD 270 the armies of Zenobia, queen of Palmyra, ruling from Syria and reaching for Egypt, took the city; for two campaigning seasons Alexandria was a Palmyrene possession, garrisoned against Rome. Aurelian's reconquest in 272 was therefore not a police action but the siege of a defended capital, and Ammianus' levelled walls belong to that fighting. The point's service is to the verdict: the quarter that housed the Mouseion was fought over, street by street, by two empires' armies — the kind of event that destroys collections without anyone recording a library's name, because in a siege a library is not a target or a treasure. It is a building in the way.",
+      "status": "settled",
+      "sources": [
+        "The Palmyrene occupation of Alexandria under Zenobia (AD 270–272)",
+        "Ammianus Marcellinus 22.16.15 — the Bruchion’s walls levelled in Aurelian’s war",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-agora",
+      "ring": "legend",
+      "title": "Agora, 2009 — the myth’s second amplifier",
+      "text": "The myth's second great amplifier is a film. Agora (2009), directed by Alejandro Amenábar, stages Hypatia's Alexandria in beauty and dread — and, at its centre, the sack of a library: a Christian mob storms the Serapeum's precinct and burns its scrolls while Hypatia's circle snatches what it can carry. As cinema it is honourable and moving; as record it performs, in a single sequence, the fusion this brain exists to separate — the temple's fall of 391, a library's burning no source reports, and Hypatia, twenty-four years from her murder, cast as the collection's defender. Millions now hold the Library's story in Agora's images, as an earlier generation held it in Gibbon's cadences and another in Sagan's voice. The amplifiers change; the compression is constant. Filed beside Cosmos in the legend's bibliography, with the same double verdict: honoured as elegy, corrected as history.",
+      "status": "settled",
+      "sources": [
+        "Agora (2009), directed by Alejandro Amenábar — the Serapeum sequence and its compressions",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-lostworks",
+      "ring": "legend",
+      "title": "The shopping list of losses — what the myth charges to one night",
+      "text": "The legend keeps a shopping list: the lost works it lays at the fire's door. Sappho's nine books, of which one complete poem survives; Sophocles' hundred and twenty plays, of which seven remain; Aristotle's polished dialogues, praised by Cicero and wholly gone; the second book of the Poetics, on comedy, whose fictional survival Umberto Eco built a murder mystery around in The Name of the Rose. Every item on the list is a real loss, and almost none of it can be charged to Alexandria, to a fire, or to a night: the works died across a thousand years and a whole civilisation, in the format change from roll to codex, in the economics of recopying, in the slow narrowing of what the schools taught. The list's function is the myth's function — to give an ungrievable, distributed catastrophe a single address where grief can be delivered. This brain delivers it back, item by item, to the arithmetic of the Numbers ring.",
+      "status": "settled",
+      "sources": [
+        "The survival census of classical literature — Sappho’s nine books, seven of Sophocles’ plays, Aristotle’s dialogues",
+        "Umberto Eco, The Name of the Rose (1980) — the lost second book of the Poetics as a plot",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    },
+    {
+      "id": "myt-digital",
+      "ring": "legend",
+      "title": "Alexandria online — the metaphor’s newest province",
+      "text": "The metaphor's newest province is the network. Every lapsed format, dead link, shuttered platform, and corrupted archive now summons Alexandria by reflex: the digital world's librarians warn of a dark age of unrecorded abundance, and the builders of web archives have framed their work, in so many words, as raising Alexandria again before it can burn. The comparison is better than its users know — because the digital record is dying exactly the Library's real death, not its legendary one: not by arson but by attrition, formats orphaned like rolls at the codex change, budgets lapsing like the commons' stipends, collections never copied into the next medium going quietly dark. This brain closes its Legend ring where the Foundation ring began: 'Alexandria' is a warning about maintenance, misread for two thousand years as a warning about fire.",
+      "status": "settled",
+      "sources": [
+        "The digital-preservation literature’s standing Alexandria comparison — link rot and format obsolescence as attrition",
+        "The SBF 1.0 parent book (Elsewhere line), fetched live from GitHub"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "fnd-city",
+      "why": "The Core stands in the city first: a palace, a harbor, and a dynasty's ambition are the ground the Library grew from."
+    },
+    {
+      "from": "core",
+      "to": "col-agents",
+      "why": "The Core's second face is appetite: the collection exists because kings reached for the whole world's books at once."
+    },
+    {
+      "from": "core",
+      "to": "lib-list",
+      "why": "The Core's third face is the men: a papyrus roster of librarians is the closest thing the institution has to a portrait."
+    },
+    {
+      "from": "core",
+      "to": "num-seneca",
+      "why": "The Core's fourth face is exaggeration: every number for this library arrives as a claim, beginning with the smallest."
+    },
+    {
+      "from": "core",
+      "to": "ser-god",
+      "why": "The Core's fifth face is the daughter's house: a designed god's temple sheltered the collection's second life."
+    },
+    {
+      "from": "core",
+      "to": "fir-purge",
+      "why": "The Core's sixth face is the dying: it began with a king's decree in 145 BC, not with any flame."
+    },
+    {
+      "from": "core",
+      "to": "myt-single",
+      "why": "The Core's seventh face is the legend itself: one fire, one villain, one night — the story this brain exists to retire."
+    },
+    {
+      "from": "core",
+      "to": "fir-verdict",
+      "why": "The Core rules on its own subject: the record shows attrition, and the verdict point sums the ring that proves it."
+    },
+    {
+      "from": "core",
+      "to": "myt-metaphor",
+      "why": "The Core ends in the word the Library became: the metaphor is the collection's largest surviving holding."
+    },
+    {
+      "from": "fnd-city",
+      "to": "fnd-mouseion",
+      "why": "The city housed the shrine: the Mouseion stood in the palace of the capital Alexander founded."
+    },
+    {
+      "from": "fnd-mouseion",
+      "to": "fnd-ptolemy1",
+      "why": "The shrine had a founder: tradition gives the initiative to the dynasty's first king."
+    },
+    {
+      "from": "fnd-ptolemy1",
+      "to": "fnd-demetrius",
+      "why": "The founder had an adviser in the story: Demetrius is the name the tradition attaches to the first king's court."
+    },
+    {
+      "from": "fnd-demetrius",
+      "to": "fnd-ptolemy2",
+      "why": "The adviser's fall marks the reign change: exiled by the second king, under whom the collection strides."
+    },
+    {
+      "from": "fnd-ptolemy2",
+      "to": "fnd-brucheion",
+      "why": "The collector king's quarter held his collection: the Brucheion is where the tradition shelves the Great Library."
+    },
+    {
+      "from": "fnd-brucheion",
+      "to": "fnd-commons",
+      "why": "The quarter housed the commons: walk, hall, and dining room are the Brucheion's interior, described by Strabo."
+    },
+    {
+      "from": "fnd-commons",
+      "to": "fnd-birdcoop",
+      "why": "The commons drew the satire: Timon's bird-coop is the stipends' contemporary review."
+    },
+    {
+      "from": "fnd-birdcoop",
+      "to": "fnd-prestige",
+      "why": "The satire proves the prestige: you only mock pensioners whose patronage the world envies."
+    },
+    {
+      "from": "fnd-prestige",
+      "to": "fnd-two",
+      "why": "Prestige built two collections: the dynasty's claim needed a daughter house as well as a great one."
+    },
+    {
+      "from": "fnd-two",
+      "to": "fnd-priest",
+      "why": "Two collections, one institution: the priest of the Muses presided over the whole, into the Roman centuries."
+    },
+    {
+      "from": "fnd-priest",
+      "to": "fnd-strabo",
+      "why": "The institution's late face meets its describer: Strabo saw the Mouseion the emperors still staffed — and said nothing of books."
+    },
+    {
+      "from": "col-agents",
+      "to": "col-ships",
+      "why": "Buying shaded into seizing: the agents' market and the dockside confiscation are one appetite at two temperatures."
+    },
+    {
+      "from": "col-ships",
+      "to": "col-tragedians",
+      "why": "Confiscation had a deluxe form: the tragedians were 'borrowed' the way the ships' books were taken, with better manners."
+    },
+    {
+      "from": "col-tragedians",
+      "to": "col-forgeries",
+      "why": "Royal hunger corrupted its own supply: the market that sold to the kings began manufacturing antiquity for them."
+    },
+    {
+      "from": "col-forgeries",
+      "to": "col-galen",
+      "why": "All three stories share one witness: the forgeries, the ships, and the tragedians descend through Galen alone."
+    },
+    {
+      "from": "col-galen",
+      "to": "col-septuagint",
+      "why": "Beside Galen's reports stands the Aristeas letter: the ring's other great source, a reverent frame around a real translation."
+    },
+    {
+      "from": "col-septuagint",
+      "to": "col-pergamum",
+      "why": "Alexandria's book fame provoked its rival: Pergamum built the second collection to answer the first."
+    },
+    {
+      "from": "col-pergamum",
+      "to": "col-antony",
+      "why": "The rivalry ends in the gift story: Antony's alleged transfer of Pergamum's shelves is the competition's last legend."
+    },
+    {
+      "from": "col-antony",
+      "to": "col-scroll",
+      "why": "Every scroll in the gift story is a roll: the scroll point performs the conversion the gift's figure demands."
+    },
+    {
+      "from": "col-scroll",
+      "to": "col-copying",
+      "why": "Rolls were made, not found: the copying floor turned exemplars into the collection the numbers later count."
+    },
+    {
+      "from": "col-copying",
+      "to": "col-editions",
+      "why": "Copying matured into publishing: the royal editions are the copying floor with the court's authority stamped on."
+    },
+    {
+      "from": "col-editions",
+      "to": "col-trade",
+      "why": "The editions built the book city: Alexandria's trade in texts outlived the palace program that seeded it."
+    },
+    {
+      "from": "lib-list",
+      "to": "lib-zenodotus",
+      "why": "The roster opens with its editor: Zenodotus stands first on the papyrus, as he stands first in the work."
+    },
+    {
+      "from": "lib-zenodotus",
+      "to": "lib-callimachus",
+      "why": "The editor precedes the cataloguer: Callimachus inherited a library already being fixed, and indexed it."
+    },
+    {
+      "from": "lib-callimachus",
+      "to": "lib-pinakes",
+      "why": "The man is his catalogue: the Pinakes is Callimachus' point in full, the 120 books behind the name."
+    },
+    {
+      "from": "lib-pinakes",
+      "to": "lib-eratosthenes",
+      "why": "The catalogue's maker gives way to the measurer: Eratosthenes succeeded to the shelves the Pinakes had mapped."
+    },
+    {
+      "from": "lib-eratosthenes",
+      "to": "lib-apollonius",
+      "why": "The measurer and the poet share the succession: the papyrus places Apollonius in the same golden line."
+    },
+    {
+      "from": "lib-apollonius",
+      "to": "lib-aristophanes",
+      "why": "Poet to grammarian: Aristophanes of Byzantium turned the Library's craft from making poems to punctuating them."
+    },
+    {
+      "from": "lib-aristophanes",
+      "to": "lib-aristarchus",
+      "why": "The punctuator trains the critic: Aristarchus was Aristophanes' pupil, and the method sharpened in the pupil."
+    },
+    {
+      "from": "lib-aristarchus",
+      "to": "lib-homer",
+      "why": "The critic crowns the project: Aristarchus' Homer is the three-generation edition reaching its standard."
+    },
+    {
+      "from": "lib-homer",
+      "to": "lib-didymus",
+      "why": "The project's heir is the compiler: Didymus digested the Homeric scholarship of all three into his thousands of books."
+    },
+    {
+      "from": "lib-didymus",
+      "to": "lib-circle",
+      "why": "The compiler worked in a wider republic: the circle of Euclid, Herophilus, and Archimedes' letters is the world Didymus digested."
+    },
+    {
+      "from": "lib-circle",
+      "to": "lib-dionysius",
+      "why": "The circle's method becomes a textbook: Dionysius, Aristarchus' pupil, wrote the grammar the network taught from."
+    },
+    {
+      "from": "num-seneca",
+      "to": "num-gellius",
+      "why": "The floor meets the ceiling: Gellius' 700,000 is Seneca's sober figure after a century of retelling."
+    },
+    {
+      "from": "num-gellius",
+      "to": "num-tzetzes",
+      "why": "The ceiling gets a breakdown: Tzetzes itemises what Gellius merely totals, fourteen centuries further from the shelves."
+    },
+    {
+      "from": "num-tzetzes",
+      "to": "num-epiphanius",
+      "why": "Against the Byzantine census stands the bishop's modest figure: 54,800, the tradition's other register."
+    },
+    {
+      "from": "num-epiphanius",
+      "to": "num-scrolls",
+      "why": "Every figure in the ring needs the conversion: rolls, copies, and works are three different counts wearing one word."
+    },
+    {
+      "from": "num-scrolls",
+      "to": "num-modern",
+      "why": "The conversion licenses the deflation: Bagnall's smaller library is what the big numbers become after honest division."
+    },
+    {
+      "from": "num-modern",
+      "to": "num-catalogue",
+      "why": "The deflation has a floor of its own: the Pinakes' 120 books anchor a minimum size no scepticism dissolves."
+    },
+    {
+      "from": "num-catalogue",
+      "to": "num-survival",
+      "why": "The catalogue measures the loss: the survival fraction is computed against the literature the Pinakes registered."
+    },
+    {
+      "from": "num-survival",
+      "to": "num-pergamum",
+      "why": "Loss and rivalry share one arithmetic: Pergamum's 200,000 is the same kind of claim as Alexandria's totals."
+    },
+    {
+      "from": "num-pergamum",
+      "to": "num-nocensus",
+      "why": "The rival's figure proves the method: with no census anywhere, every number in the ring is literature, ranked and labeled."
+    },
+    {
+      "from": "ser-god",
+      "to": "ser-temple",
+      "why": "The designed god got his house: the Serapeum is Serapis' cult built at monumental scale."
+    },
+    {
+      "from": "ser-temple",
+      "to": "ser-daughter",
+      "why": "The temple housed the daughter: the second collection lived in the great sanctuary's precinct."
+    },
+    {
+      "from": "ser-daughter",
+      "to": "ser-image",
+      "why": "The daughter's house had a heart: the colossal image stood over temple and collection alike."
+    },
+    {
+      "from": "ser-image",
+      "to": "ser-olympius",
+      "why": "The image's last defender was a philosopher: Olympius held the temple the statue stood in."
+    },
+    {
+      "from": "ser-olympius",
+      "to": "ser-391",
+      "why": "The defence failed in a season: Olympius' flight and the demolition of 391 are one event from two sides."
+    },
+    {
+      "from": "ser-391",
+      "to": "ser-books391",
+      "why": "The demolition raises the ring's question: the sources that record the temple's fall never mention its books."
+    },
+    {
+      "from": "ser-books391",
+      "to": "ser-theon",
+      "why": "The silence of 391 meets the roll of the Mouseion: Theon's membership, a generation earlier, is the last institutional fact we own."
+    },
+    {
+      "from": "ser-theon",
+      "to": "ser-hypatia",
+      "why": "Father to daughter: Theon's membership and Hypatia's school are the institution's last two names, and they are one family."
+    },
+    {
+      "from": "ser-hypatia",
+      "to": "ser-site",
+      "why": "The murder's city is the site's city: the hill where the temple stood keeps her century's stones, not her story's moral."
+    },
+    {
+      "from": "fir-caesar",
+      "to": "fir-sources",
+      "why": "The event dissolves into its witnesses: four sources, four fires, one waterfront."
+    },
+    {
+      "from": "fir-sources",
+      "to": "fir-standing",
+      "why": "The quarrel admits a weighing: the modern consensus is built by reading the four accounts against each other."
+    },
+    {
+      "from": "fir-standing",
+      "to": "fir-purge",
+      "why": "The wound of 48 BC was not the first: the purge of 145 BC had already ended the golden age the fire is blamed for ending."
+    },
+    {
+      "from": "fir-purge",
+      "to": "fir-after",
+      "why": "Purge and fire alike failed to close the institution: Strabo and Claudius attest the Mouseion working after both."
+    },
+    {
+      "from": "fir-after",
+      "to": "fir-caracalla",
+      "why": "Attested life met the auditor: Caracalla's abolition struck the commons that Claudius had lately endowed."
+    },
+    {
+      "from": "fir-caracalla",
+      "to": "fir-aurelian",
+      "why": "The audit preceded the ruin: Aurelian's war wrecked the quarter whose fellows Caracalla had already stripped of their commons."
+    },
+    {
+      "from": "fir-aurelian",
+      "to": "fir-decline",
+      "why": "The ruined quarter caps the attrition: four centuries of thinning money and format change stand behind the single campaign."
+    },
+    {
+      "from": "fir-decline",
+      "to": "fir-omar",
+      "why": "Attrition is unmemorable, so legend supplied a death: the bath-house story fills the silence the slow decline left."
+    },
+    {
+      "from": "fir-omar",
+      "to": "fir-verdict",
+      "why": "The legend's last death meets the record's sum: the verdict point weighs the tale against the ring's documented accumulation."
+    },
+    {
+      "from": "myt-single",
+      "to": "myt-sagan",
+      "why": "The myth found its amplifier: Sagan's Cosmos carried the single burning to more people than all its earlier tellers combined."
+    },
+    {
+      "from": "myt-sagan",
+      "to": "myt-career",
+      "why": "The amplifier had ancestors: Gibbon's doubtful retailing is the bridge between Bar-Hebraeus and the television age."
+    },
+    {
+      "from": "myt-career",
+      "to": "myt-survived",
+      "why": "Against the tale's career stands the texts' career: the copies travelled better than the story did."
+    },
+    {
+      "from": "myt-survived",
+      "to": "myt-school",
+      "why": "The copies had carriers: the Alexandrian school itself, teaching on for centuries, was part of the network that held."
+    },
+    {
+      "from": "myt-school",
+      "to": "myt-catalogue",
+      "why": "The school's survival throws the catalogue's loss into relief: the teachers lived; the index died."
+    },
+    {
+      "from": "myt-catalogue",
+      "to": "myt-bibliotheca",
+      "why": "The lost index haunts the new building: the Bibliotheca Alexandrina is raised, in part, over the Pinakes' absence."
+    },
+    {
+      "from": "myt-bibliotheca",
+      "to": "myt-archaeology",
+      "why": "The resurrection stands over the absence: the new library's site is the old quarter the divers are still mapping."
+    },
+    {
+      "from": "myt-archaeology",
+      "to": "myt-open",
+      "why": "The unmapped quarter keeps the questions open: archaeology's silence is the open list's first entry."
+    },
+    {
+      "from": "myt-open",
+      "to": "myt-metaphor",
+      "why": "Open questions feed the metaphor: 'Alexandria' grows wherever the record runs out, which is why the record matters."
+    },
+    {
+      "from": "fnd-demetrius",
+      "to": "col-septuagint",
+      "why": "Demetrius stars in the Aristeas letter: the Septuagint story is where his traditional role does its work."
+    },
+    {
+      "from": "fnd-ptolemy2",
+      "to": "col-septuagint",
+      "why": "The collector king commissions the translation in the letter: Philadelphus is the Septuagint legend's royal patron."
+    },
+    {
+      "from": "fnd-two",
+      "to": "ser-daughter",
+      "why": "The Foundation ring states the distinction; the Serapeum ring keeps the daughter's own story."
+    },
+    {
+      "from": "fnd-brucheion",
+      "to": "fir-aurelian",
+      "why": "The quarter founded in the first ring is ruined in the Losses ring: the Brucheion's two points are one address, six centuries apart."
+    },
+    {
+      "from": "fnd-commons",
+      "to": "fir-caracalla",
+      "why": "The commons founded by kings is abolished by an emperor: Caracalla's audit lands on the institution Strabo described."
+    },
+    {
+      "from": "fnd-strabo",
+      "to": "fir-after",
+      "why": "Strabo's description is the after-Caesar attestation: the floor plan in the Foundation ring is the continuity evidence in the Losses."
+    },
+    {
+      "from": "fnd-prestige",
+      "to": "num-modern",
+      "why": "Prestige predicts inflation: Bagnall's deflation is the modern answer to the motive the Foundation ring names."
+    },
+    {
+      "from": "col-ships",
+      "to": "col-galen",
+      "why": "The ships sail under one witness: Galen is the confiscation story's only source, and the point says so."
+    },
+    {
+      "from": "col-tragedians",
+      "to": "col-galen",
+      "why": "The tragedians stand or fall with the same witness: one late commentary carries the deposit story entire."
+    },
+    {
+      "from": "col-tragedians",
+      "to": "lib-aristophanes",
+      "why": "The stolen exemplars found their editor: Aristophanes of Byzantium edited the tragedians Athens lent and never got back."
+    },
+    {
+      "from": "col-pergamum",
+      "to": "num-pergamum",
+      "why": "The rivalry has a number: Pergamum's 200,000 is the Collecting ring's competitor priced in the Numbers ring."
+    },
+    {
+      "from": "col-antony",
+      "to": "num-pergamum",
+      "why": "The gift's figure is the rival's census: Plutarch's 200,000 does duty in both rings, doubted in both."
+    },
+    {
+      "from": "col-editions",
+      "to": "lib-homer",
+      "why": "The royal editions culminate in Homer: the ekdosis program and the Homer project are one enterprise seen from two rings."
+    },
+    {
+      "from": "col-copying",
+      "to": "myt-survived",
+      "why": "The copying floor is the survival network: what the Collecting ring describes as growth, the Legend ring credits with the rescue."
+    },
+    {
+      "from": "lib-pinakes",
+      "to": "num-catalogue",
+      "why": "The catalogue is a number too: the Pinakes' 120 books are the Numbers ring's one anchored figure."
+    },
+    {
+      "from": "lib-pinakes",
+      "to": "myt-catalogue",
+      "why": "The catalogue's loss is the legend's second death: Callimachus' index, lost, is why the absence cannot be enumerated."
+    },
+    {
+      "from": "lib-aristarchus",
+      "to": "fir-purge",
+      "why": "The greatest librarian is the purge's most famous exile: Aristarchus' flight to Cyprus is 145 BC in one biography."
+    },
+    {
+      "from": "lib-dionysius",
+      "to": "fir-purge",
+      "why": "The textbook is a diaspora artifact: Dionysius' career begins where the purge scattered his master's school."
+    },
+    {
+      "from": "lib-eratosthenes",
+      "to": "lib-circle",
+      "why": "The librarian was the network's address: Archimedes sent the Method to Eratosthenes, and the circle point is the correspondence made visible."
+    },
+    {
+      "from": "lib-zenodotus",
+      "to": "lib-homer",
+      "why": "The first editor opens the project the ring closes with Aristarchus: Zenodotus' obelos is the Homer project's first mark."
+    },
+    {
+      "from": "num-tzetzes",
+      "to": "ser-daughter",
+      "why": "Tzetzes prices the daughter: his 42,800 is the Serapeum collection's only figure, and it is twelve centuries late."
+    },
+    {
+      "from": "num-epiphanius",
+      "to": "ser-daughter",
+      "why": "Epiphanius is the daughter's other witness: the bishop who counted 54,800 also records the second library's existence."
+    },
+    {
+      "from": "num-gellius",
+      "to": "fir-caesar",
+      "why": "Gellius welds the total to the fire: his 700,000 'all burned' is the Losses ring's central exhibit of compression."
+    },
+    {
+      "from": "num-seneca",
+      "to": "fir-sources",
+      "why": "Seneca's figure is one voice in the quarrel: the Losses ring seats him beside Plutarch, Dio, and Orosius."
+    },
+    {
+      "from": "ser-391",
+      "to": "myt-single",
+      "why": "The temple's fall is the myth's second candidate fire: 391 supplies the single burning with its Christian villain."
+    },
+    {
+      "from": "ser-hypatia",
+      "to": "myt-sagan",
+      "why": "Hypatia's murder is the myth's closing scene: Sagan's telling fused her death to a library she never served."
+    },
+    {
+      "from": "ser-theon",
+      "to": "myt-school",
+      "why": "Theon's school is the survival the Legend ring traces: the last Mouseion member's household taught on for a century."
+    },
+    {
+      "from": "fir-omar",
+      "to": "myt-career",
+      "why": "The bath-house story's career is the legend's bibliography: Bar-Hebraeus to Gibbon to the lecture hall."
+    },
+    {
+      "from": "fir-caesar",
+      "to": "myt-single",
+      "why": "Caesar's fire is the myth's first candidate: the single burning's favourite villain is a dock fire in a civil war."
+    },
+    {
+      "from": "myt-archaeology",
+      "to": "fnd-brucheion",
+      "why": "The drowned quarter is the founded quarter: archaeology searches the Brucheion the Foundation ring describes."
+    },
+    {
+      "from": "myt-bibliotheca",
+      "to": "ser-site",
+      "why": "Two modern sites face each other across the harbor city: the new library on the corniche, the old temple's hill behind it."
+    },
+    {
+      "from": "num-survival",
+      "to": "myt-survived",
+      "why": "The few percent and the network are the same fact from two sides: survival was copying, and copying was partial."
+    },
+    {
+      "from": "fnd-city",
+      "to": "fir-caesar",
+      "why": "The founded city is the burned waterfront: Caesar's fire belongs to the harbor Alexander's city was built around."
+    },
+    {
+      "from": "fnd-mouseion",
+      "to": "lib-list",
+      "why": "The shrine is the roster's institution: the papyrus list names the heads of the house Strabo described."
+    },
+    {
+      "from": "fnd-mouseion",
+      "to": "ser-theon",
+      "why": "The Mouseion's last named member stands in the Serapeum ring: Theon's membership is the institution's final entry."
+    },
+    {
+      "from": "fnd-ptolemy1",
+      "to": "col-agents",
+      "why": "The founder's dynasty ran the buying: the agents' purse was Ptolemaic from the first king onward."
+    },
+    {
+      "from": "fnd-birdcoop",
+      "to": "lib-circle",
+      "why": "The satire's targets were the wider circle: Timon's pensioners are the republic of letters, mocked at its dinner table."
+    },
+    {
+      "from": "fnd-priest",
+      "to": "ser-theon",
+      "why": "The priest-headed institution enrolls its last member: Theon's name closes the roll the priest presided over."
+    },
+    {
+      "from": "fnd-strabo",
+      "to": "fnd-mouseion",
+      "why": "The describer and the described: Strabo's floor plan is the Mouseion point's primary text, filed beside it."
+    },
+    {
+      "from": "col-agents",
+      "to": "col-pergamum",
+      "why": "The buying was a race: the agents' standing orders make sense only against Pergamum's competing purse."
+    },
+    {
+      "from": "col-forgeries",
+      "to": "num-nocensus",
+      "why": "Forged titles corrupt the census that never was: the Numbers ring's uncertainty begins at the acquisitions desk."
+    },
+    {
+      "from": "col-scroll",
+      "to": "num-survival",
+      "why": "The roll's fragility is the fraction's mechanism: papyrus perishes, and the survival rate is its biography."
+    },
+    {
+      "from": "col-trade",
+      "to": "myt-school",
+      "why": "The book city's schools are the survivors: Alexandria's teaching trade is what the Legend ring shows outliving the palace."
+    },
+    {
+      "from": "col-trade",
+      "to": "ser-theon",
+      "why": "Theon's Alexandria was the book city in late age: the trade point and the last member describe one continuous culture."
+    },
+    {
+      "from": "lib-list",
+      "to": "myt-catalogue",
+      "why": "Two paper survivals by fragment: the librarians' roster, like the Pinakes, reaches us torn — and both are load-bearing."
+    },
+    {
+      "from": "lib-callimachus",
+      "to": "num-catalogue",
+      "why": "The cataloguer is the anchored number: Callimachus' own point and the 120-book figure are the man and his measure."
+    },
+    {
+      "from": "lib-apollonius",
+      "to": "fnd-prestige",
+      "why": "The epic was prestige in verse: the Argonautica is the court's cultural claim performed, not just shelved."
+    },
+    {
+      "from": "lib-didymus",
+      "to": "fir-decline",
+      "why": "The compiler works at the thinning's edge: Didymus' age is where the golden scholarship turns to preservation."
+    },
+    {
+      "from": "lib-dionysius",
+      "to": "myt-school",
+      "why": "The grammar taught the afterlife: Dionysius' textbook is the school-that-outlived-the-library in portable form."
+    },
+    {
+      "from": "num-scrolls",
+      "to": "fir-decline",
+      "why": "The roll-to-codex cull is the conversion's dark side: what was not re-copied into the new format died in the old."
+    },
+    {
+      "from": "num-nocensus",
+      "to": "fir-sources",
+      "why": "No census is what the quarrel looks like: four literary figures for one fire, because no accountant's figure exists."
+    },
+    {
+      "from": "num-nocensus",
+      "to": "myt-single",
+      "why": "Inflated totals are the myth's raw material: the single burning needs a number worth mourning, and literature supplied it."
+    },
+    {
+      "from": "ser-god",
+      "to": "fnd-prestige",
+      "why": "Serapis was statecraft in theology: the designed god and the universal library are one dynasty's two instruments."
+    },
+    {
+      "from": "ser-temple",
+      "to": "myt-archaeology",
+      "why": "The temple is what the spade actually found: archaeology recovered the Serapeum's stones where the Library left none."
+    },
+    {
+      "from": "ser-image",
+      "to": "myt-single",
+      "why": "The statue's fall is the myth's picture for 391: a documented image-destruction, misread ever since as a book-burning."
+    },
+    {
+      "from": "ser-olympius",
+      "to": "myt-school",
+      "why": "The temple's defender was the school's man: Olympius belongs to the teaching tradition that outlived his fortress."
+    },
+    {
+      "from": "ser-books391",
+      "to": "fir-verdict",
+      "why": "The silence of 391 is a premise of the verdict: attrition is what remains when no source will certify a bonfire."
+    },
+    {
+      "from": "ser-site",
+      "to": "fnd-city",
+      "why": "The site stands in the founded city: modern Alexandria overlays both the temple hill and Alexander's grid."
+    },
+    {
+      "from": "fir-standing",
+      "to": "num-gellius",
+      "why": "The consensus exists to answer a compression: Gellius' 'all burned' is the claim the standing point weighs and declines."
+    },
+    {
+      "from": "fir-decline",
+      "to": "num-survival",
+      "why": "The format cull is the fraction's engine: the few percent who survived are those the copyists carried across the format change."
+    },
+    {
+      "from": "fir-verdict",
+      "to": "myt-open",
+      "why": "The verdict leaves the questions standing: attrition is proven, but its details are the Legend ring's open list."
+    },
+    {
+      "from": "myt-open",
+      "to": "lib-list",
+      "why": "The roster's tears are open questions too: the papyrus list's lacunae belong on the same list as the missing shelves."
+    },
+    {
+      "from": "myt-metaphor",
+      "to": "fnd-prestige",
+      "why": "The metaphor is prestige's final form: the dynasty bought a name for Alexandria, and the name outlasted the dynasty by two millennia."
+    },
+    {
+      "from": "fnd-ptolemy1",
+      "to": "fnd-founding",
+      "why": "The founder’s claim, argued: Blum’s case gives the first king the institute and the second the expansion."
+    },
+    {
+      "from": "fnd-ptolemy2",
+      "to": "fnd-founding",
+      "why": "The second claim on the same honour: the Aristeas letter sets the founding in Philadelphus’ reign."
+    },
+    {
+      "from": "fnd-founding",
+      "to": "fnd-demetrius",
+      "why": "The adviser belongs to the disputed founding: Demetrius’ role is one of the scraps the two-king argument is built from."
+    },
+    {
+      "from": "fnd-city",
+      "to": "fnd-pharos",
+      "why": "The city’s two faces to the sea: the harbour Alexander founded, and the tower his successors lit above it."
+    },
+    {
+      "from": "fnd-pharos",
+      "to": "myt-archaeology",
+      "why": "Stone survives where papyrus cannot: the lighthouse has a footprint and a successor citadel; the Library has neither."
+    },
+    {
+      "from": "fnd-brucheion",
+      "to": "fnd-sema",
+      "why": "One quarter, two treasures: the Sema stood in the palace district the tradition fills with shelves."
+    },
+    {
+      "from": "fnd-sema",
+      "to": "fir-aurelian",
+      "why": "The tomb’s vanishing and the quarter’s ruin are one event at two speeds: Aurelian’s war ends the record of both."
+    },
+    {
+      "from": "fnd-mouseion",
+      "to": "fnd-greekonly",
+      "why": "The shrine’s boundary: the Mouseion’s universality was Greek, and the point states what that excluded."
+    },
+    {
+      "from": "fnd-greekonly",
+      "to": "col-septuagint",
+      "why": "Translation is the boundary-crossing: the Septuagint is how a foreign scripture entered a Greek collection."
+    },
+    {
+      "from": "fnd-greekonly",
+      "to": "num-scrolls",
+      "why": "The counts count Greeks: every figure in the Numbers ring enumerates rolls in one language’s literature."
+    },
+    {
+      "from": "col-scroll",
+      "to": "col-papyrus",
+      "why": "The roll is a material before it is a unit: papyrus’ lifespan is the conversion’s hidden term."
+    },
+    {
+      "from": "col-papyrus",
+      "to": "fir-decline",
+      "why": "Perishability is decline’s mechanism: a grass library dies of any pause in recopying, no arson required."
+    },
+    {
+      "from": "col-agents",
+      "to": "col-booktrade",
+      "why": "The agents worked a market: the book trade point describes the dealers, workshops, and prices behind the royal purse."
+    },
+    {
+      "from": "col-booktrade",
+      "to": "num-shelf",
+      "why": "Scribal capacity bounds the census: the trade’s finite output is the logistics argument’s first premise."
+    },
+    {
+      "from": "lib-aristophanes",
+      "to": "lib-eidographus",
+      "why": "Master to classifier: the Eidographus succeeded Aristophanes and sorted the lyric poets his predecessor edited."
+    },
+    {
+      "from": "lib-eidographus",
+      "to": "lib-aristarchus",
+      "why": "Taxonomy before criticism: the Classifier’s genres are the shelves Aristarchus’ commentaries filled."
+    },
+    {
+      "from": "lib-aristarchus",
+      "to": "lib-cydas",
+      "why": "The Grammarian’s chair, inherited by a guardsman: Cydas’ appointment is 145 BC read as a personnel file."
+    },
+    {
+      "from": "lib-cydas",
+      "to": "fir-purge",
+      "why": "The spear-bearer is the purge’s signature: the office survived the scholars it was created for."
+    },
+    {
+      "from": "fir-purge",
+      "to": "lib-ammonius",
+      "why": "The purge had a remainder: Ammonius stayed, and the school the purge meant to scatter taught on under him."
+    },
+    {
+      "from": "lib-ammonius",
+      "to": "lib-didymus",
+      "why": "The school’s line runs to the compiler: Ammonius’ staying is the first link in the chain that ends in Didymus’ digests."
+    },
+    {
+      "from": "lib-zenodotus",
+      "to": "lib-tutors",
+      "why": "The first librarian’s second job: Zenodotus taught the royal children, and the point generalises the pattern."
+    },
+    {
+      "from": "lib-tutors",
+      "to": "fir-purge",
+      "why": "Proximity to power is the purge’s target list: tutors fall with factions, and 145 BC collected the debt."
+    },
+    {
+      "from": "lib-list",
+      "to": "lib-listdoubt",
+      "why": "The roster audited: the challenge point reads the papyrus whole and asks whether the list is a list."
+    },
+    {
+      "from": "lib-listdoubt",
+      "to": "myt-open",
+      "why": "A doubted roster joins the open file: the succession’s uncertainty belongs on the same list as the missing shelves."
+    },
+    {
+      "from": "lib-apollonius",
+      "to": "lib-apollonius-debate",
+      "why": "The poet’s place is the witnesses’ quarrel: papyrus against Suda, with the Eidographus between them."
+    },
+    {
+      "from": "num-modern",
+      "to": "num-shelf",
+      "why": "The deflation, mechanised: Bagnall’s smaller library rests on the logistics this point runs."
+    },
+    {
+      "from": "num-shelf",
+      "to": "num-nocensus",
+      "why": "Impossible buildings are literary numbers: the logistics argument lands on the ring’s methodological point."
+    },
+    {
+      "from": "ser-daughter",
+      "to": "ser-tertullian",
+      "why": "The daughter, attested: Tertullian’s passing sentence is her earliest businesslike witness."
+    },
+    {
+      "from": "ser-tertullian",
+      "to": "ser-books391",
+      "why": "On display in 197, silent in 391: Tertullian’s exhibition is what makes the later silence a question."
+    },
+    {
+      "from": "ser-olympius",
+      "to": "ser-road",
+      "why": "The barricade had a cause: the road point paves the provocation and riot that put Olympius in the temple."
+    },
+    {
+      "from": "ser-road",
+      "to": "ser-391",
+      "why": "Sentence, then execution: the rescript settlement is why 391 was policy and not riot."
+    },
+    {
+      "from": "ser-road",
+      "to": "ser-theophilus",
+      "why": "The road’s engineer: Theophilus’ provocation and career frame the demolition he obtained."
+    },
+    {
+      "from": "ser-391",
+      "to": "ser-eunapius",
+      "why": "The demolition’s other witness: Eunapius laments what Rufinus celebrates, and neither mentions books."
+    },
+    {
+      "from": "ser-eunapius",
+      "to": "ser-books391",
+      "why": "The lament’s silence is the point’s evidence: the pagan mourner’s catalogue of losses has no scrolls in it."
+    },
+    {
+      "from": "num-gellius",
+      "to": "ser-ammianus",
+      "why": "The figure’s strangest carrier: Ammianus repeats the 700,000 and houses it in the Serapeum."
+    },
+    {
+      "from": "ser-ammianus",
+      "to": "ser-daughter",
+      "why": "The conflation needs the daughter: Ammianus’ error is only possible because two collections existed to be fused."
+    },
+    {
+      "from": "ser-theophilus",
+      "to": "ser-hypatia",
+      "why": "Uncle to nephew: Theophilus raised Cyril, and the feud that killed Hypatia was Cyril’s inheritance of his uncle’s city."
+    },
+    {
+      "from": "fir-caesar",
+      "to": "fir-caesarsilence",
+      "why": "The event’s first witness is its author: Caesar’s narrative omits the library his fire is blamed for."
+    },
+    {
+      "from": "fir-caesarsilence",
+      "to": "fir-sources",
+      "why": "Silence, then voices: the quarrel of the later sources is measured against the commander’s quiet."
+    },
+    {
+      "from": "lib-didymus",
+      "to": "fir-didymus",
+      "why": "The man becomes the evidence: Didymus’ workload is the Losses ring’s argument for a surviving collection."
+    },
+    {
+      "from": "fir-didymus",
+      "to": "fir-after",
+      "why": "An inference beside the attestations: the compiler’s shelves corroborate what Strabo and Claudius document."
+    },
+    {
+      "from": "fir-caracalla",
+      "to": "fir-palmyra",
+      "why": "Audit, then occupation: the commons’ abolition precedes the Palmyrene seizure by two generations."
+    },
+    {
+      "from": "fir-palmyra",
+      "to": "fir-aurelian",
+      "why": "The siege explains the ruin: Aurelian was retaking a defended capital, not punishing a suburb."
+    },
+    {
+      "from": "myt-sagan",
+      "to": "myt-agora",
+      "why": "The amplifier’s successor: television’s telling gives way to cinema’s, compression intact."
+    },
+    {
+      "from": "myt-agora",
+      "to": "ser-hypatia",
+      "why": "The film’s heroine is the record’s victim: Agora’s librarian-defender meets the Serapeum ring’s corrections."
+    },
+    {
+      "from": "num-survival",
+      "to": "myt-lostworks",
+      "why": "The fraction has a shopping list: the legend itemises what the percentage distributes."
+    },
+    {
+      "from": "myt-lostworks",
+      "to": "myt-single",
+      "why": "Itemised grief demands a single address: the lost-works list is the single burning’s emotional engine."
+    },
+    {
+      "from": "myt-metaphor",
+      "to": "myt-digital",
+      "why": "The metaphor migrates: Alexandria’s newest fires are lapsed formats and dead links."
+    },
+    {
+      "from": "fir-decline",
+      "to": "myt-digital",
+      "why": "Attrition, rhymed: the codex change that culled the rolls is the digital record’s own mechanism."
+    }
+  ],
+  "patches": [],
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "DbmEhekUidYKiMvx69xgWAUssjzrtMfjJDzqVCf/qZayBKIuBDrrntbQPGGhwRRsDfN2iKkmW93FxmBGZICfCA=="
+  },
+  "genesis_sha256": "ef7d30641d3e057bee3f9ad1865ecf49a2215548f41b1d227368c6fd4f3ed0d2"
+}
