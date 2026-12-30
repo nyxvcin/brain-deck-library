@@ -1,0 +1,2815 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "7afe39aa-4295-4507-bbb3-4a8902509af8",
+  "title": "The Weather",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "Primary and official sources named point by point throughout: WMO World Weather & Climate Extremes Archive; NOAA/NWS and National Climate Extremes Committee records; NHC tropical cyclone reports; Environment and Climate Change Canada",
+      "Primary papers named per point (Christian et al. 2003; Albrecht et al. 2016; Sanders & Gyakum 1980; Bjerknes & Solberg 1922; Richardson 1922; Charney, Fjørtoft & von Neumann 1950; Lorenz 1963; Bauer, Thorpe & Brunet 2015; Sherwood & Huber 2010; Vecellio et al. 2022; Lam et al. 2023; El Fadli et al. 2013)",
+      "Standard syntheses: Wallace & Hobbs, Atmospheric Science; the WMO International Cloud Atlas; Met Office and NWS educational references"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the subject: official archives and primary papers named per point, standard texts for mechanism and history. Contested items carry their status openly (a record, a limit, or an attribution that the literature argues about is filed as contested, with the rival figures named; unknowns are filed as open lacunae). No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "G5dwHfJXahL9W2LfsywHW0tYpR1GNdIjLOTtBG1ppT3tVrPwNaOfjZYq0SlBbJZJH8XG/BvrS72GRS+hdZEMCQ=="
+  },
+  "preamble": "This brain is an invitation to look up. Inside it you will find the whole machinery of the sky, told as one connected story: what air is and how it is stacked; why it moves in belts, rivers, and fronts; how its water becomes cloud, rain, hail, and snow; how storms are born, spin, and die; how people learned first to read the sky by eye and rhyme, then to measure it, and finally to compute it; what the verified extremes of weather are — and which famous records did not survive checking; and where, at the end, weather hands over to climate, and knowledge hands over to honest uncertainty. Every point can be read alone, but the sphere is the argument: one sky, one system, endlessly turning. Start anywhere. The weather will meet you there.",
+  "core": {
+    "id": "core",
+    "title": "The sky is a heat engine with water in it",
+    "text": "All weather is one machine doing one thing: moving heat from where the Sun delivers too much of it to where it delivers too little, and using water as its working fluid on the way. Sunlight falls hardest on the tropics; the air answers by rising there and sinking in the subtropics, by blowing in great belts and rivers, by carrying evaporated ocean inland and dropping it as rain, by spinning up storms that are, every one of them, chimneys for surplus heat. Add a spinning planet to bend the flows, mountains to trip them, and a gas that condenses — water, the only common substance that is solid, liquid, and vapour at the temperatures of Earth’s surface — and the result is everything in this sphere: the named clouds and the unnamed ones, the fronts, the hurricanes, the blizzards, the records, and the forecasts. Weather is not a list of phenomena. It is a single circulation, seen from inside, one day at a time."
+  },
+  "rings": [
+    {
+      "id": "sky",
+      "name": "THE SKY ITSELF"
+    },
+    {
+      "id": "motion",
+      "name": "AIR IN MOTION"
+    },
+    {
+      "id": "water",
+      "name": "WATER IN THE SKY"
+    },
+    {
+      "id": "clouds",
+      "name": "CLOUDS AND THEIR NAMES"
+    },
+    {
+      "id": "fronts",
+      "name": "FRONTS AND THE WEATHER MAP"
+    },
+    {
+      "id": "storms",
+      "name": "SUMMER STORMS"
+    },
+    {
+      "id": "spinning",
+      "name": "THE GREAT SPINNING STORMS"
+    },
+    {
+      "id": "winter",
+      "name": "WINTER’S ARSENAL"
+    },
+    {
+      "id": "reading",
+      "name": "READING THE SKY"
+    },
+    {
+      "id": "machine",
+      "name": "THE FORECAST MACHINE"
+    },
+    {
+      "id": "records",
+      "name": "THE RECORD BOOK"
+    },
+    {
+      "id": "climate",
+      "name": "WEATHER IS NOT CLIMATE"
+    }
+  ],
+  "memories": [
+    {
+      "id": "air-recipe",
+      "ring": "sky",
+      "title": "The recipe of air",
+      "text": "Dry air is a fixed mixture almost everywhere on Earth: about 78 per cent nitrogen, 21 per cent oxygen, just under 1 per cent argon, and a trace of carbon dioxide — roughly 425 parts per million in the mid-2020s and climbing. Everything else is garnish: neon, helium, methane, and the one ingredient that refuses to stay fixed, water vapour, which swings from nearly nothing over cold deserts to about 4 per cent of the air in a steamy jungle. That single variable ingredient is what makes weather: the recipe’s constant gases never change, but the water comes and goes, and in its coming and going rides every cloud, storm, and drought.",
+      "status": "settled",
+      "sources": [
+        "NOAA Global Monitoring Laboratory, global CO₂ trend (mid-2020s values)",
+        "Standard atmospheric composition tables (U.S. Standard Atmosphere, 1976)"
+      ]
+    },
+    {
+      "id": "five-layers",
+      "ring": "sky",
+      "title": "Five layers, one blanket",
+      "text": "The atmosphere is stacked in layers named by how temperature behaves in each. The troposphere, from the ground to roughly 9 kilometres over the poles and 17 over the equator, cools with height. Above it the stratosphere, to about 50 kilometres, warms with height because ozone drinks in ultraviolet sunlight. The mesosphere, to about 85 kilometres, cools again to the coldest temperatures in the air. The thermosphere above it heats fiercely under raw solar radiation and hosts the aurora; and the exosphere thins away into space, its fastest atoms escaping the planet entirely. The boundaries are real but soft — weather mostly ignores the upper floors, and the upper floors mostly ignore weather.",
+      "status": "settled",
+      "sources": [
+        "U.S. Standard Atmosphere (1976); NASA and Met Office educational references on atmospheric structure"
+      ]
+    },
+    {
+      "id": "weather-floor",
+      "ring": "sky",
+      "title": "The weather floor",
+      "text": "Almost everything this brain describes happens in the troposphere, the lowest layer. It holds roughly three-quarters of the atmosphere’s mass and nearly all of its water vapour, and it is heated mainly from below — the ground absorbs sunlight and warms the air touching it, which is why temperature falls as you climb, at an average rate near 6.5 °C per kilometre. Warm air at the bottom and cold air above is an unstable arrangement, and the atmosphere spends its life overturning to fix it: thermals, clouds, storms. Weather is the sound of the lowest layer forever trying to settle down and never quite managing.",
+      "status": "settled",
+      "sources": [
+        "Met Office and NOAA educational references on the troposphere and the environmental lapse rate"
+      ]
+    },
+    {
+      "id": "tropopause-ceiling",
+      "ring": "sky",
+      "title": "The ceiling of weather",
+      "text": "The troposphere ends at the tropopause, the level where temperature stops falling with height. It acts as a lid: rising storm air spreads out flat against it, which is why great thunderheads wear anvils. The lid is not level — it stands near 17 kilometres over the equator and only about 9 over the poles, and it steps and folds where the jet streams run. Almost no weather crosses it. The stratosphere above is so stable and dry that a thunderstorm’s overshooting top, punching briefly through the lid, is an event forecasters note by name.",
+      "status": "settled",
+      "sources": [
+        "WMO and Met Office references on the tropopause"
+      ]
+    },
+    {
+      "id": "pressure-weight",
+      "ring": "sky",
+      "title": "The weight of the sky",
+      "text": "Air has weight, and a column of it above every square metre of sea-level ground weighs about ten tonnes. The whole atmosphere masses some 5.5 quadrillion tons, and its pressure at sea level averages 1,013.25 hectopascals — 29.92 inches of mercury — the standard the world’s barometers are graded against. Pressure is simply that weight, measured. When a forecaster says pressure is falling, the column overhead has literally grown lighter: air is leaving the neighbourhood faster than it arrives, and the sky below the deficit usually fills the gap by rising — and rising air is where clouds come from.",
+      "status": "settled",
+      "sources": [
+        "U.S. Standard Atmosphere (1976): sea-level pressure 1,013.25 hPa; total atmospheric mass ≈ 5.15 × 10¹⁸ kg"
+      ]
+    },
+    {
+      "id": "pressure-falls",
+      "ring": "sky",
+      "title": "Thinner by the kilometre",
+      "text": "Pressure halves roughly every 5.5 kilometres of climb, because each step up leaves half the remaining air below. At the summit of Everest the pressure is about a third of its sea-level value, and the air holds a third as much oxygen per breath — the mountain’s cruelty is arithmetic. Pilots, mountaineers, and forecasters all read pressure as a proxy for height: an altimeter is a barometer with a height scale painted on it, and the atmosphere’s own weather maps are drawn not at fixed heights but on fixed pressure surfaces, following the sky’s own layering.",
+      "status": "settled",
+      "sources": [
+        "Standard atmosphere tables; Everest summit pressure ≈ 33.7 kPa (measured values, 1980s–2020s expeditions)"
+      ]
+    },
+    {
+      "id": "ozone-shield",
+      "ring": "sky",
+      "title": "The shield in the stratosphere",
+      "text": "Between about 15 and 35 kilometres up, sunlight builds a diffuse layer of ozone — three-atom oxygen — out of the ordinary two-atom kind. The layer is thin enough that, compressed to sea-level pressure, it would make a film only about three millimetres thick, yet it absorbs most of the Sun’s ultraviolet-B and nearly all ultraviolet-C, the wavelengths that shred DNA. It also warms the stratosphere from above, giving that layer its upside-down temperature profile and its glassy stability. The ozone layer is measured in Dobson units, named for the Oxford physicist whose spectrometers first tracked it; a typical column reads near three hundred.",
+      "status": "settled",
+      "sources": [
+        "NASA Ozone Watch; WMO Scientific Assessment of Ozone Depletion"
+      ]
+    },
+    {
+      "id": "mesosphere-cold",
+      "ring": "sky",
+      "title": "The cold middle",
+      "text": "The mesosphere is the atmosphere’s neglected middle child: too high for aircraft and weather balloons, too low for orbiting satellites, it is the least directly measured layer. What is known is striking. It is the coldest region of the air, averaging near −85 °C and dipping lower over the summer pole. Meteors burn up in it. And at its top, near 83 kilometres, the highest clouds on Earth form — noctilucent clouds, veils of ice on meteor dust that shine after sunset. The layer science can barely touch holds the sky’s coldest air and its most ghostly clouds.",
+      "status": "settled",
+      "sources": [
+        "NASA and Met Office references on the mesosphere"
+      ]
+    },
+    {
+      "id": "aurora",
+      "ring": "sky",
+      "title": "Lights in the thin air",
+      "text": "Auroras burn in the thermosphere, roughly a hundred to three hundred kilometres up, where the air is thinner than any laboratory vacuum yet still thick enough to glow. Charged particles funnelled by Earth’s magnetic field strike oxygen and nitrogen atoms and knock them into excited states; the colours are the atoms settling back down — green from oxygen at lower heights, red from oxygen higher up, purple and blue from nitrogen. The display is space weather, not weather: it belongs to the Sun’s storms, not ours. But it shares this brain’s moral — the sky is one connected system, and its highest floors are not empty.",
+      "status": "settled",
+      "sources": [
+        "NOAA Space Weather Prediction Center, aurora references"
+      ]
+    },
+    {
+      "id": "karman-line",
+      "ring": "sky",
+      "title": "Where the sky ends",
+      "text": "There is no edge where the atmosphere stops; it simply thins. The boundary used in law and record-keeping is the Kármán line, one hundred kilometres up, named for the aerodynamicist Theodore von Kármán, who calculated that around that height an aircraft would have to fly at orbital speed for its wings to hold it up — beyond it, you are a spacecraft whether you planned to be or not. The United States has sometimes used fifty miles instead. The atmosphere itself ignores both lines: wisps of exosphere reach thousands of kilometres out, past the Moon’s orbit in the faintest sense. Every border drawn in the sky is a human convenience laid over a gradient.",
+      "status": "settled",
+      "sources": [
+        "Fédération Aéronautique Internationale, Kármán line definition"
+      ]
+    },
+    {
+      "id": "highs-and-lows",
+      "ring": "motion",
+      "title": "Highs and lows",
+      "text": "The weather map’s two great citizens are highs and lows — regions where the air column weighs slightly more or less than its surroundings. In a high, air gently sinks, warms as it sinks, and dries: skies clear, winds slacken, and in winter the clear nights invite frost. In a low, air converges and rises, cooling as it climbs until its water condenses: cloud, wind, and rain follow. Neither is a thing so much as a behaviour — a slow-motion fountain or drain in the air — yet these two behaviours, drifting eastward across the map, write most of the weather most people ever meet.",
+      "status": "settled",
+      "sources": [
+        "Met Office and NWS educational references on pressure systems"
+      ]
+    },
+    {
+      "id": "pressure-gradient",
+      "ring": "motion",
+      "title": "Why the wind blows",
+      "text": "Wind begins as bookkeeping. Air under higher pressure pushes toward lower pressure, and the tighter the pressure changes over distance — the closer the isobars crowd on the map — the harder the push. Left alone, air would flow straight downhill on the pressure map. It is not left alone: the spinning Earth bends the flow, friction near the ground drags it, and the result aloft is a curious compromise — winds that blow not across the isobars but along them, circling the highs and lows like water round a drain that never empties.",
+      "status": "settled",
+      "sources": [
+        "Standard dynamical meteorology (geostrophic balance), as in Wallace & Hobbs, Atmospheric Science"
+      ]
+    },
+    {
+      "id": "coriolis",
+      "ring": "motion",
+      "title": "The bend in the wind",
+      "text": "Because Earth rotates, moving air appears to curve: to the right in the northern hemisphere, to the left in the southern. This is the Coriolis effect, and it is why hurricanes spin anticlockwise north of the equator and clockwise south of it, and why no hurricane forms within a few degrees of the equator, where the effect fades to nothing. Scale is everything. The effect rules ocean currents and artillery shells, but it is far too weak to choose the swirl of a draining sink — a claim repeated in textbooks for a century and false at bathtub scale, where the basin’s shape and the water’s last stir decide. The honest version is grander: a planetary spin, written into every storm on Earth.",
+      "status": "settled",
+      "sources": [
+        "Standard references on the Coriolis effect; the sink claim examined and dismissed in Shapiro’s 1962 Nature bathtub experiment and successors"
+      ]
+    },
+    {
+      "id": "three-cells",
+      "ring": "motion",
+      "title": "The great wind belts",
+      "text": "Sunlight falls hardest on the equator, and the air answers with a planetary circulation. Warm equatorial air rises, flows poleward aloft, sinks near thirty degrees latitude, and returns along the surface as the trade winds. A second, weaker cell and a third, polar cell complete the pattern in each hemisphere, and between the cells sit the famous belts sailors named: the doldrums at the equator, calm and squally; the horse latitudes near thirty degrees, calm and dry, where the world’s great deserts lie under the sinking air; and the roaring westerlies of the mid-latitudes, which carry most inhabited continents their weather from the west.",
+      "status": "settled",
+      "sources": [
+        "Standard climatology of the general circulation (Hadley, Ferrel, and polar cells)"
+      ]
+    },
+    {
+      "id": "trade-winds",
+      "ring": "motion",
+      "title": "The winds that were a road",
+      "text": "The trade winds blow with metronome steadiness from the northeast in the northern hemisphere and the southeast in the southern, converging toward the equator. Their name is older than the commerce they later served: “trade” once meant a regular track or course, and these are the winds that keep to their track. Sailing routes were built on them — out from Europe down the trades, home again on the westerlies — and the pattern still organises the tropics: moisture carried thousands of kilometres on the trades feeds the rain belts where the two wind systems meet.",
+      "status": "settled",
+      "sources": [
+        "Oxford English Dictionary on “trade wind” (trade = course, path); standard climatology"
+      ]
+    },
+    {
+      "id": "itcz",
+      "ring": "motion",
+      "title": "The wandering rain belt",
+      "text": "Where the trade winds of the two hemispheres meet, air converges, rises, and rains: the Intertropical Convergence Zone, a ragged band of towering cloud and thunderstorm that girdles the planet. It is not pinned to the equator. It follows the Sun’s seasonal tilt, swinging north in the northern summer and south in the southern, dragging the rainy seasons of the tropics behind it. Sailors dreaded its calms and squalls as the doldrums. Farmers from India to West Africa still time their years by its arrival and retreat — the monsoons are, in large part, this belt coming ashore.",
+      "status": "settled",
+      "sources": [
+        "Standard tropical climatology; NOAA references on the ITCZ"
+      ]
+    },
+    {
+      "id": "monsoon",
+      "ring": "motion",
+      "title": "The season that turns",
+      "text": "Monsoon comes from mausim, Arabic for “season”, and a monsoon is a wind that keeps an appointment with the calendar. Land heats faster than ocean; in summer the great landmasses draw air in from the sea, and where that sea air is forced to rise — against coasts, hills, or the convergence belt — it unloads rain on a continental scale. India receives about three-quarters of its year’s rain from the southwest monsoon of June to September. In winter the flow reverses, land to sea, and the dry season takes its turn. Half of humanity eats by this rhythm, which is why a late or weak monsoon is not weather news but history.",
+      "status": "settled",
+      "sources": [
+        "India Meteorological Department, monsoon rainfall statistics (June–September ≈ 75 per cent of annual total)"
+      ]
+    },
+    {
+      "id": "jet-stream",
+      "ring": "motion",
+      "title": "Rivers in the ceiling",
+      "text": "At the tropopause, where the troposphere ends, run narrow rivers of wind that can exceed three hundred kilometres an hour: the jet streams. The subtropical jet sits near thirty degrees latitude; the polar-front jet wanders the mid-latitudes, coiling with the weather below. Japanese meteorologist Wasaburo Oishi measured the high winds in the 1920s and published in Esperanto, and the world ignored him; a generation later, American bombers over Japan found themselves standing still or flung backward by winds no briefing had mentioned. Today every long flight is planned around the jets — eastbound rides them, westbound dodges them — and every forecaster watches them, because the surface weather organises itself beneath their bends.",
+      "status": "settled",
+      "sources": [
+        "Histories of the jet stream’s discovery (Oishi, 1920s; U.S. Army Air Forces experience, 1944); Met Office jet stream references"
+      ]
+    },
+    {
+      "id": "rossby-waves",
+      "ring": "motion",
+      "title": "Waves that can stop",
+      "text": "The polar jet meanders north and south in great slow waves, named for Carl-Gustaf Rossby, who explained them in 1939. Ridges of the wave bring warm air poleward; troughs spill cold air toward the tropics; and the whole pattern usually drifts east, dealing out weather as it goes. Sometimes a wave stalls — a blocking pattern — and then the weather underneath stops changing too: a ridge parked for weeks is a heatwave or a drought; a trough that will not move is a flood. The great stationary waves are the atmosphere’s memory, the closest thing weather has to a grudge.",
+      "status": "settled",
+      "sources": [
+        "Rossby (1939) and standard treatments of blocking"
+      ]
+    },
+    {
+      "id": "sea-breeze",
+      "ring": "motion",
+      "title": "The daily tide of air",
+      "text": "On a sunny coast the atmosphere runs a small, punctual circulation of its own. Land warms faster than water; by afternoon the air over the beach is rising, and cooler sea air slides in to replace it — the sea breeze, arriving like a front in miniature, sometimes dropping the temperature several degrees in minutes. At night the machinery reverses, feebly, as the land cools below the sea. Sea breezes draw the sharpest line in everyday weather: stand on the shore at three in the afternoon and you can feel the exact seam where two air masses meet, no satellite required.",
+      "status": "settled",
+      "sources": [
+        "Standard mesoscale meteorology"
+      ]
+    },
+    {
+      "id": "mountain-winds",
+      "ring": "motion",
+      "title": "Winds that climb and pour",
+      "text": "Slopes have their own weather clock. By day, sun-warmed slopes heat the air touching them and it slides uphill — the valley breeze. By night the slope air cools, grows dense, and pours downhill like slow water — the katabatic wind, which in Antarctica, draining off a continent of ice, becomes some of the most relentless wind on Earth. Where air is forced over a range and descends the far side, it arrives compressed, warm, and dry: the foehn of the Alps, the chinook of the Rockies, winds famous for eating snowfields in hours and for the headaches and moods folklore assigns them.",
+      "status": "settled",
+      "sources": [
+        "Standard mesoscale meteorology; foehn and katabatic wind references"
+      ]
+    },
+    {
+      "id": "chinook",
+      "ring": "motion",
+      "title": "The snow-eater",
+      "text": "The chinook is the warm downslope wind of the Rockies’ eastern front, named with a First Nations word the settlers translated as “snow-eater”. Air that crossed the mountains wet rises, rains out its moisture, then descends the lee side and warms by compression at nearly a degree per hundred metres — arriving hot, dry, and fast. Snow does not melt under a chinook so much as vanish, sublimating and melting together; a foot of snow can disappear in a day, and the temperature swings it drives are the most violent ever recorded anywhere, as the record book in this brain attests.",
+      "status": "settled",
+      "sources": [
+        "NWS and Environment Canada references on chinook winds"
+      ]
+    },
+    {
+      "id": "santa-ana",
+      "ring": "motion",
+      "title": "Winds off the desert",
+      "text": "Southern California’s Santa Ana winds are the chinook’s dangerous cousins. When high pressure sits over the Great Basin, air drains toward the coast, funnelling through mountain passes and canyons, warming and drying as it descends until its humidity can fall below ten per cent. The winds arrive hot in autumn, exactly when the hills are driest, and they turn small fires into firestorms: most of California’s catastrophic wildfires have run before a Santa Ana. It is a wind defined not by speed alone but by what it carries — desert dryness, delivered to a coast full of sparks.",
+      "status": "settled",
+      "sources": [
+        "NWS references on Santa Ana winds and fire weather"
+      ]
+    },
+    {
+      "id": "beaufort",
+      "ring": "motion",
+      "title": "Judging wind by its works",
+      "text": "In 1805 Francis Beaufort, an Irish hydrographer in the Royal Navy, wrote a scale that measured wind without an instrument: judge it by what it does. Smoke rises vertically; leaves rustle; whole trees sway; slates fly. His thirteen steps, from calm to hurricane, were written for sailing warships and keyed to the sails a frigate could carry, yet the scale proved so durable that it survived the ships: it was adopted internationally, extended with measured speeds, and is still broadcast in British shipping forecasts. The Beaufort scale endures because it describes wind the way people meet it — not as a number, but as a force doing things to the world.",
+      "status": "settled",
+      "sources": [
+        "Met Office history of the Beaufort scale (devised 1805, standardised internationally in the twentieth century)"
+      ]
+    },
+    {
+      "id": "invisible-ocean",
+      "ring": "water",
+      "title": "The invisible ocean",
+      "text": "At any moment the whole atmosphere holds about 12,900 cubic kilometres of water — if it all fell at once it would cover the Earth just 25 millimetres deep, one inch of rain for the entire planet. Yet about forty times that much water passes through the sky each year, because the store turns over fast: a water molecule spends, on average, about nine days in the air between evaporation and rain. Weather lives in that turnover. A drought is not an empty sky but a stalled circulation; a flood is the nine-day river arriving all at once over one watershed.",
+      "status": "settled",
+      "sources": [
+        "NASA Earth Observatory, The Water Cycle (atmospheric store 12,900 km³; ~495,000 km³ cycled per year; residence ≈ 9 days)"
+      ]
+    },
+    {
+      "id": "clausius",
+      "ring": "water",
+      "title": "The seven-per-cent rule",
+      "text": "Warm air can hold exponentially more water vapour than cold air. The governing relation, the Clausius–Clapeyron equation, works out to roughly seven per cent more capacity for every degree Celsius of warming — the air’s thirst about doubles for every ten degrees. This single rule quietly organises the weather map: tropical air arrives loaded, polar air arrives wrung dry, and a summer thunderstorm, fed on air holding several times the water of a winter one, rains harder by simple arithmetic. It is also the rule that loads the dice for heavier downpours in a warming world — the atmosphere’s bucket is measurably bigger than it was.",
+      "status": "settled",
+      "sources": [
+        "Clausius–Clapeyron relation; standard atmospheric thermodynamics (≈7 per cent per °C near surface temperatures)"
+      ]
+    },
+    {
+      "id": "humidity-measures",
+      "ring": "water",
+      "title": "Two humidities",
+      "text": "“Humidity” in everyday speech mixes two different quantities. Absolute humidity is the actual mass of water in a volume of air. Relative humidity — the percentage in forecasts — is that amount measured against the most the air could hold at its current temperature, and so it changes with temperature even when no water comes or goes: the same air reads damp at dawn and dry by noon simply because the noon air could hold more. This is why relative humidity misleads. The dew point, the temperature at which the air would saturate, tracks the water itself, and experienced forecasters read it the way doctors read blood pressure.",
+      "status": "settled",
+      "sources": [
+        "Standard meteorological definitions (WMO)"
+      ]
+    },
+    {
+      "id": "dew-point",
+      "ring": "water",
+      "title": "The honest number",
+      "text": "Cool a parcel of air and at some temperature its water begins to condense — on grass as dew, on dust as cloud. That temperature is the dew point, and unlike relative humidity it does not flatter or deceive: it changes only when water actually enters or leaves the air. A dew point in the high teens Celsius feels muggy; past about 21 °C the air feels oppressive, because sweat stops evaporating efficiently. In winter a falling dew point promises hard frost. One number, honestly reporting how much water the sky is carrying, does more forecasting work than any other single figure on the chart.",
+      "status": "settled",
+      "sources": [
+        "Standard meteorological definitions; NWS references on dew point and comfort"
+      ]
+    },
+    {
+      "id": "condensation-seeds",
+      "ring": "water",
+      "title": "Rain needs dust",
+      "text": "Pure water vapour in perfectly clean air is strangely reluctant to condense: droplets must start somewhere, and a lone cluster of water molecules is too small to survive. The sky solves this with seeds — condensation nuclei, microscopic particles of sea salt, dust, smoke, and sulphur compounds, present in every breath of outdoor air. Vapour condenses onto them readily, and every cloud droplet in the sky has a speck of the Earth’s surface at its heart. A raindrop is, in the most literal sense, dust that got wet. Pollution can overseed a cloud, making many small droplets where fewer large ones would have rained — one of the subtler ways human activity touches the weather.",
+      "status": "settled",
+      "sources": [
+        "Standard cloud physics (condensation nuclei; Twomey effect on droplet numbers)"
+      ]
+    },
+    {
+      "id": "rain-making",
+      "ring": "water",
+      "title": "Two roads to rain",
+      "text": "Cloud droplets are a hundredth of a millimetre across and fall at about a centimetre a second — effectively, they float. To rain, a droplet must grow a millionfold, and nature has two ways. In warm clouds, droplets collide and merge as they jostle, the big eating the small until one is heavy enough to fall. In cold clouds — most rain outside the tropics — the Bergeron process rules: supercooled droplets and ice crystals coexist, vapour migrates from droplet to crystal, and the crystals grow into snowflakes that fall and melt on the way down. Most rain that has ever soaked a temperate field began, a few kilometres up, as snow.",
+      "status": "settled",
+      "sources": [
+        "Standard cloud physics (collision–coalescence; Wegener–Bergeron–Findeisen process)"
+      ]
+    },
+    {
+      "id": "raindrop-shape",
+      "ring": "water",
+      "title": "Not a teardrop",
+      "text": "The classic raindrop shape — round below, pointed above — exists only in logos. A falling drop is shaped by the air it falls through: small drops stay nearly spherical; larger ones flatten on the underside into something like a hamburger bun or a tiny parachute; and beyond about five millimetres across the aerodynamic strain tears a drop apart, which is why raindrops have a maximum size no matter how hard it rains. The hardest downpour is not made of bigger drops but of more of them. High-speed photography settled the question a century ago; the teardrop survives because it is prettier than the truth.",
+      "status": "settled",
+      "sources": [
+        "Laboratory and photographic studies of drop shape (Pruppacher & Beard); NASA educational references"
+      ]
+    },
+    {
+      "id": "fog-kinds",
+      "ring": "water",
+      "title": "Clouds at ground level",
+      "text": "Fog is a cloud that forms at the surface, and it comes in kinds a walker can learn to read. Radiation fog pools in valleys on clear, calm nights, when the ground radiates its heat to space and chills the air above it to the dew point — it burns off from the edges as the Sun climbs. Advection fog is imported: warm, moist air sliding over a cold surface, as when Pacific air crosses the cold California Current and arrives in San Francisco as a grey tide. Steam fog wisps off warm water on cold autumn mornings. All fogs are one event — air cooled to saturation — wearing the local geography.",
+      "status": "settled",
+      "sources": [
+        "Standard meteorological classification of fog types"
+      ]
+    },
+    {
+      "id": "dew-and-frost",
+      "ring": "water",
+      "title": "Dew, frost, and the still night",
+      "text": "On clear, calm nights the ground loses heat to the sky faster than the air can replace it, and surfaces cool below the air around them. If a surface reaches the dew point, water condenses on it as dew. If the dew point is below freezing, vapour deposits directly as frost — feathery ice crystals grown from air, molecule by molecule, into ferns and feathers on window glass. Gardeners learn the geography of it: frost pools in hollows where the chilled air drains and settles, while slopes a few metres higher escape. The coldest place in a field on a still night is always the bottom of the dip, and orchardists plant accordingly.",
+      "status": "settled",
+      "sources": [
+        "Standard boundary-layer meteorology"
+      ]
+    },
+    {
+      "id": "virga",
+      "ring": "water",
+      "title": "Rain that never lands",
+      "text": "Sometimes rain falls from a cloud and never reaches the ground. Streaks of precipitation that evaporate in dry air below the cloud base are called virga — Latin for “streak” — and they trail under clouds like jellyfish tentacles across desert skies. Virga is not merely decorative. The evaporation chills the air it falls through, and that chilled air can plunge to the ground as a dry microburst, a hammer of wind from a storm that never rained a drop on the people it hit. In dry country, much of the sky’s water budget is spent on rain that exists only in the falling.",
+      "status": "settled",
+      "sources": [
+        "Standard meteorological definitions; NWS references on virga and dry microbursts"
+      ]
+    },
+    {
+      "id": "petrichor",
+      "ring": "water",
+      "title": "The smell of rain",
+      "text": "The earthy scent that rises when rain falls on dry ground has a name: petrichor, coined in 1964 by two Australian scientists, Isabel Bear and Roderick Thomas, from Greek words for stone and the fluid in the veins of gods. Its chemistry is a collaboration — oils exuded by plants during dry spells, and geosmin, a compound made by soil bacteria and detectable by the human nose at a few parts per trillion, among the most sensitive detections we own. We may be tuned to it because for most of human history the smell of coming rain was survival information. The sky announces itself to the nose before the ear.",
+      "status": "settled",
+      "sources": [
+        "Bear & Thomas, “Nature of argillaceous odour”, Nature (1964) — the paper that coined petrichor"
+      ]
+    },
+    {
+      "id": "luke-howard",
+      "ring": "clouds",
+      "title": "The man who named the clouds",
+      "text": "Clouds had no scientific names until an amateur gave them some. In the winter of 1802–03, Luke Howard — a London manufacturing chemist and Quaker — presented a classification to a small scientific society: simple modifications (cirrus, stratus, cumulus), intermediate and compound forms, all named in Linnaean Latin and defined by how they change. The scheme stuck because it described behaviour, not just shape: clouds as processes, growing, merging, and dissolving through named stages. Goethe wrote poems in Howard’s honour; painters studied him; and Howard, in a second act, published the first study of the urban heat island. Every cloud name in this ring descends from his evenings with a notebook, watching the London sky.",
+      "status": "settled",
+      "sources": [
+        "Howard, “On the Modifications of Clouds” (presented 1802, published 1803); R. Hamblyn, The Invention of Clouds (2001)"
+      ]
+    },
+    {
+      "id": "ten-genera",
+      "ring": "clouds",
+      "title": "The ten genera",
+      "text": "The World Meteorological Organization’s cloud atlas organises the sky into ten genera, by height and form. High clouds, mostly ice: cirrus, cirrocumulus, cirrostratus. Middle clouds: altocumulus and altostratus. Low clouds: stratocumulus, stratus, and the rain-bearing nimbostratus. And two that grow vertically through all the storeys: cumulus, the heaped fair-weather cloud, and cumulonimbus, the thunderstorm. Every cloud in the sky is one of these ten, a mixture, or a named special case. The system is Howard’s, professionalised: three storeys, two climbers, and Latin throughout.",
+      "status": "settled",
+      "sources": [
+        "WMO International Cloud Atlas, genera classification"
+      ]
+    },
+    {
+      "id": "cirrus",
+      "ring": "clouds",
+      "title": "Mares’ tails",
+      "text": "Cirrus is the highest of the common clouds — wisps and streaks of ice crystals at six to twelve kilometres, where the air is forty below zero or colder. The crystals fall slowly and are drawn out by changing winds into the hooked streaks sailors called mares’ tails. Cirrus often arrives as the advance guard of a warm front, the first high veil thickening over a day or two into the grey of altostratus and then rain — which is why the old rhyme couples mares’ tails and mackerel scales (cirrocumulus) with weather coming. Of all the folklore in this brain, the cirrus sayings rest on the firmest physics.",
+      "status": "settled",
+      "sources": [
+        "WMO International Cloud Atlas; NWS cloud references"
+      ]
+    },
+    {
+      "id": "cumulus",
+      "ring": "clouds",
+      "title": "The fair-weather heap",
+      "text": "A cumulus is a visible bubble of rising air — a thermal, made manifest where its moisture condenses at a level so consistent that a field of cumulus shares one flat base, the cloud-base height written across the sky. On a fine morning they begin as wisps, grow into cauliflower heaps by afternoon, and dissolve toward evening as the ground cools. Each cloud is the top of a column of air rising a few metres per second, and gliders and eagles read them as maps of free lift. A cumulus that keeps growing past its siblings — towering, glaciating, sprouting an anvil — has stopped being fair weather and started being a storm.",
+      "status": "settled",
+      "sources": [
+        "WMO International Cloud Atlas; standard cloud physics"
+      ]
+    },
+    {
+      "id": "cloud-weight",
+      "ring": "clouds",
+      "title": "The weight of a cloud",
+      "text": "A cloud looks weightless and is anything but. The water in a typical small cumulus — droplets dispersed through a cubic kilometre or so of air — adds up, by atmospheric scientist Peggy LeMone’s widely used estimate, to roughly five hundred tonnes, the mass of about a hundred elephants. It floats because the mass is spread as droplets so small that their fall speed is about a centimetre a second, easily matched by the rising air inside the cloud, and because the cloudy air itself is buoyant. A thundercloud scales the trick up by orders of magnitude: a great storm is a mountain’s weight of water, held up by wind.",
+      "status": "settled",
+      "sources": [
+        "Estimate by M. LeMone (NCAR), reported by USGS educational pages"
+      ]
+    },
+    {
+      "id": "cumulonimbus",
+      "ring": "clouds",
+      "title": "The king of clouds",
+      "text": "Cumulonimbus is the only cloud that makes its own weather violent. A mature storm cloud rises ten to sixteen kilometres, flattening against the tropopause into an anvil that can spread hundreds of kilometres downwind. Inside it, updrafts stronger than a hurricane’s surface winds loft water above the freezing level again and again — the engine of hail — while the charge separation in its icy heart builds the voltages of lightning. One storm processes air by the cubic kilometre and rain by the millions of tonnes. Meteorologists grant it a respect the Latin does not quite carry: of the ten genera, this is the one that can kill you in four different ways before lunch.",
+      "status": "settled",
+      "sources": [
+        "WMO International Cloud Atlas; NSSL references on cumulonimbus"
+      ]
+    },
+    {
+      "id": "grey-sheets",
+      "ring": "clouds",
+      "title": "The grey sheets",
+      "text": "Not all rain clouds tower. Stratus is a layer cloud, a grey sheet that can cover a whole region and lower the day to a dim uniformity; its deeper, darker sibling nimbostratus is the cloud of steady, hours-long rain, the kind that soaks watersheds and fills reservoirs. These clouds form not by violent rising but by the gentle, widespread ascent of air along a front, or by cloud sinking to the ground as fog’s ceiling twin. They lack drama and deliver most of the temperate world’s water. A climate’s character is written less by its thunderstorms than by how many days a year it spends under the grey sheets.",
+      "status": "settled",
+      "sources": [
+        "WMO International Cloud Atlas"
+      ]
+    },
+    {
+      "id": "lenticular",
+      "ring": "clouds",
+      "title": "Clouds that stand still",
+      "text": "Over mountain ranges the air flows in waves, like water over stones in a stream, and at the crest of each invisible wave a lens-shaped cloud can form: a lenticular. The cloud appears motionless for hours while wind pours through it — air condenses entering the crest and evaporates leaving it, so the cloud is a standing pattern, not a travelling object, a waterfall’s white crest rendered in the sky. Stacked in layers they make the “pile of plates” that mountain photographers prize, and their smoothness warns pilots of the violent turbulence in the waves beneath. Few clouds teach the central lesson so cleanly: a cloud is a process, not a thing.",
+      "status": "settled",
+      "sources": [
+        "WMO International Cloud Atlas (altocumulus standing lenticularis)"
+      ]
+    },
+    {
+      "id": "mammatus",
+      "ring": "clouds",
+      "title": "Pouches under the anvil",
+      "text": "Under the anvils of great storms, and sometimes under other clouds, the sky can grow mammatus — smooth, pouch-like lobes hanging downward, named for the Latin for breast. They form as cold, cloud-laden air sinks in pockets into drier air below, evaporating at the edges and carving the boundary into udders. Lit by a low Sun they are among the most beautiful and most photographed of cloud sights, and folklore reads them as a promise of worse weather. The truth is nearly opposite: mammatus usually appear as a storm’s anvil spreads and decays — they are often the signature of a storm already spending itself.",
+      "status": "settled",
+      "sources": [
+        "WMO International Cloud Atlas; NWS references on mammatus"
+      ]
+    },
+    {
+      "id": "kelvin-helmholtz",
+      "ring": "clouds",
+      "title": "Breaking waves",
+      "text": "Rarely, for a few minutes, a cloud layer crests and breaks like surf: a row of perfect curls, the Kelvin–Helmholtz wave, named for the two physicists who worked out the instability that makes it. Where two layers of air slide past each other at different speeds, the boundary ripples, the ripples steepen, and — if moisture is present to make the motion visible — the sky briefly grows a line of breaking billows. Van Gogh’s Starry Night swirls are often compared to them. They vanish in minutes, which is why most people who have seen one have seen exactly one.",
+      "status": "settled",
+      "sources": [
+        "WMO International Cloud Atlas (fluctus)"
+      ]
+    },
+    {
+      "id": "noctilucent",
+      "ring": "clouds",
+      "title": "Clouds that shine at night",
+      "text": "The highest clouds on Earth form in the mesosphere, about 83 kilometres up, where a trace of water vapour freezes onto the dust of burned meteors. Noctilucent clouds are visible only in deep twilight: the ground below is dark, but the clouds are still sunlit, and they shine electric blue against the night. They were first reported in 1885, two years after Krakatoa’s eruption filled the upper air with dust and watchers — and they have grown more frequent and spread to lower latitudes in recent decades, a change some researchers read as a fingerprint of rising methane, which manufactures water vapour in the high atmosphere. The sky’s most delicate cloud may be one of its thermometers.",
+      "status": "settled",
+      "sources": [
+        "First reported 1885 (post-Krakatoa observations); NASA AIM mission references"
+      ]
+    },
+    {
+      "id": "nacreous",
+      "ring": "clouds",
+      "title": "Mother-of-pearl clouds",
+      "text": "In the polar winter stratosphere, fifteen to twenty-five kilometres up, the air can cool below −78 °C, and then nacreous clouds form — thin veils with the iridescent sheen of mother-of-pearl, glowing in twilight long after the ground is dark. They are beautiful and they are trouble. Their ice and acid particles give chlorine compounds a surface on which to convert into forms that destroy ozone when spring sunlight returns; the Antarctic ozone hole is partly written on these clouds. A cloud can be a chemical factory as well as a weather sign — the stratosphere’s loveliest sight is an accomplice in its most famous wound.",
+      "status": "settled",
+      "sources": [
+        "WMO and NASA references on polar stratospheric clouds and ozone chemistry"
+      ]
+    },
+    {
+      "id": "fronts-intro",
+      "ring": "fronts",
+      "title": "The Bergen school invents the front",
+      "text": "The weather map’s central idea — the front — was born in Bergen, Norway, during the First World War. Cut off from foreign weather data, Vilhelm Bjerknes and his young team, including his son Jacob, built a dense Norwegian observation network and read the map at a finer grain than anyone had. They saw that mid-latitude storms are born as waves on a boundary between polar and tropical air, and they named that boundary with the war’s own word: a front, like the battle lines then crossing Europe. The polar-front theory of 1919–1922 gave forecasters a life story for storms — birth, maturity, decay — that organises forecasting to this day.",
+      "status": "settled",
+      "sources": [
+        "Bjerknes & Solberg (1922), “Life cycle of cyclones and the polar front theory of atmospheric circulation”"
+      ]
+    },
+    {
+      "id": "air-masses",
+      "ring": "fronts",
+      "title": "Armies of air",
+      "text": "Air that lingers over a uniform surface takes on its character: cold and dry over the winter continent, warm and moist over a tropical sea. Such a body — an air mass — can sprawl over millions of square kilometres, carrying its birthplace’s temperature and humidity like an accent. Forecasters label them by source: continental polar, maritime tropical, and so on. Weather at any place is largely the story of which air mass is overhead and which is coming to replace it. Fronts are the contested borders where the replacement happens, and most of the map’s drama is border conflict.",
+      "status": "settled",
+      "sources": [
+        "Standard synoptic meteorology (air-mass classification after Bergeron)"
+      ]
+    },
+    {
+      "id": "cold-front",
+      "ring": "fronts",
+      "title": "The cold front’s wedge",
+      "text": "A cold front is the leading edge of advancing cold air, and because cold air is dense it behaves like a wedge, bulldozing the warm air ahead of it upward. The lift is abrupt and narrow: a line of towering cumulus, a burst of heavy rain or snow, a squall of wind, and then — within the hour — the front passes, the wind veers, the temperature drops, and the sky scrubs itself clean to a hard blue. Cold fronts are weather as event. In the American Plains their spring collisions with Gulf moisture build the squall lines and supercells of tornado season; in winter they arrive as the Arctic’s knock at the door.",
+      "status": "settled",
+      "sources": [
+        "Standard synoptic meteorology"
+      ]
+    },
+    {
+      "id": "warm-front",
+      "ring": "fronts",
+      "title": "The warm front’s long overture",
+      "text": "A warm front advances politely. Warm air, being lighter, cannot bulldoze the cold air in its path; instead it slides up and over it along a slope so gentle — about one in two hundred — that the ascent begins a thousand kilometres ahead of the surface front. The sky tells the story in sequence: cirrus, then a milky cirrostratus veil, then altostratus lowering the Sun to a watery disc, then nimbostratus and steady rain. A full day can pass between the first mares’ tails and the first raindrop. No forecast in the pre-instrument age was more reliable than this one, and it is written in the cloud ring of this brain, genus by genus.",
+      "status": "settled",
+      "sources": [
+        "Standard synoptic meteorology"
+      ]
+    },
+    {
+      "id": "stationary-occluded",
+      "ring": "fronts",
+      "title": "Stalled and spent fronts",
+      "text": "Two fates end a front’s career. A stationary front stops advancing — the opposing air masses reach a stalemate — and weather parks over the same counties for days: the classic recipe for floods, as wave after wave of storms rides the same boundary like trains on a track. An occluded front is a storm’s old age: the faster cold front overtakes the warm front, lifting the warm air entirely off the ground, and the cyclone, its fuel cut off, spins down and dies. Stalled fronts drown places; occluded fronts are storms dying on their feet. Both are on the map every week, and both are Bergen-school vocabulary.",
+      "status": "settled",
+      "sources": [
+        "Standard synoptic meteorology"
+      ]
+    },
+    {
+      "id": "cyclone-lifecycle",
+      "ring": "fronts",
+      "title": "The life of a storm",
+      "text": "The Norwegian model gives a mid-latitude cyclone a biography. It begins as a ripple — a wave on the polar front where cold and warm air slide past each other. The ripple deepens: pressure falls, winds circle, a cold front swings one way and a warm front the other, with a wedge of warm air between them. At maturity the storm is at its strongest, its fronts sweeping weather across a continent. Then the cold front, travelling faster, catches the warm front; the warm sector is pinched off the ground, the storm occludes, and over a day or two it fills and fades. Most of the rain that falls on the temperate world falls out of this one repeating story.",
+      "status": "settled",
+      "sources": [
+        "Bjerknes & Solberg (1922); standard synoptic meteorology"
+      ]
+    },
+    {
+      "id": "bomb-cyclone",
+      "ring": "fronts",
+      "title": "The bomb",
+      "text": "Some cyclones deepen explosively. In 1980, Sanders and Gyakum gave the phenomenon a name and a threshold — a fall in central pressure of about 24 hectopascals in 24 hours (scaled for latitude) — and the name they used in the title was “bomb”. A bombing cyclone is a storm feeding on an exceptional contrast: bitter continental air meeting a warm ocean current, with the jet stream overhead evacuating air and letting the surface pressure crater. The great nor’easters and the Atlantic’s worst winter storms are usually bombs. The violence is not in the wind alone but in the rate of becoming — a storm that builds itself faster than the coast can prepare.",
+      "status": "settled",
+      "sources": [
+        "Sanders & Gyakum, “Synoptic-dynamic climatology of the ‘bomb’”, Monthly Weather Review (1980)"
+      ]
+    },
+    {
+      "id": "noreaster",
+      "ring": "fronts",
+      "title": "The nor’easter",
+      "text": "The nor’easter is the East Coast of North America’s signature storm: a coastal low that deepens as it travels north, its winds driving onshore out of the northeast — hence the name — for a day or more. Cold continental air, warm Gulf Stream water just offshore, and an obliging jet stream give it everything a cyclone could want. The results are measured in feet of snow inland, hurricane-force gusts on the capes, and the sea itself pushed into the streets. The Storm of the Century in March 1993 — a nor’easter of continental reach — dropped snow from Alabama to Maine, spawned tornadoes in Florida, and remains the costliest winter storm in American records.",
+      "status": "settled",
+      "sources": [
+        "NWS references on nor’easters; NOAA assessment of the March 1993 Storm of the Century"
+      ]
+    },
+    {
+      "id": "atmospheric-river",
+      "ring": "fronts",
+      "title": "Rivers in the sky",
+      "text": "Most of the water vapour that travels from tropics to mid-latitudes does not diffuse; it flows, in long narrow corridors a few hundred kilometres wide and thousands long: atmospheric rivers. The term was coined in the 1990s, when satellite microwave eyes first mapped the sky’s moisture in full. A strong atmospheric river carries water vapour at a rate several times the flow of the Mississippi River, and when one makes landfall against a mountain coast — California’s Sierra, Norway’s fjells — it unloads in days what a season would normally bring. They are the tropics’ plumbing: beneficial reservoirs-fillers and flood-makers in the same event, sometimes the same week.",
+      "status": "settled",
+      "sources": [
+        "Zhu & Newell (1998) and subsequent atmospheric-river literature; NOAA references"
+      ]
+    },
+    {
+      "id": "dry-line",
+      "ring": "fronts",
+      "title": "The line you cannot see",
+      "text": "The American Plains own a boundary found almost nowhere else: the dry line, where moist Gulf air meets the dry air of the high plains. No temperature cliff marks it — the thermometer barely notices — but humidity falls off a ledge across a few kilometres, and the convergence along that ledge is a favourite birthplace for the world’s most violent thunderstorms. On spring afternoons the dry line sharpens, storms fire along it like matches along a scratch strip, and the supercells it breeds are the ones that make tornadoes. The most dangerous line on the weather map is drawn in water, not in heat.",
+      "status": "settled",
+      "sources": [
+        "NWS and SPC references on the dry line"
+      ]
+    },
+    {
+      "id": "squall-line",
+      "ring": "fronts",
+      "title": "The advance guard",
+      "text": "Ahead of a strong cold front, or outrunning it, storms often organise into a squall line — a solid or broken row of thunderstorms that can stretch for hundreds of kilometres and sweep a state in an afternoon. The line is self-propelling: rain-cooled air from the storms pools at the ground and undercuts warm air ahead, lifting it into the next cell, so the line manufactures its own advance. Its dangers are breadth and duration — straight-line winds over a whole region, embedded tornadoes spinning up without ceremony, and rain falling faster than the ground in its path can take it. Where a single storm is an incident, a squall line is a campaign.",
+      "status": "settled",
+      "sources": [
+        "NWS references on squall lines and mesoscale convective systems"
+      ]
+    },
+    {
+      "id": "thunderstorm-life",
+      "ring": "storms",
+      "title": "A storm in three acts",
+      "text": "An ordinary thunderstorm lives about as long as a play’s act — under an hour — and has the same three-part structure. In the cumulus stage, warm air rises through the young cloud and the storm is all updraft. In the mature stage, rain begins to fall, dragging air down with it; updraft and downdraft coexist, and the storm is at its most violent, with lightning, gusts, and its heaviest rain. In the dissipating stage, the downdraft wins, the rain chokes off the warm inflow, and the storm rains itself out into a harmless anvil. Some sixteen million thunderstorms are estimated to occur each year, about two thousand under way at any given moment — nearly all of them this small, brief, and self-limiting.",
+      "status": "settled",
+      "sources": [
+        "Standard thunderstorm life-cycle model (Byers & Braham, 1949); global storm frequency estimates after Brooks"
+      ]
+    },
+    {
+      "id": "supercell",
+      "ring": "storms",
+      "title": "The rotating storm",
+      "text": "A supercell is a thunderstorm with a rotating updraft — a mesocyclone miles wide turning inside the cloud. Rotation lets the storm ventilate itself: the updraft and downdraft no longer strangle each other, and the storm can live for hours, travelling hundreds of kilometres as a self-sustaining engine. Supercells are a small minority of thunderstorms, yet they produce the large majority of the world’s strongest tornadoes, the biggest hail, and the most damaging storm winds. Forecasters watch for their ingredients the way doctors watch for a fever pattern: wind shear, moisture, instability, and a trigger. When all four align over the Plains in May, the sky is loaded.",
+      "status": "settled",
+      "sources": [
+        "NSSL references on supercells and severe-weather ingredients"
+      ]
+    },
+    {
+      "id": "lightning-anatomy",
+      "ring": "storms",
+      "title": "How a storm makes lightning",
+      "text": "Inside a thundercloud, ice crystals and soft hail collide in the updraft millions of times, and the collisions strip charge: the lighter crystals tend to carry positive charge upward, the heavier pellets carry negative charge down, until the cloud is a battery with its terminals kilometres apart. When the voltage overwhelms the air’s insulation, a stepped leader gropes downward and a return stroke completes the circuit in a flash that heats its channel to roughly thirty thousand degrees — about five times the surface of the Sun. The thunder is the channel’s explosion, air expanding faster than sound. Most flashes never touch the ground at all: the storm spends most of its electricity on itself, cloud to cloud.",
+      "status": "settled",
+      "sources": [
+        "NASA and NWS references on lightning physics (channel temperature ≈ 30,000 K)"
+      ]
+    },
+    {
+      "id": "thunder",
+      "ring": "storms",
+      "title": "Counting the storm’s distance",
+      "text": "Light reaches you essentially instantly; sound dawdles at about 343 metres a second. The gap between flash and bang is therefore a rangefinder anyone can use: count the seconds and divide by three for kilometres, by five for miles. Thunder’s character carries information too — a sharp crack means a near, young channel; a long rolling rumble is a long channel sounding from its parts in succession, bent and echoed by the terrain and the air’s own layers. Thunder is rarely audible beyond about twenty-five kilometres, which is why a storm whose lightning is visible in silence has its own name in this brain: heat lightning is not a kind of lightning, only a distant storm with the sound turned off.",
+      "status": "settled",
+      "sources": [
+        "Standard acoustics of thunder; NWS references"
+      ]
+    },
+    {
+      "id": "flash-rate",
+      "ring": "storms",
+      "title": "Forty-four a second",
+      "text": "For most of the twentieth century, textbooks said lightning strikes Earth about a hundred times a second — an estimate built in 1925 from counts of thunder days. When satellites finally counted the flashes themselves, the number came down: the Optical Transient Detector’s five-year census, published by Christian and colleagues in 2003, found about 1.4 billion flashes a year, an average of forty-four per second, give or take five. The tropics do most of the work, land far more than ocean, and the Congo Basin and Lake Maracaibo are the planet’s twin capitals of the flash. The honest number is lower than the legend — and it was measured, not guessed.",
+      "status": "settled",
+      "sources": [
+        "Christian et al., “Global frequency and distribution of lightning as observed from space by the Optical Transient Detector”, JGR (2003)"
+      ]
+    },
+    {
+      "id": "catatumbo",
+      "ring": "storms",
+      "title": "The everlasting storm",
+      "text": "Where the Catatumbo River meets Lake Maracaibo in Venezuela, the geography conspires: warm lake water, and night winds draining off the Andes, collide over the same patch of marsh on roughly a hundred and forty to a hundred and sixty nights a year, and the storms fire for hours at a stretch, sometimes dozens of flashes a minute. A sixteen-year satellite census (Albrecht and colleagues, 2016) ranked the lake first on Earth for lightning density, about 233 flashes per square kilometre per year. Sailors once steered by it — the “Lighthouse of Maracaibo”, visible far at sea. It is the closest thing weather has to a permanent installation.",
+      "status": "settled",
+      "sources": [
+        "Albrecht et al., “Where are the lightning hotspots on Earth?”, Bulletin of the AMS (2016)"
+      ]
+    },
+    {
+      "id": "sprites",
+      "ring": "storms",
+      "title": "Lightning above the storm",
+      "text": "Thunderstorms also fire upward. Above the anvil, at heights of fifty to ninety kilometres, brief red flashes shaped like jellyfish or carrots sometimes bloom for a few milliseconds: sprites, predicted in theory, doubted for decades, and first caught on camera almost by accident in 1989. Blue jets grope upward from cloud tops; elves expand as rings at the edge of space. Together they are called transient luminous events, and they were invisible to science for as long as they were because they are fast, faint, and best seen from the side, far away, at night. Pilots reported them for generations and were politely disbelieved. The sky had a second storey of lightning, and it hid in plain sight.",
+      "status": "settled",
+      "sources": [
+        "Franz, Nemzek & Winckler (1990), first televised sprite image (1989); subsequent TLE literature"
+      ]
+    },
+    {
+      "id": "ball-lightning",
+      "ring": "storms",
+      "title": "The unexplained fireball",
+      "text": "For centuries, witnesses — often sober, sometimes scientific — have reported balls of light, centimetres to a metre across, drifting through rooms and aircraft cabins during thunderstorms, lasting seconds, and vanishing silently or with a bang. Ball lightning has been photographed rarely, reproduced in laboratories only in suggestive fragments, and explained by theories — vaporised silicon, plasma vortices, microwave cavities — none of which commands the field. It is filed here as what it is: a phenomenon with too many credible witnesses to dismiss and too little hard evidence to describe. The honest brain keeps a drawer for such things, labelled, dated, and open.",
+      "status": "open",
+      "sources": [
+        "Review literature on ball lightning reports and laboratory analogues; no accepted mechanism as of the mid-2020s"
+      ]
+    },
+    {
+      "id": "green-sky",
+      "ring": "storms",
+      "title": "The green sky question",
+      "text": "Before some severe storms the sky turns a sickly green. The observation is old and widely shared; the explanation is only partly settled. The leading account is optical bookkeeping: a deep, water-laden storm cloud lit by a low, reddened Sun can mix its blue-grey with yellow light to yield green, and the deeper the water and ice in the cloud, the stronger the effect — which is why green skies keep company with hail-bearing storms. What the green does not do, despite the folklore, is specifically promise a tornado. Filed open: the optics are plausible and partly modelled, the tornado link is not established, and the sky has not finished being measured.",
+      "status": "open",
+      "sources": [
+        "Bohren & Fraser (1993) on green thunderstorms; subsequent optical studies"
+      ]
+    },
+    {
+      "id": "hail-growth",
+      "ring": "storms",
+      "title": "The ice factory",
+      "text": "Hail is made by recycling. A small ice embryo, caught in a supercell’s updraft, rises through a region of supercooled droplets that freeze onto it; if it falls and is caught again, it adds another layer — the onion structure you can read in a cut stone, clear and milky layers recording wet and dry growth. The updraft is the stone’s scaffolding: only an updraft stronger than the stone’s fall speed can hold it up to grow, which is why the largest hail certifies the strongest storms. In the United States, hail of an inch across is the severe threshold; the record stones, in the record book, are the size of grapefruit and weigh near a kilogram.",
+      "status": "settled",
+      "sources": [
+        "Standard hail-growth physics; NWS severe-hail criterion (one inch, since 2010)"
+      ]
+    },
+    {
+      "id": "vivian-stone",
+      "ring": "storms",
+      "title": "The Vivian stone",
+      "text": "On 23 July 2010 a supercell crossed south-central South Dakota and dropped, near the town of Vivian, a hailstone that the National Weather Service measured at 8.0 inches in diameter, 18.625 inches around, and 1.9375 pounds — just under nine-tenths of a kilogram. It remains the heaviest and widest hailstone recovered in the United States, certified by NOAA’s National Climate Extremes Committee, and it had already melted some before the measuring: the stone that struck the ground was bigger than the record. The world’s heaviest reported stones fell in Bangladesh in 1986, at just over a kilogram, in a storm that killed ninety-two people. Hail is the sky’s artillery, and its ammunition is ice.",
+      "status": "settled",
+      "sources": [
+        "NWS Aberdeen, record hail event report (2010); NOAA National Climate Extremes Committee records; WMO extremes archive for Gopalganj, Bangladesh (1986)"
+      ]
+    },
+    {
+      "id": "derecho",
+      "ring": "storms",
+      "title": "The straight-line hurricane",
+      "text": "A derecho is a squall line that refuses to die: a family of storms whose combined outflow produces a swath of damaging straight-line wind at least four hundred kilometres long, with gusts past ninety kilometres an hour along most of its path. The name — Spanish for “straight ahead” — was coined by an Iowa physics professor in 1888 to stand opposite the tornado’s twist. On 10 August 2020 a derecho crossed the American Midwest at highway speed for some 770 miles, with gusts estimated to 140 miles an hour in Iowa; it flattened corn by the millions of acres and did more than eleven billion dollars of damage, the costliest thunderstorm event in the nation’s history. No rotation, no name on a list — just wind, in a line, for a day.",
+      "status": "settled",
+      "sources": [
+        "NWS definition of a derecho; NOAA billion-dollar disaster assessment of the August 2020 Midwest derecho"
+      ]
+    },
+    {
+      "id": "downburst",
+      "ring": "storms",
+      "title": "The falling sky",
+      "text": "A downburst is a column of storm air that crashes to the ground and bursts outward in all directions, like water from a dropped bucket. Its focused form, the microburst, can pour down over a few kilometres with winds rivalling a tornado’s — and for years such damage was blamed on tornadoes, until Tetsuya Fujita, reading the starburst patterns of flattened trees after the 1974 Super Outbreak, proved the wind had come straight down. The discovery mattered most in the air: a plane crossing a microburst on landing meets a headwind, then nothing, then a tailwind, in seconds. After a microburst brought down Delta Flight 191 at Dallas in 1985, airports installed the radars and alarms that watch for the falling sky.",
+      "status": "settled",
+      "sources": [
+        "Fujita’s downburst research (1970s–80s); FAA and NTSB records on microbursts and Flight 191 (1985)"
+      ]
+    },
+    {
+      "id": "hurricane-engine",
+      "ring": "spinning",
+      "title": "The ocean-powered engine",
+      "text": "A hurricane is a heat engine that runs on warm seawater. It needs an ocean surface of at least about 26.5 °C, warmth extending tens of metres down; moist air; weak wind shear, so its tower is not beheaded; and enough planetary spin to organise the rotation — which is why hurricanes almost never form within about five degrees of the equator. (Almost: Typhoon Vamei spun up practically on the equator in 2001, the exception meteorologists cite to prove the rule.) Given its ingredients, the engine is self-fuelling: surface winds spiral inward, evaporation feeds the eyewall’s ascent, the latent heat released aloft lowers the surface pressure further, and the winds respond by blowing harder. It stops only when it runs over land or cold water — when someone pulls its plug.",
+      "status": "settled",
+      "sources": [
+        "NHC and standard tropical-meteorology references; Vamei (2001) case literature"
+      ]
+    },
+    {
+      "id": "eye-and-eyewall",
+      "ring": "spinning",
+      "title": "The calm at the centre",
+      "text": "A mature hurricane is built like a stadium. At the centre lies the eye, typically twenty to forty miles across: air there gently sinks, skies clear, and the sea below is a chaos of crossing waves under a dome of calm. Around it stands the eyewall, a ring of the storm’s tallest thunderstorms, where the winds are fastest and the rain heaviest. The contrast is the sharpest in meteorology: step a mile across the eyewall and you pass from the worst weather on Earth to a still, starlit afternoon. Birds are found trapped in eyes, carried hundreds of miles. The eye is not the storm being merciful; it is the engine’s chimney, and the calm is structural.",
+      "status": "settled",
+      "sources": [
+        "NHC references on hurricane structure"
+      ]
+    },
+    {
+      "id": "storm-surge",
+      "ring": "spinning",
+      "title": "The water that kills",
+      "text": "The hurricane’s wind gets the headlines; its water does the killing. Storm surge — the dome of seawater the storm’s winds and low pressure pile against the coast — is historically the deadliest element of a landfalling tropical cyclone. In 1970 the surge of the Bhola cyclone drowned a delta in what is now Bangladesh under metres of water. In 2005, Katrina’s surge reached about 27.8 feet at Pass Christian, Mississippi, the highest measured in the United States, and scoured the coast to the foundations. Surge is why evacuation maps are drawn by elevation, not by distance from the beach: the sea, briefly, relocates inland.",
+      "status": "settled",
+      "sources": [
+        "USGS and NHC post-storm assessments of Katrina (2005); Bhola cyclone (1970) literature"
+      ]
+    },
+    {
+      "id": "naming-storms",
+      "ring": "spinning",
+      "title": "Why storms have names",
+      "text": "Storms are named because numbers confuse and names stick — a warning about “Katrina” mobilises a coast as “the storm at 24 north, 85 west” never will. The eccentric Australian forecaster Clement Wragge was naming cyclones by the 1890s, sometimes after politicians he disliked. The United States used women’s names for Atlantic hurricanes from 1953, adding men’s names in the late 1970s. Today the World Meteorological Organization keeps six rotating lists per basin; a name is struck from the list forever when its storm has been deadly or costly enough that reuse would wound. The retired names — Katrina, Sandy, Haiyan — are the closest thing meteorology has to a memorial wall.",
+      "status": "settled",
+      "sources": [
+        "WMO tropical cyclone naming references; NHC history of storm naming"
+      ]
+    },
+    {
+      "id": "saffir-simpson",
+      "ring": "spinning",
+      "title": "Five categories of wind",
+      "text": "The Saffir–Simpson scale sorts hurricanes into five categories by sustained wind alone: Category 1 begins at 74 miles an hour, Category 5 at 157 and above, with no ceiling. Civil engineer Herbert Saffir drafted the damage descriptions in 1971; Weather Service director Robert Simpson added the storm-surge and pressure scales, though the modern scale, since 2010, rates wind only. The scale’s honesty is also its limit: it says nothing about a storm’s size, rainfall, or surge — the things that flood cities. Katrina made landfall as a Category 3 by wind and delivered a Category 5’s water. The number is a headline; the storm is the whole article.",
+      "status": "settled",
+      "sources": [
+        "NHC references on the Saffir–Simpson Hurricane Wind Scale"
+      ]
+    },
+    {
+      "id": "strongest-ever",
+      "ring": "spinning",
+      "title": "The strongest storm argument",
+      "text": "Ask for the strongest tropical cyclone on record and you get two answers, because there are two yardsticks. By central pressure, the record is Typhoon Tip of 1979: 870 hectopascals, measured by aircraft, in a storm so large its gale-force winds spanned about 2,220 kilometres. By sustained wind, the record is Hurricane Patricia of 2015: an estimated 215 miles an hour, with a pressure of 872 hectopascals — but Patricia’s peak came between reconnaissance flights and was estimated, not measured, and the NHC’s own report concedes she may have gone lower than Tip. The WMO’s archive also ties Patricia’s wind with Typhoon Nancy of 1961, a figure modern analysts consider too high. Filed contested, honestly: the title depends on the instrument, the era, and which number you trust.",
+      "status": "contested",
+      "sources": [
+        "NHC Tropical Cyclone Report on Patricia (2016); WMO extremes archive (Tip, 870 hPa, 1979)"
+      ]
+    },
+    {
+      "id": "galveston-1900",
+      "ring": "spinning",
+      "title": "Galveston, 1900",
+      "text": "On 8 September 1900 a hurricane came ashore at Galveston, Texas, a low island city that had been warned — inadequately — and had built no seawall. The storm surge swept the island; by morning, an estimated eight thousand people were dead, the deadliest natural disaster in American history, and whole neighbourhoods had been planed off to the sand. The Weather Bureau’s man on the scene, Isaac Cline, became the tragedy’s complicated face: he had publicly doubted that a great storm could strike the city. Galveston raised its entire grade by as much as seventeen feet and built its seawall, an act of municipal defiance almost as famous as the storm. The lesson the coast took was the surge’s: the water, not the wind, is the executioner.",
+      "status": "settled",
+      "sources": [
+        "NOAA and historical accounts of the Galveston hurricane of 1900 (death toll an estimate, commonly ~8,000)"
+      ]
+    },
+    {
+      "id": "bhola-1970",
+      "ring": "spinning",
+      "title": "Bhola, 1970",
+      "text": "The deadliest tropical cyclone of the modern record struck the Ganges Delta on 12 November 1970. The Bhola cyclone drove a storm surge estimated at ten metres over islands that barely rise above the sea, at night, in a region with almost no warning system worth the name. The death toll is an estimate — between three hundred thousand and half a million people — because no census of the drowned was ever possible. The botched relief response, run from a distant capital, became one of the grievances that carried East Pakistan to independence as Bangladesh within the year. A weather event, mishandled, redrew a map. No storm since has killed on Bhola’s scale, largely because Bangladesh spent the following decades building the shelters and warning networks that 1970 lacked.",
+      "status": "settled",
+      "sources": [
+        "Historical and meteorological literature on the Bhola cyclone (1970); death toll given as the standard estimated range"
+      ]
+    },
+    {
+      "id": "duckworth-flight",
+      "ring": "spinning",
+      "title": "The bet that founded a service",
+      "text": "On 27 July 1943, with a surprise hurricane cancelling classes at Bryan Army Air Field in Texas, Lieutenant Colonel Joseph Duckworth — on a bet, by the most repeated version of the story, or on a whim, by NOAA’s more cautious telling — took a single-engine AT-6 trainer and flew into the storm to prove it could be done. He found the eye, landed, and then flew back in with the base weather officer in the rear seat, taking notes. His superiors gave him a medal rather than a reprimand, and hurricane reconnaissance was born: aircraft have flown into storms ever since, and the data from those flights remain the gold standard against which satellite estimates are graded.",
+      "status": "settled",
+      "sources": [
+        "NOAA history of the first hurricane reconnaissance flight (1943)"
+      ]
+    },
+    {
+      "id": "hurricane-hunters",
+      "ring": "spinning",
+      "title": "Flying into the storm on purpose",
+      "text": "Two fleets do Duckworth’s work today: the U.S. Air Force Reserve’s 53rd Weather Reconnaissance Squadron and NOAA’s own aircraft, flying turboprops and jets into hurricanes at altitudes from a thousand feet to the stratosphere’s doorstep. Their core instrument is humble — the dropsonde, a small tube of sensors released into the eye that radios back temperature, humidity, pressure, and wind as it falls to the sea. A sonde splashing down in the eye gives the storm’s exact central pressure, the number that anchors every forecast and every record in this brain. Satellites see the storm’s face; the hunters take its pulse.",
+      "status": "settled",
+      "sources": [
+        "NOAA and U.S. Air Force Reserve (53rd WRS) references on hurricane reconnaissance"
+      ]
+    },
+    {
+      "id": "tornado-anatomy",
+      "ring": "spinning",
+      "title": "The tornado",
+      "text": "A tornado is a column of air rotating violently enough to matter — a vortex extending from a thunderstorm’s base to the ground, with winds that in the strongest cases exceed anything else in the atmosphere. Most tornadoes are brief and weak, a few dozen metres wide, gone in minutes; the distribution’s tail is monstrous. A tornado is rated not by its wind, which is almost never measured directly, but by the damage it leaves, read afterwards by survey teams like a text. Its forward speed, its width, and its parent storm decide its toll more than its peak gust: the wide, fast, rain-wrapped tornado at night is the killer, because no one sees it coming.",
+      "status": "settled",
+      "sources": [
+        "NWS and SPC references on tornado characteristics"
+      ]
+    },
+    {
+      "id": "tornado-genesis",
+      "ring": "spinning",
+      "title": "The last hundred metres",
+      "text": "A supercell’s mesocyclone explains rotation kilometres above the ground. What concentrates that rotation into a tornado at the surface — the role of the rear-flank downdraft, of friction, of tiny horizontal rolls of air tipped upright in the storm’s inflow — is still argued in the field’s journals, and mobile radars have watched tornadoes form from the ground up as often as from the cloud down. Filed open, precisely: forecasters can name the days and the counties where tornadoes are likely, sometimes a week ahead, and cannot yet say which storm, or which minute. The gap between the watch and the warning is this point, unresolved.",
+      "status": "open",
+      "sources": [
+        "VORTEX project literature; NSSL research summaries on tornadogenesis"
+      ]
+    },
+    {
+      "id": "fujita-scale",
+      "ring": "spinning",
+      "title": "Rating by wreckage",
+      "text": "Tetsuya Theodore Fujita, a Japanese-American meteorologist at the University of Chicago, introduced his tornado scale in 1971: six classes, F0 to F5, assigned by the damage a tornado leaves — because the wind itself almost never passes through an instrument. The Enhanced Fujita scale, adopted in the United States in 2007, rebuilt the damage indicators on engineering studies, with EF5 reserved for winds estimated above two hundred miles an hour. The scale’s quirk is famous among meteorologists: it rates what a tornado hit, not what it was. A monster over empty rangeland, breaking nothing, rates low. Fujita himself — “Mr. Tornado” — also mapped the downburst and flew over Hiroshima and Nagasaki’s damage as a young man; reading wreckage was his life’s method.",
+      "status": "settled",
+      "sources": [
+        "Fujita (1971); NWS references on the Enhanced Fujita scale (implemented 2007)"
+      ]
+    },
+    {
+      "id": "el-reno-rating",
+      "ring": "spinning",
+      "title": "The widest tornado is an EF3",
+      "text": "On 31 May 2013 the tornado that crossed near El Reno, Oklahoma, expanded to 2.6 miles wide — the widest ever documented. Mobile radars measured winds in its subvortices well into the EF5 range, yet its official rating is EF3, because the rating is assigned by damage, and the storm’s worst winds crossed open country, killing eight people — among them three storm researchers, the first ever lost to a tornado in the field — but striking few structures rated to testify. El Reno is the standing exhibit in every argument about the scale: a tornado can be among the most powerful ever observed and carry a middling number, because the scale grades the evidence, and the evidence is whatever the storm happened to hit.",
+      "status": "settled",
+      "sources": [
+        "NWS Norman damage survey and post-storm analyses of the El Reno tornado (2013)"
+      ]
+    },
+    {
+      "id": "tri-state",
+      "ring": "spinning",
+      "title": "The Tri-State Tornado",
+      "text": "On 18 March 1925 a tornado — or, some researchers argue, a family of them travelling as one — crossed Missouri, Illinois, and Indiana on a path about 219 miles long, at an average speed above sixty miles an hour, in an era with no warnings at all. It killed 695 people, still the deadliest single tornado in American records, more than four times the toll of any since 1950. Towns like Murphysboro were effectively erased. The Tri-State is the benchmark of the pre-warning age, and the reason the warning system exists: every tornado death toll since is measured against what the sky could do when nobody was told.",
+      "status": "settled",
+      "sources": [
+        "NOAA/SPC historical records on the Tri-State Tornado (1925); the single-vs-family question noted in the literature"
+      ]
+    },
+    {
+      "id": "super-outbreaks",
+      "ring": "spinning",
+      "title": "Days of hundreds",
+      "text": "Sometimes the atmosphere loads a whole region at once. On 3–4 April 1974, the Super Outbreak produced 148 tornadoes in twenty-four hours, including thirty rated F4 or F5, across thirteen states; 319 people died, and Fujita mapped the damage from the air. On 25–28 April 2011 the record was surpassed: 358 tornadoes in four days, more than two hundred of them on 27 April alone, with 324 deaths — the deadliest tornado period since warnings began, despite the warnings. The two outbreaks bookend the modern era’s lesson: forecasting can be excellent and the toll still terrible, when the storms are many, violent, and aimed at towns.",
+      "status": "settled",
+      "sources": [
+        "NOAA/SPC records on the 1974 and 2011 Super Outbreaks"
+      ]
+    },
+    {
+      "id": "alley-shifting",
+      "ring": "spinning",
+      "title": "The alley moves",
+      "text": "“Tornado Alley” — the Great Plains corridor of Texas, Oklahoma, and Kansas — is where the ingredients classically meet: Gulf moisture, dry desert air aloft, and the dry line between them. But the alley is drifting. A widely cited 2018 analysis by Gensini and Brooks found tornado activity decreasing over the Plains and increasing over the Mid-South — Mississippi, Alabama, Tennessee — a region of hills, trees, rain-wrapped storms, and many more mobile homes: more dangerous ground, storm for storm, than the open Plains. The atmosphere is redrawing the risk map faster than the culture that named the alley.",
+      "status": "settled",
+      "sources": [
+        "Gensini & Brooks, “Spatial trends in United States tornado frequency”, npj Climate and Atmospheric Science (2018)"
+      ]
+    },
+    {
+      "id": "small-whirls",
+      "ring": "spinning",
+      "title": "The lesser whirls",
+      "text": "Not every whirl is a tornado. Dust devils are fair-weather vortices, spun up from sun-baked ground on calm afternoons, harmless cousins that can nonetheless toss a tent or a trampoline. Waterspouts come in two kinds: the fair-weather sort, built from the water up under growing cumulus, and the tornadic sort, which is simply a tornado that happens to be over water and deserves every respect. Steam devils curl off warm lakes in cold air; fire whirls rise from wildfires and can reach genuine tornado strength, as one did in the Carr Fire at Redding, California, in 2018, with winds estimated at 143 miles an hour. The atmosphere spins at every scale it is offered, from a dust mote’s dance to a hurricane.",
+      "status": "settled",
+      "sources": [
+        "NWS references on dust devils and waterspouts; NWS survey of the Redding fire whirl (2018)"
+      ]
+    },
+    {
+      "id": "blizzard-definition",
+      "ring": "winter",
+      "title": "What a blizzard legally is",
+      "text": "A blizzard is not a snowfall amount; it is a wind and visibility condition. The U.S. National Weather Service defines it as sustained winds or frequent gusts of at least 35 miles an hour, with falling or blowing snow reducing visibility below a quarter of a mile, for at least three hours. A storm can drop two feet of snow in calm air and not be a blizzard; a ground blizzard, with no new snow at all, can white out a highway under a blue sky by re-lifting yesterday’s fall. The definition is a safety instrument, not a poetry licence: it marks the conditions in which travel becomes impossible and exposure kills in minutes.",
+      "status": "settled",
+      "sources": [
+        "National Weather Service definition of a blizzard"
+      ]
+    },
+    {
+      "id": "great-blizzard-1888",
+      "ring": "winter",
+      "title": "The Great Blizzard of 1888",
+      "text": "Winter 1888 gave America two catastrophes with the same name. In January, the Children’s Blizzard swept the Plains. In March, the Great Blizzard buried the Northeast: a coastal storm stalled, dropped forty to fifty inches of snow on parts of New York and New England, drove it into drifts to the second storey, and killed more than four hundred people. Telegraph and rail lines — the era’s nervous system — failed together; in New York City the paralysis became the standing argument for putting transit underground, and the subway age followed within a generation. The storm remains the benchmark American blizzard: not the most snow ever, but the most consequential collision of snow with a modern city.",
+      "status": "settled",
+      "sources": [
+        "Historical accounts of the Great Blizzard of March 1888 (death toll commonly given as 400+)"
+      ]
+    },
+    {
+      "id": "childrens-blizzard",
+      "ring": "winter",
+      "title": "The Children’s Blizzard",
+      "text": "The morning of 12 January 1888 dawned mild across the northern Plains — mild enough that children walked to their one-room schools in light coats, and farmers went out to chores in shirtsleeves. By afternoon a cold front of rare violence had crossed the territory: temperature fell by tens of degrees in an hour, wind drove snow to a white darkness, and the storm caught its victims in the open, many of them children dismissed from school into the worst of it, trying to reach home. About 235 people died, most within sight of shelter. The storm is remembered under the schoolchildren’s name because it exploited the cruellest gap in weather: between the morning’s promise and the afternoon’s truth.",
+      "status": "settled",
+      "sources": [
+        "Historical accounts of the Schoolhouse (Children’s) Blizzard of 12 January 1888; death toll commonly ~235"
+      ]
+    },
+    {
+      "id": "freezing-rain",
+      "ring": "winter",
+      "title": "Rain that lands as ice",
+      "text": "Freezing rain is a trap built from layers. Snow falls from a cold cloud into a layer of above-freezing air aloft — the “warm nose” — and melts completely; then it falls through a shallow layer of subfreezing air at the ground too thin to refreeze it, arriving as supercooled water that freezes on contact with everything it touches: roads, wires, branches, aircraft wings. The result is not snow’s soft burden but a clear, dense glaze that grows on every surface, snapping trees and bringing down power lines by sheer accumulated weight. It is the most destructive form of winter precipitation per millimetre, and the hardest to travel in: a road can be a skating rink that looks merely wet.",
+      "status": "settled",
+      "sources": [
+        "Standard winter-weather meteorology; NWS references on freezing rain"
+      ]
+    },
+    {
+      "id": "ice-storm-1998",
+      "ring": "winter",
+      "title": "The ice storm of 1998",
+      "text": "In the first week of January 1998, a stalled pattern fed warm, moist air over a shallow dome of Arctic air across eastern Canada and the northeastern United States for five days. Freezing rain fell, and kept falling — in places a hundred millimetres of ice accumulated. Transmission towers crumpled in rows, tens of millions of trees were damaged, and millions of people lost power, some for more than a month, in the depth of a Canadian winter. Dozens died. The storm remains the standard against which ice storms are measured, and its lesson is about duration: a winter storm that will not move turns weather into siege.",
+      "status": "settled",
+      "sources": [
+        "Environment Canada and NOAA post-storm assessments of the January 1998 ice storm"
+      ]
+    },
+    {
+      "id": "lake-effect",
+      "ring": "winter",
+      "title": "The lake machine",
+      "text": "Downwind of the Great Lakes and other large lakes, winter has a local factory. Arctic air crossing open, relatively warm water loads itself with heat and moisture from below, then dumps it as snow where it reaches the far shore and is forced to rise. The result is absurdly local: bands a few miles wide delivering feet of snow under one street’s sky while the next town over sees sun. Buffalo and the Tug Hill Plateau of New York are its capitals; in November 2014 parts of the Buffalo area received about seven feet in a few days, while, within the band, thundersnow rattled — lightning inside a snowstorm, convection’s signature on winter. Lake-effect snow is weather at the scale of a single cloud street, and it humbles any forecast drawn on a coarse map.",
+      "status": "settled",
+      "sources": [
+        "NWS references on lake-effect snow; November 2014 Buffalo event assessments"
+      ]
+    },
+    {
+      "id": "thundersnow",
+      "ring": "winter",
+      "title": "Thundersnow",
+      "text": "Thunder in a snowstorm is rare enough that people remember the occasions for years. It requires what snow usually lacks: instability, air rising fast enough to build charge-separating ice collisions — in practice, intense lake-effect bands or the steep front of a bombing coastal storm. Snow muffles the sound, so thundersnow is often felt as much as heard, a low concussion in a white silence. Its presence is diagnostic: where there is thunder, the snowfall rates are extreme, often five to ten centimetres an hour. Winter’s quietest weather and its loudest share a sky more often than the textbooks suggest.",
+      "status": "settled",
+      "sources": [
+        "NWS references on thundersnow"
+      ]
+    },
+    {
+      "id": "snow-records",
+      "ring": "winter",
+      "title": "A day of six feet",
+      "text": "The United States’ twenty-four-hour snowfall record belongs to Silver Lake, Colorado, where 75.8 inches — nearly two metres — fell on 14–15 April 1921, at a mining camp over ten thousand feet up. The record has survived a formal challenge: a 1997 report of 77 inches at Montague, New York, was reviewed by NOAA’s extremes committee and rejected, because the measuring did not follow climatological practice — the record book guards its methods as jealously as its numbers. The greatest seasonal total is Mount Baker Ski Area’s 1,140 inches — ninety-five feet — in the winter of 1998–99, verified by the same committee and commonly cited as the world’s measured record for a season. Snow records are national-committee business; the WMO, notably, does not certify snowfall at all.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Climate Extremes Committee records (Silver Lake 1921; Mt. Baker 1998–99; Montague review, 1997)"
+      ]
+    },
+    {
+      "id": "snowflake",
+      "ring": "winter",
+      "title": "The snowflake men",
+      "text": "Snow crystals had two founding portraitists. In 1611 Johannes Kepler published a New Year’s essay on the six-cornered snowflake — the first scientific wondering at why snow is hexagonal, a question whose answer waited for atomic theory. In 1885 Wilson Bentley, a Vermont farmer, attached a microscope to a bellows camera and made the first photomicrograph of a snow crystal; over his life he photographed more than five thousand, and his plates are still the images the world pictures. Bentley popularised the claim that no two snowflakes are alike. The claim is the next point’s business; the photographs are beyond argument.",
+      "status": "settled",
+      "sources": [
+        "Kepler, De nive sexangula (1611); Smithsonian Institution archives of W. A. Bentley’s photomicrographs (from 1885)"
+      ]
+    },
+    {
+      "id": "two-alike",
+      "ring": "winter",
+      "title": "No two alike?",
+      "text": "“No two snowflakes are alike” is true in spirit and false as stated. For large, complex stellar crystals, the number of possible growth paths is so astronomical that duplicates are effectively impossible — Bentley’s claim, statistically, stands. But simple crystals are another matter: in 1988, cloud physicist Nancy Knight reported finding two nearly identical hollow-column crystals in samples collected over Wisconsin — twins, grown side by side in the same cloud. And in laboratories, crystals grown under controlled identical conditions can be made near-identical on purpose. Filed contested: the slogan survives as a statement about complexity, and fails as a law of nature. The honest sentence is longer: no two complicated snowflakes are alike, and the simple ones sometimes are.",
+      "status": "contested",
+      "sources": [
+        "Knight, “No two snowflakes are alike?”, Bulletin of the AMS (1988); laboratory crystal-growth studies"
+      ]
+    },
+    {
+      "id": "red-sky",
+      "ring": "reading",
+      "title": "Red sky at night",
+      "text": "“Red sky at night, shepherd’s delight; red sky in the morning, shepherd’s warning” is the most famous weather rhyme in English, and unusually for folklore, it has physics in it. In the mid-latitudes, weather mostly travels west to east. A red sunset means the western sky is clear enough for the low Sun to light the underside of cloud to the east — dry air is arriving from the west, and tomorrow rides in on it. A red sunrise reverses the geometry: the east is clear, the Sun is lighting cloud advancing from the west, and the good weather has already passed overhead. The rhyme fails in the tropics, where weather walks the other way, and it says nothing about amounts — but as a one-line summary of mid-latitude flow, it has earned its centuries.",
+      "status": "settled",
+      "sources": [
+        "Met Office and standard references on weather lore and mid-latitude flow"
+      ]
+    },
+    {
+      "id": "groundhog",
+      "ring": "reading",
+      "title": "The groundhog’s record",
+      "text": "Every 2 February, Punxsutawney Phil — the most famous of the forecasting groundhogs — is held up to predict six more weeks of winter or an early spring. His record has been audited, repeatedly, and it is not good: analyses by NOAA and by the long-running Stormfax almanac put his accuracy in the neighbourhood of a third — worse than a coin flip, in part because “six more weeks of winter” from early February is nearly a description of the calendar in Pennsylvania. Phil endures because the ritual is not really a forecast; it is a midwinter festival wearing a forecast’s clothes. Filed here as the control experiment of folklore: a prediction with a date, a method, and a score — and the score is the story.",
+      "status": "settled",
+      "sources": [
+        "NOAA and Stormfax accuracy analyses of Punxsutawney Phil’s predictions"
+      ]
+    },
+    {
+      "id": "woolly-bear",
+      "ring": "reading",
+      "title": "The woolly bear’s stripes",
+      "text": "The woolly bear caterpillar, larva of the Isabella tiger moth, wears a brown band between black ends, and folklore reads the band’s width as the coming winter’s severity. The claim was tested most charmingly by the American Museum of Natural History’s insect curator in the 1950s, who collected caterpillars, measured the bands, and published the results with good humour — the band width tracks the caterpillar’s age and the season just past, not the winter to come: a long autumn lets a caterpillar feed and moult more before hibernating, widening its brown. The caterpillar is a historian, not a prophet. It records the autumn it lived through, which is the most any of the animal forecasters manage.",
+      "status": "settled",
+      "sources": [
+        "C. Curran’s woolly-bear surveys (American Museum of Natural History, 1950s); entomological references"
+      ]
+    },
+    {
+      "id": "joint-aches",
+      "ring": "reading",
+      "title": "Aches and falling glass",
+      "text": "“My knee knows when it’s going to rain” is among the most widely believed of all weather claims, and among the hardest to settle. The proposed mechanism is plausible — falling pressure before a storm slightly changes the pressure balance in damaged joints — and some studies, including large analyses of medical visits on rainy days, find small associations between weather and joint or back pain; others, equally large, find none, and the effects shrink as the methods tighten. Filed contested, in both directions: the belief is not superstition, the mechanism is not fantasy, and the evidence, after a century of looking, is still too weak to grade. The honest brain leaves the knee where it found it — undecided, and interesting for exactly that reason.",
+      "status": "contested",
+      "sources": [
+        "Review literature on weather and musculoskeletal pain (including large null and small-positive studies)"
+      ]
+    },
+    {
+      "id": "torricelli",
+      "ring": "reading",
+      "title": "The bottom of an ocean of air",
+      "text": "In 1643, in Florence, Evangelista Torricelli filled a glass tube with mercury, inverted it into a basin, and watched the column fall to about seventy-six centimetres and stop, leaving a vacuum above it — the first ever made on purpose. His conclusion was the founding insight of meteorology: the mercury is held up by the weight of the air, and we live, in his words, submerged at the bottom of an ocean of air. The barometer was born as a philosophical instrument, and only later became a weather glass — but the insight was already the whole science in embryo: the sky has weight, the weight varies, and the variations are the weather’s first draft.",
+      "status": "settled",
+      "sources": [
+        "Torricelli’s letters (1644) and standard histories of the barometer"
+      ]
+    },
+    {
+      "id": "puy-de-dome",
+      "ring": "reading",
+      "title": "The mountain experiment",
+      "text": "Blaise Pascal reasoned that if air has weight, the mercury column should stand lower on a mountaintop, where less air lies above. Being frail, he sent his brother-in-law, Florin Périer, up the Puy de Dôme in September 1648 with tubes, witnesses, and instructions. The column fell as he climbed — by about three inches at the summit — while a control tube left in the valley below did not move. It is one of the cleanest experiments in the history of science, and it turned the barometer into an altimeter and a forecast instrument in a single day: pressure was now a measurable property of a three-dimensional sky.",
+      "status": "settled",
+      "sources": [
+        "Pascal, Récit de la grande expérience de l’équilibre des liqueurs (1648)"
+      ]
+    },
+    {
+      "id": "thermometers",
+      "ring": "reading",
+      "title": "Two scales for heat",
+      "text": "Weather needed a number for hot and cold, and got two. Daniel Gabriel Fahrenheit, a Polish-Dutch instrument maker, built the first reliable mercury thermometers in 1714 and set his scale on the coldest mixture he could make (zero), freezing water (32), and the body (about 96, later tidied so water boils at 212). Anders Celsius proposed his hundred-step scale in 1742 — upside down, with zero at boiling and a hundred at freezing; it was inverted after his death into the form the world now uses. The two scales divided the planet’s weather reports between them, Fahrenheit keeping the United States, Celsius taking nearly everyone else, and every international forecast since has paid the small tax of conversion.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of thermometry (Fahrenheit, 1714; Celsius, 1742)"
+      ]
+    },
+    {
+      "id": "instruments-first",
+      "ring": "reading",
+      "title": "The instrument century",
+      "text": "Between Torricelli’s tube and the first weather maps lie two centuries of instruments, each converting a sensation into a number. The hair hygrometer of 1783 read humidity from the stretching of a human hair. The cup anemometer of 1846 turned wind into rotations that could be counted. Rain gauges were standardised; thermometers got their white louvered screens so they would measure air, not sunshine. The pattern matters more than any device: weather became forecastable only when it became measurable, comparable, and recordable — when a reading in one town meant the same thing in another. The sky had always been legible; the instruments taught people to read it in the same language.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of meteorological instruments (de Saussure, 1783; Robinson, 1846; Stevenson screen, 1864)"
+      ]
+    },
+    {
+      "id": "fitzroy",
+      "ring": "reading",
+      "title": "FitzRoy and the first forecasts",
+      "text": "Robert FitzRoy — Darwin’s captain on the Beagle — built Britain’s Meteorological Office and, after the steamship Royal Charter was wrecked in a storm in October 1859 with the loss of some 450 lives, he built the first storm-warning service: gale warnings telegraphed to ports from 1861, and the first daily weather forecasts published in The Times the same year. He coined the word “forecast” for the purpose, insisting it was not prophecy. The work consumed him; ridiculed when forecasts failed, he died by his own hand in 1865. The service he founded outlived the ridicule: every forecast issued since is FitzRoy’s genre, prophecy replaced by probability, signed by an institution that can be checked.",
+      "status": "settled",
+      "sources": [
+        "Met Office history (Royal Charter storm, 1859; storm warnings and first published forecasts, 1861)"
+      ]
+    },
+    {
+      "id": "telegraph-maps",
+      "ring": "reading",
+      "title": "Outrunning the weather",
+      "text": "A weather map is a race: observations are worthless if the storm arrives before the chart does. The electric telegraph, from the 1840s, was the first technology that could outrun the wind. Joseph Henry’s Smithsonian network was collecting simultaneous observations from hundreds of American observers by 1849; in Europe, the storm of November 1854 that wrecked the allied fleet at Balaclava pushed France to build its own network within months, after astronomer Le Verrier showed the storm had crossed the continent in full view of a dozen observatories that had no way to warn anyone. The synoptic map — the weather at one instant, everywhere — dates from this marriage of instrument and wire, and every forecast since is its descendant.",
+      "status": "settled",
+      "sources": [
+        "Smithsonian Institution histories (Henry’s network, from 1849); French meteorological service history (Le Verrier, 1855)"
+      ]
+    },
+    {
+      "id": "radiosonde",
+      "ring": "reading",
+      "title": "Balloons that report",
+      "text": "The weather that matters forms kilometres overhead, and for two centuries nobody could measure it there. Kites and manned balloons gave heroic fragments; the answer, from the 1930s, was the radiosonde — a disposable package of instruments slung under a balloon, radioing temperature, humidity, and pressure as it rises to thirty kilometres, where the balloon bursts and the package parachutes down. Twice a day, at noon and midnight universal time, hundreds of stations worldwide launch them within the same hour: a simultaneous snapshot of the whole atmosphere’s depth, the daily bread of the forecast models. Most sondes are never recovered. The sky’s third dimension is mapped by instruments designed to be thrown away.",
+      "status": "settled",
+      "sources": [
+        "WMO references on the global radiosonde network"
+      ]
+    },
+    {
+      "id": "machine-intro",
+      "ring": "machine",
+      "title": "Richardson’s dream",
+      "text": "In 1922 the English mathematician Lewis Fry Richardson published Weather Prediction by Numerical Process — the first attempt to compute tomorrow’s weather from today’s, by arithmetic. His trial forecast, worked by hand over years, failed spectacularly: it computed a pressure change of 145 hectopascals in six hours where nature produced almost none, because his starting data were unbalanced. But the book’s vision was exact. Richardson imagined a forecast factory: a hall like a theatre, with 64,000 human “computers” each calculating one patch of the sky, coordinated by a conductor with a beam of light. He had described, thirty years early, both numerical weather prediction and the supercomputer it would need.",
+      "status": "settled",
+      "sources": [
+        "Richardson, Weather Prediction by Numerical Process (1922)"
+      ]
+    },
+    {
+      "id": "eniac-forecast",
+      "ring": "machine",
+      "title": "The first computed forecast",
+      "text": "In 1950, on the ENIAC computer at Aberdeen, a team led by Jule Charney, with Ragnar Fjørtoft and John von Neumann, ran Richardson’s programme with the benefit of his failure understood: simplify the equations to filter out the noise that had wrecked 1922, and let the machine do the arithmetic. The computations took about a day each to produce a day-ahead forecast of the flow five kilometres up — the machine barely kept pace with the weather — but the forecasts were recognisably right. It was the first successful numerical weather prediction, and every model run since, on machines a trillion times faster, is the same act: the sky, initialised, integrated, and read.",
+      "status": "settled",
+      "sources": [
+        "Charney, Fjørtoft & von Neumann, “Numerical integration of the barotropic vorticity equation”, Tellus (1950)"
+      ]
+    },
+    {
+      "id": "lorenz-chaos",
+      "ring": "machine",
+      "title": "The butterfly",
+      "text": "Edward Lorenz, running a small weather model at MIT in 1961, restarted a run from printed numbers — and watched the new forecast drift away from the old one, because the printout had rounded the data. In 1963 he published the mathematics of what he had found: in systems like the atmosphere, tiny differences amplify exponentially, so perfect prediction has a horizon no instrument can repeal. His 1972 talk title — supplied by the session chair, Philip Merilees — asked whether a butterfly’s wing-flap in Brazil could set off a tornado in Texas, and gave chaos its mascot. Lorenz did not make forecasting hopeless; he made it honest. The forecast is a probability because the atmosphere, provably, cannot be read to the last decimal.",
+      "status": "settled",
+      "sources": [
+        "Lorenz, “Deterministic nonperiodic flow”, Journal of the Atmospheric Sciences (1963); 1972 AAAS talk title history"
+      ]
+    },
+    {
+      "id": "tiros",
+      "ring": "machine",
+      "title": "The first eye in orbit",
+      "text": "On 1 April 1960 the United States launched TIROS-1, the first weather satellite. Its television cameras were crude, its orbit partial, its life a few months — and its pictures of cloud systems, whole and entire, changed the science in a day. For the first time a hurricane could be seen as an object, a spiral with an eye, rather than inferred from scattered ship reports; storms that would once have arrived unannounced at coastlines now announced themselves days out at sea. Every weather satellite since — and there are constellations now, watching in a dozen wavelengths — descends from TIROS’s grainy first frames.",
+      "status": "settled",
+      "sources": [
+        "NASA history of TIROS-1 (launched 1 April 1960)"
+      ]
+    },
+    {
+      "id": "goes",
+      "ring": "machine",
+      "title": "The unblinking eye",
+      "text": "Geostationary satellites, parked 35,800 kilometres over the equator, turn with the Earth and watch one face of it continuously — the source of the looping cloud animations behind every television forecast. The American GOES series began in the 1970s; GOES-16, launched in 2016, sharpened the picture to a full disc every ten minutes and carried the first geostationary lightning mapper, counting flashes across a hemisphere in real time. Europe’s Meteosat, Japan’s Himawari, and others keep the same watch on their longitudes. Between the polar orbiters’ detail and the geostationary fleet’s stare, no storm on Earth now forms unseen.",
+      "status": "settled",
+      "sources": [
+        "NOAA/NESDIS references on the GOES series and GOES-16 (launched 19 November 2016)"
+      ]
+    },
+    {
+      "id": "radar-story",
+      "ring": "machine",
+      "title": "Radar sees the rain",
+      "text": "Weather radar was an accident of war. During the Second World War, radar operators learned to curse the “clutter” that storms painted on their screens — and then to read it. After the war the surplus sets became the first weather radars, and for the first time forecasters could watch rain as a moving field rather than infer it from gauges. Doppler radar, which measures the motion of the rain itself toward or away from the beam, followed: suddenly the wind inside storms was visible, including the paired signatures of rotation that precede tornadoes. A technology built to find aircraft ended up finding the weather instead — the sky had been broadcasting on radar frequencies all along.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of weather radar (wartime origins; WSR-57 era)"
+      ]
+    },
+    {
+      "id": "nexrad",
+      "ring": "machine",
+      "title": "The network that sees debris",
+      "text": "The United States’ NEXRAD network — about 160 WSR-88D Doppler radars, deployed through the 1990s — gave forecasters a continuous, shared view of the nation’s storms, and warning lead times for tornadoes roughly doubled in its era. Between 2011 and 2013 every radar was upgraded to dual polarisation: by comparing horizontal and vertical echoes, the radar can now tell rain from hail, snow from insects — and, in the signature forecasters dread, a “debris ball”: the radar signature of a tornado confirmed to be lofting wreckage, a confirmation that arrives even at night, even in rain, when no spotter can see. The network does not just watch the storm; it can testify that the storm has touched the world.",
+      "status": "settled",
+      "sources": [
+        "NOAA/NWS references on NEXRAD and the dual-polarisation upgrade (completed 2013)"
+      ]
+    },
+    {
+      "id": "first-tornado-forecast",
+      "ring": "machine",
+      "title": "The first tornado forecast",
+      "text": "On 20 March 1948 a tornado crossed Tinker Air Force Base in Oklahoma, wrecking aircraft and stunning the command — the official view was that tornadoes could not be forecast. Ordered to investigate anyway, two Air Force officers, Ernest Fawbush and Robert Miller, spent days comparing the charts of past outbreaks and found a pattern. Five days later the pattern repeated. Their general asked the question — “Are you going to issue a tornado forecast?” — and, told “You are about to set a precedent,” they issued it. That evening a tornado struck the base, a hundred yards from the first one’s path, with the aircraft hangared and almost no one hurt. It was the first operational tornado forecast, and it verified the day it was born.",
+      "status": "settled",
+      "sources": [
+        "NWS Norman, “March 25, 1948 — The First Tornado Forecast”"
+      ]
+    },
+    {
+      "id": "ensembles",
+      "ring": "machine",
+      "title": "Fifty futures",
+      "text": "Chaos killed the single forecast; the ensemble is what replaced it. Modern centres run the same model dozens of times — the European Centre’s ensemble runs fifty-one members — each starting from a slightly different, equally plausible version of today’s atmosphere. Where the members agree, confidence is high; where they fan out, the forecast is honestly uncertain, and the fan itself is information: it can show two distinct futures, a storm hitting one coast or another, days before either is certain. The spaghetti plots on weather sites each autumn are ensemble members drawn raw. The ensemble is Lorenz’s lesson institutionalised: never trust one future when the atmosphere is offering a distribution.",
+      "status": "settled",
+      "sources": [
+        "ECMWF references on the Ensemble Prediction System (operational since 1992)"
+      ]
+    },
+    {
+      "id": "quiet-revolution",
+      "ring": "machine",
+      "title": "The quiet revolution",
+      "text": "Forecast skill has improved at one of the steadiest rates in science. Bauer, Thorpe, and Brunet, reviewing the record in Nature in 2015, put the figure at about one day of skill per decade: today’s six-day forecast is as accurate as the five-day forecast of ten years ago, and Hurricane Sandy’s freak path was called eight days out. They named it a quiet revolution — no single breakthrough, just the compound interest of better satellites, better physics, better mathematics, and faster machines, banked year after year. The forecast you check without thinking is one of the great cumulative achievements of the species, and its reliability is so routine that its failures are news.",
+      "status": "settled",
+      "sources": [
+        "Bauer, Thorpe & Brunet, “The quiet revolution of numerical weather prediction”, Nature (2015)"
+      ]
+    },
+    {
+      "id": "supercomputers",
+      "ring": "machine",
+      "title": "The engine room",
+      "text": "Weather prediction is one of the oldest and largest customers of supercomputing — von Neumann built his machine partly for it — and the appetite has never slackened: every doubling of model resolution multiplies the arithmetic roughly tenfold, because the sky must be computed in three dimensions and in time. The European Centre’s model divides the atmosphere into cells about nine kilometres across; NOAA’s machines run their global models on the same scale of effort. A modern forecast is the largest routine calculation civilisation performs, repeated every few hours, against a deadline set by the sky itself. Richardson’s hall of 64,000 clerks exists; it is made of silicon, and it is still racing the weather.",
+      "status": "settled",
+      "sources": [
+        "ECMWF and NOAA references on operational model resolution and computing"
+      ]
+    },
+    {
+      "id": "ai-models",
+      "ring": "machine",
+      "title": "The learning machines",
+      "text": "In the 2020s the forecast machine grew a second kind of mind. Machine-learning models — DeepMind’s GraphCast, Huawei’s Pangu-Weather, the European Centre’s own data-driven system — are trained on decades of reanalysed weather rather than programmed with physics, and GraphCast, in a 2023 Science paper, beat the world’s best conventional model on ninety per cent of the measures tested, in minutes on a single machine. The newcomers do not replace the physics models yet: they are trained on those models’ view of the past, they smooth the extremes forecasters care most about, and they cannot say why. But the direction is set. The sky is now forecast by two kinds of reasoning at once — the equations Richardson dreamed in, and pattern learned from the sky’s own archive.",
+      "status": "settled",
+      "sources": [
+        "Lam et al., “Learning skillful medium-range global weather forecasting” (GraphCast), Science (2023)"
+      ]
+    },
+    {
+      "id": "observation-gap",
+      "ring": "machine",
+      "title": "The unmeasured ocean",
+      "text": "For all its satellites, the forecast still begins with a confession: most of the atmosphere is never directly measured. The oceans — seventy per cent of the planet — carry a sparse fleet of drifting buoys and almost no radiosondes; the continents of the global south run thin networks; the upper air over most of the Earth is sampled only by satellite instruments that infer temperature and moisture from radiance rather than touching them. Models fill the gaps with physics and with their own previous forecasts, a procedure called data assimilation — part measurement, part educated memory. The weather over the data-rich continents is forecast measurably better than over the open sea, and the map of forecast skill is, in part, a map of where the thermometers are.",
+      "status": "settled",
+      "sources": [
+        "WMO Global Observing System references; data-assimilation literature"
+      ]
+    },
+    {
+      "id": "record-keepers",
+      "ring": "records",
+      "title": "The keepers of the book",
+      "text": "Weather records are not self-evident; they are adjudicated. The World Meteorological Organization maintains the World Weather and Climate Extremes Archive, with committees that investigate claims the way courts hear cases — instruments inspected, observers interviewed, neighbouring stations cross-examined. National committees, like NOAA’s, do the same work domestically. The system has a famous gap: the WMO certifies temperature, pressure, rainfall, wind, and hail, but not snowfall, which is left to national bodies. Records fall as well as rise under this scrutiny — the book’s most famous entries include two that were struck out after ninety years, as this ring will tell. A record is a measurement that survived cross-examination.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive; NOAA National Climate Extremes Committee"
+      ]
+    },
+    {
+      "id": "hottest-official",
+      "ring": "records",
+      "title": "The hottest day on record",
+      "text": "The highest air temperature ever officially recorded on Earth is 56.7 °C — 134 °F — measured on 10 July 1913 at Greenland Ranch (now Furnace Creek) in Death Valley, California, a natural furnace 54 metres below sea level where sinking air and bare rock conspire. The reading has stood for over a century, outliving the Libyan claim that displaced it for ninety years. Death Valley remains the likeliest address for the record: it has since reached 54 °C with modern instruments, the highest reliably measured temperatures of the present era. Whether the 1913 figure itself deserves its crown is the next point — and it is a genuine fight.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive (Furnace Creek, 10 July 1913)"
+      ]
+    },
+    {
+      "id": "hottest-contested",
+      "ring": "records",
+      "title": "The contested crown",
+      "text": "The 56.7 °C of 1913 is the official record, and a growing file says it should not be. Weather historian Christopher Burt and others have long argued the reading runs several degrees too hot against every neighbouring station and against Death Valley’s own later behaviour with better instruments. A peer-reviewed reanalysis published in the Bulletin of the American Meteorological Society in 2025 went further, concluding the 1913 figure is about 14 °F too high — that the day’s true maximum was nearer 120 °F — and recommending the record be rescinded. The WMO, which struck down Libya’s record on similar evidence, stands by Death Valley’s pending any formal re-evaluation. Filed contested, exactly as it stands: the book says one thing, the evidence file says another, and the keepers have not yet ruled.",
+      "status": "contested",
+      "sources": [
+        "WMO archive (record stands); Burt’s critiques; 2025 BAMS reanalysis of the 1913 Death Valley record"
+      ]
+    },
+    {
+      "id": "el-azizia",
+      "ring": "records",
+      "title": "The record that was struck out",
+      "text": "For ninety years the world’s hottest temperature was 58 °C, recorded at El Azizia, Libya, on 13 September 1922. In 2010–2012 a WMO committee reopened the case and dismantled it: the instrument was a type easily misread, the observer was new and untrained — a soldier standing in for the regular keeper — the site sat over an asphalt-like surface, and the reading matched nothing before, after, or nearby. The committee’s verdict: the observer most likely read the wrong end of the recording pin, erring by about seven degrees. The record was invalidated in 2012, exactly ninety years after it was set, and Death Valley inherited the title. The moral is the record book’s whole philosophy: a measurement is a claim, and claims can be retried.",
+      "status": "settled",
+      "sources": [
+        "El Fadli et al., “World Meteorological Organization assessment of the purported world record 58 °C temperature extreme at El Azizia, Libya”, BAMS (2013)"
+      ]
+    },
+    {
+      "id": "coldest",
+      "ring": "records",
+      "title": "The coldest day on record",
+      "text": "The lowest air temperature ever measured at the surface is −89.2 °C, recorded on 21 July 1983 at Vostok Station, Antarctica, 3,420 metres up on the polar plateau, in the long polar night. At such cold, exhaled breath freezes with an audible hiss, exposed skin is injured in seconds, and the kerosene in a stove must be kept from gelling. The reading was taken by Soviet scientists wintering at the station, with instruments the WMO’s archive accepts. No inhabited place comes close; the coldest permanently lived-in settlements, in Siberia’s Yakutia, have touched the minus sixties. Vostok’s mark is a product of altitude, latitude, snow surface, and a perfectly still, clear night — the sky’s refrigerator at full power.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive (Vostok, 21 July 1983)"
+      ]
+    },
+    {
+      "id": "satellite-cold",
+      "ring": "records",
+      "title": "Colder, from space",
+      "text": "In 2013, researchers mining satellite data reported surface temperatures on the East Antarctic Plateau lower than Vostok’s record — about −93 °C on the ice surface — and a 2018 analysis of the shallow hollows along the ice divide found spots reaching about −98 °C on clear winter nights. These are skin temperatures of the snow itself, measured by infrared eye from orbit, not air temperatures at thermometer height, and so they do not displace Vostok in the official book. The distinction is not pedantry: a record is a number plus a method, and the method is half the record. The plateau’s hollows are the coldest places ever sensed on the planet’s surface — by the one instrument that never has to stand in them.",
+      "status": "settled",
+      "sources": [
+        "Scambos et al. (2013, 2018), satellite surface-temperature analyses of the East Antarctic Plateau"
+      ]
+    },
+    {
+      "id": "windiest-gust",
+      "ring": "records",
+      "title": "The windiest gust",
+      "text": "The strongest gust ever measured at the surface by an anemometer is 113.2 metres a second — 253 miles an hour — recorded on Barrow Island, Australia, on 10 April 1996, as Tropical Cyclone Olivia crossed the coast. The WMO ratified it only in 2010, after committee review, and it displaced a beloved record: the 231 miles an hour measured on Mount Washington, New Hampshire, on 12 April 1934, which had stood for sixty-two years and made the mountain’s observatory famous — its staff celebrated the old mark with a sign that outlived it. Faster winds exist in tornadoes, but those are read by radar, not by instruments in the wind; the gust record belongs to the machines that stood in it.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive (Barrow Island, 1996; ratified 2010); Mount Washington Observatory (1934)"
+      ]
+    },
+    {
+      "id": "pressure-extremes",
+      "ring": "records",
+      "title": "The heaviest and lightest air",
+      "text": "Sea-level pressure has its own records, and they come with a wrinkle that makes this brain’s point about methods. The WMO splits the highest-pressure record by station height, because reducing a mountain station’s reading to sea level involves assumptions: for stations below 750 metres, the record is 1,083.8 hectopascals at Agata, Siberia, on 31 December 1968; for stations above, 1,089.1 hectopascals at Tosontsengel, Mongolia, on 30 December 2004. The popular figure of 1,084.8 at Tosontsengel in 2001 circulates widely but is not the archive’s entry — a reminder that record-keeping is a discipline, not a rumour. The lowest sea-level pressure outside a tornado is Typhoon Tip’s 870 hectopascals, from the spinning ring: the lightest the open air has ever weighed.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive (Agata 1968; Tosontsengel 2004; Tip 1979)"
+      ]
+    },
+    {
+      "id": "rainiest-day",
+      "ring": "records",
+      "title": "The rainiest day, and the typo",
+      "text": "The greatest rainfall in twenty-four hours is 1,825 millimetres — nearly six feet of water — measured at Foc-Foc on Réunion Island in the Indian Ocean on 7–8 January 1966, during Tropical Cyclone Denise. Réunion, a steep volcanic island in the cyclone belt, holds a whole shelf of the duration records. But ask older books and they will tell you a different figure: 1,870 millimetres at Cilaos, Réunion, in March 1952 — a value the WMO’s own archive now states plainly was an old mistake, a copying error that textbooks repeated for half a century. Two records in one: the true mark, and a demonstration that even the record book’s readers must check the current edition.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive, greatest 24-hour rainfall (Foc-Foc, 1966; note on the invalid Cilaos 1952 value)"
+      ]
+    },
+    {
+      "id": "wettest-places",
+      "ring": "records",
+      "title": "The wettest ground on Earth",
+      "text": "The wettest inhabited place on Earth, by long-term average, is Mawsynram in India’s Khasi Hills, where the WMO’s archive credits an average of about 11,872 millimetres of rain a year — nearly twelve metres. Fifteen kilometres away, Cherrapunji holds the records for accumulation: 26,461 millimetres in the twelve months from August 1860 to July 1861, including 9,300 millimetres in July 1861 alone, a month that out-rained most places’ decades. Both towns sit on the same escarpment, where the Bay of Bengal’s monsoon air meets its first wall and has nowhere to go but up and rain. The wettest ground on Earth is a hillside in the monsoon’s path.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive (Mawsynram average; Cherrapunji 1860–61 records)"
+      ]
+    },
+    {
+      "id": "driest",
+      "ring": "records",
+      "title": "The longest drought",
+      "text": "The WMO’s archive records the longest dry period at Arica, on Chile’s Atacama coast: 172 months — over fourteen years, from October 1903 to January 1918 — without measurable rain. Arica’s long-term average is under a millimetre a year; the Atacama around it is the driest non-polar desert on Earth, where some weather stations have never recorded rain at all, and where the landscape is used to rehearse Mars missions. The cause is a conspiracy of the circulation: the sinking air of the subtropical high, a cold ocean current offshore, and the Andes walling off the Amazon’s moisture from the east. Arica is what the sky’s machinery produces when every road for water is closed at once.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive (Arica, 172 months, 1903–1918)"
+      ]
+    },
+    {
+      "id": "spearfish-loma",
+      "ring": "records",
+      "title": "The fastest-changing air",
+      "text": "The world’s most violent temperature swings both belong to the chinook. At Spearfish, South Dakota, on 22 January 1943, the temperature rose from −4 °F to 45 °F in two minutes — a 49-degree rise, still the fastest ever recorded — as the chinook’s warm front sloshed back and forth over the town like water in a bowl; later that morning it fell 58 degrees in twenty-seven minutes. The twenty-four-hour record is Loma, Montana’s: from −54 °F to 49 °F between 14 and 15 January 1972, a change of 103 degrees in a day, formally investigated and accepted by the National Climate Extremes Committee in 2002. Both records are the same event at different scales — an air mass border, sweeping back and forth across a thermometer.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Climate Extremes Committee (Loma, accepted 2002); Monthly Weather Review account of Spearfish (March 1943)"
+      ]
+    },
+    {
+      "id": "heaviest-hail",
+      "ring": "records",
+      "title": "The deadliest hail",
+      "text": "The heaviest hailstones in the WMO’s archive fell at Gopalganj, Bangladesh, on 14 April 1986: stones reported up to 1.02 kilograms — heavier than the American record at Vivian — in a storm that killed ninety-two people. The pairing of the record with its toll is the point. Hail records elsewhere are curiosities measured in freezers; in the crowded deltas of South Asia, where the pre-monsoon storms are among the most violent on Earth and housing is light, giant hail is a mass-casualty weapon. The record book keeps the weight; the graveyards keep the context.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive (Gopalganj, 1986)"
+      ]
+    },
+    {
+      "id": "heat-dome",
+      "ring": "records",
+      "title": "The week Canada burned",
+      "text": "In the last days of June 2021, a blocking ridge of exceptional strength parked over western North America, and under the dome the temperature climbed past anything in the Canadian record. The village of Lytton, British Columbia, broke the national record three days running, reaching 49.6 °C on 29 June — 4.6 degrees above the previous record, a margin that in temperature records is not a step but a leap. The next day a wildfire destroyed most of the village. British Columbia’s coroner attributed 619 deaths to the heat. Attribution scientists later calculated that the event would have been virtually impossible without human-caused warming: the dome was weather, but its extremity was climate, arriving early.",
+      "status": "settled",
+      "sources": [
+        "Environment and Climate Change Canada (Lytton, 29 June 2021); BC Coroners Service (619 deaths); World Weather Attribution analysis (2021)"
+      ]
+    },
+    {
+      "id": "longest-lightning",
+      "ring": "records",
+      "title": "The longest lightning",
+      "text": "Lightning has records too, and satellites made them measurable. The longest single flash in the WMO’s archive stretched 829 kilometres — from Texas to near Kansas City — during a storm complex on 22 October 2017; it was certified in 2025, after analysts re-mined the satellite data and found the flash’s full extent hiding in it. The longest-lasting flash burned for 17.1 seconds over Uruguay and Argentina in March 2019. Such “megaflashes” occur in the sprawling stratiform skirts of great storm systems, where a single discharge can travel the length of a country inside the cloud before anyone below notices anything unusual. The record book now extends to phenomena no human eye ever saw whole.",
+      "status": "settled",
+      "sources": [
+        "WMO World Weather & Climate Extremes Archive (megaflash records; 829 km certified 2025; duration record 2019, certified 2022)"
+      ]
+    },
+    {
+      "id": "weather-vs-climate",
+      "ring": "climate",
+      "title": "Two words, two timescales",
+      "text": "Weather is the atmosphere’s behaviour over hours and days: this storm, this frost, this afternoon. Climate is the statistics of that behaviour over decades: the average, the spread, and the extremes of thirty years of weather in a place. The distinction is not a quibble — it is the difference between a coin toss and the fairness of the coin. A single cold snap no more disproves a warming climate than a hot day proves one; what climate change alters is the loading of the dice, shifting the odds of whole classes of weather. Every other point in this ring is an application of this one: the weather is the event, the climate is the casino.",
+      "status": "settled",
+      "sources": [
+        "WMO definitions of weather and climate; standard climatology"
+      ]
+    },
+    {
+      "id": "twain-quote",
+      "ring": "climate",
+      "title": "The quote that may not be his",
+      "text": "“Climate is what we expect, weather is what we get” is attributed to Mark Twain in a thousand articles, textbooks, and forecast offices. There is a problem: no one has found it in Twain’s writings or in any record from his lifetime; the attribution surfaces in print decades after his death, attached to him the way good lines gravitate to famous wits. Twain did write, verifiably, that everybody talks about the weather but nobody does anything about it — a line he may himself have borrowed from his friend Charles Dudley Warner. Filed contested, as a matter of this brain’s housekeeping: the sentence is true, useful, and probably not his. A brain that grades evidence should grade its own quotations.",
+      "status": "contested",
+      "sources": [
+        "Attribution research on the Twain corpus (no lifetime source found); Warner attribution literature for the companion line"
+      ]
+    },
+    {
+      "id": "normals",
+      "ring": "climate",
+      "title": "The thirty-year yardstick",
+      "text": "A place’s climate is published as its “normals”: thirty-year averages of temperature, rainfall, and the rest, computed over a standard period that the WMO updates each decade. The current standard period is 1991–2020. Normals are the yardstick behind every “above average” in every forecast, and their quiet migration is one of the clearest signals in the science: each new set of normals, in most of the world, is warmer than the one it replaced, so the definition of a normal year keeps moving under the feet of the people using it. The yardstick is honest — it is re-measured in the open, on schedule — and what it reports is that the climate of the late twentieth century no longer describes the early twenty-first.",
+      "status": "settled",
+      "sources": [
+        "WMO guidelines on climate normals (standard period 1991–2020)"
+      ]
+    },
+    {
+      "id": "el-nino",
+      "ring": "climate",
+      "title": "The Pacific’s seesaw",
+      "text": "Every two to seven years the tropical Pacific flips its state. In El Niño, the trade winds slacken, warm water sloshes east, and the rains follow it — drought in Australia and Indonesia, floods on the Peruvian coast, where fishermen noticed the warm current arriving around Christmas and named it for the Christ child. In La Niña the pattern sharpens the other way. The seesaw — the El Niño–Southern Oscillation — is the largest single source of year-to-year climate variation on Earth, telegraphed worldwide through the jet streams: it loads the dice for whole seasons on every continent. It is neither weather nor climate exactly, but the coupling between them — the ocean’s memory, imposed on the sky.",
+      "status": "settled",
+      "sources": [
+        "NOAA Climate Prediction Center references on ENSO"
+      ]
+    },
+    {
+      "id": "heat-island",
+      "ring": "climate",
+      "title": "Cities run warm",
+      "text": "A city is measurably warmer than the countryside around it — typically by one to three degrees Celsius, and by more on calm clear nights. Luke Howard measured the effect in London in 1818, the first urban climate study, working with thermometers and patience. The causes are the city itself: dark surfaces that drink the Sun, stone and asphalt that store the day’s heat and release it at night, waste heat from engines and buildings, and the absence of the evaporation that cools green land. The heat island is why a city’s frost dates, snow lines, and summer nights differ from its suburbs’ — and why heatwaves, the deadliest weather in this brain, kill city-dwellers first.",
+      "status": "settled",
+      "sources": [
+        "Howard, The Climate of London (1818–1820); EPA and Met Office references on urban heat islands"
+      ]
+    },
+    {
+      "id": "seasons-tilt",
+      "ring": "climate",
+      "title": "Why there are seasons",
+      "text": "The seasons are not caused by Earth’s distance from the Sun. The planet is actually nearest the Sun in early January, in the depth of the northern winter. The cause is tilt: Earth’s axis leans about 23.4 degrees, so as the planet orbits, each hemisphere takes its turn leaning toward the Sun — receiving its light more directly and for longer days — and then away again. Everything in this brain is downstream of that lean: the monsoon’s appointment, the jet stream’s seasonal migration, the hurricane season’s window, the very existence of a storm track to carry weather from west to east. Weather is the atmosphere’s daily business; the tilt is the board it plays on.",
+      "status": "settled",
+      "sources": [
+        "Standard astronomy (axial tilt 23.4°; perihelion in early January)"
+      ]
+    },
+    {
+      "id": "attribution",
+      "ring": "climate",
+      "title": "Reading the dice",
+      "text": "After an extreme event, the modern question — did climate change cause this? — has acquired a scientific answer with a specific shape. Attribution studies run the event’s weather in two worlds: the real one, and a modelled counterfactual without human greenhouse gases, and compare how often such an event occurs in each. The answers are quantitative: the 2021 Pacific Northwest heat dome was found “virtually impossible” without human influence; other events are found merely loaded, or not loaded at all. Attribution is the point where this brain’s two subjects formally meet — a weather event, singular and dated, assigned a climate probability. It is also, in courtrooms now hearing climate cases, evidence.",
+      "status": "settled",
+      "sources": [
+        "World Weather Attribution methodology and event studies (including the 2021 Pacific Northwest analysis)"
+      ]
+    },
+    {
+      "id": "wet-bulb",
+      "ring": "climate",
+      "title": "The limit of sweat",
+      "text": "Human beings cool themselves by evaporation, and evaporation has a hard limit, measured by the wet-bulb temperature — what a thermometer reads with its bulb wrapped in wet cloth. In 2010 Sherwood and Huber calculated the theoretical ceiling: at a wet-bulb of 35 °C, even a healthy, resting, shaded, hydrated body cannot shed its own heat, and dies within hours. The figure stood for a decade as the boundary of the survivable. Then the laboratories tested it: at Penn State, Vecellio and colleagues found that young, healthy subjects reached uncompensable heat stress at wet-bulb temperatures near 31 °C, and lower still in dry heat and for older bodies. Filed contested: the theoretical limit is 35, the measured one is nearer 31, and the gap between them is measured in lives during heatwaves.",
+      "status": "contested",
+      "sources": [
+        "Sherwood & Huber, PNAS (2010); Vecellio et al., Journal of Applied Physiology (2022) and PNAS (2023)"
+      ]
+    },
+    {
+      "id": "heat-index",
+      "ring": "climate",
+      "title": "Feels-like numbers",
+      "text": "Two composite numbers translate weather into flesh. The heat index, built by R. G. Steadman in 1979 from a model of a clothed human body, combines temperature and humidity into what the air feels like to skin that must sweat. The wind chill, first measured by Siple and Passel in Antarctica in the 1940s with freezing water bottles, and rebuilt on human trials in 2001, combines temperature and wind into the rate at which exposed skin loses heat — and can freeze. Neither is a temperature; both are models of a body, with assumptions about clothing, sun, and activity baked in. They are the forecast’s most honest fiction: not what the air is, but what it will do to you.",
+      "status": "settled",
+      "sources": [
+        "Steadman (1979); Joint Action Group on Temperature Indices (2001 wind-chill revision)"
+      ]
+    },
+    {
+      "id": "cloud-seeding",
+      "ring": "climate",
+      "title": "Making rain, maybe",
+      "text": "In 1946 Vincent Schaefer dropped dry ice into a supercooled cloud over Massachusetts and watched snow fall out of it; within years, cloud seeding — dispersing silver iodide or dry ice into clouds to give ice crystals nuclei — was an industry and a hope. The hope has outrun the proof. The World Meteorological Organization’s position, maintained across decades of trials, is cautious: seeding can plausibly increase precipitation modestly from suitable clouds under suitable conditions, but the statistical evidence for reliable, significant rain enhancement remains weak, because seeded clouds cannot be rerun unseeded to compare. A handful of modern experiments, using radar and snow gauges in Idaho in 2017, finally measured seeding’s signature unambiguously — real, and small. Filed contested: the physics works in principle, the effect is at the edge of measurement, and the rain dances continue on evidence a court would call thin.",
+      "status": "contested",
+      "sources": [
+        "WMO statements on weather modification; French et al., “Precipitation formation from orographic cloud seeding”, PNAS (2018) — the SNOWIE results"
+      ]
+    },
+    {
+      "id": "forecast-horizon",
+      "ring": "climate",
+      "title": "The two-week wall",
+      "text": "There is a wall ahead of every forecast, and it does not move much. Because small errors in the measured present double every few days in the atmosphere’s chaotic flow, the details of weather — this storm, on this day, in this town — become unpredictable beyond roughly two weeks, no matter the computer. Skill has marched up to the wall for a century and now improves mostly in the foothills: better probabilities, better extremes, better ensembles, at the same ultimate range. Filed open, in the precise sense that the wall’s exact position is still researched: whether it stands at ten days or twenty, and whether some patterns — blocked regimes, the great oscillations — can be seen further, in outline, than the storms inside them.",
+      "status": "open",
+      "sources": [
+        "Lorenz (1969) predictability studies; modern subseasonal-to-seasonal forecasting literature"
+      ]
+    },
+    {
+      "id": "weather-frontier",
+      "ring": "climate",
+      "title": "What the sky still hides",
+      "text": "This brain ends with its honest edges. Science cannot yet say exactly how a tornado is born in the last hundred metres, what ball lightning is, how cloud droplets first grow large enough to fall, or precisely how much rain a seeded cloud owes the seeding. It cannot forecast a specific storm beyond about two weeks, and its finest models still draw clouds with statistical recipes rather than physics, because a cloud is smaller than the grid the world is computed on. These are not embarrassments; they are the frontier, marked the way this brain has marked everything it could not settle — openly, with the evidence graded. The weather was the first science. It is not finished.",
+      "status": "open",
+      "sources": [
+        "Frontier questions as represented across the cited literature of this brain"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "air-recipe",
+      "to": "invisible-ocean",
+      "why": "The variable ingredient has its own ledger: how much water the sky holds, and how fast it turns over."
+    },
+    {
+      "from": "air-recipe",
+      "to": "weather-floor",
+      "why": "Nearly all of that water lives in the lowest layer — the floor where weather happens."
+    },
+    {
+      "from": "five-layers",
+      "to": "weather-floor",
+      "why": "The bottom layer is where the action is — the next point down."
+    },
+    {
+      "from": "five-layers",
+      "to": "ozone-shield",
+      "why": "The stratosphere’s warmth has a cause and a consequence: the ozone layer."
+    },
+    {
+      "from": "five-layers",
+      "to": "mesosphere-cold",
+      "why": "The mesosphere is the forgotten middle: coldest air on Earth, and clouds that shine at night."
+    },
+    {
+      "from": "weather-floor",
+      "to": "tropopause-ceiling",
+      "why": "The overturning stops at a lid — the tropopause."
+    },
+    {
+      "from": "weather-floor",
+      "to": "pressure-weight",
+      "why": "Three-quarters of the air’s mass sits here; the whole blanket’s weight is measured at the ground."
+    },
+    {
+      "from": "tropopause-ceiling",
+      "to": "jet-stream",
+      "why": "The tropopause’s folds trace the jet streams — rivers of wind at the ceiling."
+    },
+    {
+      "from": "tropopause-ceiling",
+      "to": "cumulonimbus",
+      "why": "The anvil is the visible signature of a storm that has hit this ceiling."
+    },
+    {
+      "from": "pressure-weight",
+      "to": "pressure-falls",
+      "why": "Climb, and the column above you shortens: pressure falls predictably with height."
+    },
+    {
+      "from": "pressure-weight",
+      "to": "highs-and-lows",
+      "why": "Small surpluses and deficits in that weight, spread over continents, are the highs and lows that steer the weather."
+    },
+    {
+      "from": "pressure-falls",
+      "to": "torricelli",
+      "why": "The instrument that first weighed the air was built in 1643 — and its inventor understood what he had done."
+    },
+    {
+      "from": "pressure-falls",
+      "to": "five-layers",
+      "why": "Pressure, temperature, and height together define the layers this brain began with."
+    },
+    {
+      "from": "ozone-shield",
+      "to": "nacreous",
+      "why": "In the cold polar stratosphere, rare clouds form that give ozone-destroying chemistry a surface to work on."
+    },
+    {
+      "from": "ozone-shield",
+      "to": "five-layers",
+      "why": "Ozone’s heating is why the stratosphere warms with height — the fact that defines the layer."
+    },
+    {
+      "from": "mesosphere-cold",
+      "to": "noctilucent",
+      "why": "The night-shining clouds of the mesosphere get their own point in the cloud ring."
+    },
+    {
+      "from": "mesosphere-cold",
+      "to": "aurora",
+      "why": "Above the mesosphere, the thermosphere puts on the sky’s other great light show."
+    },
+    {
+      "from": "aurora",
+      "to": "karman-line",
+      "why": "Where does the sky end and space begin? The aurora glows on both sides of the official answer."
+    },
+    {
+      "from": "aurora",
+      "to": "mesosphere-cold",
+      "why": "Below the aurora’s floor lies the mesosphere, home of the coldest air and the highest clouds."
+    },
+    {
+      "from": "karman-line",
+      "to": "five-layers",
+      "why": "The layered map this point draws borders on — the full stack, from weather floor to exosphere."
+    },
+    {
+      "from": "highs-and-lows",
+      "to": "fronts-intro",
+      "why": "Where highs and lows sharpen their edges against each other, fronts are born."
+    },
+    {
+      "from": "highs-and-lows",
+      "to": "pressure-weight",
+      "why": "A high or low is a few per cent of difference in the sky’s weight — the quantity this point measures."
+    },
+    {
+      "from": "pressure-gradient",
+      "to": "coriolis",
+      "why": "The bending agent is the Coriolis effect — the next point, with its famous myth attached."
+    },
+    {
+      "from": "coriolis",
+      "to": "hurricane-engine",
+      "why": "A hurricane is the Coriolis effect given an ocean of warm water to work with."
+    },
+    {
+      "from": "coriolis",
+      "to": "three-cells",
+      "why": "The same bending shapes the planet’s permanent wind belts."
+    },
+    {
+      "from": "three-cells",
+      "to": "trade-winds",
+      "why": "The trades deserve their own point: they moved the world’s ships for five centuries."
+    },
+    {
+      "from": "three-cells",
+      "to": "itcz",
+      "why": "The doldrums are not fixed — the whole belt system breathes north and south with the seasons."
+    },
+    {
+      "from": "three-cells",
+      "to": "monsoon",
+      "why": "Where land and sea heat unevenly, the belts are overruled once a year: the monsoon."
+    },
+    {
+      "from": "trade-winds",
+      "to": "itcz",
+      "why": "Where the two trade systems collide, air has nowhere to go but up — the rain belt of the tropics."
+    },
+    {
+      "from": "itcz",
+      "to": "monsoon",
+      "why": "When the rain belt crosses a continent’s coast, it becomes the monsoon."
+    },
+    {
+      "from": "monsoon",
+      "to": "wettest-places",
+      "why": "The monsoon meeting the Khasi Hills produces the wettest inhabited ground on Earth."
+    },
+    {
+      "from": "monsoon",
+      "to": "three-cells",
+      "why": "The monsoon is the general circulation with a continent inserted into it."
+    },
+    {
+      "from": "jet-stream",
+      "to": "rossby-waves",
+      "why": "The jet does not run straight — it meanders in waves that can lock in place and hold weather hostage."
+    },
+    {
+      "from": "jet-stream",
+      "to": "tropopause-ceiling",
+      "why": "The jets run in the folds of the tropopause — the ceiling described in the sky ring."
+    },
+    {
+      "from": "rossby-waves",
+      "to": "heat-dome",
+      "why": "The most destructive block of recent years parked over western Canada in 2021 — its record stands in the record book."
+    },
+    {
+      "from": "rossby-waves",
+      "to": "jet-stream",
+      "why": "The waves are the jet stream’s shape — this point is about what happens when the shape stops moving."
+    },
+    {
+      "from": "sea-breeze",
+      "to": "mountain-winds",
+      "why": "Mountains run the same daily engine on a slope: up by day, down by night."
+    },
+    {
+      "from": "mountain-winds",
+      "to": "chinook",
+      "why": "The chinook is the foehn’s North American form — and it holds the world’s temperature-swing records."
+    },
+    {
+      "from": "mountain-winds",
+      "to": "lenticular",
+      "why": "Air flowing over ranges sets up standing waves aloft, signed in the sky by lens-shaped clouds."
+    },
+    {
+      "from": "chinook",
+      "to": "spearfish-loma",
+      "why": "Spearfish and Loma: the chinook’s two world records, kept in the record book."
+    },
+    {
+      "from": "chinook",
+      "to": "mountain-winds",
+      "why": "The chinook is one member of the worldwide foehn family."
+    },
+    {
+      "from": "santa-ana",
+      "to": "chinook",
+      "why": "The Santa Ana and the chinook are the same machine — descending air — pointed at different coasts."
+    },
+    {
+      "from": "beaufort",
+      "to": "instruments-first",
+      "why": "Beaufort’s scale was the bridge between the judged sky and the instrumented one — the reading ring takes up that story."
+    },
+    {
+      "from": "invisible-ocean",
+      "to": "air-recipe",
+      "why": "Water vapour is the one variable line in the air’s recipe — this is its budget."
+    },
+    {
+      "from": "invisible-ocean",
+      "to": "clausius",
+      "why": "How much vapour the air can hold is set by temperature — the rule that governs the whole water ring."
+    },
+    {
+      "from": "clausius",
+      "to": "invisible-ocean",
+      "why": "The bucket’s average contents are counted here — temperature sets how big the bucket can be."
+    },
+    {
+      "from": "clausius",
+      "to": "rain-making",
+      "why": "Getting the water back out requires cooling and seeds — the making of rain."
+    },
+    {
+      "from": "humidity-measures",
+      "to": "dew-point",
+      "why": "The dew point deserves its own point — it is the honest number in the humidity family."
+    },
+    {
+      "from": "dew-point",
+      "to": "fog-kinds",
+      "why": "When the ground itself cools the air to its dew point, the cloud forms at ankle height: fog."
+    },
+    {
+      "from": "dew-point",
+      "to": "dew-and-frost",
+      "why": "Dew and frost are the dew point made visible on the ground."
+    },
+    {
+      "from": "condensation-seeds",
+      "to": "rain-making",
+      "why": "From seeded droplet to falling rain there are two roads — collision and ice."
+    },
+    {
+      "from": "condensation-seeds",
+      "to": "cloud-weight",
+      "why": "A cloud is billions of these seeded droplets, and it weighs more than you would think."
+    },
+    {
+      "from": "rain-making",
+      "to": "raindrop-shape",
+      "why": "The falling drop has a shape nothing like the cartoon teardrop."
+    },
+    {
+      "from": "rain-making",
+      "to": "hail-growth",
+      "why": "In a thunderstorm the same growth game runs violently upward — and the prize is hail."
+    },
+    {
+      "from": "raindrop-shape",
+      "to": "rain-making",
+      "why": "The drop’s shape is set in the fall this point describes — its birth was the growth story told there."
+    },
+    {
+      "from": "fog-kinds",
+      "to": "dew-point",
+      "why": "Every fog is air that reached its dew point — the number this ring keeps returning to."
+    },
+    {
+      "from": "fog-kinds",
+      "to": "dew-and-frost",
+      "why": "On nights too dry for fog, the same cooling writes dew or frost instead."
+    },
+    {
+      "from": "dew-and-frost",
+      "to": "fog-kinds",
+      "why": "Frost hollows and valley fog are siblings — both are cold air pooling where it was made."
+    },
+    {
+      "from": "virga",
+      "to": "downburst",
+      "why": "The microburst virga can trigger belongs to the storm ring’s most dangerous small wind."
+    },
+    {
+      "from": "petrichor",
+      "to": "red-sky",
+      "why": "Petrichor is one of the senses’ forecasts; the reading ring collects the others, and tests them."
+    },
+    {
+      "from": "luke-howard",
+      "to": "ten-genera",
+      "why": "Howard’s three families grew into the modern ten genera — the working list."
+    },
+    {
+      "from": "luke-howard",
+      "to": "heat-island",
+      "why": "Howard’s other discovery: cities are warmer than the country around them. He measured it in London two centuries ago."
+    },
+    {
+      "from": "ten-genera",
+      "to": "cirrus",
+      "why": "Start at the top of the storeys: the ice clouds."
+    },
+    {
+      "from": "ten-genera",
+      "to": "cumulonimbus",
+      "why": "The greatest of the ten is the storm cloud — it gets a point of its own."
+    },
+    {
+      "from": "cirrus",
+      "to": "warm-front",
+      "why": "The cirrus sequence is the warm front’s calling card — the fronts ring tells that story in full."
+    },
+    {
+      "from": "cirrus",
+      "to": "red-sky",
+      "why": "The folklore verdict on sky signs, good and bad, is delivered in the reading ring."
+    },
+    {
+      "from": "cumulus",
+      "to": "thunderstorm-life",
+      "why": "The road from cumulus to thunderstorm is a three-act play — the storm ring stages it."
+    },
+    {
+      "from": "cumulus",
+      "to": "cloud-weight",
+      "why": "A modest cumulus carries a surprising cargo: about five hundred tonnes of water."
+    },
+    {
+      "from": "cloud-weight",
+      "to": "cumulus",
+      "why": "The cloud being weighed here is the fair-weather heap of the previous point."
+    },
+    {
+      "from": "cloud-weight",
+      "to": "condensation-seeds",
+      "why": "The weight is carried droplet by droplet — and every droplet grew on a speck of dust."
+    },
+    {
+      "from": "cumulonimbus",
+      "to": "tropopause-ceiling",
+      "why": "The anvil is drawn by the tropopause — the ceiling of the weather floor."
+    },
+    {
+      "from": "cumulonimbus",
+      "to": "hail-growth",
+      "why": "Inside the king, the updraft runs an ice factory: hail."
+    },
+    {
+      "from": "cumulonimbus",
+      "to": "lightning-anatomy",
+      "why": "And in its icy heart, the storm builds lightning."
+    },
+    {
+      "from": "grey-sheets",
+      "to": "warm-front",
+      "why": "Nimbostratus is the warm front’s rain cloud — the slow ascent made visible."
+    },
+    {
+      "from": "grey-sheets",
+      "to": "fog-kinds",
+      "why": "Stratus is fog with altitude; fog is stratus at the ground. The two points describe one cloud from two ends."
+    },
+    {
+      "from": "lenticular",
+      "to": "mountain-winds",
+      "why": "The waves that sign themselves with lenticulars are set up by the mountain winds of the motion ring."
+    },
+    {
+      "from": "mammatus",
+      "to": "cumulonimbus",
+      "why": "Mammatus hang from the anvil of the king of clouds — most often as its reign ends."
+    },
+    {
+      "from": "kelvin-helmholtz",
+      "to": "lenticular",
+      "why": "The sky’s other standing sculpture: the wave that stays instead of breaking."
+    },
+    {
+      "from": "noctilucent",
+      "to": "mesosphere-cold",
+      "why": "The clouds form in the coldest layer of the air — the mesosphere of the sky ring."
+    },
+    {
+      "from": "nacreous",
+      "to": "ozone-shield",
+      "why": "The shield these clouds help to wound is described in the sky ring."
+    },
+    {
+      "from": "fronts-intro",
+      "to": "cyclone-lifecycle",
+      "why": "The life story the Bergen school wrote for a storm: wave, open cyclone, occlusion, death."
+    },
+    {
+      "from": "fronts-intro",
+      "to": "air-masses",
+      "why": "A front is a boundary between two air masses — the armies need introducing first."
+    },
+    {
+      "from": "air-masses",
+      "to": "cold-front",
+      "why": "When the cold army advances: the cold front."
+    },
+    {
+      "from": "air-masses",
+      "to": "warm-front",
+      "why": "When the warm army advances: the warm front, and its day-long overture."
+    },
+    {
+      "from": "cold-front",
+      "to": "squall-line",
+      "why": "The front’s advance guard is often a squall line — a organised row of storms running ahead of it."
+    },
+    {
+      "from": "cold-front",
+      "to": "cyclone-lifecycle",
+      "why": "The cold front is one arm of the cyclone whose life cycle this ring traces."
+    },
+    {
+      "from": "warm-front",
+      "to": "cirrus",
+      "why": "The overture’s first instrument is cirrus — the mares’ tails of the cloud ring."
+    },
+    {
+      "from": "warm-front",
+      "to": "grey-sheets",
+      "why": "The overture ends under nimbostratus, the grey sheet that rains for hours."
+    },
+    {
+      "from": "stationary-occluded",
+      "to": "cyclone-lifecycle",
+      "why": "Occlusion is the final act of the cyclone life cycle."
+    },
+    {
+      "from": "cyclone-lifecycle",
+      "to": "fronts-intro",
+      "why": "The story’s authors: the Bergen school, and the war that isolated them into genius."
+    },
+    {
+      "from": "cyclone-lifecycle",
+      "to": "bomb-cyclone",
+      "why": "Sometimes the deepening runs away with itself — the bomb cyclone."
+    },
+    {
+      "from": "bomb-cyclone",
+      "to": "noreaster",
+      "why": "The bomb’s most famous stage is the U.S. East Coast: the nor’easter."
+    },
+    {
+      "from": "bomb-cyclone",
+      "to": "cyclone-lifecycle",
+      "why": "A bomb is the standard life cycle run at double speed."
+    },
+    {
+      "from": "noreaster",
+      "to": "bomb-cyclone",
+      "why": "Most great nor’easters qualify as bombs — the deepening criterion is defined there."
+    },
+    {
+      "from": "noreaster",
+      "to": "blizzard-definition",
+      "why": "When a nor’easter’s winds and visibility cross the thresholds, it earns the name blizzard — a word with a precise legal meaning."
+    },
+    {
+      "from": "atmospheric-river",
+      "to": "invisible-ocean",
+      "why": "The rivers are how the invisible ocean’s nine-day turnover gets from sea to land."
+    },
+    {
+      "from": "atmospheric-river",
+      "to": "stationary-occluded",
+      "why": "When an atmospheric river stalls against a coast, it behaves like a stationary front with a firehose attached."
+    },
+    {
+      "from": "dry-line",
+      "to": "supercell",
+      "why": "The storms the dry line breeds are supercells — rotating thunderstorms, the storm ring’s chief subject."
+    },
+    {
+      "from": "dry-line",
+      "to": "air-masses",
+      "why": "The dry line is an air-mass border of a special kind: same warmth, different water."
+    },
+    {
+      "from": "squall-line",
+      "to": "cold-front",
+      "why": "The squall line usually serves a cold front — or escapes from it entirely."
+    },
+    {
+      "from": "squall-line",
+      "to": "derecho",
+      "why": "The squall line’s longest-lived, fastest form graduates into a different category: the derecho."
+    },
+    {
+      "from": "thunderstorm-life",
+      "to": "cumulus",
+      "why": "Act one is the fair-weather cumulus of the cloud ring, grown ambitious."
+    },
+    {
+      "from": "thunderstorm-life",
+      "to": "supercell",
+      "why": "A few storms refuse to die on schedule — they organise, rotate, and become supercells."
+    },
+    {
+      "from": "supercell",
+      "to": "dry-line",
+      "why": "The dry line is one of the triggers that loads the Plains sky."
+    },
+    {
+      "from": "supercell",
+      "to": "tornado-anatomy",
+      "why": "The supercell’s most feared product is the tornado — the spinning ring takes it up."
+    },
+    {
+      "from": "supercell",
+      "to": "hail-growth",
+      "why": "The supercell’s updraft is also the hail factory."
+    },
+    {
+      "from": "lightning-anatomy",
+      "to": "thunder",
+      "why": "The sound has its own physics — and its own folk arithmetic for distance."
+    },
+    {
+      "from": "lightning-anatomy",
+      "to": "flash-rate",
+      "why": "How much lightning does the whole planet make? The satellites have counted."
+    },
+    {
+      "from": "thunder",
+      "to": "lightning-anatomy",
+      "why": "The bang is the return stroke’s shock wave — the anatomy is told there."
+    },
+    {
+      "from": "flash-rate",
+      "to": "catatumbo",
+      "why": "The densest lightning on Earth belongs to a Venezuelan lake that storms most nights of the year."
+    },
+    {
+      "from": "catatumbo",
+      "to": "flash-rate",
+      "why": "Maracaibo is the extreme of the global census counted here."
+    },
+    {
+      "from": "sprites",
+      "to": "lightning-anatomy",
+      "why": "Sprites are the upward relatives of the downward stroke anatomised here."
+    },
+    {
+      "from": "sprites",
+      "to": "mesosphere-cold",
+      "why": "Sprites bloom in the mesosphere — the cold middle layer of the sky ring."
+    },
+    {
+      "from": "ball-lightning",
+      "to": "lightning-anatomy",
+      "why": "Whatever ball lightning is, it keeps company with the ordinary stroke described here — and declines to be it."
+    },
+    {
+      "from": "green-sky",
+      "to": "hail-growth",
+      "why": "The green is most often seen in the deep, ice-laden clouds that make hail — the factory is described here."
+    },
+    {
+      "from": "hail-growth",
+      "to": "vivian-stone",
+      "why": "The largest stone ever recovered in America fell in South Dakota in 2010 — its vital statistics are kept here."
+    },
+    {
+      "from": "hail-growth",
+      "to": "supercell",
+      "why": "Only the rotating storm’s updraft is strong and durable enough to run the factory at full size."
+    },
+    {
+      "from": "vivian-stone",
+      "to": "hail-growth",
+      "why": "How a stone grows to record size: layers, updrafts, and time."
+    },
+    {
+      "from": "vivian-stone",
+      "to": "heaviest-hail",
+      "why": "The Bangladesh stones of 1986 hold the world mark — the record book keeps both."
+    },
+    {
+      "from": "derecho",
+      "to": "squall-line",
+      "why": "A derecho is a squall line that achieves longevity and organisation — the parent form is here."
+    },
+    {
+      "from": "derecho",
+      "to": "downburst",
+      "why": "The derecho’s damage is done by thousands of downbursts in procession — the single cell of that wind is next."
+    },
+    {
+      "from": "downburst",
+      "to": "virga",
+      "why": "A dry microburst can fall out of virga — rain that never lands, from a cloud that barely storms."
+    },
+    {
+      "from": "downburst",
+      "to": "fujita-scale",
+      "why": "The man who found the downburst also built the scale that rates tornadoes — his name is on the next ring."
+    },
+    {
+      "from": "hurricane-engine",
+      "to": "eye-and-eyewall",
+      "why": "The engine’s anatomy: a calm eye inside a ring of maximum fury."
+    },
+    {
+      "from": "hurricane-engine",
+      "to": "coriolis",
+      "why": "The spin the engine needs is supplied by the Coriolis effect."
+    },
+    {
+      "from": "eye-and-eyewall",
+      "to": "storm-surge",
+      "why": "The hurricane’s deadliest weapon is not its wind but its water — the surge, next."
+    },
+    {
+      "from": "eye-and-eyewall",
+      "to": "duckworth-flight",
+      "why": "The first man to fly into an eye did it in 1943, in a trainer plane, possibly on a bet."
+    },
+    {
+      "from": "storm-surge",
+      "to": "bhola-1970",
+      "why": "Bhola is the surge’s worst case and the deadliest storm of the modern era — its own point."
+    },
+    {
+      "from": "storm-surge",
+      "to": "galveston-1900",
+      "why": "America learned the surge’s lesson first at Galveston in 1900."
+    },
+    {
+      "from": "naming-storms",
+      "to": "saffir-simpson",
+      "why": "Names tell you which storm; the category tells you how hard it can blow."
+    },
+    {
+      "from": "saffir-simpson",
+      "to": "storm-surge",
+      "why": "What the scale leaves out — surge — is the hurricane’s chief killer, told here."
+    },
+    {
+      "from": "saffir-simpson",
+      "to": "strongest-ever",
+      "why": "Category 5 has no top step; the argument over the strongest storm ever is in the next point."
+    },
+    {
+      "from": "strongest-ever",
+      "to": "hurricane-engine",
+      "why": "The engine at its maximum — what it takes to build such a storm is here."
+    },
+    {
+      "from": "strongest-ever",
+      "to": "pressure-extremes",
+      "why": "Tip’s 870 hPa is also the lowest sea-level pressure in the record book."
+    },
+    {
+      "from": "galveston-1900",
+      "to": "storm-surge",
+      "why": "The weapon at Galveston was surge — its physics and its other great cases are here."
+    },
+    {
+      "from": "bhola-1970",
+      "to": "storm-surge",
+      "why": "Bhola’s killing mechanism was surge on a delta — the general account is here."
+    },
+    {
+      "from": "duckworth-flight",
+      "to": "hurricane-hunters",
+      "why": "Duckworth’s one flight became an institution — the Hurricane Hunters."
+    },
+    {
+      "from": "duckworth-flight",
+      "to": "eye-and-eyewall",
+      "why": "What Duckworth found at the centre was the eye — the stadium of calm described here."
+    },
+    {
+      "from": "hurricane-hunters",
+      "to": "strongest-ever",
+      "why": "Why Patricia’s record carries an asterisk: her peak fell between the hunters’ visits."
+    },
+    {
+      "from": "tornado-anatomy",
+      "to": "fujita-scale",
+      "why": "Rating a tornado by its wreckage: the Fujita scale and its successor."
+    },
+    {
+      "from": "tornado-anatomy",
+      "to": "tornado-genesis",
+      "why": "Where the rotation comes from is understood; exactly how it reaches the ground is not — the open file is here."
+    },
+    {
+      "from": "tornado-genesis",
+      "to": "supercell",
+      "why": "The parent machine is understood — the supercell, in the storm ring."
+    },
+    {
+      "from": "tornado-genesis",
+      "to": "forecast-horizon",
+      "why": "Tornadogenesis is one instance of the general limit this brain closes with: prediction runs out before understanding does."
+    },
+    {
+      "from": "fujita-scale",
+      "to": "el-reno-rating",
+      "why": "The quirk, in its most famous case: the widest tornado ever measured carries an EF3."
+    },
+    {
+      "from": "fujita-scale",
+      "to": "downburst",
+      "why": "Fujita’s other great read of wreckage: the downburst, in the storm ring."
+    },
+    {
+      "from": "el-reno-rating",
+      "to": "fujita-scale",
+      "why": "The rule that produced the paradox: damage, not wind, is the measure."
+    },
+    {
+      "from": "tri-state",
+      "to": "super-outbreaks",
+      "why": "The other way tornadoes mass their toll: not one storm, but hundreds in a day."
+    },
+    {
+      "from": "tri-state",
+      "to": "first-tornado-forecast",
+      "why": "The first forecast, twenty-three years later, was issued for an air base — and verified the same evening."
+    },
+    {
+      "from": "super-outbreaks",
+      "to": "tri-state",
+      "why": "The single-storm benchmark the outbreaks are measured against."
+    },
+    {
+      "from": "super-outbreaks",
+      "to": "alley-shifting",
+      "why": "The map of where such days happen is itself on the move."
+    },
+    {
+      "from": "alley-shifting",
+      "to": "dry-line",
+      "why": "The classic alley’s trigger is the dry line — its point is in the fronts ring."
+    },
+    {
+      "from": "small-whirls",
+      "to": "tornado-anatomy",
+      "why": "The true tornado, for scale: the lesser whirls are measured against it."
+    },
+    {
+      "from": "blizzard-definition",
+      "to": "great-blizzard-1888",
+      "why": "The storm that taught America the word arrived in March 1888, twice in one year."
+    },
+    {
+      "from": "blizzard-definition",
+      "to": "lake-effect",
+      "why": "Some of the worst whiteouts are local manufactures — the lake-effect machine."
+    },
+    {
+      "from": "great-blizzard-1888",
+      "to": "childrens-blizzard",
+      "why": "The year’s other blizzard struck the Plains two months earlier, and its victims were schoolchildren."
+    },
+    {
+      "from": "great-blizzard-1888",
+      "to": "noreaster",
+      "why": "The March storm was a nor’easter — the coastal species described in the fronts ring."
+    },
+    {
+      "from": "childrens-blizzard",
+      "to": "great-blizzard-1888",
+      "why": "Two months later the East Coast got its own lesson of 1888."
+    },
+    {
+      "from": "freezing-rain",
+      "to": "ice-storm-1998",
+      "why": "The freezing-rain trap, sprung on a whole region for a week: January 1998."
+    },
+    {
+      "from": "ice-storm-1998",
+      "to": "freezing-rain",
+      "why": "The layered trap that built the ice is described in the previous point."
+    },
+    {
+      "from": "ice-storm-1998",
+      "to": "stationary-occluded",
+      "why": "The siege was a stalled pattern — the stationary front’s winter form."
+    },
+    {
+      "from": "lake-effect",
+      "to": "thundersnow",
+      "why": "Lightning in a snowstorm — the lake machine’s strangest product, next."
+    },
+    {
+      "from": "lake-effect",
+      "to": "blizzard-definition",
+      "why": "Lake-effect bands produce true blizzard conditions street by street — the definition is here."
+    },
+    {
+      "from": "thundersnow",
+      "to": "lake-effect",
+      "why": "The most reliable thundersnow factory is the lake-effect machine."
+    },
+    {
+      "from": "thundersnow",
+      "to": "lightning-anatomy",
+      "why": "The charge machinery is the same as summer’s — the anatomy is in the storm ring."
+    },
+    {
+      "from": "snow-records",
+      "to": "record-keepers",
+      "why": "Who certifies a record, and who refuses to: the record book’s methods are its own story."
+    },
+    {
+      "from": "snow-records",
+      "to": "two-alike",
+      "why": "Snow’s other famous claim — that no two flakes are alike — is examined in the next point, and does not survive intact."
+    },
+    {
+      "from": "snowflake",
+      "to": "two-alike",
+      "why": "Bentley’s famous slogan meets a laboratory in Wisconsin, 1988."
+    },
+    {
+      "from": "two-alike",
+      "to": "snowflake",
+      "why": "The man whose slogan this is — and whose photographs outlast it."
+    },
+    {
+      "from": "red-sky",
+      "to": "cirrus",
+      "why": "The other sky sign with real physics: the cirrus sequence before a warm front."
+    },
+    {
+      "from": "red-sky",
+      "to": "groundhog",
+      "why": "The folklore that does not survive testing is next — the groundhog."
+    },
+    {
+      "from": "groundhog",
+      "to": "woolly-bear",
+      "why": "The caterpillar with the striped forecast gets the same audit."
+    },
+    {
+      "from": "woolly-bear",
+      "to": "groundhog",
+      "why": "The groundhog and the caterpillar fail the same way: both are calendars mistaken for oracles."
+    },
+    {
+      "from": "joint-aches",
+      "to": "red-sky",
+      "why": "Folklore with physics grades out better than folklore with physiology — compare the red sky."
+    },
+    {
+      "from": "torricelli",
+      "to": "puy-de-dome",
+      "why": "Four years later the ocean-of-air theory was carried up a mountain and proved."
+    },
+    {
+      "from": "torricelli",
+      "to": "pressure-weight",
+      "why": "What Torricelli weighed is quantified in the sky ring: ten tonnes over every square metre."
+    },
+    {
+      "from": "puy-de-dome",
+      "to": "pressure-falls",
+      "why": "The rule Périer measured — pressure halving every five and a half kilometres — is in the sky ring."
+    },
+    {
+      "from": "thermometers",
+      "to": "instruments-first",
+      "why": "Thermometer and barometer together opened the instrument century — the survey is next."
+    },
+    {
+      "from": "instruments-first",
+      "to": "telegraph-maps",
+      "why": "Comparable readings were useless until they could be gathered faster than the weather moved. Enter the telegraph."
+    },
+    {
+      "from": "instruments-first",
+      "to": "beaufort",
+      "why": "Beaufort’s scale was the same project without hardware: making one observer’s wind mean the same as another’s."
+    },
+    {
+      "from": "fitzroy",
+      "to": "telegraph-maps",
+      "why": "FitzRoy’s system ran on the telegraph — the machine that let the map outrun the storm."
+    },
+    {
+      "from": "telegraph-maps",
+      "to": "radiosonde",
+      "why": "The map covered the surface; the third dimension waited for the balloon and the radio."
+    },
+    {
+      "from": "radiosonde",
+      "to": "machine-intro",
+      "why": "The sondes feed the machines — the forecast machine is the next ring."
+    },
+    {
+      "from": "machine-intro",
+      "to": "eniac-forecast",
+      "why": "Twenty-eight years later the dream ran on the first electronic computer — and worked."
+    },
+    {
+      "from": "machine-intro",
+      "to": "lorenz-chaos",
+      "why": "The dream had a limit Richardson could not have known: chaos. It was found inside his own method."
+    },
+    {
+      "from": "eniac-forecast",
+      "to": "quiet-revolution",
+      "why": "What seventy years of this produced: the quiet revolution, measured."
+    },
+    {
+      "from": "lorenz-chaos",
+      "to": "ensembles",
+      "why": "The profession’s answer to chaos: run the future fifty times and read the spread."
+    },
+    {
+      "from": "lorenz-chaos",
+      "to": "forecast-horizon",
+      "why": "The horizon Lorenz found is quantified in the closing ring."
+    },
+    {
+      "from": "tiros",
+      "to": "goes",
+      "why": "The next step: park the eye over one hemisphere and never blink."
+    },
+    {
+      "from": "goes",
+      "to": "flash-rate",
+      "why": "The lightning mapper extends the satellite census that produced the forty-four-a-second figure."
+    },
+    {
+      "from": "radar-story",
+      "to": "nexrad",
+      "why": "The modern network: Doppler radars that can tell rain from debris."
+    },
+    {
+      "from": "nexrad",
+      "to": "first-tornado-forecast",
+      "why": "Warnings began humbly: one air base, one afternoon, 1948."
+    },
+    {
+      "from": "first-tornado-forecast",
+      "to": "tri-state",
+      "why": "What an unwarned tornado could do, twenty-three years earlier: the Tri-State."
+    },
+    {
+      "from": "first-tornado-forecast",
+      "to": "nexrad",
+      "why": "From one base’s forecast to a radar network’s testimony — the warning system’s two ends."
+    },
+    {
+      "from": "ensembles",
+      "to": "lorenz-chaos",
+      "why": "Why fifty futures are necessary: the butterfly."
+    },
+    {
+      "from": "quiet-revolution",
+      "to": "supercomputers",
+      "why": "The revolution’s engine room: weather computing."
+    },
+    {
+      "from": "quiet-revolution",
+      "to": "ai-models",
+      "why": "The revolution’s newest chapter is being written by machines that learn."
+    },
+    {
+      "from": "supercomputers",
+      "to": "machine-intro",
+      "why": "Richardson’s forecast factory, imagined in 1922 — this is what it became."
+    },
+    {
+      "from": "ai-models",
+      "to": "quiet-revolution",
+      "why": "The learning machines are the latest deposit in the quiet revolution’s account."
+    },
+    {
+      "from": "observation-gap",
+      "to": "radiosonde",
+      "why": "The gold-standard measurement the gaps lack is the radiosonde — twice a day, where stations exist."
+    },
+    {
+      "from": "record-keepers",
+      "to": "el-azizia",
+      "why": "The book’s most famous striking-out: El Azizia, 1922, erased in 2012."
+    },
+    {
+      "from": "record-keepers",
+      "to": "snow-records",
+      "why": "The gap in the book: snow, which the WMO will not certify."
+    },
+    {
+      "from": "hottest-official",
+      "to": "hottest-contested",
+      "why": "The crown is contested — historians and a 2025 reanalysis say the 1913 reading cannot be right."
+    },
+    {
+      "from": "hottest-contested",
+      "to": "el-azizia",
+      "why": "The precedent: the last time the keepers re-opened a century-old heat record, it fell."
+    },
+    {
+      "from": "el-azizia",
+      "to": "hottest-contested",
+      "why": "The same philosophy is now being applied to the record that replaced it."
+    },
+    {
+      "from": "coldest",
+      "to": "satellite-cold",
+      "why": "Colder still has been sensed from orbit — but by a different definition of temperature."
+    },
+    {
+      "from": "satellite-cold",
+      "to": "coldest",
+      "why": "The official air-temperature record stands at Vostok — the two numbers measure different things."
+    },
+    {
+      "from": "windiest-gust",
+      "to": "tornado-anatomy",
+      "why": "The faster winds radar has read — inside tornadoes — belong to a different bookkeeping."
+    },
+    {
+      "from": "pressure-extremes",
+      "to": "strongest-ever",
+      "why": "Tip’s low is one half of the strongest-storm argument — the contested point in the spinning ring."
+    },
+    {
+      "from": "pressure-extremes",
+      "to": "pressure-weight",
+      "why": "What these extremes are extremes of: the weight of the sky."
+    },
+    {
+      "from": "rainiest-day",
+      "to": "wettest-places",
+      "why": "For rain measured in years rather than hours, the title moves to India."
+    },
+    {
+      "from": "wettest-places",
+      "to": "monsoon",
+      "why": "The engine of the deluge: the monsoon, in the motion ring."
+    },
+    {
+      "from": "wettest-places",
+      "to": "driest",
+      "why": "The other pole of the rain ledger: the driest place, in Chile."
+    },
+    {
+      "from": "driest",
+      "to": "three-cells",
+      "why": "The sinking air over Arica is the descending branch of the Hadley cell — the wind belts of the motion ring."
+    },
+    {
+      "from": "spearfish-loma",
+      "to": "chinook",
+      "why": "The wind that did it — the snow-eater of the motion ring."
+    },
+    {
+      "from": "heaviest-hail",
+      "to": "vivian-stone",
+      "why": "The American record stone — measured, certified, and already melting when they reached it."
+    },
+    {
+      "from": "heat-dome",
+      "to": "rossby-waves",
+      "why": "The dome was a Rossby wave that stopped — the blocking pattern of the motion ring."
+    },
+    {
+      "from": "heat-dome",
+      "to": "attribution",
+      "why": "How scientists put a number on “virtually impossible”: the attribution point, in the climate ring."
+    },
+    {
+      "from": "longest-lightning",
+      "to": "sprites",
+      "why": "The sky’s other hard-to-see lightning: the upward kind, hidden for a century."
+    },
+    {
+      "from": "weather-vs-climate",
+      "to": "normals",
+      "why": "How the casino’s odds are published: the thirty-year normals."
+    },
+    {
+      "from": "weather-vs-climate",
+      "to": "twain-quote",
+      "why": "The famous one-liner about the two words — and why its authorship is in this ring’s contested file."
+    },
+    {
+      "from": "twain-quote",
+      "to": "weather-vs-climate",
+      "why": "Whoever said it, the distinction it states is the climate ring’s foundation."
+    },
+    {
+      "from": "normals",
+      "to": "weather-vs-climate",
+      "why": "Normals are the casino’s published odds — the distinction that frames this ring."
+    },
+    {
+      "from": "el-nino",
+      "to": "trade-winds",
+      "why": "The seesaw’s moving part is the trade winds — the steady winds of the motion ring, failing on schedule."
+    },
+    {
+      "from": "el-nino",
+      "to": "monsoon",
+      "why": "The monsoon’s year-to-year strength is one of ENSO’s most-watched teleconnections."
+    },
+    {
+      "from": "heat-island",
+      "to": "luke-howard",
+      "why": "The same amateur who named the clouds measured the city’s warmth — Howard’s double legacy."
+    },
+    {
+      "from": "seasons-tilt",
+      "to": "itcz",
+      "why": "The tilt’s most visible servant: the rain belt that follows the Sun."
+    },
+    {
+      "from": "attribution",
+      "to": "heat-dome",
+      "why": "The method’s most famous verdict was delivered on the Lytton heat dome."
+    },
+    {
+      "from": "wet-bulb",
+      "to": "heat-index",
+      "why": "The public-facing cousins of the wet bulb: heat index and wind chill, the “feels-like” numbers."
+    },
+    {
+      "from": "heat-index",
+      "to": "wet-bulb",
+      "why": "Behind the heat index stands the sterner quantity: the wet-bulb limit itself."
+    },
+    {
+      "from": "cloud-seeding",
+      "to": "condensation-seeds",
+      "why": "Seeding is an attempt to supply what the sky sometimes lacks: the nuclei of the water ring."
+    },
+    {
+      "from": "forecast-horizon",
+      "to": "lorenz-chaos",
+      "why": "The wall’s architect: Lorenz, and the butterfly he loosed."
+    },
+    {
+      "from": "forecast-horizon",
+      "to": "ensembles",
+      "why": "The profession’s way of working at the wall: probabilities, not promises."
+    },
+    {
+      "from": "weather-frontier",
+      "to": "tornado-genesis",
+      "why": "One frontier, up close: the last hundred metres of a tornado."
+    },
+    {
+      "from": "weather-frontier",
+      "to": "ball-lightning",
+      "why": "And the oldest open file in the drawer: the fireball no instrument has caught."
+    },
+    {
+      "from": "core",
+      "to": "air-recipe",
+      "why": "The core’s raw material: a fixed recipe of gases, and the one variable ingredient that makes all the weather."
+    },
+    {
+      "from": "core",
+      "to": "highs-and-lows",
+      "why": "The map’s two great citizens — the fountain and the drain between which the core claim organises itself."
+    },
+    {
+      "from": "core",
+      "to": "invisible-ocean",
+      "why": "The water budget of the sky: the core’s working fluid, counted."
+    },
+    {
+      "from": "core",
+      "to": "luke-howard",
+      "why": "The naming of the clouds: the moment the sky became a readable text."
+    },
+    {
+      "from": "core",
+      "to": "fronts-intro",
+      "why": "The front — the boundary where the atmosphere’s arguments happen, and the map’s central idea."
+    },
+    {
+      "from": "core",
+      "to": "supercell",
+      "why": "The storm perfected: rotation turns a shower into an engine, the core’s chief exhibit of organised air."
+    },
+    {
+      "from": "core",
+      "to": "hurricane-engine",
+      "why": "The largest engine the sky builds: the core claim at ocean scale."
+    },
+    {
+      "from": "core",
+      "to": "blizzard-definition",
+      "why": "Winter’s signature condition, precisely defined — the core’s cold pole."
+    },
+    {
+      "from": "core",
+      "to": "red-sky",
+      "why": "The oldest forecast and one of the truest: the sky read by eye, the core’s first instrument."
+    },
+    {
+      "from": "core",
+      "to": "machine-intro",
+      "why": "Richardson’s dream: the weather computed — the core’s modern form."
+    },
+    {
+      "from": "core",
+      "to": "record-keepers",
+      "why": "The book itself: who keeps the extremes, and how a measurement survives cross-examination."
+    },
+    {
+      "from": "core",
+      "to": "weather-vs-climate",
+      "why": "The distinction the whole brain rests on: the event and the odds of the event."
+    }
+  ],
+  "genesis_sha256": "9e859f1a563e1edb9b5f148f50639589fd23b65bb4288dd36cbd484b2e5a3054",
+  "patches": []
+}
