@@ -1,0 +1,2365 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "3003794c-9db3-42ce-9f62-a5e2a648aa8d",
+  "title": "Maps & the Shape of the Earth",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "Museum and archive records named per point: British Museum (BM 92687), Bibliothèque nationale de France, Hereford Cathedral, Royal Museums Greenwich, New York Public Library, Library of Congress, USGS, BGS/NOAA",
+      "Primary texts and documents named per point: Aristotle, Cleomedes, Ptolemy, Sacrobosco, the Longitude Acts (1714, 1765, 1773), the International Meridian Conference proceedings (1884), Ashby on relativity in GPS (2003)",
+      "Standard scholarly syntheses named per point: Russell, Inventing the Flat Earth (1991); Sobel, Longitude (1995); Falchetta on Fra Mauro (2006); Brotton, A History of the World in 12 Maps (2012); Davies & Kent, The Red Atlas (2017); Alder, The Measure of All Things (2002)"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the subject: museum records, primary texts, and named scholarly histories, with Wikipedia used only as corroboration, never as sole support for a load-bearing figure. This field is dense with folklore, so contested items carry their status openly — the stadion behind Eratosthenes’ grade, the portolans’ origin, the Gall–Peters quarrel, place-name disputes — and the famous fables (the medieval flat Earth, Columbus the shape-prover, the dragons) are filed as what the record shows them to be. Unknowns are filed as open lacunae. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "FMKQ2GEzhM/TXk6Mc0gJ/cN8IZfdIJ87S1RY0KCvescthPvkNfQnErcIlxdVUYcpIGNYlCqUMTpu2KKj8zxJDw=="
+  },
+  "preamble": "Open this brain and you hold the whole adventure of finding out where things are. It begins with a clay tablet the size of a hand, on which Babylon sits at the centre of a disc ringed by ocean, and it ends with your phone quietly timing signals from atomic clocks in orbit to place a blue dot within metres — and in between lies everything humans have drawn about their planet: the Greek who measured the Earth with two shadows and a road, and the lost unit that keeps us from grading him; the medieval maps that were sermons, and the sea charts that were suddenly, startlingly right; the flat Earth that nobody medieval believed in, invented in 1828; the longitude problem that wrecked fleets and made a carpenter’s watch worth a fortune that was never quite paid; the projections, each one an honest liar preserving one truth by sacrificing another; the surveyors who paced continents in disguise and computed Everest in an office; and the discovery, waiting at the end, that every map is an argument — about what matters, whose names stand, and who sits at the centre. Start anywhere: every point opens onto the whole turning Earth.",
+  "core": {
+    "id": "core",
+    "title": "A map is a measured argument about the Earth",
+    "text": "Everything in this sphere hangs on one claim with two halves. The first half is measurement: the Earth has a shape and a size that can be found out — a sphere, slightly squashed, 40,075 kilometres around the equator — and the long glory of this brain is the finding: shadows and paced roads in Egypt, triangles chained across India, clocks carried over oceans, signals timed from satellites, each generation’s numbers closing on the truth and staying corrigible by the next. The second half is argument: no representation of that measured Earth is innocent. To draw the world you must choose a centre, a top, a projection, a set of names, a scale of inclusion — and each choice preserves one truth by spending another, and persuades while it informs. The Babylonian priest, the Majorcan chartmaker, the Board of Longitude, and the phone in your pocket are all doing both halves at once. Read any map by asking its two questions — how was this measured, and what is it arguing — and you can read every map ever made."
+  },
+  "rings": [
+    {
+      "id": "shape",
+      "name": "THE SHAPE ITSELF"
+    },
+    {
+      "id": "first",
+      "name": "FIRST PICTURES OF THE WORLD"
+    },
+    {
+      "id": "greek",
+      "name": "THE GREEK MEASURE"
+    },
+    {
+      "id": "faith",
+      "name": "FAITH AND THE DISC"
+    },
+    {
+      "id": "sailors",
+      "name": "THE SAILORS’ CHARTS"
+    },
+    {
+      "id": "enlarged",
+      "name": "THE WORLD ENLARGED"
+    },
+    {
+      "id": "longitude",
+      "name": "THE LONGITUDE PROBLEM"
+    },
+    {
+      "id": "flattening",
+      "name": "FLATTENING THE GLOBE"
+    },
+    {
+      "id": "survey",
+      "name": "MEASURING THE LAND"
+    },
+    {
+      "id": "above",
+      "name": "THE VIEW FROM ABOVE"
+    },
+    {
+      "id": "arguments",
+      "name": "MAPS AS ARGUMENTS"
+    }
+  ],
+  "memories": [
+    {
+      "id": "sphere-evidence",
+      "ring": "shape",
+      "title": "How anyone could tell",
+      "text": "No one has ever needed a spacecraft to learn the Earth is round. Watch a ship sail away and its hull vanishes before its mast — the sea itself is curved between you and it. Travel north or south and the stars change: new constellations rise, familiar ones sink, which cannot happen under a flat sky. And during an eclipse of the Moon, the shadow the Earth casts is always a circular arc, from every angle and at every hour — and the only solid that casts a round shadow in every orientation is a sphere. Aristotle gathered these proofs in the fourth century BCE, and they have never stopped being available to anyone with a shore, a journey, and a clear night.",
+      "status": "settled",
+      "sources": [
+        "Aristotle, On the Heavens, Book II (c. 350 BCE) — the eclipse, star, and elephant/elephant-route arguments for sphericity"
+      ]
+    },
+    {
+      "id": "aristotle-system",
+      "ring": "shape",
+      "title": "A ball at the centre of everything",
+      "text": "For Aristotle the spherical Earth sat at the centre of a spherical universe, and the shape was not an accident but a consequence: heavy earth and water fall toward the centre from every side, and a ball is what falling-toward-a-point builds. The picture was wrong about the centre and magnificent about the shape, and it held educated opinion for nearly two thousand years. Its long reign matters to this brain because it refutes a lazy story told later — that the learned world once thought the Earth flat. From Aristotle onward, the sphere was the default setting of Western and, through translation, Islamic astronomy.",
+      "status": "settled",
+      "sources": [
+        "Aristotle, On the Heavens; standard histories of ancient cosmology"
+      ]
+    },
+    {
+      "id": "not-a-perfect-sphere",
+      "ring": "shape",
+      "title": "Not quite a sphere",
+      "text": "The Earth is a sphere the way a spinning top is a top: rotation has had its say. Isaac Newton reasoned in the Principia (1687) that a rotating fluid Earth must bulge at the equator and flatten at the poles; the French Cassini school, from their meridian measurements, argued the opposite — a lemon stretched toward the poles. France sent two expeditions to settle it in the 1730s, one to Lapland under Maupertuis and one to Peru, and both came back Newton’s way: a degree of latitude is longer near the pole, so the planet is squashed. The modern figure for the flattening is about one part in 298 — the equatorial diameter exceeds the polar by roughly 43 kilometres. You could not see it from space with the naked eye. It is still the difference on which all precise mapping is built.",
+      "status": "settled",
+      "sources": [
+        "Newton, Principia (1687), Book III; accounts of the French geodesic missions to Lapland (1736–37) and Peru (1735–44); WGS 84 flattening 1/298.257"
+      ]
+    },
+    {
+      "id": "geoid-lumps",
+      "ring": "shape",
+      "title": "The lumpy truth: the geoid",
+      "text": "Flatten the sphere and you have an ellipsoid — a good mapmaker’s Earth, but not the real one. The real surface that matters for height is the geoid: the shape the oceans would take under gravity alone, ignoring winds and tides, extended under the continents. Because rock is unevenly dense, gravity is unevenly strong, and the geoid swells and dips by up to about a hundred metres against the tidy ellipsoid — a dent south of India, a bulge near New Guinea. Every altitude on every map is a height above this invisible, potato-like surface. Satellites now trace it by feeling gravity change as they orbit. The Earth’s true shape is not a shape you can draw with a compass; it is a field, measured.",
+      "status": "settled",
+      "sources": [
+        "Standard geodesy references on the geoid; ESA GOCE mission results (2009–2013)"
+      ]
+    },
+    {
+      "id": "circumference-today",
+      "ring": "shape",
+      "title": "The number, settled",
+      "text": "The finished figures, for reference throughout this brain: the Earth’s equatorial circumference is 40,075 kilometres; its polar circumference, around through the poles, is 40,008 kilometres; the difference between them — 67 kilometres — is the flattening made visible as a distance. The mean radius is about 6,371 kilometres. These numbers are known today to the centimetre, from satellite laser ranging and very-long-baseline astronomy. Hold them against the ancient estimates in the Greek ring: the whole history of measuring the Earth is the history of closing in on these two numbers, and the best ancient shot missed by remarkably little.",
+      "status": "settled",
+      "sources": [
+        "WGS 84 / IERS reference values: equatorial circumference 40,075.017 km; polar 40,007.863 km"
+      ]
+    },
+    {
+      "id": "shape-is-not-size",
+      "ring": "shape",
+      "title": "Shape is not size",
+      "text": "Knowing the Earth is round and knowing how big it is are separate achievements, separated in history by centuries and in logic completely. The shape was settled by observation available to any Greek harbour town. The size required a measurement — an angle and a distance, multiplied — and every age that got the size wrong still knew the shape perfectly well. This distinction acquits several famous defendants in this brain: the scholars who opposed Columbus did not doubt the sphere; they doubted his arithmetic, and they were right. A map needs both facts, but they arrive by different roads, and confusing them is the original sin of popular map history.",
+      "status": "settled",
+      "sources": [
+        "Historiography of Columbus’s proposals (see the flat-earth-myth and columbus-miscalculation points)"
+      ]
+    },
+    {
+      "id": "horizon-limits",
+      "ring": "shape",
+      "title": "Why the beach will not show you",
+      "text": "Stand on a beach and the horizon looks flat, and honestly so: the drop of the curve is about twenty centimetres in the first mile and a half, far below what an unaided eye can judge against waves and haze. The curvature becomes plainly visible only from great height — airliner passengers dispute it; high-altitude pilots and balloonists do not — and the classic proofs were never about seeing the curve directly. They are about shadows, stars, and ships: geometry, not scenery. This is worth stating plainly in an age of argument, because it explains both why the sphere was a triumph of reasoning rather than eyesight, and why the reasoning, once done, was never really in danger.",
+      "status": "settled",
+      "sources": [
+        "Standard geometry of horizon dip; Aristotle’s indirect proofs as in sphere-evidence"
+      ]
+    },
+    {
+      "id": "erdapfel",
+      "ring": "shape",
+      "title": "The oldest globe still standing",
+      "text": "The oldest surviving terrestrial globe is the Erdapfel — “earth apple” — made at Nuremberg under Martin Behaim in 1492, the very year Columbus sailed. It shows no Americas, because its makers had no word of them; it stretches Asia far to the east and sprinkles the Atlantic with islands, some real and some hoped for. A globe is the only perfectly honest world map, since it distorts nothing — but the Erdapfel shows the limit of honesty of form: the shape of the drawing can be true while everything drawn on it is provisional. It is a portrait of European knowledge at the exact moment before that knowledge doubled.",
+      "status": "settled",
+      "sources": [
+        "Germanisches Nationalmuseum, Nuremberg — the Behaim Erdapfel (1492)"
+      ]
+    },
+    {
+      "id": "globe-standard",
+      "ring": "shape",
+      "title": "The globe is the standard",
+      "text": "Every flat map in this brain is to be judged against the globe, because the globe is the one representation that keeps areas, shapes, distances, and directions all true at once, at the price of being unportable, unprintable, and impossible to see all at once. Cartography is the art of choosing which truths to keep when the globe is flattened, and there is no choice that keeps them all — a theorem, not a failure of ingenuity. Keep the globe in mind through the projections ring: each famous map is a different answer to the question of which truth to sacrifice, and most map quarrels are really quarrels about that sacrifice, conducted as if one answer could be innocent.",
+      "status": "settled",
+      "sources": [
+        "Gauss’s Theorema Egregium (1827) as the underlying impossibility; standard cartographic texts"
+      ]
+    },
+    {
+      "id": "terra-australis",
+      "ring": "shape",
+      "title": "The continent that balance demanded",
+      "text": "For centuries, maps carried a great southern continent — Terra Australis — not because anyone had seen it, but because symmetry seemed to require it: so much land in the north, the reasoning went, must be balanced by land in the south, or the world would tip. Ptolemy drew a version of it joining Africa to Asia; early modern maps gave it a coastline that shrank as ships actually sailed the southern oceans. James Cook’s second voyage (1772–75) crossed the Antarctic Circle repeatedly and found only ice and sea where a temperate continent was supposed to be, and the idea died of evidence — though a real, frozen continent, Antarctica, was sighted in 1820, far smaller and far colder than the balanced land of the imagination. Few episodes teach the moral better: a map will fill its blanks with theory if observation does not get there first.",
+      "status": "settled",
+      "sources": [
+        "Histories of Terra Australis; Cook’s second voyage journals (1772–75); first sightings of Antarctica, 1820"
+      ]
+    },
+    {
+      "id": "modern-flat-earth",
+      "ring": "shape",
+      "title": "The flat Earth that actually exists",
+      "text": "There really is a flat-Earth movement — but it is modern, not medieval. It begins in nineteenth-century England with Samuel Rowbotham, who under the name Parallax published Zetetic Astronomy and staged experiments on the Bedford Level canal, arguing from the apparent flatness of still water. A Flat Earth Society was founded in 1956 by Samuel Shenton, and the belief revived again in the internet age, complete with conferences and a distinctive map: the North Pole at the centre, Antarctica as an ice wall around the rim — a drawing borrowed, ironically, from the azimuthal projection used in the United Nations emblem. The honest history is stranger than the myth: educated people did not believe the Earth flat in 1400, but some insist on it now, with the whole of geodesy available on their phones.",
+      "status": "settled",
+      "sources": [
+        "Rowbotham, Zetetic Astronomy (1849/1865); Flat Earth Society records (founded 1956); Russell, Inventing the Flat Earth (1991)"
+      ]
+    },
+    {
+      "id": "antipodes-doubt",
+      "ring": "shape",
+      "title": "The argument that was about people, not shape",
+      "text": "The one genuinely heated ancient and medieval argument near this subject was not about the Earth’s shape but about its far side: could the antipodes — lands opposite our own, beneath our feet — be inhabited? The Roman writer Lactantius mocked the idea of people standing head-downward, and Augustine questioned how any descendants of Adam could have crossed an impassable ocean to live there. Note what both arguments assume: a spherical Earth with a far side. The doubt was theological and geographical — about oceans and ancestry — not about roundness. Popular history later flattened this nuance into “the Church taught a flat Earth,” which neither the texts nor the textbooks of the age support.",
+      "status": "settled",
+      "sources": [
+        "Lactantius, Divine Institutes, Book III; Augustine, City of God, Book XVI; Russell (1991)"
+      ]
+    },
+    {
+      "id": "babylonian-map",
+      "ring": "first",
+      "title": "A world the size of a hand",
+      "text": "The oldest surviving map of the whole world fits in a palm. The Babylonian Map of the World — the Imago Mundi, a clay tablet now in the British Museum (BM 92687), dated by the museum to the sixth century BCE and possibly copied from an older original — draws the Earth as a disc. Babylon sits near the centre in a rectangle; the Euphrates flows through it; around the land runs a ring of water called the Bitter River, the ocean; and beyond the ocean, triangular regions reach outward, lands at the edge of knowledge, described in the tablet’s cuneiform text with distances and wonders. It is not a traveller’s tool. It is a cosmology you can hold: the world ordered around a sacred centre, ringed by sea, fringed with the strange. Almost every later world picture, including several in this brain, is a variation on its grammar.",
+      "status": "settled",
+      "sources": [
+        "British Museum collection record, BM 92687 (Sippar; dated 6th century BCE); Horowitz, Mesopotamian Cosmic Geography (1998)"
+      ]
+    },
+    {
+      "id": "anaximander-lost",
+      "ring": "first",
+      "title": "The first Greek map is a rumour",
+      "text": "Greek tradition credits Anaximander of Miletus, in the sixth century BCE, with the first Greek map of the world — a disc, with Greece at its centre and the known lands arranged around the Mediterranean, ringed by Ocean. The map itself is lost; we know it through later writers, and his younger townsman Hecataeus is said to have improved it and written a companion tour of the world in prose. A first map that survives only as a reputation is a fitting start for cartography: most maps ever made have vanished, and the history of maps is partly a history of copies, quotations, and confident descriptions of things no longer there to check.",
+      "status": "settled",
+      "sources": [
+        "Ancient testimony collected in standard histories of cartography (Diogenes Laertius; Strabo on Hecataeus)"
+      ]
+    },
+    {
+      "id": "roman-roads-map",
+      "ring": "first",
+      "title": "The map as a list of roads",
+      "text": "Rome mapped its world differently: not as a picture from above but as an itinerary — a list of stations and distances along the roads that held the empire together. The one great survivor of the type is the Peutinger Table, a medieval copy of a late Roman original: a parchment strip nearly seven metres long and only about thirty centimetres high, on which the world from Britain to India is stretched and squeezed to fit the road network, with Rome at the centre and some two thousand places hung along the routes like stops on a railway diagram. Judged as geography it is grotesque; judged as a tool for the question a traveller actually asks — what is the next town, and how far — it is perfectly designed. Maps are answers, and the first step in reading one is recovering the question.",
+      "status": "settled",
+      "sources": [
+        "The Tabula Peutingeriana (Österreichische Nationalbibliothek, Codex Vindobonensis 324); standard scholarship on Roman itineraries"
+      ]
+    },
+    {
+      "id": "pei-xiu-principles",
+      "ring": "first",
+      "title": "Six principles in China",
+      "text": "While Roman surveyors chained their roads, Chinese cartography was writing down its theory. Pei Xiu, a minister of the Jin dynasty in the third century CE, is honoured in China as the father of scientific cartography for stating six principles of mapmaking: a graduated scale, a rectangular grid for position, measured distances along roads, and allowances for elevation, for angles, and for the difference between a winding road and the straight line it replaces. His own maps are lost, but the principles survived in his prefaces, preserved in the dynastic history. The grid idea is the deep one: once places have coordinates on a lattice, a map becomes computable — the same leap Ptolemy made in Alexandria, made independently on the other side of the world.",
+      "status": "settled",
+      "sources": [
+        "Pei Xiu’s prefaces as preserved in the Book of Jin; standard histories of Chinese cartography"
+      ]
+    },
+    {
+      "id": "yu-ji-tu",
+      "ring": "first",
+      "title": "The stone grid of 1137",
+      "text": "In a stele preserved at Xi’an stands the Yu Ji Tu, the “Map of the Tracks of Yu,” carved in stone in 1137 CE from older sources. It lays China out on a grid of squares, each side representing a hundred li, and its coastline and river systems — the Yellow River and the Yangtze and their tributaries — are drawn with an accuracy that startles modern viewers, centuries before any European map of comparable fidelity. A grid map carved in stone is also a statement about permanence: this is the empire, measured, and it is meant to outlast its makers. Chinese mapmaking had its own long, sophisticated tradition, largely independent of the Mediterranean one — a fact this brain keeps in view, because the history of maps is not one river but several.",
+      "status": "settled",
+      "sources": [
+        "The Yu Ji Tu stele (1137), Forest of Steles Museum, Xi’an; standard histories of Chinese cartography"
+      ]
+    },
+    {
+      "id": "al-idrisi",
+      "ring": "first",
+      "title": "The silver planisphere of Palermo",
+      "text": "In 1154, in Palermo, the Arab geographer Muhammad al-Idrisi completed for King Roger II of Sicily a world geography and a great map — by report engraved on a disc of solid silver, since lost — accompanied by the book whose title is usually rendered The Entertainment of One Who Longs to Cross the Horizons, and whose map is known as the Tabula Rogeriana. Al-Idrisi worked the way the best medieval mapmakers did: he interviewed travellers, cross-examined merchants and envoys at a cosmopolitan court, and corrected Ptolemy against testimony. His world is drawn with south at the top, in the Islamic convention. Sicily in 1154 — Norman king, Arab geographer, Greek and Latin scholars — was one of the few places on Earth where the world’s map traditions could be laid on one table, and for a moment, they were.",
+      "status": "settled",
+      "sources": [
+        "Al-Idrisi, Nuzhat al-Mushtaq (1154); surviving manuscript copies of the Tabula Rogeriana; standard histories"
+      ]
+    },
+    {
+      "id": "stick-charts",
+      "ring": "first",
+      "title": "Maps you read with your hands",
+      "text": "The navigators of the Marshall Islands encoded their ocean in stick charts — lattices of palm ribs tied with fibre, with cowrie shells for islands. The patterns are not coastlines but wave behaviour: ocean swells refract and reflect around islands in ways a skilled navigator can feel in a canoe, and the charts diagram those swell patterns as a teaching and memory device. Scholars still debate how they were used — carried at sea as working charts, or studied ashore and left behind, the knowledge travelling in the navigator instead. Filed open on that question; what is settled is the deeper point: a map need not be a picture of land. It can be a diagram of forces, legible only to those trained in what it encodes.",
+      "status": "open",
+      "sources": [
+        "Ethnographic literature on Marshall Islands stick charts (mattang, meddo, rebbelib); the at-sea use remains debated among scholars"
+      ]
+    },
+    {
+      "id": "songlines",
+      "ring": "first",
+      "title": "The sung map",
+      "text": "Aboriginal Australian cultures carry geography in song: songlines are sung routes across country, in which the verses encode the sequence of waterholes, landmarks, and sacred sites along a path that may run for hundreds of kilometres, so that to sing the song correctly is to hold the route. The map is not drawn but performed, and it is simultaneously law, history, and navigation — categories the European tradition keeps in separate boxes. This brain records the tradition at the level of respect it can verify: it is among the oldest continuous systems of geographic knowledge on Earth, and it demonstrates that “map” names a function — holding the shape of country so a traveller can follow — not a medium.",
+      "status": "settled",
+      "sources": [
+        "Ethnographic literature on Aboriginal Australian songlines (trade-route and ceremonial literature)"
+      ]
+    },
+    {
+      "id": "field-and-tax-maps",
+      "ring": "first",
+      "title": "Maps before world maps",
+      "text": "Most early maps were not of the world at all. Mesopotamian tablets show fields with their areas computed for tax and sale; Egyptian and Roman records fix boundaries, canals, and estates; the Roman agrimensores, the surveyors who laid out colonies in a grid of centuries, left treatises and boundary stones across an empire. The world map gets the glory, but the cadastre — the map of who owns which field — is cartography’s oldest continuous job, and in most centuries its most consequential one. A world map expresses a cosmology. A field map moves money, settles lawsuits, and starts feuds. Both are arguments, drawn.",
+      "status": "settled",
+      "sources": [
+        "Mesopotamian field plans (e.g. the Nippur plan, c. 1500 BCE); Corpus Agrimensorum Romanorum; standard histories"
+      ]
+    },
+    {
+      "id": "eratosthenes-method",
+      "ring": "greek",
+      "title": "Two shadows and a road",
+      "text": "Around 240 BCE, Eratosthenes of Cyrene, chief librarian at Alexandria, measured the Earth with a stick, a well, and a road. He knew that at Syene, far to the south, the midsummer Sun stood directly overhead at noon — it shone straight down a deep well and cast no shadow. At the same hour in Alexandria, a vertical stick cast a shadow whose angle he measured as one fiftieth of a full circle — 7.2 degrees. If the Sun’s rays arrive parallel, that angle is the angle at the Earth’s centre between the two cities. The road distance, paced out by professional surveyors, was reported as five thousand stadia. Fifty times five thousand: a circumference of 250,000 stadia, later refined in his telling to 252,000. The book is lost; the method survives through the later writer Cleomedes, probably in simplified form. It is the first measurement of the planet’s size that deserves the name scientific: a geometry problem, solved with shadows.",
+      "status": "settled",
+      "sources": [
+        "Cleomedes, On the Circular Motions of the Celestial Bodies — the surviving account; the figures 5,000 stadia, 1/50 of a circle, 250,000/252,000 stadia"
+      ]
+    },
+    {
+      "id": "stadion-problem",
+      "ring": "greek",
+      "title": "The lost unit",
+      "text": "Was Eratosthenes accurate? The honest answer is: we cannot finally say, because we do not know how long his stadion was. The stadion varied by place and use. If he meant the Egyptian stadion of about 157.5 metres, his 250,000 stadia come to roughly 39,400 kilometres — within about two per cent of the true polar circumference, a legendary result. If he meant the Attic stadion of about 185 metres, the same figure gives some 46,000 kilometres — about sixteen per cent too large, still respectable, no longer miraculous. Scholars have argued the point for two centuries, with Donald Engels’s case for a shorter stadion among the most cited; the surviving evidence does not close the question, and the tidy classroom claim that he was “within one per cent” quietly assumes the friendliest unit. Filed contested: the method was exact; the inputs were rounded (Syene is not precisely on the Tropic, nor precisely due south of Alexandria); and the grade depends on a ruler that no longer exists.",
+      "status": "contested",
+      "sources": [
+        "Engels, “The Length of Eratosthenes’ Stade,” American Journal of Philology (1985); Rawlins and others contra; the range of proposed stadia c. 148–185 m"
+      ]
+    },
+    {
+      "id": "bematists",
+      "ring": "greek",
+      "title": "The men who paced Egypt",
+      "text": "Behind Eratosthenes’ five thousand stadia stands a profession: the bematists, trained pacers who measured distances by counting their own calibrated steps, employed by armies and by the Egyptian administration to survey the kingdom’s taxable land year after year. Alexander’s bematists paced Asia on campaign and their figures fed Greek geography for centuries. Ancient distance data were not travellers’ tales; at their best they were the product of a measurement bureaucracy, with all the strengths and all the rounding habits bureaucracies have. When a Greek geographer gives a distance, the first question is the Eratosthenes question: measured by whom, in what unit, along which road?",
+      "status": "settled",
+      "sources": [
+        "Ancient testimony on bematists (Pliny; the fragments of Alexander’s bematists Baeton and Diognetus); Cleomedes on the checked Egyptian distance"
+      ]
+    },
+    {
+      "id": "poseidonius-smaller",
+      "ring": "greek",
+      "title": "The smaller Earth that won",
+      "text": "A century and a half after Eratosthenes, Poseidonius measured the circumference again, using the star Canopus as seen from Rhodes and Alexandria, and produced a smaller figure — reported as 240,000 stadia and later revised, in the version Ptolemy adopted, to 180,000 stadia, with a degree of just five hundred stadia. That smaller Earth — roughly three-quarters of the true size if read in the longer stadion — became the authoritative one, because Ptolemy’s authority carried it. Here is the quiet engine of a famous disaster: when Columbus later argued that Asia lay within sailing reach to the west, he was building, in part, on Ptolemy’s small Earth. In science, the estimate that wins is not always the best one; sometimes it is the one bound into the book everyone copies.",
+      "status": "settled",
+      "sources": [
+        "Strabo and Cleomedes on Poseidonius; Ptolemy, Geography, Book I (the 500-stadia degree)"
+      ]
+    },
+    {
+      "id": "hipparchus-grid",
+      "ring": "greek",
+      "title": "Hipparchus and the grid",
+      "text": "Hipparchus of Nicaea, in the second century BCE, proposed the discipline that makes maps computable: fix every place by two numbers, its latitude and its longitude, determined astronomically — latitude from the Sun and stars, longitude, he suggested, from the timing of lunar eclipses observed at different places. The eclipse method was sound and almost unusable (eclipses are rare and clocks were poor), so longitude remained geography’s weak coordinate for another nineteen centuries — the whole longitude problem of this brain is Hipparchus’s homework, unfinished. But the conception was complete: a graticule over the globe, every place an address. Eratosthenes had already drawn parallels and meridians through known places on his own world map; Hipparchus made the net regular, and Ptolemy filled it with addresses.",
+      "status": "settled",
+      "sources": [
+        "Ptolemy’s reports of Hipparchus in the Geography and Almagest; standard histories of astronomy"
+      ]
+    },
+    {
+      "id": "ptolemy-geography",
+      "ring": "greek",
+      "title": "The book that became the map",
+      "text": "Claudius Ptolemy’s Geography, written in Alexandria around 150 CE, is less a map than a recipe for one: eight books giving the theory of projection and then the coordinates — latitude and longitude — of some eight thousand places, from the Fortunate Isles in the west to China in the east, so that any reader can draw the world. No map by Ptolemy’s own hand survives; the famous “Ptolemy maps” were drawn from his numbers by Byzantine scholars around 1300 and then, after Jacopo Angeli’s Latin translation of about 1406, by Renaissance Europe, in manuscript and from 1477 in print. For a century the printed Ptolemy was the frame into which new discoveries were fitted — and misfitted, since his world was too small, his Asia too wide, and his Indian Ocean enclosed by a land bridge to a southern continent. The Geography is this brain’s central exhibit of a double truth: a coordinate system is immortal, and the coordinates in it can be wrong for fifteen hundred years.",
+      "status": "settled",
+      "sources": [
+        "Ptolemy, Geography (c. 150 CE); the Latin translation of Jacopo Angeli (c. 1406); printed editions Bologna 1477, Rome 1478, Ulm 1482 (NASA and standard bibliographies)"
+      ]
+    },
+    {
+      "id": "ptolemy-errors",
+      "ring": "greek",
+      "title": "Ptolemy’s fruitful errors",
+      "text": "Ptolemy’s world stretched the inhabited Earth across 180 degrees of longitude — half the globe — when the true span from the Canaries to China is nearer 130; he shrank the Mediterranean hardly at all in legend but stretched Asia badly, and he closed the Indian Ocean with a southern landmass joined to Africa. Each error had a career. The wide Asia and the small Earth together shortened the unknown ocean west of Europe to a distance a brave fleet might cross — Columbus’s case rested on the stack of them. The enclosed Indian Ocean discouraged the African route until Portuguese ships disproved it by sailing through. And the southern continent his map implied haunted southern oceans for centuries. Errors in a great book are not inert; they are instructions to the future, and the future follows them until it sails into the correction.",
+      "status": "settled",
+      "sources": [
+        "Ptolemy, Geography, Books I and VII; Columbus’s annotated reading of the geographic tradition (see columbus-miscalculation)"
+      ]
+    },
+    {
+      "id": "fortunate-isles-zero",
+      "ring": "greek",
+      "title": "Zero longitude is a decision",
+      "text": "Ptolemy measured longitude eastward from the Fortunate Isles — the Canaries — the westernmost land he knew, so that all his longitudes would be positive numbers counted from the edge of the world. Every prime meridian since has been the same kind of act: a line chosen, not found. Ferro, in the Canaries, served European maps for centuries after him; Paris, Cádiz, and a dozen capitals each had their zero; Greenwich won only in 1884, by vote. Latitude has a natural zero — the equator, written by the planet’s spin. Longitude has none, and that asymmetry is why one coordinate was ancient and easy and the other was a political prize with a body count.",
+      "status": "settled",
+      "sources": [
+        "Ptolemy, Geography, Book I; history of prime meridians (Ferro, Paris, Greenwich 1884)"
+      ]
+    },
+    {
+      "id": "greek-zones",
+      "ring": "greek",
+      "title": "Five zones around the ball",
+      "text": "On a spherical Earth under a slanted Sun, Greek geographers divided the globe into five zones: a torrid zone at the equator, two temperate zones, and two frigid caps — and debated fiercely whether the torrid zone could be crossed or inhabited, and whether anyone lived in the southern temperate zone, the lands of the Antichthones, unreachable behind the heat. The zones were theory, elegantly drawn from geometry, and like Terra Australis they filled the unknown with reasoning. Some of it aged well — the zones are still the skeleton of climate teaching — and some of it was simply wrong, as sailors who crossed the equator and lived eventually proved. A map of zones is this brain in miniature: mathematics first, evidence catching up.",
+      "status": "settled",
+      "sources": [
+        "The five-zone doctrine from Aristotle and Eratosthenes through Macrobius; standard histories"
+      ]
+    },
+    {
+      "id": "eratosthenes-map",
+      "ring": "greek",
+      "title": "The librarian’s world picture",
+      "text": "Eratosthenes also drew a world map, known through Strabo’s description: the inhabited world as an irregular cloak-shaped island in the northern hemisphere, divided by a horizontal line through the Pillars of Hercules and the Taurus mountains, and a meridian through Alexandria and Rhodes, with India drawn as a rhomboid and Ariana and the gulfs placed by travellers’ distances. It was wrong in most particulars and revolutionary in kind: a map whose authority was measurement, open to correction by better numbers. His successors corrected it for centuries — which is precisely what a scientific map is for. The line from his cloak-shaped island to a satellite datum is unbroken: draw the world from the best numbers you have, publish the numbers, and let the next measurer improve them.",
+      "status": "settled",
+      "sources": [
+        "Strabo, Geography, Books I–II, on Eratosthenes’ map and its critics"
+      ]
+    },
+    {
+      "id": "flat-earth-myth",
+      "ring": "faith",
+      "title": "The flat Earth that was invented in 1828",
+      "text": "The most durable falsehood in this entire brain is a claim about maps that is itself a kind of false map: the story that medieval Europeans believed the Earth was flat, and that Columbus proved them wrong. Historians have dismantled it completely — Jeffrey Burton Russell’s Inventing the Flat Earth (1991) is the standard autopsy. Educated medieval opinion, from Bede to Aquinas to the university textbooks, held the Earth to be a sphere; Russell’s verdict is that with very few exceptions no educated person in the West from the third century BCE onward believed otherwise. The fable was assembled in the nineteenth century: Washington Irving’s romanticised life of Columbus (1828) invented a scene of scripture-quoting flat-earthers at Salamanca; Antoine-Jean Letronne misread the Church Fathers in its support; and the conflict-thesis histories of John William Draper (1874) and Andrew Dickson White (1896) carried it into the textbooks, where it proved too useful a parable to die. Filed contested — as the claim the record contradicts. The real Columbus dispute was about the size of the Earth, and on that the experts were right and he was wrong.",
+      "status": "contested",
+      "sources": [
+        "Russell, Inventing the Flat Earth: Columbus and Modern Historians (1991); Lindberg & Numbers on medieval cosmology; Irving (1828), Draper (1874), White (1896) as the vector"
+      ]
+    },
+    {
+      "id": "sacrobosco-bede",
+      "ring": "faith",
+      "title": "What the textbooks actually said",
+      "text": "Open the standard medieval university text on the heavens — Johannes de Sacrobosco’s De sphaera mundi, “On the Sphere of the World,” written around 1230 and used in European universities for some four centuries — and the Earth is a sphere at the centre of the celestial sphere, its roundness argued from eclipses and from the changing stars, its circumference quoted. Bede, in Northumbria five centuries earlier, described the Earth as a globe and used its shape to explain why days lengthen differently in different places. Aquinas mentions the Earth’s sphericity as something astronomers and physicists both demonstrate — a commonplace, not a controversy. Whatever medieval people pictured at the kitchen table, the record of what their schools taught is unambiguous, and it is the record, not the kitchen table, that the flat-earth fable describes.",
+      "status": "settled",
+      "sources": [
+        "Sacrobosco, De sphaera mundi (c. 1230); Bede, De temporum ratione (725); Aquinas, Summa Theologiae I.1; Russell (1991)"
+      ]
+    },
+    {
+      "id": "t-o-maps",
+      "ring": "faith",
+      "title": "The T-O diagram is not a failed map",
+      "text": "The little T-O diagram — a circle for the ocean, a T formed by the Mediterranean, the Nile, and the Don dividing the three known continents, Asia on top, Europe and Africa below — appears in hundreds of medieval manuscripts, descending from Isidore of Seville’s Etymologies in the seventh century. It is routinely reproduced as proof that medieval people pictured a flat, crude Earth. That misreads the object. A T-O is a diagram, not a chart: it states an order of the world — three continents, known from Genesis as the inheritances of Noah’s three sons — the way a subway map states the order of stations. Nobody navigated by it, nobody thought the Don and the Nile met at right angles in a circular sea, and the same manuscripts often carry spherical astronomy a few pages away. Judging a T-O as a failed photograph is the same error as judging the Babylonian disc as a failed atlas: the object had a different job.",
+      "status": "settled",
+      "sources": [
+        "Isidore of Seville, Etymologiae, Book XIV; standard scholarship on mappaemundi"
+      ]
+    },
+    {
+      "id": "mappaemundi",
+      "ring": "faith",
+      "title": "Maps as sermons: the mappaemundi",
+      "text": "The great medieval world maps — the mappaemundi — are among the most beautiful information objects ever made, and their information is salvation history. The Hereford Mappa Mundi, drawn around 1300 and still in Hereford Cathedral, packs the circular world with more than a thousand pictures and inscriptions: Jerusalem at the centre, the Day of Judgement above the world’s rim, the Garden of Eden at the top, real cities and monstrous races sharing the parchment in one ordered vision. Its geography is deliberately subordinate to its theology — it is a sermon you can walk around. The Ebstorf map, larger still, was destroyed in the bombing of Hanover in 1943 and survives in photographs. To ask of these maps “but is the coastline accurate?” is to ask a cathedral for its floor plan: a fair question, but not the one the building was answering.",
+      "status": "settled",
+      "sources": [
+        "Hereford Mappa Mundi (c. 1300), Hereford Cathedral; the Ebstorf map (c. 1234, destroyed 1943); standard scholarship"
+      ]
+    },
+    {
+      "id": "eden-at-the-edge",
+      "ring": "faith",
+      "title": "Paradise, placed and then displaced",
+      "text": "Medieval world maps put the Earthly Paradise somewhere: usually at the far east, at the top of the map, a walled garden from which the four rivers of Genesis flowed into the world. It was geography and doctrine at once — a real place, in the theology of the time, but unreachable since the Fall. Watch what Fra Mauro does in 1450: he draws Eden in a separate little scene outside the circle of the world, quietly removing it from geography altogether while keeping it in the picture. Few single decisions show the medieval map becoming the modern one so cleanly. The world picture did not lose its faith in a generation; it redrew the boundary between what maps may assert and what they must leave to other kinds of books.",
+      "status": "settled",
+      "sources": [
+        "The Hereford and Ebstorf mappaemundi (Paradise within the world); Fra Mauro map (1450), Paradise in a corner vignette outside the world circle"
+      ]
+    },
+    {
+      "id": "prester-john",
+      "ring": "faith",
+      "title": "The kingdom that moved",
+      "text": "From the twelfth century, European maps and hopes carried a mighty Christian priest-king, Prester John, ruling a rich kingdom somewhere beyond Islam. A forged letter describing his marvels circulated from about 1165 and was copied for centuries. Mapmakers placed his realm first in Asia; as Asia became known and he was not found, they moved him — to Ethiopia, where a real Christian kingdom existed and received Portuguese envoys in the 1500s, to the satisfaction of many. Prester John is the purest case in this brain of a map recording a desire: Europe wanted an ally behind its enemies, so the maps kept a throne ready for him, relocating as knowledge advanced. Cartography’s blanks have been filled by theology, by symmetry, and here by strategy and longing. The ink is the same; the motive is the variable.",
+      "status": "settled",
+      "sources": [
+        "The Letter of Prester John (c. 1165) and its manuscript tradition; Portuguese missions to Ethiopia (Álvares, 1520s); standard histories"
+      ]
+    },
+    {
+      "id": "blanks-fill",
+      "ring": "faith",
+      "title": "Blanks do not stay blank",
+      "text": "Stand back from the individual cases and a law emerges, one of this brain’s load-bearing claims: on maps, empty space is unstable. Terra Australis filled the south with symmetry; Prester John filled Asia and then Africa with an ally; sea monsters and dog-headed men filled the margins with the expected furniture of distance; California was drawn as an island for a century because an influential map said so. The filling is never random — it is the mapmaker’s culture, poured into the shape of the unknown. Modern cartography’s great discipline is not accuracy but restraint: the willingness to print “unsurveyed,” to leave the paper white. That discipline is recent, fragile, and — as the arguments ring shows — never complete, because a modern map fills its blanks with choices of colour, name, and centre instead.",
+      "status": "settled",
+      "sources": [
+        "The cases assembled in this brain: Terra Australis, Prester John, California Island, mappaemundi margins"
+      ]
+    },
+    {
+      "id": "portolan-birth",
+      "ring": "sailors",
+      "title": "The chart that came out of the sea",
+      "text": "In the late thirteenth century a new kind of map appears in the Mediterranean, unlike anything in the monasteries: the portolan chart, drawn on vellum, covered in a web of straight rhumb lines radiating from compass roses, its coastlines of the Mediterranean and Black Sea recognisably, startlingly accurate, its place-names written at right angles to the coast in their hundreds, harbours in black, hazards in red. The oldest surviving example is the Carte Pisane, from about 1275. Nobody signed these charts and no text explains their birth: they seem to condense the accumulated bearings and distances of generations of sailors into a single drawn instrument. After a thousand years of maps that stated the order of the world, here at last was a map whose only claim was: this is the way the coast actually runs. Keep it in mind as the hinge of the whole history.",
+      "status": "settled",
+      "sources": [
+        "The Carte Pisane (c. 1275), Bibliothèque nationale de France; standard scholarship on portolan charts"
+      ]
+    },
+    {
+      "id": "portolan-riddle",
+      "ring": "sailors",
+      "title": "The portolan riddle",
+      "text": "Two puzzles about the portolans remain genuinely open among scholars. First, their origin: no developmental trail of cruder prototypes survives, and the Mediterranean they draw is accurate in a way that suggests a single, systematic compilation — from what data, assembled by whom, is still argued, with proposals ranging from medieval genius to inherited ancient surveys. Second, their tilt: the Mediterranean axis on portolan charts is rotated some eight to ten degrees anticlockwise against the truth, a skew consistent with the charts having been built from compass bearings in an age when magnetic north in the Mediterranean sat east of true north — the whole sea-chart faithfully drawn around a magnetic pole. Filed contested: the tilt is measurable fact; its explanation, and the charts’ origin, are live scholarly disputes. Even the best map in this brain keeps a mystery at its birth.",
+      "status": "contested",
+      "sources": [
+        "Roel Nicolai, The Enigma of the Origin of Portolan Charts (2016) and its critics; Loomer and others on the magnetic-declination explanation of the tilt"
+      ]
+    },
+    {
+      "id": "catalan-atlas",
+      "ring": "sailors",
+      "title": "The Catalan Atlas: the world as a gift",
+      "text": "In 1375 the Majorcan cartographer Cresques Abraham and his workshop produced for the Aragonese crown the Catalan Atlas — six great vellum leaves that pass, panel by panel, from a portolan chart of Europe into a panorama of the whole known world: caravans on the Silk Road, the Great Khan’s China, Mansa Musa of Mali enthroned with his gold — one of the most famous images in all cartography — and at the world’s edge, the islands of legend. It was given to the king of France and sits today in the Bibliothèque nationale. The Atlas is the two medieval traditions fused: a working chart’s coastlines carrying a mappaemundi’s cargo of story, wealth, and wonder. It is also a reminder that the best information network of the fourteenth century ran through Majorca, where Jewish, Christian, and Muslim knowledge met in the chart trade.",
+      "status": "settled",
+      "sources": [
+        "Catalan Atlas (1375), attributed to Cresques Abraham, Bibliothèque nationale de France"
+      ]
+    },
+    {
+      "id": "fra-mauro",
+      "ring": "sailors",
+      "title": "The monk who interviewed the world",
+      "text": "Around 1450, on the island of Murano in the Venetian lagoon, the Camaldolese monk Fra Mauro completed the greatest world map of the Middle Ages: a circle more than two metres across, south at the top, carrying some three thousand inscriptions, made with the sailor-cartographer Andrea Bianco and a workshop of writers and painters. Its method is written all over it — this monk cross-examined the world’s travellers in Europe’s great listening post and argued with his sources on the parchment itself: here Ptolemy says one thing, here the men who have sailed it say another, and here is why the sailors are to be believed. He dropped Jerusalem from the centre, moved Paradise outside the world, drew Africa in a shape that implies it can be rounded — a generation before Dias rounded it — and recorded the Earth’s circumference as a figure he frankly flagged as untested. Jerry Brotton’s verdict stands: the map marks the beginning of the end of the medieval mappaemundi. It is a sermon that decided to become a survey.",
+      "status": "settled",
+      "sources": [
+        "Fra Mauro map (c. 1450), Biblioteca Nazionale Marciana, Venice; Falchetta, Fra Mauro’s World Map (2006); Brotton, A History of the World in 12 Maps (2012)"
+      ]
+    },
+    {
+      "id": "compass-arrives",
+      "ring": "sailors",
+      "title": "The needle that points somewhere",
+      "text": "The magnetic compass reached European seamanship by the twelfth century — Alexander Neckam describes a needle used by sailors around 1190 — having been known in China for centuries, first as a south-pointing device for geomancy and by the eleventh century for navigation. The compass did not tell a captain where he was; it told him which way he was going, reliably, in fog and under cloud, and that single gift reorganised seafaring: courses could be held, repeated, written down, and averaged into charts — the portolans are unthinkable without it. Its treachery was invisible for centuries: the needle follows magnetic north, not true north, and the difference — declination — varies by place and by century, quietly bending every bearing ever steered by it.",
+      "status": "settled",
+      "sources": [
+        "Shen Kuo, Dream Pool Essays (1088) on the magnetic needle; Neckam, De naturis rerum (c. 1190); standard histories of navigation"
+      ]
+    },
+    {
+      "id": "dead-reckoning",
+      "ring": "sailors",
+      "title": "Knowing where you are by remembering",
+      "text": "Between fixes from Sun and stars, a ship’s position was an act of memory called dead reckoning: the course steered by compass, the speed estimated by log line and sandglass, the leeway and current guessed, and the whole advanced on the chart hour by hour — the traverse board, with its pegs for each watch’s course and speed, serving as the ship’s short-term memory. Dead reckoning is honest arithmetic on dishonest inputs; its errors compound with every day out of sight of land, which is why ocean passages ended in the ritual of “raising the land” — and why a method that could fix longitude independently, at any hour, was worth a fortune. Every position in this brain before the chronometer is, at bottom, a well-kept guess.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of navigation: log and line, traverse board, dead reckoning practice"
+      ]
+    },
+    {
+      "id": "latitude-easy",
+      "ring": "sailors",
+      "title": "Latitude: the easy half",
+      "text": "Latitude can be read off the sky with a stick. Measure the Sun’s height at noon, correct it with a table of the Sun’s seasonal declination, and you have your latitude; at night in northern waters, the height of the Pole Star serves nearly directly. Portuguese pilots of the fifteenth century systematised this into written regiments — rules for the astrolabe and quadrant, tables for the Sun, corrections for Polaris — and a competent captain could fix his latitude within a fraction of a degree. The technique had a social consequence: ocean routes became latitude routes. Sail to the latitude of your destination, then run east or west along the parallel until the land appears — “latitude sailing” — a whole strategy of exploration dictated by which coordinate you could measure.",
+      "status": "settled",
+      "sources": [
+        "The Portuguese Regimento do Astrolabio e do Quadrante (c. 1509) and the latitude-sailing practice; standard histories"
+      ]
+    },
+    {
+      "id": "rutters-and-lead",
+      "ring": "sailors",
+      "title": "The book of other men’s voyages",
+      "text": "Beside the chart, the early modern captain kept a rutter — in Italian a portolano, the book the charts are named for: written sailing directions, port by port, with bearings, distances, tides, landmarks, and the look of the bottom brought up by the lead line, whose tallow-filled hollow armed the navigator with a sample of the sea floor itself, so that a man could know his ground in fog by the colour of the sand. Rutters were copied, corrected, stolen, and eventually printed; states guarded them as secrets. Together, chart and rutter form a complete picture of practical cartography before science arrived: knowledge as an edited anthology of voyages, true exactly where ships had been, silent where they had not.",
+      "status": "settled",
+      "sources": [
+        "Surviving portolani and rutters (e.g. the Roteiro tradition); standard histories of navigation"
+      ]
+    },
+    {
+      "id": "carta-marina",
+      "ring": "sailors",
+      "title": "Monsters with a purpose",
+      "text": "Olaus Magnus’s Carta Marina of 1539, a great woodcut map of the northern seas printed in Venice, swarms with sea monsters — serpents coiling around ships, a whirlpool off Norway, beasts on every coast. It is the usual exhibit for “old maps were decorated with monsters,” and the truth is more interesting: many of Olaus’s creatures illustrate his companion book’s reports of real dangers and real animals, magnified by retelling — the whirlpool is the genuine Moskstraumen maelstrom, the monsters include recognisable whales and walruses in fancy dress. Sea-serpent pictures on charts did mark, loosely, “here be hazards,” but they were closer to a hazard pictogram than to a confession of belief. The dragons point, later in this brain, separates the one real inscription from the legend built on it.",
+      "status": "settled",
+      "sources": [
+        "Olaus Magnus, Carta Marina (1539) and Historia de Gentibus Septentrionalibus (1555); standard scholarship"
+      ]
+    },
+    {
+      "id": "dias-and-gama",
+      "ring": "enlarged",
+      "title": "The correction by keel",
+      "text": "Ptolemy had closed the Indian Ocean with land. In 1488 Bartolomeu Dias, driven past the Cape of Good Hope by storm and sailing back east along a coast that now trended northeast, proved the ocean open; in 1497–98 Vasco da Gama followed the opening all the way to India, with the help of a pilot taken on at Malindi for the crossing. Between them, two voyages deleted a continent-sized error that had stood in the world’s best book for thirteen centuries. Note the instrument of correction: not a better argument, not a new theory — a coastline, sailed. The age of exploration, at its best, was peer review conducted with ships, and its referees’ reports were charts.",
+      "status": "settled",
+      "sources": [
+        "Portuguese voyage records: Dias (1487–88), da Gama (1497–99); Ptolemy’s enclosed Indian Ocean in the Geography"
+      ]
+    },
+    {
+      "id": "columbus-miscalculation",
+      "ring": "enlarged",
+      "title": "The experts were right",
+      "text": "Columbus’s proposal was rejected by Portuguese and Spanish commissions, and posterity has often treated the rejection as obscurantism. It was arithmetic. Columbus built his case from a stack of favourable errors: he took the Arab astronomer Alfraganus’s degree measure in the shorter Roman miles instead of the longer Arabic ones, shrinking the Earth by about a quarter; he adopted Marco Polo’s inflated width for Asia and placed Japan some fifteen hundred miles further east still; the ocean between Europe westward and Asia thus shrank to a few thousand miles — a sailable gap. The commissions, using figures close to Eratosthenes’, reckoned the true distance at something like ten thousand miles of empty ocean, and concluded the ships would starve. They were right on every number. What no one at the table knew was that a continent lay in the way, at almost exactly the distance where Columbus expected Japan. He was saved by the one fact his geography did not contain.",
+      "status": "settled",
+      "sources": [
+        "Columbus’s marginalia and the Toscanelli letter; the commissions’ reasoning as reconstructed in Morison, Admiral of the Ocean Sea (1942), and Russell (1991)"
+      ]
+    },
+    {
+      "id": "columbus-recognition",
+      "ring": "enlarged",
+      "title": "Did he know?",
+      "text": "Whether Columbus understood that he had reached a continent unknown to his geography — rather than the outskirts of Asia, as he publicly insisted to the end — is a question historians still argue, and this brain files it open rather than pretend otherwise. On his third voyage, meeting the enormous freshwater outflow of the Orinoco in 1498, he wrote of a “very great continent, until today unknown” — and in the same letter folded it into a cosmology with the Earthly Paradise nearby, on a pear-shaped Earth. The documents support both the visionary and the obstinate reading, which is usually a sign that the man himself held both at once. What is settled is the cartographic consequence: within fifteen years, mapmakers — not Columbus — drew the new lands as a separate world and gave them another man’s name.",
+      "status": "open",
+      "sources": [
+        "Columbus’s letter on the third voyage (1498); the historiographical debate summarised in standard Columbus scholarship"
+      ]
+    },
+    {
+      "id": "magellan-day",
+      "ring": "enlarged",
+      "title": "The voyage that lost a day",
+      "text": "The expedition of Ferdinand Magellan, completed under Juan Sebastián Elcano in 1522, did more than prove the sphere by sailing around it: it produced the sphere’s most elegant practical proof. When the Victoria reached the Cape Verde Islands, her crew — who had kept the ship’s log with religious care — were certain it was Wednesday, and ashore it was Thursday. They had lost a day to the Earth itself, one sunset at a time, by travelling westward around a rotating planet. No one had stolen it; the day is the receipt the globe issues for a circumnavigation. The voyage also priced the planet honestly at last: the Pacific, crossed in ninety-eight days of mounting starvation, was vastly wider than any map had allowed. The Earth that came home in 1522 was bigger, emptier, and rounder than the Earth that had sailed out.",
+      "status": "settled",
+      "sources": [
+        "Pigafetta’s account of the Magellan–Elcano voyage (1519–1522); the Cape Verde calendar discrepancy as recorded by the crew"
+      ]
+    },
+    {
+      "id": "date-line",
+      "ring": "enlarged",
+      "title": "Where the day begins",
+      "text": "Elcano’s lost day had to be given an address. The International Date Line — roughly along the 180th meridian, zigzagging to keep island nations and Russia’s far east on one side or the other of their neighbours’ calendars — is where each date officially begins, and it is as negotiated as any border in this brain: Kiribati moved it in 1995 to bring its far-flung islands into one day, and Samoa jumped it in 2011 to face Australia’s week instead of America’s. There is no treaty establishing the line; it is a cartographic custom that the world’s timetables happen to share. Even time, it turns out, is drawn on maps by agreement, and the agreements can be redrawn.",
+      "status": "settled",
+      "sources": [
+        "The practice of the International Date Line; Kiribati (1995) and Samoa (2011) adjustments as widely reported"
+      ]
+    },
+    {
+      "id": "waldseemuller",
+      "ring": "enlarged",
+      "title": "A name in a thousand copies",
+      "text": "In 1507, in the small town of Saint-Dié in the Vosges, a scholarly circle published a world map in twelve sheets — the Universalis Cosmographia of Martin Waldseemüller — together with a little book proposing that the new fourth part of the world be named, from its reporter Amerigo Vespucci, America. About a thousand copies of the map were printed. All were thought lost until one turned up in a German castle in 1901; the Library of Congress bought it in 2003 for ten million dollars, the most expensive map ever sold, and calls it America’s birth certificate. Waldseemüller himself had second thoughts and dropped the name from his later maps — too late: the thousand copies had done their work. A name on a printed map is the most durable act in cartography; arguments can be refuted, but a label, once mapped, is nearly immortal.",
+      "status": "settled",
+      "sources": [
+        "Waldseemüller, Universalis Cosmographia (1507) and Cosmographiae Introductio; Library of Congress acquisition (2003)"
+      ]
+    },
+    {
+      "id": "vespucci-letters",
+      "ring": "enlarged",
+      "title": "The Vespucci problem",
+      "text": "Amerigo Vespucci’s fame rests on letters — above all the Mundus Novus, printed about 1503, announcing a “new world” — whose textual history is a swamp: printed versions in several languages, no autograph originals, a claimed first voyage of 1497 that most scholars reject, and a long quarrel over how much of the letter literature is Vespucci, how much is editorial embroidery by printers who knew a sensation when they saw one. What is not disputed: Vespucci sailed, reached the South American coast on voyages of 1499–1502, and wrote accounts whose core claim — that these lands were no part of Asia — was the conceptual leap of the age, whoever phrased its most quotable version. Filed contested: the name America honours either a perceptive navigator or the publishing industry’s first bestseller, and the evidence does not let us fully separate the two.",
+      "status": "contested",
+      "sources": [
+        "The Mundus Novus and Soderini letter traditions; the scholarly debate (Fernández-Armesto, Vespucci: The Life and Afterlife of a Conqueror, 2006, and others)"
+      ]
+    },
+    {
+      "id": "padron-real",
+      "ring": "enlarged",
+      "title": "The secret master map",
+      "text": "Spain’s answer to the flood of new coastlines was a single guarded document: the Padrón Real, the royal master map established at the Casa de Contratación in Seville in 1508, updated from the reports every returning pilot was required to give, and kept under lock as a state secret — foreign access was espionage. Portugal ran a similar regime. The Padrón is a landmark in the politics of maps: the recognition that a corrected world picture is a strategic asset, worth more than a fortress, and that its value decays if shared. The modern world of classified satellite imagery and blurred installations descends from this room in Seville, where the best map on Earth was a secret and its keepers were sworn.",
+      "status": "settled",
+      "sources": [
+        "Casa de Contratación records; the Padrón Real (1508) and its pilot-major examiners, Vespucci first among them; standard histories"
+      ]
+    },
+    {
+      "id": "ortelius-atlas",
+      "ring": "enlarged",
+      "title": "The first atlas, and the bookshop",
+      "text": "In 1570 the Antwerp engraver Abraham Ortelius published the Theatrum Orbis Terrarum — the “Theatre of the World” — the first modern atlas: a uniform book of maps, same size, same style, bound and sold as one object, with a catalogue of the mapmakers whose work he had compiled. It was a bestseller, edition after edition, and it changed what a map was for the buying public: no longer a unique treasure or a state secret but a standardised window on the whole world, corrected between printings as reports came in. Ortelius also printed, at the back, a map of the ancient world — the past given the same treatment as the present. The atlas is still the form in which most people meet the Earth whole, and it was born as a commercial product of the printing press.",
+      "status": "settled",
+      "sources": [
+        "Ortelius, Theatrum Orbis Terrarum (1570) and its editions; standard histories of the atlas"
+      ]
+    },
+    {
+      "id": "tordesillas-line",
+      "ring": "enlarged",
+      "title": "A line through an unmeasured ocean",
+      "text": "In 1494, two years after Columbus, Spain and Portugal agreed the Treaty of Tordesillas: a meridian drawn 370 leagues west of the Cape Verde Islands, everything west of it Spanish, everything east Portuguese — a border ruled straight through an ocean neither party could measure, over lands neither had seen, at a longitude nobody on Earth could determine. Brazil’s bulge fell, luckily or by quiet foreknowledge, on the Portuguese side. The line had a twin on the far side of the globe, fixed at Zaragoza in 1529 over the Moluccas, and the two lines together amount to the boldest act in this brain: the division of the entire planet by a geometric figure, in advance of the knowledge required to draw it. Every straight-line border since is its descendant.",
+      "status": "settled",
+      "sources": [
+        "Treaty of Tordesillas (1494); Treaty of Zaragoza (1529); standard diplomatic histories"
+      ]
+    },
+    {
+      "id": "california-island",
+      "ring": "enlarged",
+      "title": "The island that authority built",
+      "text": "For most of the seventeenth century and well into the eighteenth, the finest maps of the world showed California as an island, separated from North America by a strait. The error seems to descend from a Carmelite friar’s account of a 1602 voyage, was engraved into influential maps in the 1620s, and then persisted for over a hundred years — copied by mapmaker from mapmaker, long after contrary reports existed — until the Jesuit Eusebio Francisco Kino’s overland journeys and manuscript maps (1701) proved the peninsula, and Ferdinand VI of Spain issued a decree in 1747 declaring, with royal weariness, that California is not an island. The episode is this brain’s cleanest warning about its own medium: maps copy maps. Authority in cartography compounds like interest, and an error with good engraving can outlive the evidence against it by generations.",
+      "status": "settled",
+      "sources": [
+        "Kino’s maps of Pimería Alta (1701); Ferdinand VI’s decree (1747); standard cartographic histories of the California Island error"
+      ]
+    },
+    {
+      "id": "cook-voyages",
+      "ring": "enlarged",
+      "title": "Cook, the surveyor",
+      "text": "James Cook’s three Pacific voyages (1768–1779) carried the Enlightenment’s mapmaking method to the ends of the Earth: a naval surveyor’s discipline — running surveys, lunar distances, and on the second voyage a copy of Harrison’s H4, Kendall’s K1, which Cook called his never-failing guide — applied to whole ocean basins. He charted New Zealand’s two islands properly for the first time, the east coast of Australia, and the Pacific’s island groups, and on the second voyage, sailing farther south than anyone before him, he erased the temperate Terra Australis from the map. His charts were so good that some remained in use into the twentieth century. If the age of exploration had a quality standard, it was Cook: the map as a measured thing, published for all, with the soundings left in.",
+      "status": "settled",
+      "sources": [
+        "Cook’s voyage journals and charts (1768–1779); his testimony on Kendall’s K1 chronometer"
+      ]
+    },
+    {
+      "id": "dragons-one-globe",
+      "ring": "enlarged",
+      "title": "Here be dragons: exactly once",
+      "text": "Now for the most quoted phrase in cartography, filed with the care it demands. “Here be dragons” — hic sunt dracones — is popularly imagined written across the unknown regions of medieval maps everywhere. In the surviving record, the phrase in Latin appears on exactly one famous object: the Hunt-Lenox Globe of about 1510, a hollow copper globe eleven centimetres across, now in the New York Public Library, where HC SVNT DRACONES sits off the coast of Asia — possibly glossing the Dagroian people of Marco Polo rather than any dragon. A related globe, the Ostrich Egg Globe, may share the inscription. That is the whole attested harvest. Medieval and Renaissance maps do swarm with pictured monsters — decoration, reportage, and hazard-marking mixed — but the written warning is a modern legend’s embroidery on a single globe. The classical phrase for unknown country, when mapmakers used words at all, was hic sunt leones: here are lions.",
+      "status": "settled",
+      "sources": [
+        "The Hunt-Lenox Globe (c. 1510), New York Public Library; de Costa’s 1879 account and subsequent scholarship; Livingston, “Modern Medieval Map Myths” (2002)"
+      ]
+    },
+    {
+      "id": "longitude-problem-shape",
+      "ring": "longitude",
+      "title": "The coordinate that kills",
+      "text": "Latitude could be read from the sky; longitude could not, and the reason is rotation. The Earth turns fifteen degrees every hour, so your longitude is nothing but the difference between your local time — which the Sun gives you — and the time at a reference meridian, which it does not. Carry Greenwich time with you, read your own noon from the Sun, and the difference is your longitude: four minutes of time to a degree. But no clock of the seventeenth century could carry time across an ocean — pendulums sickened in a seaway, and a four-minute error is a degree of ocean, sixty nautical miles at the equator, the difference between a harbour and a reef. Every alternative scheme — eclipses, Jupiter’s moons, the Moon’s motion among the stars, magnetic variation — was an attempt to read a clock written in the sky, since none could yet be built that survived the sea.",
+      "status": "settled",
+      "sources": [
+        "The standard account: Sobel, Longitude (1995); the 15°-per-hour relation and time-based methods in navigation histories"
+      ]
+    },
+    {
+      "id": "scilly-1707",
+      "ring": "longitude",
+      "title": "Four ships on the rocks",
+      "text": "On the night of 22 October 1707, a British fleet returning from the Mediterranean, believing itself safely west of France, struck the Isles of Scilly. Four warships — the Association, Eagle, Romney, and the fireship Firebrand — were wrecked, and the commander, Sir Cloudesley Shovell, drowned with, by the usual estimates, some fourteen hundred to two thousand officers and men, among the worst disasters in Royal Navy history. The fleet’s reckoning of its longitude was wrong; whether a particular hanged sailor who had warned the admiral from his own dead reckoning is fact or navy legend is itself disputed — the story is told here as the fleet’s tragedy, not the anecdote. Seven years later Parliament passed the Longitude Act. Disaster is the usual midwife of measurement reform, and Scilly is the type case.",
+      "status": "settled",
+      "sources": [
+        "The Scilly naval disaster of 1707: four ships lost; casualty estimates vary by source (c. 1,400–2,000); the hanged-sailor anecdote is unverified tradition"
+      ]
+    },
+    {
+      "id": "longitude-act",
+      "ring": "longitude",
+      "title": "A fortune for fifteen degrees an hour",
+      "text": "The Longitude Act of 1714 offered the age’s most famous scientific prize, in tiers: ten thousand pounds for a method of finding longitude at sea accurate to one degree, fifteen thousand to forty minutes, and twenty thousand pounds — a fortune — to within half a degree, thirty nautical miles, after a transatlantic trial. A Board of Longitude was created to judge. The Act is a model of a well-set problem: it specified accuracy, not method, so astronomers with their lunar tables and a Yorkshire carpenter with his clocks could enter the same competition. It also had a flaw that would poison its greatest success: the Board was at once funder, judge, and — in the Astronomer Royal’s lunar-distance method — a competitor. The prize was never formally awarded to anyone. How that happened is the next several points.",
+      "status": "settled",
+      "sources": [
+        "Longitude Act 1714 (13 Anne, c. 14); the prize tiers and the Board of Longitude’s constitution"
+      ]
+    },
+    {
+      "id": "lunar-distance",
+      "ring": "longitude",
+      "title": "The Moon as a clock",
+      "text": "The lunar-distance method turned the whole sky into a clock face: the Moon moves against the background stars by roughly its own diameter every hour, so measuring its angular distance from a chosen star, and finding in an almanac the Greenwich time at which that distance occurs, gives the navigator his reference time. The method needed three things the eighteenth century slowly supplied: Tobias Mayer’s accurate lunar tables (sent to London in 1755), Nevil Maskelyne’s Nautical Almanac, published annually from 1767 with the distances precomputed, and the sextant to measure the angle from a rolling deck. Worked skilfully, a lunar gave longitude within about half a degree — good enough to save ships, at the price of hours of calculation. For some sixty years, lunars and chronometers shared the sea, the almanac and the watch checking each other, which is how navigation actually advances: not by coronation but by redundancy.",
+      "status": "settled",
+      "sources": [
+        "Mayer’s lunar tables (1755); Maskelyne’s Nautical Almanac (first issue 1767, for the year 1767); standard histories"
+      ]
+    },
+    {
+      "id": "jupiter-moons-land",
+      "ring": "longitude",
+      "title": "Jupiter’s moons survey France",
+      "text": "Galileo proposed in 1612 that the eclipses of Jupiter’s four bright moons — events occurring hundreds of times a year at predictable instants — could serve as a universal clock: time the eclipse where you stand, compare with the tables, and your longitude falls out. At sea the method was hopeless, since no telescope could be kept on Jupiter from a deck. On land it was revolutionary. Jean-Dominique Cassini’s tables and the Paris Observatory’s observers carried the method across France in the 1670s and 1680s, fixing longitudes by the moons, and the corrected map of the kingdom shifted the Atlantic coast noticeably east — shrinking France. The quip attributed to Louis XIV, that he lost more territory to his astronomers than to his enemies, is probably too good to be verbatim, but the map that provoked it is real, and it hangs in this brain as the first national portrait drawn by astronomy rather than by itinerary.",
+      "status": "settled",
+      "sources": [
+        "Galileo’s 1612 proposal and Cassini’s tables of Jupiter’s satellites (1668 onward); the corrected map of France (Picard/Cassini, presented 1682); the royal quip is traditional, not verbatim-verified"
+      ]
+    },
+    {
+      "id": "harrison-h1-h3",
+      "ring": "longitude",
+      "title": "The carpenter’s sea clocks",
+      "text": "John Harrison of Barrow-upon-Humber — a carpenter who taught himself clockmaking and built tower clocks with wooden movements and almost frictionless grasshopper escapements — spent his life on the sea clock. His first three marine timekeepers, H1 (completed 1735), H2, and H3, are great brass machines, baroque with invention: linked balances that shrug off a ship’s motion, a bimetallic strip that breathes with temperature and corrects the rate, parts of self-lubricating lignum vitae. H1, tried on a voyage to Lisbon in 1736, performed well enough to win him Board funding — and Harrison, characteristically, told the Board its remaining faults and asked for money to do better. H3 took nineteen years. The three machines are in the Royal Observatory at Greenwich, still astonishing: not failures on the road to H4, but the research programme itself, in brass.",
+      "status": "settled",
+      "sources": [
+        "Royal Museums Greenwich: the Harrison timekeepers H1–H3 and their trial records; Sobel (1995)"
+      ]
+    },
+    {
+      "id": "harrison-h4",
+      "ring": "longitude",
+      "title": "Five seconds to Jamaica",
+      "text": "In 1759 Harrison completed H4, and it looked like nothing before it: not a machine but a great silver watch, thirteen centimetres across, jewelled, with a fast-beating balance making five beats a second. In November 1761 his son William sailed with it for Jamaica aboard HMS Deptford. On arrival, in January 1762, H4 was found to have lost just over five seconds on the whole voyage — a longitude error of about a nautical mile and a quarter, absurdly inside the half-degree demanded for the top prize. A second trial, to Barbados in 1764, kept it within ten miles. By the Act’s plain terms, the problem was solved and the fortune earned. The Board of Longitude’s response to this triumph is the next point, and it is not the Board’s finest chapter.",
+      "status": "settled",
+      "sources": [
+        "Royal Museums Greenwich: H4 (1759), the Jamaica trial (1761–62, error 5.1 seconds), the Barbados trial (1764)"
+      ]
+    },
+    {
+      "id": "harrison-fight",
+      "ring": "longitude",
+      "title": "The prize that was never awarded",
+      "text": "The Board — on which sat Nevil Maskelyne, champion of the rival lunar method, who had sailed to Barbados to test the watch and then judged its trial — declared the Jamaica result possibly luck, demanded the Barbados repetition, and after Barbados conceded the watch worked, Parliament’s 1765 Act paid Harrison ten thousand pounds only on his disclosing H4’s construction, the balance to wait until other makers proved it reproducible. H4 was then taken to Greenwich for ten months of testing by Maskelyne, with results Harrison furiously disputed. Old, ill, and convinced the game was rigged, Harrison went over the Board’s head: a fifth timekeeper, H5, was tried by George III himself at Richmond, and in 1773 Parliament granted Harrison a further 8,750 pounds — pointedly as a bounty, not the prize. His lifetime receipts came to 23,065 pounds, more than the top award; the longitude prize itself was never awarded, to him or to anyone. The record is filed here without varnish, because this brain grades evidence: the watch met the standard, the standard’s keepers moved it, and the inventor was paid in full and denied the honour — both halves are the history.",
+      "status": "settled",
+      "sources": [
+        "Parliamentary record: Longitude Acts of 1765 and 1773; Harrison’s receipts totalling £23,065; the Board’s minutes as summarised in Royal Museums Greenwich and Sobel (1995) accounts"
+      ]
+    },
+    {
+      "id": "kendall-cook",
+      "ring": "longitude",
+      "title": "K1 goes to sea with Cook",
+      "text": "The Board commissioned the watchmaker Larcum Kendall to copy H4; his K1, finished in 1770 at a cost of 450 pounds, was in essence H4 by another hand — the reproducibility proof demanded of Harrison. K1 sailed on Cook’s second voyage (1772–75) and performed so well that Cook called it his never-failing guide and trusted it across the Pacific; a second Kendall copy, K2, later sailed on HMS Bounty and ended up on Pitcairn with the mutineers, a chronometer in the world’s most remote footnote. Within two generations, Arnold’s and Earnshaw’s simplifications had brought the marine chronometer’s price within a shipping line’s reach, and by the mid-nineteenth century no well-found ship sailed without one — often three, so that a disagreement could be outvoted. The longitude problem did not end with a prize ceremony. It ended with an industry.",
+      "status": "settled",
+      "sources": [
+        "Royal Museums Greenwich: Kendall K1 (1770) and its service on Cook’s second voyage; standard chronometer histories (Arnold, Earnshaw)"
+      ]
+    },
+    {
+      "id": "greenwich-vote",
+      "ring": "longitude",
+      "title": "1884: zero goes to Greenwich",
+      "text": "In October 1884, delegates of twenty-five nations met in Washington and voted to fix the world’s prime meridian at Greenwich — by twenty-two votes to one (San Domingo against; France and Brazil abstaining) — and to count a universal day from Greenwich midnight. Greenwich won not by nature but by incumbency: the majority of the world’s shipping already navigated on Greenwich charts and the Nautical Almanac, and the American railroads had standardised on Greenwich-based time the year before. France kept the Paris meridian on its charts for a generation, adopting Greenwich time in 1911 under the face-saving formula “Paris Mean Time, retarded by nine minutes twenty-one seconds.” Zero longitude, the coordinate with no natural home, was settled the only way it could be: by vote, by network effect, and with one great nation permitted to pretend it had not lost.",
+      "status": "settled",
+      "sources": [
+        "Proceedings of the International Meridian Conference, Washington, 1884; French adoption of Greenwich time (1911) under the Paris-retarded formula"
+      ]
+    },
+    {
+      "id": "telegraph-cable-longitude",
+      "ring": "longitude",
+      "title": "Longitude by wire",
+      "text": "Before satellites, the most accurate longitudes were struck by electricity. Once telegraph cables linked continents — the durable transatlantic cable of 1866 above all — observers at two stations could exchange clock signals down the wire and compare them with local star transits, fixing their longitude difference to a few hundredths of a second of time: the “American method,” perfected by the U.S. Coast Survey. Cables re-drew the world’s longitudes in the later nineteenth century more precisely than any ship could, tying observatories, colonies, and cable stations into one net. It is a pattern this brain notes for the last time before the space age: every new communications technology — print, telegraph, radio time signals, satellites — has been conscripted, within a generation, into telling the Earth where its own places are.",
+      "status": "settled",
+      "sources": [
+        "Histories of the transatlantic cable (1866) and the American method of telegraphic longitude (U.S. Coast Survey practice)"
+      ]
+    },
+    {
+      "id": "flattening-impossible",
+      "ring": "flattening",
+      "title": "The orange-peel theorem",
+      "text": "Why must every flat map lie? Because a sphere’s surface and a plane are different kinds of surface, and no bending-free transformation joins them — Gauss proved the underlying theorem in 1827: curvature is intrinsic, preserved under any distortion-free mapping, and a sphere has it while a sheet of paper has none. Peel an orange in one piece and try to lay the peel flat: it tears, or it stretches. Those tears and stretches, chosen deliberately, are the whole science of projections. A projection can keep areas true, or angles true, or distances true along chosen lines, or directions true from a centre — never all, and usually one at the price of the rest. Anyone who shows you a flat world map without telling you what it preserves is showing you an orange peel and hiding the tears.",
+      "status": "settled",
+      "sources": [
+        "Gauss, Disquisitiones generales circa superficies curvas (1827) — the Theorema Egregium; standard projection theory"
+      ]
+    },
+    {
+      "id": "tissot-circles",
+      "ring": "flattening",
+      "title": "Tissot’s circles: distortion made visible",
+      "text": "The French mathematician Nicolas Tissot gave cartography its X-ray in the 1880s: draw, on the globe, a grid of identical small circles; then project the map and look at what the circles become. Where a projection keeps shape, they stay circles; where it stretches, they become ellipses, longer in the direction of stretch, their areas swelling or shrinking with the local scale. On a Mercator map the circles stay round but balloon toward the poles — shape kept, area sacrificed. On an equal-area map they keep their size but squash into ellipses — area kept, shape sacrificed. One glance at the ellipses tells you what a projection is doing more honestly than any preface. Every projection in this ring should be imagined wearing its Tissot circles.",
+      "status": "settled",
+      "sources": [
+        "Tissot’s indicatrix (Mémoire sur la représentation des surfaces, 1881); standard cartographic texts"
+      ]
+    },
+    {
+      "id": "mercator-purpose",
+      "ring": "flattening",
+      "title": "Mercator: a chart, not a portrait",
+      "text": "Gerardus Mercator published his great world map in 1569 with its purpose in its title: a new and enlarged description of the Earth, corrected for the use of sailors. Its property is unique and priceless at sea: a line of constant compass bearing — a rhumb line — is straight on it, so a navigator lays a ruler between two ports, reads the angle against the meridians, and steers that course across an ocean. The projection is conformal — angles and local shapes true everywhere — and the price, exacted automatically, is area: to keep the shapes right as the meridians are pulled parallel, the map must stretch the north–south scale with latitude until, at the poles, the stretching is infinite and the map simply gives up and stops. Mercator knew exactly what he had built and said so on the sheet. The crime of the Mercator is not its making but its misuse: three centuries of wall maps borrowing a sailor’s tool to teach children the sizes of countries — a job its maker never gave it.",
+      "status": "settled",
+      "sources": [
+        "Mercator, Nova et Aucta Orbis Terrae Descriptio ad Usum Navigantium Emendata (1569); standard projection theory"
+      ]
+    },
+    {
+      "id": "mercator-area",
+      "ring": "flattening",
+      "title": "Greenland and Africa",
+      "text": "Here is the Mercator’s area lie in its standard form. On the map, Greenland looks about the size of Africa, and larger than South America. In fact Africa covers some thirty million square kilometres and Greenland about two point two million: Africa is roughly fourteen Greenlands. South America, at about eighteen million square kilometres, is some eight times Greenland’s size. Nothing on the map is malfunctioning — the stretching that makes rhumb lines straight does this, lawfully, at those latitudes. But generations of eyes learned the world from that lawful distortion, and the lesson soaked in below the level of argument: the north is big, the tropics are small, Europe sits large at the centre of things. A projection is never only geometry. It is geometry that people grow up inside.",
+      "status": "settled",
+      "sources": [
+        "Land areas: Africa 30.3M km²; South America 17.8M km²; Greenland 2.16M km² (standard reference values); Mercator scale behaviour with latitude"
+      ]
+    },
+    {
+      "id": "gall-peters-fight",
+      "ring": "flattening",
+      "title": "The Peters controversy",
+      "text": "In 1973 the German historian Arno Peters announced a “new” world map that showed every country at its true relative area, and indicted the Mercator as an instrument of Eurocentric bias. The map was the cylindrical equal-area projection with standard parallels at forty-five degrees — published by the Scottish clergyman James Gall in 1855, a fact Peters was slow to credit — and it keeps its promise: areas are exactly true, everywhere. Its price is shape: equatorial lands are stretched vertically, high latitudes squeezed, until Africa and South America hang elongated like wet laundry, a look many eyes read as wrong precisely because it is unfamiliar. The cartographic establishment replied with unusual heat, and in 1989 seven North American geographical organisations resolved against rectangular world maps generally — Mercator and Gall–Peters alike — for general reference. Filed contested, because the fight was never only about geometry: Peters’s history was sloppy and his projection not new, and his underlying charge — that the default world picture flattered the north — outlived every rebuttal, resurfacing in school-board adoptions and, decades later, in campaigns for the Equal Earth projection. Both things are true, and a good map room holds them at once.",
+      "status": "contested",
+      "sources": [
+        "Gall (1855) on the cylindrical equal-area; Peters press conference (1973) and Der Peters-Atlas (1989); the 1989 resolution of North American geographical societies; Equal Earth adoption campaigns (2018 onward)"
+      ]
+    },
+    {
+      "id": "equal-earth-compromises",
+      "ring": "flattening",
+      "title": "The compromise shelf",
+      "text": "Most world maps that are neither for sailors nor for slogans live on the compromise shelf: projections that keep nothing exactly and distort everything a little, chosen because the whole looks like the Earth feels. Arthur Robinson’s projection, commissioned in 1961 by Rand McNally to replace a disliked predecessor, was designed by eye and table rather than by formula — a map tuned like an instrument. The Winkel Tripel, a German design of 1921, became the National Geographic Society’s standard in 1998 for minimising the three distortions of area, direction, and distance together. And the Equal Earth projection of 2018 — an equal-area design with a deliberately friendly, globe-like outline — has been taken up by textbooks and by the African Union’s corrective-map campaign. There is no winner on this shelf, and that is its honesty: each map states, in its small print, what it has chosen to bend.",
+      "status": "settled",
+      "sources": [
+        "Robinson projection (1963; Rand McNally); Winkel Tripel (National Geographic standard 1998); Equal Earth projection (Šavrič, Patterson & Jenny, 2018)"
+      ]
+    },
+    {
+      "id": "azimuthal-views",
+      "ring": "flattening",
+      "title": "The view from a point",
+      "text": "Azimuthal projections draw the world as seen in direction from one centre point: bearings from the centre are true, and in the equidistant version, so are distances from it — which is why air-age maps, radio maps, and the emblem of the United Nations (the world in azimuthal equidistant, centred on the North Pole, adopted 1946) all use it. Centred on a pole it gives the famous disc-with-Antarctica-around-the-rim that the modern flat-Earth movement mistakes for a photograph of its cosmology: the projection is a legitimate instrument, and reading any projection as the territory’s literal shape is the one error this brain exists to prevent. An azimuthal map centred on your own city is also a small revelation — the world arranged by how far and which way things are from you — and airlines think in it instinctively.",
+      "status": "settled",
+      "sources": [
+        "Azimuthal equidistant projection properties; United Nations emblem specification (1946); standard texts"
+      ]
+    },
+    {
+      "id": "gnomonic-great-circles",
+      "ring": "flattening",
+      "title": "Where the shortest path is straight",
+      "text": "One projection keeps a promise navigators dream about: on a gnomonic chart — the world projected from the Earth’s very centre onto a tangent plane — every great circle, every shortest route between two points on the sphere, appears as a straight line. Ocean navigators used it in tandem with Mercator: draw the straight line on the gnomonic to find the great-circle track, transfer its waypoints to the Mercator, and sail the rhumb lines between them. The gnomonic cannot show even a hemisphere without wild distortion at its edges, and it is useless as a world portrait. It is in this brain as the purest example of the projection ethic: a map is not good or bad, only fitted or unfitted to its question — and the great-circle question has exactly one map that answers it with a ruler.",
+      "status": "settled",
+      "sources": [
+        "Gnomonic projection properties and its historical use in great-circle sailing (standard navigation texts)"
+      ]
+    },
+    {
+      "id": "interrupted-maps",
+      "ring": "flattening",
+      "title": "Maps in pieces: the orange, honestly peeled",
+      "text": "If a sphere will not flatten without stretching, it can at least be cut. Interrupted projections slice the world along ocean meridians and lay the landmasses out in lobes, like an orange peel pressed flat in sections — J. Paul Goode’s homolosine of 1923 is the classic — keeping areas true and shapes decent on land, at the price of oceans torn apart. Buckminster Fuller’s Dymaxion map (patented in the 1940s) goes further, projecting onto the faces of a polyhedron that unfolds into a net of triangular islands of land in one near-continuous ocean, with no obvious top. These maps look like puzzles because they are confessions: here are the cuts, made where they hurt least, in plain sight. Against the seamless rectangle’s quiet lie, the interrupted map’s honesty has a charm that keeps it in atlases and on classroom walls.",
+      "status": "settled",
+      "sources": [
+        "Goode homolosine projection (1923); Fuller’s Dymaxion map (patent filed 1944, granted 1946); standard texts"
+      ]
+    },
+    {
+      "id": "south-at-top",
+      "ring": "flattening",
+      "title": "North is a habit",
+      "text": "Nothing in nature puts north at the top of a map. Medieval European mappaemundi put east at the top — hence “orientation,” from oriens, the rising Sun — with Paradise in the east; Islamic maps, including al-Idrisi’s, commonly put south at the top; Chinese maps varied by dynasty and purpose; Egyptian star charts put south up, toward the Nile’s source. North won through the magnetic compass’s conventions, Ptolemy’s north-up reconstructions, and the printing press’s standardisation — a cascade of conveniences, not a discovery. The Australian Stuart McArthur proved the point by selling a successful south-up “Universal Corrective Map” from 1979, which looks like a prank and reads, after a minute, like a diagnosis: the disorientation it causes is the feeling of a convention being noticed. Every map in this brain has a top, and every top is a decision.",
+      "status": "settled",
+      "sources": [
+        "Orientation conventions in medieval, Islamic, and Chinese cartography; McArthur’s Universal Corrective Map (1979)"
+      ]
+    },
+    {
+      "id": "web-mercator",
+      "ring": "flattening",
+      "title": "The sailor’s ghost in the phone",
+      "text": "When Google Maps launched in 2005 it needed a projection in which the whole world is a square, zooming is simple, and north is always up. It reached, as sailors had, for Mercator — in a simplified spherical form now standardised as Web Mercator (EPSG:3857) — in which the world is cut off near eighty-five degrees latitude, the poles never appear, and Greenland resumes its ancient, swollen prominence on a billion screens. The choice was engineering, not ideology: tiles, squares, and straight rhumbs of a kind. But the consequence stands in this brain’s long perspective: the default world picture of the twenty-first century is a sixteenth-century navigation chart, area lie and all, chosen because it made good software. Projections are never only geometry; they are also whatever the machines of the age find convenient.",
+      "status": "settled",
+      "sources": [
+        "Web Mercator (EPSG:3857) specification and adoption by Google Maps (2005) and successor tile systems"
+      ]
+    },
+    {
+      "id": "triangulation-principle",
+      "ring": "survey",
+      "title": "One line measured, a country computed",
+      "text": "Triangulation is the surveyor’s bargain with labour: measure one distance on the ground with fanatical care — the baseline, a few miles of chained or taped precision — and thereafter measure only angles. From each end of the baseline, sight a distant hilltop or tower; the triangle’s third corner is now known by trigonometry; make it the corner of the next triangle, and the next, and a net of computed positions spreads across a kingdom without another long measurement. Willebrord Snellius worked the method across Holland in 1615–17; Picard used it to measure France’s meridian arc in 1669–70 — and got, incidentally, an Earth radius good enough to let Newton check his gravitation against the Moon. Every national survey in this ring is this one bargain, struck at continental scale.",
+      "status": "settled",
+      "sources": [
+        "Snellius, Eratosthenes Batavus (1617); Picard’s meridian measurement (1669–70) and its use by Newton in the Principia"
+      ]
+    },
+    {
+      "id": "cassini-france",
+      "ring": "survey",
+      "title": "Four generations map a kingdom",
+      "text": "France was the first state to map itself scientifically end to end. The Cassini family — four generations of astronomers at the Paris Observatory — ran the national triangulation through the eighteenth century, and the Carte de Cassini, published from the 1740s in some 180 sheets at a uniform scale, gave Europe its first modern national map: every parish, road, and windmill of France, positioned by triangles. The early soundings had already embarrassed the crown — the astronomically corrected outline of 1682 made France visibly smaller than the old maps, shrinking the Atlantic coast eastward. A state that maps itself exactly will sometimes like the answer and sometimes not; the Cassinis’ France is where rulers learned that the surveyor’s loyalty is to the triangle, and that this is precisely his value.",
+      "status": "settled",
+      "sources": [
+        "The Carte de Cassini (1744–1815, 180 sheets); the 1682 corrected outline of France (Picard/La Hire under Cassini I)"
+      ]
+    },
+    {
+      "id": "ordnance-survey",
+      "ring": "survey",
+      "title": "The Ordnance Survey: a military birth",
+      "text": "Britain’s national mapping began, as its name confesses, with the army: the Board of Ordnance. After the Jacobite rising of 1745 exposed the army’s ignorance of the Scottish Highlands, William Roy’s military survey (1747–55) mapped Scotland; Roy spent his later life arguing for a national triangulation, and in 1784 he measured the founding baseline on Hounslow Heath — five and a quarter miles laid out with glass tubes and a hundred-foot steel chain, checked and rechecked — from which the Principal Triangulation of Great Britain grew. The Ordnance Survey was founded in 1791, published its first one-inch map (of Kent, invasion country) in 1801, and has been re-surveying the island ever since. The pattern is general and worth naming: states learn their own shape first for war, and the peace inherits the instrument.",
+      "status": "settled",
+      "sources": [
+        "Ordnance Survey histories: Roy’s Hounslow Heath baseline (1784); OS founded 1791; first published map, Kent (1801)"
+      ]
+    },
+    {
+      "id": "great-arc-india",
+      "ring": "survey",
+      "title": "The Great Arc of India",
+      "text": "The Great Trigonometrical Survey of India, begun by William Lambton in 1802 with a baseline near Madras, is the largest measurement enterprise of the age of chain and theodolite: a lattice of triangles run the length of the subcontinent, crowned by the Great Arc, a meridian chain from Cape Comorin to the Himalaya foothills through some twenty-two degrees of latitude — measured to settle, among other things, the Earth’s figure, and found so exact that when the whole arc was later recomputed, its length disagreed with the truth by a matter of inches over sixteen hundred miles. The work consumed lives — Lambton died on the road in 1823; malaria and terrain took surveyors steadily — and it produced the positions and heights of the Himalayan giants from stations on the plains a hundred miles away. It is also inseparable from its sponsor: the survey was the East India Company’s instrument of revenue and rule, and its triangles underwrote the Raj’s maps, taxes, and campaigns. Precision and power, in this brain, are never far apart.",
+      "status": "settled",
+      "sources": [
+        "Great Trigonometrical Survey records (1802–1871); Lambton, Everest, Waugh succession; standard histories including Phillimore’s Historical Records of the Survey of India"
+      ]
+    },
+    {
+      "id": "everest-height",
+      "ring": "survey",
+      "title": "The mountain computed in Dehradun",
+      "text": "The height of the world’s highest summit was found not on the mountain but in the Survey of India’s computing office at Dehradun. In 1852 the chief computer, Radhanath Sickdar — a Bengali mathematician heading an office of human “computers” — worked through the Great Arc’s observations of the peak then called Peak XV, taken from six stations on the plains, and reported to his chief, Andrew Waugh, that it came out highest of all: 29,002 feet, announced in 1856. Waugh named it for his predecessor George Everest — pronounced, the family insists, “Eve-rest” — over objections, including Everest’s own preference for local names; the mountain’s own names, Chomolungma in Tibetan and Sagarmatha in Nepali, were on no survey form. The modern figure, fixed jointly by China and Nepal in 2020 with satellite and summit surveys, is 8,848.86 metres — within a few metres of the office arithmetic of 1856. The naming is filed in the arguments ring, where it belongs: it is this brain’s purest case of measurement and claim arriving in the same envelope.",
+      "status": "settled",
+      "sources": [
+        "Survey of India records (Sickdar’s computation 1852; Waugh’s announcement 1856, height 29,002 ft); the 2020 China–Nepal joint height, 8,848.86 m"
+      ]
+    },
+    {
+      "id": "pundits",
+      "ring": "survey",
+      "title": "The pundits: walking a map in disguise",
+      "text": "When the Survey needed the geography of Tibet and Central Asia — countries closed to Europeans — it trained Indian surveyors, the pundits, to go in disguise and bring the map back in their bodies. Nain Singh Rawat, a schoolteacher from Kumaon, walked to Lhasa in 1865–66 counting his paces against a rosary strung with one hundred beads instead of the Buddhist one hundred eight, hiding his notes in a prayer wheel, taking latitudes by night and boiling water at altitude to estimate height, since a thermometer in the water reads the pressure. His journeys, and his cousin Kishen Singh’s still longer ones, fixed the course of the Tsangpo-Brahmaputra and the position of Lhasa for the first time. The pundits are the human extreme of this brain’s method: where no instrument may be carried openly, the surveyor becomes the instrument — paced, calibrated, and sworn.",
+      "status": "settled",
+      "sources": [
+        "Survey of India records; Nain Singh’s reports (1865–75) and the Royal Geographical Society’s accounts; standard histories"
+      ]
+    },
+    {
+      "id": "struve-arc",
+      "ring": "survey",
+      "title": "A chain of points across ten countries",
+      "text": "Between 1816 and 1855 the astronomer Friedrich Georg Wilhelm von Struve ran a meridian arc down through eastern Europe — 2820 kilometres from Hammerfest in Norway to the Black Sea, through ten modern countries — as a chain of 265 triangulation points, to pin the Earth’s size and flattening. The Struve Geodetic Arc’s surviving station points are now a World Heritage Site, the only one that is, in essence, a measurement: brass marks, obelisks, and cairns preserving the skeleton of a number. It belongs in this brain beside the Great Arc as evidence of the nineteenth century’s faith — that the planet’s figure was a question worth decades of a man’s life, and that the answer would be a public monument rather than a secret.",
+      "status": "settled",
+      "sources": [
+        "Struve Geodetic Arc records (1816–1855); UNESCO World Heritage listing (2005), 34 station points in ten countries"
+      ]
+    },
+    {
+      "id": "metre-arc",
+      "ring": "survey",
+      "title": "The metre, measured out of the Earth",
+      "text": "The metric system’s founding unit was a map measurement: in 1791 revolutionary France defined the metre as one ten-millionth of the quarter-meridian through Paris, from pole to equator, and sent Delambre and Méchain to survey the arc from Dunkirk to Barcelona to fix it in brass. The seven-year survey (1792–99) was conducted through revolution and war, and it carried a secret: Méchain found a discrepancy of a few seconds of arc in his Barcelona latitude, could not resolve it, and concealed it — the worry of it pursued him to his death on a re-survey in Spain. The metre bar they produced is, by the modern figure, about two-tenths of a millimetre short of the true ten-millionth — the Earth declining, politely, to be exactly divisible. The unit of the modern world is a surveyor’s artefact with an error bar and a guilty conscience, which is to say, an honest piece of science.",
+      "status": "settled",
+      "sources": [
+        "The Delambre–Méchain meridian survey (1792–1799); Alder, The Measure of All Things (2002), on Méchain’s concealed discrepancy; the metre’s modern redefinitions (1983, by the speed of light)"
+      ]
+    },
+    {
+      "id": "magnetic-north-moves",
+      "ring": "survey",
+      "title": "The pole that wanders",
+      "text": "The compass does not point at the North Pole of the maps. Magnetic north — where a compass needle’s north-seeking end dips down — was located by James Clark Ross in 1831 on the Boothia Peninsula in Arctic Canada; since then it has drifted steadily, and in recent decades hurried, across the Arctic Ocean toward Siberia, at rates reaching some fifty kilometres a year around the turn of the twenty-first century, driven by churning in the liquid iron core. Charts carry a printed declination and its annual change like a best-before date; airport runways, numbered by magnetic heading, are occasionally renumbered as the pole moves. The World Magnetic Model, maintained jointly by British and American agencies, is reissued on a five-year cycle — and needed an out-of-cycle update in 2019 because the pole was outrunning the model. The most familiar direction on Earth is a moving target, and every map that uses it must be maintained like a tide table.",
+      "status": "settled",
+      "sources": [
+        "Ross’s 1831 location of the north magnetic pole; World Magnetic Model documentation and the 2019 out-of-cycle update (BGS/NOAA)"
+      ]
+    },
+    {
+      "id": "datum-shifts",
+      "ring": "survey",
+      "title": "When the coordinates move",
+      "text": "A latitude and longitude are meaningless without a datum — the particular ellipsoid, fitted to the Earth in a particular way, on which the numbers ride. Change the datum and every coordinate shifts: the changeover in North America from NAD27 to NAD83 moved some positions by up to a few hundred metres; Australia’s datum was updated in 2020 (GDA2020) because the continent itself rides its tectonic plate northeast at about seven centimetres a year, and its 1994 coordinates had drifted nearly two metres from the global frame. A coordinate, in other words, is not a fact about a place but a fact about a place in a system, at a date. The surveyors’ monuments stay still; the numbers pinned to them migrate. Modern geodesy’s answer is to date-stamp position itself — coordinates with epochs, like milk with a calendar.",
+      "status": "settled",
+      "sources": [
+        "NAD27→NAD83 shift documentation (NGS); Geoscience Australia on GDA94→GDA2020 and plate motion of c. 7 cm/yr"
+      ]
+    },
+    {
+      "id": "aerial-photography",
+      "ring": "above",
+      "title": "The camera goes up",
+      "text": "Photography left the ground almost as soon as it could: Nadar took aerial photographs from a balloon over Paris in 1858, and Boston was photographed from a balloon in 1860 in the oldest surviving aerial image of a city — “Boston, as the Eagle and the Wild Goose See It.” The First World War industrialised the view: both sides flew systematic photographic reconnaissance, built mosaics of the trench systems, and learned to read shadows for guns and wire — creating, in passing, the profession of photo interpretation and an archive from which archaeologists still recover lost landscapes. Aerial survey between the wars gave mapmakers their first check on the ground survey from above, and the photogrammetrists turned overlapping photographs into measured contours. Every satellite image in this ring descends from a camera in a basket, and from interpreters who learned that a photograph, like a map, must be read, not merely seen.",
+      "status": "settled",
+      "sources": [
+        "Nadar’s 1858 experiments; Black & King’s Boston photograph (1860); WWI reconnaissance histories; standard photogrammetry texts"
+      ]
+    },
+    {
+      "id": "corona-spies",
+      "ring": "above",
+      "title": "The spy satellites that mapped the past",
+      "text": "From 1960 to 1972 the United States’ Corona programme photographed the Earth from orbit for intelligence, returning its film in capsules snatched mid-air by aircraft. The archive — millions of feet of film, resolutions eventually good enough to read airfields — was declassified in 1995, and promptly became an archaeological treasure: Corona frames show landscapes of the 1960s before modern development, and researchers have used them to find lost tells, canals, and Roman roads across the Middle East, and to measure glaciers and cities since vanished or transformed. A weapon of surveillance became, by the alchemy of time, a baseline of the planet’s recent past. The maps ring’s lesson applies in orbit too: every image is made for a purpose, and outlives it into purposes its makers never imagined.",
+      "status": "settled",
+      "sources": [
+        "Corona programme records (1960–1972); Executive Order 12951 declassification (1995); archaeological applications literature"
+      ]
+    },
+    {
+      "id": "landsat",
+      "ring": "above",
+      "title": "Landsat: the planet, kept",
+      "text": "In 1972 NASA launched the first Landsat satellite — and has kept a Landsat watching ever since, the longest continuous Earth-observation record from space: the same ground, imaged in visible and invisible light, at thirty-metre detail, on a sixteen-day rhythm, for over fifty years. The archive’s scientific value exploded in 2008, when the U.S. Geological Survey made the whole of it free — downloads rose a hundredfold — and the deforestation curves, glacier retreats, urban growth maps, and drought records of the modern era are substantially drawn from it. Landsat’s deepest lesson is institutional: a map of a changing planet is not a picture but a subscription, and someone has to keep paying for the calibration. The blue dot in the phone is a moment; Landsat is the memory.",
+      "status": "settled",
+      "sources": [
+        "USGS Landsat programme records (1972– ); the 2008 free-and-open data policy and its documented effects"
+      ]
+    },
+    {
+      "id": "sensing-invisible",
+      "ring": "above",
+      "title": "Seeing what eyes cannot",
+      "text": "Remote sensing’s quiet revolution is that its best pictures are not pictures. Healthy vegetation reflects near-infrared light brilliantly while absorbing red, so a satellite that records both can map plant vigour in a single index — fields, forests, and algal blooms rendered in false colour that no eye could see from any height. Radar instruments go further: they image through cloud and darkness with their own illumination, and interferometry between two radar passes measures the ground swelling or sinking by millimetres — volcanoes breathing, aquifers draining, cities subsiding. The map has escaped the visible spectrum, and with it the old idea that a map is a kind of drawing. The modern map is a computation over measurements, most of which were never light a human could see.",
+      "status": "settled",
+      "sources": [
+        "Standard remote-sensing references: NDVI and multispectral indices; InSAR deformation measurement literature"
+      ]
+    },
+    {
+      "id": "gps-works",
+      "ring": "above",
+      "title": "GPS: a clock in every direction",
+      "text": "The Global Positioning System is the longitude problem solved by moving the clocks into the sky. A constellation of satellites — a baseline of twenty-four, usually about thirty in service — circles the Earth at some twenty thousand kilometres, each broadcasting, continuously, its position and the exact time by its atomic clocks. A receiver on the ground does not transmit anything; it listens, times the signals’ arrival, and converts the delays into distances — light travels about thirty centimetres in a nanosecond, so the timing must be exquisite. Three distances fix a position in principle; a fourth satellite is needed in practice, because the receiver’s cheap clock is wrong by an unknown amount, and the fourth measurement lets the receiver solve for its own clock error as a fourth unknown. The result: any point on Earth, located to metres by a device that only listens. Hipparchus proposed fixing longitude by timing a celestial event; GPS is that proposal, industrialised, with the event broadcast a billion times a day.",
+      "status": "settled",
+      "sources": [
+        "U.S. Space Force / GPS.gov constellation and signal documentation; ESA Navipedia on the four-satellite solution"
+      ]
+    },
+    {
+      "id": "gps-relativity",
+      "ring": "above",
+      "title": "Einstein in the dashboard",
+      "text": "GPS is the only consumer technology that must correct for relativity to work at all. The satellites move at about 3.9 kilometres a second, and special relativity slows their clocks by roughly seven microseconds a day relative to the ground; but they also sit higher in Earth’s gravity, where general relativity runs clocks faster, by about forty-five microseconds a day. Net: an orbiting GPS clock gains some thirty-eight microseconds daily — and since light covers eleven kilometres in thirty-eight microseconds, an uncorrected system would drift wrong by roughly ten kilometres a day. The correction is built in: the satellites’ clocks are set to tick slightly slow before launch, and further corrections ride in the broadcast. The figure is sometimes repeated as a slogan; it is filed here as what it is — a measured engineering parameter, without which the blue dot would wander off the map by lunchtime.",
+      "status": "settled",
+      "sources": [
+        "Ashby, “Relativity in the Global Positioning System,” Living Reviews in Relativity (2003); GPS interface specifications"
+      ]
+    },
+    {
+      "id": "selective-availability",
+      "ring": "above",
+      "title": "The day the map sharpened",
+      "text": "For its first civilian decades, GPS carried a deliberate fog: Selective Availability, the intentional degradation of the public signal, held civilian accuracy to about a hundred metres, reserving the sharp picture for the military that owned the satellites. On 2 May 2000 the United States switched it off — the announcement spoke of encouraging commerce and science — and overnight, civilian receivers improved to within about twenty metres, then to metres as receivers improved. The episode is filed in this brain as a datum about all mapping infrastructure: accuracy is a policy. The same satellites, the same sky, and a decision in an office redrew the precision of every civilian map on Earth. Whoever owns the reference system owns a dial on everyone else’s maps — a fact to remember in the arguments ring.",
+      "status": "settled",
+      "sources": [
+        "The 1 May 2000 White House announcement discontinuing Selective Availability (effective 2 May 2000); GPS accuracy records before and after"
+      ]
+    },
+    {
+      "id": "gps-siblings",
+      "ring": "above",
+      "title": "Four flags in orbit",
+      "text": "GPS is no longer the only constellation. Russia’s GLONASS, restored to full strength in the 2010s, the European Union’s Galileo, and China’s BeiDou each field a global fleet, and a modern phone listens to several at once, cross-checking flags against each other for a faster, surer fix — in cities and canyons the extra satellites are often the difference between a position and a shrug. The multiplication is partly engineering and partly sovereignty: a navigation constellation is strategic infrastructure, too important to rent from a potential adversary. The sky now carries four answers to the question “where am I,” maintained by four powers, in rough agreement about the Earth’s shape and in no agreement at all about who should be trusted to say where things are.",
+      "status": "settled",
+      "sources": [
+        "Programme documentation: GLONASS, Galileo (ESA/EUSPA), BeiDou (BDS-3 global service, 2020); multi-GNSS receiver practice"
+      ]
+    },
+    {
+      "id": "gis-layers",
+      "ring": "above",
+      "title": "The map becomes a stack",
+      "text": "In the 1960s the Canadian forester Roger Tomlinson built, for a land-inventory programme, the first true geographic information system — and spent the rest of his life as the acknowledged father of GIS. The idea reorganised cartography: a map is no longer one drawing but a stack of registered layers — elevation, soils, water, roads, ownership, population — each a dataset, any combination displayable, and, crucially, computable: overlay the flood layer on the housing layer and the map answers a question no single sheet could. Ian McHarg’s Design with Nature (1969) taught the layer method to planners with transparent sheets before computers made it universal. Every modern map application is this stack with a search box; and every argument about maps now has a new venue, because choosing the layers is choosing the answer’s ingredients.",
+      "status": "settled",
+      "sources": [
+        "Tomlinson and the Canada Geographic Information System (1960s); McHarg, Design with Nature (1969)"
+      ]
+    },
+    {
+      "id": "openstreetmap",
+      "ring": "above",
+      "title": "The map anyone can edit",
+      "text": "OpenStreetMap, founded in 2004 by Steve Coast in London, rebuilt the world map as a commons: volunteers with GPS traces — “mappers” — draw the roads, paths, and buildings into one open database, free for anyone to use. Its proof of concept came in catastrophe: after the 2010 Haiti earthquake, volunteers worldwide traced Port-au-Prince from satellite imagery within days, and responders navigated by a map that had been substantially drawn, remotely, by strangers — a model of crisis mapping repeated since from Kathmandu to Kyiv. The project’s coverage mirrors its volunteers: superb where mappers live, thin where they do not, a bias printed in no legend. It is the portolan chart reborn as a website: a map compiled from the traces of those who actually went, corrected by the next arrival.",
+      "status": "settled",
+      "sources": [
+        "OpenStreetMap project records (founded 2004); Humanitarian OpenStreetMap Team accounts of the Haiti response (2010)"
+      ]
+    },
+    {
+      "id": "live-maps",
+      "ring": "above",
+      "title": "The map that is never finished",
+      "text": "The printed map was an edition; the phone map is a feed. Commercial map platforms now revise continuously — road closures from probe data of millions of moving phones, businesses opening and closing, traffic rendered as a live property of the street — and the user’s own position sits at the centre, the blue dot, with the world re-drawn around it at every step. Two consequences belong in this brain. First, the map has quietly become a sensor network’s self-portrait: it shows, in part, where its users are, and its blank spots are where they are not. Second, personal centring completes an old story — Babylon centred Babylon, Jerusalem stood at the mappaemundi’s heart, and now every handset centres its holder. The technology is new. The gesture is the oldest in cartography.",
+      "status": "settled",
+      "sources": [
+        "Documented practice of probe-data map platforms; the historical centre-claims assembled in this brain"
+      ]
+    },
+    {
+      "id": "seafloor-frontier",
+      "ring": "above",
+      "title": "The unmapped three-quarters",
+      "text": "Here is the honest blank on the modern map. The ocean floor — some seventy per cent of the planet’s surface — has been mapped in bulk only by satellite altimetry, which infers mountains and trenches from the sea surface’s gravitational dimples at a resolution of kilometres. Direct sonar mapping at modern standards covered barely a quarter of the seabed by the mid-2020s — the Seabed 2030 project, which aims to finish the job, reported about twenty-six per cent in 2024. We possess better maps of the Moon and Mars, surface for surface, than of our own ocean floor — a sentence often repeated because it remains true. Filed open: the completion of the Earth’s portrait is a live project with a date attached, and its progress is a fit closing measure of how young complete cartography still is.",
+      "status": "open",
+      "sources": [
+        "GEBCO / Nippon Foundation Seabed 2030 progress reports (26.1 per cent mapped, 2024); satellite-altimetry bathymetry literature"
+      ]
+    },
+    {
+      "id": "maps-are-answers",
+      "ring": "arguments",
+      "title": "Every map is an answer",
+      "text": "The closing ring states the brain’s thesis outright. A map is never a copy of the world; it is an answer to a question, built from choices — what to include, what to omit, what scale, what centre, what projection, whose names, which colours — and every choice argues. The Babylonian tablet answers “where do we stand in the cosmos?” The portolan answers “how does the coast run?” The Hereford map answers “what is the world for?” The Padrón Real answered a question its owners would not even state aloud. None of this makes maps dishonest; it makes them readable. The skill this whole brain has been practising — asking of each map what it preserves, what it sacrifices, who made it, and what it wants — is the whole of map literacy. There are no neutral maps. There are only maps whose arguments you have noticed, and maps whose arguments you have not.",
+      "status": "settled",
+      "sources": [
+        "The cases assembled across this brain; Harley, “Deconstructing the Map” (1989); Wood, The Power of Maps (1992)"
+      ]
+    },
+    {
+      "id": "centre-is-a-claim",
+      "ring": "arguments",
+      "title": "The centre is a claim",
+      "text": "Babylon put Babylon at the centre of the world; the mappaemundi put Jerusalem there; Chinese cartography centred the Middle Kingdom; the prime meridian put the world’s zero through a London suburb; and the phone map centres, with perfect democratic flattery, you. The centre of a map is never a measurement. It is the maker’s answer to the question “where does the world revolve?” — and it is absorbed by the map’s users as unthinkingly as the north-up convention, which is what makes it powerful. When the African Union campaigns against the Mercator, when Kiribati moves the date line, when a classroom turns the map south-up for a day, the argument is always, at bottom, about this: whose place is the middle of the story. Cartography’s oldest feature is its point of view.",
+      "status": "settled",
+      "sources": [
+        "The centre cases assembled in this brain: Babylonian tablet, Hereford, Greenwich 1884, Kiribati 1995, the blue dot"
+      ]
+    },
+    {
+      "id": "straight-borders",
+      "ring": "arguments",
+      "title": "Borders drawn with rulers",
+      "text": "The Tordesillas meridian grew up into a habit. At the Berlin Conference of 1884–85, European powers partitioned Africa substantially on maps in a room in Europe — the famous image of rulers on paper is somewhat simplified, since many borders followed rivers, latitudes, and negotiated lines rather than pure geometry, but a striking share of Africa’s boundaries are indeed straight lines or arcs, drawn through country the drawers had never seen, and they cut through the lands of peoples who were not consulted. The American West’s rectangular states, the forty-ninth parallel, the Durand Line: the geometric border is the Enlightenment’s confidence and the empire’s convenience in one stroke. Such lines are easy to draw, easy to state in a treaty, and nearly impossible to un-draw, because a border, once mapped and administered, manufactures the facts that justify it. The map does not follow the border dispute; in the first instance, the map is the dispute’s cause.",
+      "status": "settled",
+      "sources": [
+        "Berlin Conference (1884–85) and the partition of Africa; the geometric character of many African boundaries (standard histories); Treaty of Tordesillas as precedent"
+      ]
+    },
+    {
+      "id": "kashmir-and-google",
+      "ring": "arguments",
+      "title": "One border, several maps",
+      "text": "The digital age did not end the border argument; it automated it. Kashmir is drawn with dashed lines and differing extents by India, Pakistan, and China, each state’s official map a legal position, and India has repeatedly considered laws requiring its own depiction to be used within India. Map platforms respond with jurisdictional cartography: the same service shows different borders depending on the country from which it is viewed — Crimea, Arunachal Pradesh, and Kashmir among the regions whose outlines shift with the viewer’s location, a practice documented by journalists since at least 2010. The result is a strange new object: a world map with no single world in it, each user served the geography their jurisdiction requires. Ptolemy’s readers argued over one map. We each carry a different one, and most of us never learn that we do.",
+      "status": "settled",
+      "sources": [
+        "Documented jurisdictional variation in online maps (Washington Post and other reporting, 2010 onward); Indian geospatial-law debates; the dashed-line conventions for Kashmir"
+      ]
+    },
+    {
+      "id": "names-are-fights",
+      "ring": "arguments",
+      "title": "Names are claims with letters",
+      "text": "To name a place on a map is to assert something about it, and the assertions are contested wherever sovereignty is. The sea between Korea and Japan is the Sea of Japan on most international charts and the East Sea in Korean usage, a dispute carried through the International Hydrographic Organization for decades; the Gulf is Persian or Arabian depending on the shore you stand on; Everest is Chomolungma and Sagarmatha to the peoples who live under it. In 2025 the United States renamed the Gulf of Mexico to the Gulf of America for federal purposes and restored the name Mount McKinley over Denali — the name Alaska Native peoples had kept for the mountain all along, made official in 2015 — and map platforms adjusted their labels by jurisdiction, as they now do. None of these fights is about spelling. A map’s names are its smallest borders, and they are patrolled like them.",
+      "status": "contested",
+      "sources": [
+        "IHO naming dispute records (Sea of Japan / East Sea); U.S. executive actions of 2025 on the Gulf of America and Mount McKinley/Denali, and platform responses; the Everest naming record (see everest-height)"
+      ]
+    },
+    {
+      "id": "octopus-maps",
+      "ring": "arguments",
+      "title": "The octopus and the persuasive map",
+      "text": "In 1877 a London cartoonist drew Russia as an octopus, its tentacles grasping at the lands around it — and invented a genre. The persuasive map, catalogued by the collector PJ Mode at Cornell, runs from that octopus through the propaganda atlases of two world wars to modern campaign graphics: maps that keep the geography roughly honest the better to make the argument unforgettable. The octopus proved so reusable that empires, alliances, and corporations have all worn it since. The genre matters to this brain because it is the honest end of the spectrum: a persuasive map admits, by its style, that it is arguing. The more dangerous maps are the ones that argue in the costume of pure information — the wall map in the classroom, the default in the phone — whose choices have been forgotten by their own makers.",
+      "status": "settled",
+      "sources": [
+        "Fred W. Rose, “Serio-Comic War Map” (1877); Cornell’s Persuasive Cartography: The PJ Mode Collection; standard histories of propaganda maps"
+      ]
+    },
+    {
+      "id": "soviet-maps",
+      "ring": "arguments",
+      "title": "The maps that lied, and the maps that didn’t",
+      "text": "The Soviet Union ran cartography as a double system. Its public maps were, by policy from the 1930s, deliberately falsified — streets displaced, features omitted or invented — so that the citizen’s and the foreigner’s map of the USSR was a controlled fiction. Simultaneously, its military mapping programme produced the most detailed topographic coverage of the planet ever made in secret: city plans of Western capitals, street by street, with bridge loadings and factory annotations, compiled from satellite imagery and agents’ reports. After 1991 these plans surfaced into the market, to the astonishment of Western surveyors. The two systems are one lesson with two faces: a state that understands maps as arguments will forge the ones it publishes and perfect the ones it keeps — the Padrón Real’s logic, at industrial scale.",
+      "status": "settled",
+      "sources": [
+        "Davies & Kent, The Red Atlas (2017), on Soviet military mapping; the documented Soviet policy of public-map distortion"
+      ]
+    },
+    {
+      "id": "counter-mapping",
+      "ring": "arguments",
+      "title": "Mapping back",
+      "text": "The surveyed have learned to survey. From the 1970s, Inuit land-use and occupancy mapping in Canada — thousands of interviews recording hunting, trapping, and travel routes on map biographies — built the evidentiary base for the land claim that created Nunavut in 1999: the coloniser’s instrument, turned to prove the depth of the occupation it had rendered invisible. Indigenous and community mapping has since become a worldwide practice, from First Nations atlases to favela mapping in Rio, formalised as counter-mapping: the deliberate use of cartography to contest the official picture. Its epistemology is the pundits’ and the portolans’ at once — the map drawn from the traces of those who actually live in the country — armed now with the state’s own evidentiary standards.",
+      "status": "settled",
+      "sources": [
+        "The Inuit Land Use and Occupancy Project (1976) and the Nunavut Agreement (1993); Peluso, “Whose Woods Are These?” (1995), coining counter-mapping"
+      ]
+    },
+    {
+      "id": "map-not-territory",
+      "ring": "arguments",
+      "title": "The map is not the territory",
+      "text": "Alfred Korzybski’s dictum of 1931 — the map is not the territory — is the one sentence of cartographic philosophy everyone knows, and Jorge Luis Borges wrote its perfect fable in 1946: an empire whose cartographers, pursuing exactitude, build a map at the scale of one to one, which the next generation abandons as useless, its tattered ruins sheltering animals and beggars. Between the dictum and the fable lies the whole discipline. A map must omit almost everything to say anything; its usefulness is its infidelity, rationed wisely. The failures catalogued in this brain are rarely maps that abstract — all maps abstract — they are maps whose abstractions were forgotten, mistaken for the ground itself: the T-O read as a photograph, the azimuthal disc read as a cosmology, the Mercator read as a portrait of countries’ worth. Read the legend, ask the question, name the sacrifice — and the map becomes what it should be, the most honest liar in the library.",
+      "status": "settled",
+      "sources": [
+        "Korzybski, Science and Sanity (1933; the phrase from his 1931 paper); Borges, “On Exactitude in Science” (1946)"
+      ]
+    },
+    {
+      "id": "frontier-closing",
+      "ring": "arguments",
+      "title": "What is still not on the map",
+      "text": "This brain ends, as the weather brain ends, with its honest edges. Three-quarters of the ocean floor awaits direct mapping. The Earth’s interior is charted only by seismic inference — a map of echoes. The magnetic pole is outrunning its five-year models; the datums drift with the plates; coastlines themselves are moving targets in a century of rising seas, redrawn by every storm. Beneath the streets, the buried infrastructure of cities is mapped so poorly that excavation strikes are a standing cost of construction; indoors, where people now spend most of their lives, public cartography barely reaches. And the oldest blanks persist in new dress: the unmapped are still, disproportionately, the unconsulted. The portrait of the Earth that began on a clay tablet is not finished, and its finishing is not only a technical programme but a question — whose traces get drawn, whose names get used, whose centre holds. The map is still being argued. So is the world.",
+      "status": "open",
+      "sources": [
+        "Seabed 2030 reporting; World Magnetic Model update cycle; utility-mapping and indoor-mapping literature; the cases of this brain"
+      ]
+    },
+    {
+      "id": "al-biruni-measure",
+      "ring": "greek",
+      "title": "Al-Biruni measures the Earth from a mountain",
+      "text": "The Greek measurement had an Islamic heir of the first rank. Around the year 1020, Abu Rayhan al-Biruni — Persian polymath, then in the Punjab — measured the Earth’s radius by a method of his own invention: from a mountain near Nandana he measured the height of the peak by two sightings, then the dip of the horizon below the horizontal, and from that single small angle computed the whole radius of the planet. His result, in the units he used, converts to a figure within about one per cent of the modern value — with the same honest caveat as Eratosthenes, since the conversion of his cubit is itself debated. He also wrote the era’s great treatise on coordinates and projections, and computed the direction of Mecca for cities across the Islamic world. The measurement of the Earth was never one civilisation’s project; it was a relay, and al-Biruni ran one of its finest legs.",
+      "status": "settled",
+      "sources": [
+        "Al-Biruni, The Determination of the Coordinates of Positions for the Correction of Distances between Cities (c. 1025); standard histories of Islamic astronomy"
+      ]
+    },
+    {
+      "id": "qibla-science",
+      "ring": "faith",
+      "title": "The direction of prayer",
+      "text": "Islam gave mathematical geography a problem no other faith posed so sharply: five times a day, wherever on Earth they stand, the faithful face Mecca — and on a sphere, “facing Mecca” means the great-circle bearing, a quantity that requires the coordinates of both places and spherical trigonometry to compute. Muslim scholars rose to it for a thousand years: al-Khwarizmi’s tables, al-Biruni’s treatise, qibla charts and, in seventeenth-century Persia, remarkable Mecca-centred world maps on which direction and distance to Mecca are true from the centre — an azimuthal projection built for devotion, centuries of piety expressed as applied geometry. The qibla is this brain’s clearest proof that the spherical Earth was not a pagan survival in the medieval world but a working tool of its religions.",
+      "status": "settled",
+      "sources": [
+        "Al-Biruni’s qibla determinations; Safavid Mecca-centred qibla maps and indicators (17th century); standard histories of Islamic cartography"
+      ]
+    },
+    {
+      "id": "cosmas-exception",
+      "ring": "faith",
+      "title": "Cosmas, the exception that tests the rule",
+      "text": "There was one genuine flat-Earther of standing in the early medieval record, and honesty requires him in this brain. Cosmas Indicopleustes, a sixth-century Alexandrian merchant turned monk, wrote a Christian Topography arguing from scripture for a flat, rectangular Earth modelled on Moses’ tabernacle, with a vaulted heaven above. His book was a polemic against the spherical cosmology of the Greek tradition — which is the point: he was arguing against the learned consensus of his own age, his work circulated mostly in Greek, had little influence in the Latin West, and was treated by later centuries as a curiosity. Nineteenth-century myth-makers promoted him into the representative medieval mind. He was nearer its opposite: the dissenter whose existence proves what he was dissenting from.",
+      "status": "settled",
+      "sources": [
+        "Cosmas Indicopleustes, Christian Topography (c. 550); Russell (1991) on his reception and later misuse"
+      ]
+    },
+    {
+      "id": "oikoumene-island",
+      "ring": "first",
+      "title": "The inhabited island",
+      "text": "Underlying the Babylonian disc and the Greek maps alike is one picture: the oikoumene, the inhabited world, as a single island of land in a surrounding Ocean that is less a sea than a cosmic boundary river. Homer’s shield of Achilles, the first great description of the world in Greek literature, already rings its scenes with Ocean’s stream. The picture survived because it was mostly true of the world its holders knew — Europe, Asia, and North Africa do form one great landmass lapped by water on every side a ship could reach — and it set the question the next two thousand years answered by sailing: how far does the island run, and what, if anything, lies across the ring? Every world map until 1492 is a portrait of that island, drawn from inside it.",
+      "status": "settled",
+      "sources": [
+        "Homer, Iliad, Book XVIII (the shield of Achilles); the oikoumene concept in Strabo and the Greek geographers"
+      ]
+    },
+    {
+      "id": "wind-rose-names",
+      "ring": "sailors",
+      "title": "The winds have names",
+      "text": "The portolan charts’ compass roses bloom with points named for the Mediterranean’s winds: Tramontana from the north, across the mountains; Levante where the Sun rises; Ostro at noon; Ponente where it sets; Greco, Libeccio, Scirocco, Maestro between them — eight principal winds, halved and quartered to thirty-two points, each a direction you could steer and a weather you could expect. The names are a compressed meteorology and geography of an enclosed sea, learned by ear in a dozen ports, and they survive in the modern compass card’s bones. A sailor’s map was never only lines: it was a spoken language of wind, and the chart is that language written down.",
+      "status": "settled",
+      "sources": [
+        "The Mediterranean wind-rose tradition as preserved on portolan charts; standard references on the eight-wind system"
+      ]
+    },
+    {
+      "id": "weather-satellites",
+      "ring": "above",
+      "title": "The first photograph of the weather",
+      "text": "On 1 April 1960 the satellite TIROS-1 returned the first television pictures of Earth’s cloud cover from orbit, and within the decade weather satellites had changed what a map could be: not a record of the fixed Earth but a portrait of its moving air, updated by the hour. Geostationary satellites, parked over one meridian from the 1970s, turned the portrait into a film — the spinning globe of cloud that now opens every forecast. The weather map and the world map, separate crafts since the mappaemundi carried cosmology while charts carried coasts, merged in orbit: one instrument now draws both the stage and the play. It is the fitting last instrument in this ring — the Earth finally watching itself, continuously, as the mapmakers always wished to.",
+      "status": "settled",
+      "sources": [
+        "TIROS-1 launch and first images (1 April 1960, NASA); the geostationary meteorological programmes (GOES, Meteosat) from the 1970s"
+      ]
+    },
+    {
+      "id": "cartograms",
+      "ring": "arguments",
+      "title": "Maps that vote with their distortions",
+      "text": "The modern answer to the Mercator complaint is sometimes to distort on purpose and say so. A cartogram resizes places by a variable other than area — population, wealth, votes — so that a map of an election by land area (a sea of rural red or blue, in the American case) can be redrawn by the people actually voting, in which dense cities swell and empty counties shrink to threads. Neither map is the true one; they answer different questions, “who holds the ground?” against “where do the people stand?”, and showing both is the honest practice the projections ring recommends. The cartogram is filed last among the arguments because it is the argument become self-aware: distortion, labelled, in the service of a stated truth.",
+      "status": "settled",
+      "sources": [
+        "The cartogram literature (Gastner & Newman, 2004, diffusion-based cartograms); election-mapping practice and its critiques"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "sphere-evidence",
+      "to": "aristotle-system",
+      "why": "Aristotle did more than prove the shape — he built it into a whole physics of the cosmos."
+    },
+    {
+      "from": "sphere-evidence",
+      "to": "horizon-limits",
+      "why": "What the eye alone cannot do: see the curve from the beach. The proofs are subtler than eyesight."
+    },
+    {
+      "from": "aristotle-system",
+      "to": "sphere-evidence",
+      "why": "The observational proofs Aristotle marshalled stand in the previous point."
+    },
+    {
+      "from": "aristotle-system",
+      "to": "greek-zones",
+      "why": "A spherical Earth under a tilted Sun gives the ancient division of the globe into zones."
+    },
+    {
+      "from": "not-a-perfect-sphere",
+      "to": "geoid-lumps",
+      "why": "Flattened is only the first correction — the true figure is lumpier still."
+    },
+    {
+      "from": "not-a-perfect-sphere",
+      "to": "metre-arc",
+      "why": "The Lapland and Peru arcs were the rehearsal for measuring the metre out of the Earth itself."
+    },
+    {
+      "from": "geoid-lumps",
+      "to": "not-a-perfect-sphere",
+      "why": "The geoid is the correction beyond the ellipsoid — the flattening story is told there."
+    },
+    {
+      "from": "geoid-lumps",
+      "to": "datum-shifts",
+      "why": "Because maps are fitted to ellipsoids, coordinates themselves can move when the fitting changes."
+    },
+    {
+      "from": "circumference-today",
+      "to": "eratosthenes-method",
+      "why": "The first scientific attack on this number: two shadows and a road in Egypt."
+    },
+    {
+      "from": "circumference-today",
+      "to": "stadion-problem",
+      "why": "And the lost unit that keeps us from grading his answer exactly."
+    },
+    {
+      "from": "shape-is-not-size",
+      "to": "flat-earth-myth",
+      "why": "The confusion of shape with size, weaponised: the invented medieval flat Earth."
+    },
+    {
+      "from": "shape-is-not-size",
+      "to": "columbus-miscalculation",
+      "why": "The size dispute itself, with Columbus’s cooked figures."
+    },
+    {
+      "from": "horizon-limits",
+      "to": "sphere-evidence",
+      "why": "The proofs that do work from the ground: eclipse shadow, stars, ships."
+    },
+    {
+      "from": "erdapfel",
+      "to": "globe-standard",
+      "why": "Why the globe remains the standard every flat map fails against."
+    },
+    {
+      "from": "erdapfel",
+      "to": "columbus-miscalculation",
+      "why": "The geography the Erdapfel shows is the same geography Columbus sailed on — Asia too near, the ocean too small."
+    },
+    {
+      "from": "globe-standard",
+      "to": "flattening-impossible",
+      "why": "The impossibility stated properly, with the orange peel."
+    },
+    {
+      "from": "globe-standard",
+      "to": "tissot-circles",
+      "why": "The instrument for seeing exactly what each projection sacrifices."
+    },
+    {
+      "from": "terra-australis",
+      "to": "cook-voyages",
+      "why": "Cook the surveyor: the voyages that erased the southern continent drew the Pacific’s true coasts."
+    },
+    {
+      "from": "terra-australis",
+      "to": "blanks-fill",
+      "why": "The general law of which Terra Australis is the grandest case: blanks do not stay blank."
+    },
+    {
+      "from": "modern-flat-earth",
+      "to": "flat-earth-myth",
+      "why": "The companion fable: the medieval flat Earth that did not exist."
+    },
+    {
+      "from": "modern-flat-earth",
+      "to": "azimuthal-views",
+      "why": "The flat-Earth movement’s map is a legitimate projection — the azimuthal — read as a photograph."
+    },
+    {
+      "from": "antipodes-doubt",
+      "to": "flat-earth-myth",
+      "why": "How the antipodes nuance was lost when the flat-Earth fable was assembled."
+    },
+    {
+      "from": "antipodes-doubt",
+      "to": "sacrobosco-bede",
+      "why": "What medieval students actually read about the Earth’s shape."
+    },
+    {
+      "from": "babylonian-map",
+      "to": "centre-is-a-claim",
+      "why": "Babylon at the centre is the first recorded case of this brain’s closing argument: every map centres someone."
+    },
+    {
+      "from": "babylonian-map",
+      "to": "t-o-maps",
+      "why": "The medieval Christian cousin of the Babylonian disc: the T-O diagram."
+    },
+    {
+      "from": "anaximander-lost",
+      "to": "babylonian-map",
+      "why": "The Babylonian disc Anaximander’s map resembled — whether by borrowing or by parallel invention is unrecorded."
+    },
+    {
+      "from": "roman-roads-map",
+      "to": "maps-are-answers",
+      "why": "The closing ring’s version of this point: a map is an argument about what matters."
+    },
+    {
+      "from": "roman-roads-map",
+      "to": "portolan-birth",
+      "why": "The portolan chart is the itinerary’s heir — a coast drawn by people whose question was the next harbour."
+    },
+    {
+      "from": "pei-xiu-principles",
+      "to": "yu-ji-tu",
+      "why": "The principles made stone: the Yu Ji Tu of 1137."
+    },
+    {
+      "from": "pei-xiu-principles",
+      "to": "hipparchus-grid",
+      "why": "The parallel Greek leap: Hipparchus and the coordinate grid."
+    },
+    {
+      "from": "yu-ji-tu",
+      "to": "pei-xiu-principles",
+      "why": "The grid descends from Pei Xiu’s stated principles."
+    },
+    {
+      "from": "yu-ji-tu",
+      "to": "centre-is-a-claim",
+      "why": "The map centres and fixes an empire — cartography as statecraft, in stone."
+    },
+    {
+      "from": "al-idrisi",
+      "to": "south-at-top",
+      "why": "South at the top was a convention, not an error — orientation is a choice, examined in the projections ring."
+    },
+    {
+      "from": "al-idrisi",
+      "to": "fra-mauro",
+      "why": "Three centuries later in Venice, Fra Mauro worked by the same method: the interview, systematised."
+    },
+    {
+      "from": "stick-charts",
+      "to": "maps-are-answers",
+      "why": "A stick chart answers a question no European chart of its day could: where is land I cannot yet see?"
+    },
+    {
+      "from": "songlines",
+      "to": "stick-charts",
+      "why": "The other great non-pictorial map tradition in this ring: geography held in pattern and memory rather than outline."
+    },
+    {
+      "from": "field-and-tax-maps",
+      "to": "centre-is-a-claim",
+      "why": "The cadastre is the quiet half of the closing argument: maps decide, not merely depict."
+    },
+    {
+      "from": "eratosthenes-method",
+      "to": "stadion-problem",
+      "why": "How good was the answer? Everything depends on a unit we have lost."
+    },
+    {
+      "from": "eratosthenes-method",
+      "to": "bematists",
+      "why": "The five thousand stadia were not a guess — Egypt kept professional pacers."
+    },
+    {
+      "from": "eratosthenes-method",
+      "to": "circumference-today",
+      "why": "The modern target figures his answer is graded against."
+    },
+    {
+      "from": "stadion-problem",
+      "to": "eratosthenes-method",
+      "why": "The measurement itself, as Cleomedes reports it."
+    },
+    {
+      "from": "bematists",
+      "to": "eratosthenes-method",
+      "why": "The bematists’ figure is the load-bearing distance in the great measurement."
+    },
+    {
+      "from": "poseidonius-smaller",
+      "to": "ptolemy-geography",
+      "why": "The book that carried the small Earth into the Renaissance."
+    },
+    {
+      "from": "poseidonius-smaller",
+      "to": "columbus-miscalculation",
+      "why": "Where the small Earth ended up: Columbus’s prospectus."
+    },
+    {
+      "from": "hipparchus-grid",
+      "to": "ptolemy-geography",
+      "why": "The grid filled in: Ptolemy’s eight thousand addresses."
+    },
+    {
+      "from": "hipparchus-grid",
+      "to": "longitude-act",
+      "why": "The homework finally set as an examination, with a fortune for a prize."
+    },
+    {
+      "from": "ptolemy-geography",
+      "to": "ptolemy-errors",
+      "why": "The errors itemised — and their long consequences."
+    },
+    {
+      "from": "ptolemy-geography",
+      "to": "poseidonius-smaller",
+      "why": "His small Earth came from Poseidonius’s revised figure."
+    },
+    {
+      "from": "ptolemy-geography",
+      "to": "waldseemuller",
+      "why": "The moment the Ptolemaic frame finally broke: a map with a new continent and a new name."
+    },
+    {
+      "from": "ptolemy-errors",
+      "to": "dias-and-gama",
+      "why": "The correction by keel: Dias and da Gama open the Indian Ocean Ptolemy had closed."
+    },
+    {
+      "from": "ptolemy-errors",
+      "to": "terra-australis",
+      "why": "His southern landmass, promoted to a doctrine of balance."
+    },
+    {
+      "from": "fortunate-isles-zero",
+      "to": "greenwich-vote",
+      "why": "The 1884 vote that settled zero — and the nation that sulked."
+    },
+    {
+      "from": "fortunate-isles-zero",
+      "to": "latitude-easy",
+      "why": "Why latitude was always the easy half."
+    },
+    {
+      "from": "greek-zones",
+      "to": "aristotle-system",
+      "why": "The zones hang on Aristotle’s spherical cosmos."
+    },
+    {
+      "from": "greek-zones",
+      "to": "antipodes-doubt",
+      "why": "The southern temperate zone’s supposed inhabitants were the antipodes of the theological argument."
+    },
+    {
+      "from": "eratosthenes-map",
+      "to": "eratosthenes-method",
+      "why": "The same man’s measurement of the whole — the map and the measure are one project."
+    },
+    {
+      "from": "flat-earth-myth",
+      "to": "sacrobosco-bede",
+      "why": "What medieval students were actually taught — the sphere, in the standard textbook."
+    },
+    {
+      "from": "flat-earth-myth",
+      "to": "columbus-miscalculation",
+      "why": "The genuine dispute of 1492: distance, not shape."
+    },
+    {
+      "from": "flat-earth-myth",
+      "to": "modern-flat-earth",
+      "why": "The real flat-Earth belief, which is a modern invention of a different kind."
+    },
+    {
+      "from": "sacrobosco-bede",
+      "to": "flat-earth-myth",
+      "why": "The fable these textbooks refute."
+    },
+    {
+      "from": "t-o-maps",
+      "to": "babylonian-map",
+      "why": "The same grammar, fifteen centuries earlier: a disc that states an order."
+    },
+    {
+      "from": "t-o-maps",
+      "to": "mappaemundi",
+      "why": "The T-O grown splendid: the great mappaemundi."
+    },
+    {
+      "from": "mappaemundi",
+      "to": "t-o-maps",
+      "why": "The mappaemundi are the T-O diagram unfolded into a whole theology."
+    },
+    {
+      "from": "mappaemundi",
+      "to": "fra-mauro",
+      "why": "The moment the sermon yields to the survey: Fra Mauro, a monk who chose the travellers over the tradition."
+    },
+    {
+      "from": "eden-at-the-edge",
+      "to": "fra-mauro",
+      "why": "Fra Mauro’s map whole: the hinge between the mappaemundi and the chart."
+    },
+    {
+      "from": "prester-john",
+      "to": "blanks-fill",
+      "why": "Prester John belongs to the general pathology: blanks fill with what the age needs."
+    },
+    {
+      "from": "blanks-fill",
+      "to": "terra-australis",
+      "why": "The grandest filling: a continent from symmetry."
+    },
+    {
+      "from": "blanks-fill",
+      "to": "california-island",
+      "why": "The most stubborn filling: an island from one map’s authority."
+    },
+    {
+      "from": "blanks-fill",
+      "to": "seafloor-frontier",
+      "why": "The modern blank, honestly labelled: most of the ocean floor."
+    },
+    {
+      "from": "portolan-birth",
+      "to": "portolan-riddle",
+      "why": "The riddle the charts pose: too good, too sudden, and tilted."
+    },
+    {
+      "from": "portolan-birth",
+      "to": "roman-roads-map",
+      "why": "The portolan’s ancestor in spirit: the itinerary, geography as the next harbour."
+    },
+    {
+      "from": "portolan-riddle",
+      "to": "portolan-birth",
+      "why": "The charts themselves — the riddle is about their making, not their quality."
+    },
+    {
+      "from": "portolan-riddle",
+      "to": "magnetic-north-moves",
+      "why": "The pole the compass follows is itself on the move — the modern form of the portolan problem."
+    },
+    {
+      "from": "catalan-atlas",
+      "to": "portolan-birth",
+      "why": "The Atlas grows out of the portolan tradition — its western panels are charts."
+    },
+    {
+      "from": "catalan-atlas",
+      "to": "mappaemundi",
+      "why": "And its eastern panels carry the mappaemundi’s cargo: story as information."
+    },
+    {
+      "from": "fra-mauro",
+      "to": "eden-at-the-edge",
+      "why": "His quietest revolution: Paradise moved outside the world."
+    },
+    {
+      "from": "fra-mauro",
+      "to": "mappaemundi",
+      "why": "What he broke with: the Jerusalem-centred sermon map."
+    },
+    {
+      "from": "fra-mauro",
+      "to": "dias-and-gama",
+      "why": "His Africa, vindicated by keel within fifty years."
+    },
+    {
+      "from": "compass-arrives",
+      "to": "portolan-riddle",
+      "why": "Declination is the leading suspect in the portolan tilt."
+    },
+    {
+      "from": "compass-arrives",
+      "to": "magnetic-north-moves",
+      "why": "And the magnetic pole itself will not sit still."
+    },
+    {
+      "from": "dead-reckoning",
+      "to": "latitude-easy",
+      "why": "The fix that could interrupt the guessing — for one coordinate only."
+    },
+    {
+      "from": "dead-reckoning",
+      "to": "longitude-problem-shape",
+      "why": "The coordinate that dead reckoning could not supply."
+    },
+    {
+      "from": "latitude-easy",
+      "to": "longitude-problem-shape",
+      "why": "The other coordinate had no such regiment — that asymmetry shaped the age."
+    },
+    {
+      "from": "latitude-easy",
+      "to": "fortunate-isles-zero",
+      "why": "Latitude’s zero is given by nature; longitude’s must be chosen. The easy half and the hard half in one frame."
+    },
+    {
+      "from": "rutters-and-lead",
+      "to": "portolan-birth",
+      "why": "The charts and the books share a name and a parentage: the harbour-by-harbour list."
+    },
+    {
+      "from": "carta-marina",
+      "to": "dragons-one-globe",
+      "why": "The phrase itself: attested once, on a globe the size of an orange."
+    },
+    {
+      "from": "dias-and-gama",
+      "to": "ptolemy-errors",
+      "why": "The error they deleted, itemised."
+    },
+    {
+      "from": "dias-and-gama",
+      "to": "fra-mauro",
+      "why": "Fra Mauro had drawn Africa roundable a generation early — from testimony, awaiting its keel."
+    },
+    {
+      "from": "columbus-miscalculation",
+      "to": "flat-earth-myth",
+      "why": "The fable that replaced this arithmetic with a flat-Earth melodrama."
+    },
+    {
+      "from": "columbus-miscalculation",
+      "to": "poseidonius-smaller",
+      "why": "One ingredient of the error stack: the small Earth that came down through Ptolemy."
+    },
+    {
+      "from": "columbus-miscalculation",
+      "to": "columbus-recognition",
+      "why": "What he made of the land he found — the question that remains open."
+    },
+    {
+      "from": "columbus-recognition",
+      "to": "waldseemuller",
+      "why": "The mapmakers’ verdict of 1507: a fourth part of the world, named for Vespucci."
+    },
+    {
+      "from": "magellan-day",
+      "to": "columbus-miscalculation",
+      "why": "The true width of the ocean Columbus understated, measured in scurvy and time."
+    },
+    {
+      "from": "magellan-day",
+      "to": "date-line",
+      "why": "The lost day, institutionalised: the International Date Line."
+    },
+    {
+      "from": "date-line",
+      "to": "magellan-day",
+      "why": "The discrepancy the line exists to absorb."
+    },
+    {
+      "from": "date-line",
+      "to": "greenwich-vote",
+      "why": "The line hangs from the same settlement as the prime meridian: 1884."
+    },
+    {
+      "from": "waldseemuller",
+      "to": "vespucci-letters",
+      "why": "The reporter and his contested letters."
+    },
+    {
+      "from": "waldseemuller",
+      "to": "names-are-fights",
+      "why": "The closing ring’s general case: names on maps are claims, and claims get fought over."
+    },
+    {
+      "from": "vespucci-letters",
+      "to": "waldseemuller",
+      "why": "The name, launched by men who had only the letters to go on."
+    },
+    {
+      "from": "padron-real",
+      "to": "soviet-maps",
+      "why": "The twentieth century’s version: superb maps, made in secret, of everywhere."
+    },
+    {
+      "from": "padron-real",
+      "to": "ortelius-atlas",
+      "why": "The opposite pole, in the same century: the atlas as a public, printed commodity."
+    },
+    {
+      "from": "ortelius-atlas",
+      "to": "padron-real",
+      "why": "The atlas’s opposite number: the master map as state secret."
+    },
+    {
+      "from": "tordesillas-line",
+      "to": "straight-borders",
+      "why": "The line’s descendants: borders drawn with rulers, and what they cut through."
+    },
+    {
+      "from": "tordesillas-line",
+      "to": "longitude-problem-shape",
+      "why": "The line could not even be located: that was the longitude problem in diplomatic form."
+    },
+    {
+      "from": "california-island",
+      "to": "blanks-fill",
+      "why": "Authority filling a blank and then defending the filling."
+    },
+    {
+      "from": "cook-voyages",
+      "to": "terra-australis",
+      "why": "The doctrine his second voyage dismantled."
+    },
+    {
+      "from": "cook-voyages",
+      "to": "kendall-cook",
+      "why": "The watch aboard: K1 and the longitude problem’s practical end."
+    },
+    {
+      "from": "dragons-one-globe",
+      "to": "carta-marina",
+      "why": "The monsters themselves: real, frequent, and mostly doing a different job."
+    },
+    {
+      "from": "dragons-one-globe",
+      "to": "flat-earth-myth",
+      "why": "The dragons’ sibling fable — the two legends travel together and fall together."
+    },
+    {
+      "from": "longitude-problem-shape",
+      "to": "dead-reckoning",
+      "why": "What sailors did instead, and how its errors grew."
+    },
+    {
+      "from": "longitude-problem-shape",
+      "to": "longitude-act",
+      "why": "The problem stated as a prize."
+    },
+    {
+      "from": "scilly-1707",
+      "to": "longitude-act",
+      "why": "The Act the disaster produced."
+    },
+    {
+      "from": "longitude-act",
+      "to": "harrison-fight",
+      "why": "The prize’s greatest claimant, and the Board that would not pay."
+    },
+    {
+      "from": "longitude-act",
+      "to": "lunar-distance",
+      "why": "The Board’s favoured horse: the Moon as a clock hand."
+    },
+    {
+      "from": "lunar-distance",
+      "to": "harrison-h4",
+      "why": "The rival instrument, arriving at the same answer by brass and spring."
+    },
+    {
+      "from": "lunar-distance",
+      "to": "jupiter-moons-land",
+      "why": "The older sky-clock, which worked beautifully — on land."
+    },
+    {
+      "from": "jupiter-moons-land",
+      "to": "cassini-france",
+      "why": "The dynasty that turned the moons’ method into a national map."
+    },
+    {
+      "from": "jupiter-moons-land",
+      "to": "lunar-distance",
+      "why": "At sea, a nearer clock had to serve: the Moon itself."
+    },
+    {
+      "from": "harrison-h1-h3",
+      "to": "harrison-h4",
+      "why": "The fourth attempt changed the form entirely — and won."
+    },
+    {
+      "from": "harrison-h4",
+      "to": "harrison-fight",
+      "why": "The Board’s answer: conditions, delays, and a rival on the judging bench."
+    },
+    {
+      "from": "harrison-fight",
+      "to": "longitude-act",
+      "why": "The terms as set in 1714 — against which this conduct is to be read."
+    },
+    {
+      "from": "harrison-fight",
+      "to": "kendall-cook",
+      "why": "The reproducibility the Board demanded, delivered: Kendall’s K1."
+    },
+    {
+      "from": "kendall-cook",
+      "to": "cook-voyages",
+      "why": "The voyage K1 served, and the charts it made possible."
+    },
+    {
+      "from": "greenwich-vote",
+      "to": "fortunate-isles-zero",
+      "why": "The long line of chosen zeros, from the Fortunate Isles to this vote."
+    },
+    {
+      "from": "greenwich-vote",
+      "to": "date-line",
+      "why": "The vote’s other child: the date line at the meridian’s antipode."
+    },
+    {
+      "from": "telegraph-cable-longitude",
+      "to": "gps-works",
+      "why": "The pattern’s latest form: the clock signals now come from orbit."
+    },
+    {
+      "from": "flattening-impossible",
+      "to": "globe-standard",
+      "why": "The globe, against which every peel is judged."
+    },
+    {
+      "from": "flattening-impossible",
+      "to": "tissot-circles",
+      "why": "How to watch a projection tear and stretch, made visible."
+    },
+    {
+      "from": "tissot-circles",
+      "to": "mercator-purpose",
+      "why": "The most famous circles of all: round, and enormous, near the poles."
+    },
+    {
+      "from": "mercator-purpose",
+      "to": "mercator-area",
+      "why": "The price, in two numbers every schoolchild should meet."
+    },
+    {
+      "from": "mercator-purpose",
+      "to": "web-mercator",
+      "why": "The sailor’s tool, inherited by the phone in your pocket."
+    },
+    {
+      "from": "mercator-area",
+      "to": "gall-peters-fight",
+      "why": "The man who made this paragraph into a movement — and the cartographers’ reply."
+    },
+    {
+      "from": "mercator-area",
+      "to": "maps-are-answers",
+      "why": "Why a lawful distortion can still be a misleading answer."
+    },
+    {
+      "from": "gall-peters-fight",
+      "to": "mercator-area",
+      "why": "The distortion that started the fight."
+    },
+    {
+      "from": "gall-peters-fight",
+      "to": "equal-earth-compromises",
+      "why": "The profession’s actual answer: compromise projections, honestly labelled."
+    },
+    {
+      "from": "equal-earth-compromises",
+      "to": "gall-peters-fight",
+      "why": "The controversy this shelf quietly answers."
+    },
+    {
+      "from": "azimuthal-views",
+      "to": "modern-flat-earth",
+      "why": "The movement that reads this projection as a picture of the world’s shape."
+    },
+    {
+      "from": "azimuthal-views",
+      "to": "gnomonic-great-circles",
+      "why": "The azimuthal’s cousin, on which the shortest routes are straight."
+    },
+    {
+      "from": "gnomonic-great-circles",
+      "to": "mercator-purpose",
+      "why": "Its partner in practice: the two charts together were the ocean navigator’s computer."
+    },
+    {
+      "from": "interrupted-maps",
+      "to": "flattening-impossible",
+      "why": "The cuts are the orange peel’s tears, chosen instead of suffered."
+    },
+    {
+      "from": "south-at-top",
+      "to": "al-idrisi",
+      "why": "South at the top, in the service of a Norman king."
+    },
+    {
+      "from": "south-at-top",
+      "to": "centre-is-a-claim",
+      "why": "Top and centre together: the two quietest claims a map makes."
+    },
+    {
+      "from": "web-mercator",
+      "to": "mercator-purpose",
+      "why": "The original instrument, and what its maker intended it for."
+    },
+    {
+      "from": "web-mercator",
+      "to": "live-maps",
+      "why": "The tile map’s other novelty: it is never finished."
+    },
+    {
+      "from": "triangulation-principle",
+      "to": "great-arc-india",
+      "why": "The bargain struck across a subcontinent: the Great Trigonometrical Survey."
+    },
+    {
+      "from": "triangulation-principle",
+      "to": "ordnance-survey",
+      "why": "And across an island: the Ordnance Survey."
+    },
+    {
+      "from": "cassini-france",
+      "to": "jupiter-moons-land",
+      "why": "The longitudes behind the shrunken France were fixed by Jupiter’s moons."
+    },
+    {
+      "from": "ordnance-survey",
+      "to": "great-arc-india",
+      "why": "The same instrument, exported to the empire’s largest problem."
+    },
+    {
+      "from": "great-arc-india",
+      "to": "everest-height",
+      "why": "Its most famous number: the height of the world’s highest mountain, computed in an office."
+    },
+    {
+      "from": "great-arc-india",
+      "to": "pundits",
+      "why": "Its most extraordinary employees: the pundits who walked into forbidden Tibet."
+    },
+    {
+      "from": "everest-height",
+      "to": "names-are-fights",
+      "why": "Everest, Chomolungma, Sagarmatha: one summit, three claims."
+    },
+    {
+      "from": "everest-height",
+      "to": "great-arc-india",
+      "why": "The survey whose triangles made the computation possible."
+    },
+    {
+      "from": "pundits",
+      "to": "bematists",
+      "why": "Their ancient counterparts: Egypt’s professional pacers, two thousand years before."
+    },
+    {
+      "from": "struve-arc",
+      "to": "not-a-perfect-sphere",
+      "why": "The flattening the arc was built to measure."
+    },
+    {
+      "from": "metre-arc",
+      "to": "not-a-perfect-sphere",
+      "why": "The arc surveys grew from the same flattening quarrel as the Lapland and Peru missions."
+    },
+    {
+      "from": "magnetic-north-moves",
+      "to": "compass-arrives",
+      "why": "The needle’s allegiance has always been to this pole, not the mapped one."
+    },
+    {
+      "from": "magnetic-north-moves",
+      "to": "portolan-riddle",
+      "why": "Declination’s long reach: the same effect may have tilted the first sea charts."
+    },
+    {
+      "from": "datum-shifts",
+      "to": "geoid-lumps",
+      "why": "The datum problem begins with the Earth’s refusal to be a tidy ellipsoid."
+    },
+    {
+      "from": "datum-shifts",
+      "to": "gps-works",
+      "why": "The system that made datum drift a practical, daily matter."
+    },
+    {
+      "from": "aerial-photography",
+      "to": "corona-spies",
+      "why": "The view militarised and orbital: Corona."
+    },
+    {
+      "from": "aerial-photography",
+      "to": "landsat",
+      "why": "And then made public and systematic: Landsat."
+    },
+    {
+      "from": "corona-spies",
+      "to": "aerial-photography",
+      "why": "Corona is aerial photography with the balloon replaced by a rocket."
+    },
+    {
+      "from": "landsat",
+      "to": "sensing-invisible",
+      "why": "What the extra, invisible bands of light reveal."
+    },
+    {
+      "from": "landsat",
+      "to": "gis-layers",
+      "why": "The archive becomes useful when it can be layered: GIS."
+    },
+    {
+      "from": "sensing-invisible",
+      "to": "landsat",
+      "why": "The platform that normalised multispectral watching."
+    },
+    {
+      "from": "gps-works",
+      "to": "gps-relativity",
+      "why": "The system’s most beautiful dependency: it fails without Einstein."
+    },
+    {
+      "from": "gps-works",
+      "to": "hipparchus-grid",
+      "why": "The ancient conception — position by timed celestial signals — fulfilled."
+    },
+    {
+      "from": "gps-works",
+      "to": "telegraph-cable-longitude",
+      "why": "Each communications age re-solves longitude; this is the latest."
+    },
+    {
+      "from": "gps-relativity",
+      "to": "gps-works",
+      "why": "The system the correction keeps honest."
+    },
+    {
+      "from": "selective-availability",
+      "to": "gps-works",
+      "why": "The system whose civilian face the policy governed."
+    },
+    {
+      "from": "selective-availability",
+      "to": "maps-are-answers",
+      "why": "Accuracy as a policy choice is the arguments ring in orbit."
+    },
+    {
+      "from": "gps-siblings",
+      "to": "gps-works",
+      "why": "The first and still the reference system among the four."
+    },
+    {
+      "from": "gis-layers",
+      "to": "field-and-tax-maps",
+      "why": "The cadastre — ownership as a layer — was the first layer of all."
+    },
+    {
+      "from": "openstreetmap",
+      "to": "portolan-birth",
+      "why": "The same social technology, six centuries apart: compilation from travellers’ traces."
+    },
+    {
+      "from": "openstreetmap",
+      "to": "live-maps",
+      "why": "The commons feeds the other modern form: the map as a live service."
+    },
+    {
+      "from": "live-maps",
+      "to": "centre-is-a-claim",
+      "why": "The blue dot as the latest heir of Babylon’s rectangle."
+    },
+    {
+      "from": "live-maps",
+      "to": "web-mercator",
+      "why": "The feed’s chosen geometry: Web Mercator."
+    },
+    {
+      "from": "seafloor-frontier",
+      "to": "blanks-fill",
+      "why": "The modern blank — distinguished from the old ones by being labelled, measured, and scheduled for filling."
+    },
+    {
+      "from": "seafloor-frontier",
+      "to": "frontier-closing",
+      "why": "The brain’s closing inventory of what is not yet mapped."
+    },
+    {
+      "from": "maps-are-answers",
+      "to": "centre-is-a-claim",
+      "why": "First exhibit: the centre."
+    },
+    {
+      "from": "maps-are-answers",
+      "to": "roman-roads-map",
+      "why": "The earliest exhibit in the brain: a map whose question is visible in its shape."
+    },
+    {
+      "from": "centre-is-a-claim",
+      "to": "babylonian-map",
+      "why": "Exhibit one: the rectangle of Babylon."
+    },
+    {
+      "from": "centre-is-a-claim",
+      "to": "south-at-top",
+      "why": "The centre’s twin convention: the top."
+    },
+    {
+      "from": "straight-borders",
+      "to": "tordesillas-line",
+      "why": "The ancestor: a planet divided by a meridian in 1494."
+    },
+    {
+      "from": "kashmir-and-google",
+      "to": "names-are-fights",
+      "why": "The same jurisdictional logic, applied to words."
+    },
+    {
+      "from": "names-are-fights",
+      "to": "waldseemuller",
+      "why": "The founding case: a continent named by a pamphlet."
+    },
+    {
+      "from": "names-are-fights",
+      "to": "everest-height",
+      "why": "One summit, three names, and the office that chose."
+    },
+    {
+      "from": "octopus-maps",
+      "to": "maps-are-answers",
+      "why": "The octopus is the thesis with tentacles: every map argues; this one shows its arms."
+    },
+    {
+      "from": "soviet-maps",
+      "to": "padron-real",
+      "why": "The early-modern original of the secret master map."
+    },
+    {
+      "from": "counter-mapping",
+      "to": "pundits",
+      "why": "The earlier masters of the embodied survey."
+    },
+    {
+      "from": "counter-mapping",
+      "to": "openstreetmap",
+      "why": "The commons form of the same impulse."
+    },
+    {
+      "from": "map-not-territory",
+      "to": "globe-standard",
+      "why": "The only representation exempt from the dictum — and the least usable."
+    },
+    {
+      "from": "frontier-closing",
+      "to": "seafloor-frontier",
+      "why": "The largest single blank, with its progress figures."
+    },
+    {
+      "from": "frontier-closing",
+      "to": "maps-are-answers",
+      "why": "The thesis the frontier leaves open."
+    },
+    {
+      "from": "al-biruni-measure",
+      "to": "eratosthenes-method",
+      "why": "The method his succeeded: one angle, honestly measured, multiplied by geometry."
+    },
+    {
+      "from": "al-biruni-measure",
+      "to": "qibla-science",
+      "why": "His other great problem: the direction of prayer, computed for every city."
+    },
+    {
+      "from": "qibla-science",
+      "to": "al-biruni-measure",
+      "why": "The scholar who computed both the planet’s radius and its qiblas."
+    },
+    {
+      "from": "qibla-science",
+      "to": "azimuthal-views",
+      "why": "The Mecca-centred maps are azimuthal projections — the view from a point, sanctified."
+    },
+    {
+      "from": "cosmas-exception",
+      "to": "flat-earth-myth",
+      "why": "How the exception was inflated into the supposed rule."
+    },
+    {
+      "from": "cosmas-exception",
+      "to": "antipodes-doubt",
+      "why": "Lactantius, the myth’s other exhibit, was arguing about inhabitants, not shape — a different matter."
+    },
+    {
+      "from": "oikoumene-island",
+      "to": "babylonian-map",
+      "why": "The island drawn in clay: Babylon’s disc in its ring of bitter water."
+    },
+    {
+      "from": "wind-rose-names",
+      "to": "portolan-birth",
+      "why": "The roses sit at the hubs of the charts’ rhumb-line webs."
+    },
+    {
+      "from": "weather-satellites",
+      "to": "landsat",
+      "why": "The land’s watcher, launched twelve years later, on the same principle: never stop looking."
+    },
+    {
+      "from": "cartograms",
+      "to": "mercator-area",
+      "why": "The involuntary distortion the cartogram answers with a voluntary one."
+    },
+    {
+      "from": "core",
+      "to": "sphere-evidence",
+      "why": "The core’s foundation: the shape was proved by shadows, stars, and ships, long before it was photographed."
+    },
+    {
+      "from": "core",
+      "to": "babylonian-map",
+      "why": "The first surviving world picture: the whole Earth, ordered around a centre, on a tablet that fits in a hand."
+    },
+    {
+      "from": "core",
+      "to": "eratosthenes-method",
+      "why": "The core’s method in its first great act: the planet measured with a shadow, an angle, and a paced road."
+    },
+    {
+      "from": "core",
+      "to": "flat-earth-myth",
+      "why": "The brain’s standing warning: the most famous claim about old maps is itself a false map, drawn in 1828."
+    },
+    {
+      "from": "core",
+      "to": "portolan-birth",
+      "why": "The hinge of the history: the chart whose only claim was that the coast actually runs this way."
+    },
+    {
+      "from": "core",
+      "to": "columbus-miscalculation",
+      "why": "The size dispute at the heart of 1492: the experts’ arithmetic against the admiral’s, with the experts right."
+    },
+    {
+      "from": "core",
+      "to": "longitude-act",
+      "why": "The problem stated as a specification: half a degree, twenty thousand pounds, any method."
+    },
+    {
+      "from": "core",
+      "to": "mercator-purpose",
+      "why": "The most influential projection ever made, judged by its maker’s stated purpose: a chart for sailors."
+    },
+    {
+      "from": "core",
+      "to": "triangulation-principle",
+      "why": "The surveyor’s bargain — one line measured, a country computed — on which all national maps stand."
+    },
+    {
+      "from": "core",
+      "to": "gps-works",
+      "why": "The longitude problem’s final form: Hipparchus’s timed celestial signal, broadcast from orbit."
+    },
+    {
+      "from": "core",
+      "to": "maps-are-answers",
+      "why": "The thesis of the whole sphere: a map is an answer, and reading one means recovering its question."
+    }
+  ],
+  "genesis_sha256": "16d42f65e17f6de1c79a6e361621ad97827097b829c68fc479b7ce1f83286535",
+  "patches": []
+}
