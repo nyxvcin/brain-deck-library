@@ -1,0 +1,2597 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "07654fe9-faa9-4657-b53f-ec00b39899b7",
+  "title": "Amelia Earhart",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "parent": "SBF 1.0 parent: “THE AMELIA EARHART CASE BRAIN” — the Elsewhere book earhart-brain.html in the live repository VeritasO/mystery-brains (fetched live from GitHub at build time; the book’s embedded brain and the standalone earhart.case.brain carry identical content; the local tree is stale and was not used). This 2.0 genesis is minted from it, restructured and refreshed against the record through December 2026.",
+    "sources": [
+      "The SBF 1.0 parent book (above), itself built from the public record: Smithsonian National Air and Space Museum; the Itasca’s radio log and Commander Thompson’s report (National Archives); the Chater report (Guinea Airways, 1937); U.S. Naval Institute radio analyses; the bones papers (Kiribati National Archives File 13/9/1)",
+      "The forensic literature on the Nikumaroro bones: Hoodless (1941); Burns & Jantz (1998); Cross & Wright (2015); Jantz, Forensic Anthropology (2018); King, “The Archaeological Context of the 1940 Nikumaroro Bones Discovery” (2017); Spading (2019)",
+      "The radio literature: Brandenburg & Gillespie, “Catalog and Analysis of Radio Signals During the Search for Amelia Earhart in July 1937” (TIGHAR, 2021); Kada, “The Probable Origin of the Nikumaroro Sextant Box” (2018); Nauticos / Project Amelia reporting (2020–2026)",
+      "Refresh to December 2026: the National Archives Earhart releases (November 2025–January 2026; 10,196 pages) and the CIA review “Was Amelia Earhart Really a Spy?” (July 16, 2025); Deep Sea Vision (2024); the Archaeological Legacy Institute / Purdue Taraia Object expedition and its October 2026 report; Ballard / National Geographic at Nikumaroro (2019)"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record. Her life and records are carried first, as a person’s, before the disappearance; the documented flight, the radio log, and the 1937 search are filed settled; the theories are stated as theories, each at its evidence weight with its weaknesses named — no theory is presented as solved, and no person is presented as other than the record shows. Claims the record has refuted (the 2017 photograph, the Bolam identification) are filed with their refutations. Unknowns are filed as open lacunae. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "NpF+jG36vm+i7j3VilulGhEJdd2z5WYFZBMSy4v/gRLHmRDBvjsTYsNKbOjLzaK4cQ7pqyPaAc1UP+LIyJYSDQ=="
+  },
+  "preamble": "A sphere brain on Amelia Earhart: the aviator first — Atchison to the Atlantic, the records she set out to earn and did, the terms she set for her own life; the navigator, a master mariner who had charted the very Pacific he vanished over; the road around the world, 22,000 miles of it flown and filed; the last morning, when a cutter heard her voice grow stronger for six hours and could never answer in a form she could use, and her final message named a line, not a place; the machine, the island, and the plan whose small failures compounded; the great search and the verdict the United States reached and has never withdrawn; the island 350 miles away where bones were found, measured, argued over, and lost; the theories, each at its evidence weight; and the search that is still going, into its ninetieth year. This brain does not say what happened to her. It holds what the record holds — and names what it does not.",
+  "core": {
+    "id": "core",
+    "title": "The case in one breath",
+    "text": "On the morning of July 2, 1937, Amelia Earhart — the most famous pilot in the world — and her navigator Fred Noonan, the man who had charted Pan Am’s Pacific routes, took off from Lae, New Guinea, in a Lockheed Electra loaded with fuel, bound 2,556 miles east across open ocean for Howland Island, a strip of coral two miles long and ten feet high, on the last great leg of a flight around the world. A Coast Guard cutter heard her voice grow stronger for six hours — “We must be on you but cannot see you; gas is running low” — and then, at 8:43 a.m., a final message: she was flying a line of position that ran through the island, north and south. No two-way contact was ever made. The largest search in American history to that day found nothing. The United States concluded she ran out of fuel and sank near Howland; bones found on an island 350 miles away in 1940, and measured, argued over, and lost, keep the question open. No confirmed trace of Earhart, Noonan, or the Electra has ever been recovered."
+  },
+  "rings": [
+    {
+      "id": "aviator",
+      "name": "THE AVIATOR"
+    },
+    {
+      "id": "navigator",
+      "name": "THE NAVIGATOR"
+    },
+    {
+      "id": "road",
+      "name": "THE ROAD"
+    },
+    {
+      "id": "morning",
+      "name": "THE LAST MORNING"
+    },
+    {
+      "id": "machine",
+      "name": "THE MACHINE"
+    },
+    {
+      "id": "radio",
+      "name": "THE RADIO"
+    },
+    {
+      "id": "search",
+      "name": "THE SEARCH OF 1937"
+    },
+    {
+      "id": "island",
+      "name": "THE ISLAND"
+    },
+    {
+      "id": "theories",
+      "name": "THE THEORIES"
+    },
+    {
+      "id": "longsearch",
+      "name": "THE LONG SEARCH"
+    },
+    {
+      "id": "frontier",
+      "name": "THE OPEN FRONTIER"
+    }
+  ],
+  "memories": [
+    {
+      "id": "atchison",
+      "ring": "aviator",
+      "title": "Atchison, 1897",
+      "text": "Amelia Mary Earhart was born on July 24, 1897, in Atchison, Kansas, in her grandparents' house on the bluffs above the Missouri River — her father Edwin a railroad lawyer whose fortunes would rise and collapse, her mother Amy from one of the town's first families. She was a tomboy with a younger sister, Muriel, a builder of ramps and roller-coasters off the toolshed roof. At the Iowa State Fair in 1908 she saw her first airplane and dismissed it for a merry-go-round: 'a thing of rusty wire and wood,' she said later, 'and not at all interesting.'",
+      "status": "settled",
+      "sources": [
+        "Standard biographical record; Earhart’s own accounts"
+      ]
+    },
+    {
+      "id": "toronto",
+      "ring": "aviator",
+      "title": "Toronto — the nurse's aide",
+      "text": "Before the aeroplanes there was the war. Earhart came to Toronto at Christmas 1917 to visit her sister Muriel, saw the wounded men on the city's streets — 'men without arms and legs, men who were paralyzed and men who were blind' — and did not go back to school. She trained with the St. John Ambulance Brigade and from February 1918 worked as a nurse's aide at the Spadina Military Hospital, seven in the morning to seven at night, put to work in the kitchen and the dispensary because, she joked, she knew a little chemistry. In her spare hours she hung around the airfields at Armour Heights listening to Royal Flying Corps men talk, and at the Canadian National Exhibition she stood her ground in an empty clearing while an exhibition pilot dived his little red aeroplane at her. In November 1918 the influenza she had been nursing turned on her: pneumonia and a maxillary sinus infection, operations, a year of convalescence — and sinus trouble that never entirely left her. The interest in flight, by her own account, dates from Toronto.",
+      "status": "settled",
+      "sources": [
+        "Standard biographical record; Earhart’s own accounts of the Toronto winter"
+      ]
+    },
+    {
+      "id": "denison",
+      "ring": "aviator",
+      "title": "Denison House — the social worker",
+      "text": "Between the aeroplanes and the fame there was a settlement house. In the autumn of 1926 Earhart joined the staff of Denison House in Boston — one of America’s first settlement houses — teaching English to immigrants and their children, directing the girls’ programmes, and from October 1926 living there as a resident social worker. Her head worker, Marion Perkins, remembered a tall young woman who wanted part-time work so she could keep teaching, and who for some time told no one at the house that she could fly. She flew on weekends from Boston’s fields, once dropping leaflets over the city for a Denison House benefit. In April 1928, at her desk at Denison House, she took the telephone call from Captain Hilton Railey asking whether she would like to be the first woman to fly the Atlantic. She cleared the plan with Perkins, swore her to secrecy, and assured her: “I’ll be back for summer school.” She meant it. The fame that followed was built on a life that had a day job, a profession, and a settled intention to return to both.",
+      "status": "settled",
+      "sources": [
+        "Purdue University Archives, George Palmer Putnam Collection of Amelia Earhart Papers, biographical sketch; Marion Perkins’s introduction to 20 Hrs. 40 Min. (1928); Radcliffe Institute, Denison House records"
+      ]
+    },
+    {
+      "id": "ten-minutes",
+      "ring": "aviator",
+      "title": "Ten minutes that decided it",
+      "text": "In December 1920, at an aerial meet at Long Beach, California, Earhart paid one dollar for a ten-minute ride in an open cockpit with barnstormer Frank Hawks. It rearranged her life. 'By the time I got two or three hundred feet off the ground,' she wrote, 'I knew I had to fly.' She was twenty-three, working as a photographer's assistant, a truck driver, a stenographer — whatever would pay for lessons. Within six months she had bought an airplane of her own.",
+      "status": "settled",
+      "sources": [
+        "Earhart’s own account, The Fun of It (1932); standard biographical record"
+      ]
+    },
+    {
+      "id": "canary",
+      "ring": "aviator",
+      "title": "The Canary",
+      "text": "Her teacher was Neta Snook, one of the first women to run a flying business, and Earhart learned the way her whole generation did — in balky surplus machines, by feel. On her twenty-fourth birthday she bought a bright yellow Kinner Airster and named it the Canary. In October 1922 she flew it to 14,000 feet, a women's world altitude record — the first of the records that would make her name. The pattern of her career was already set: find the thing not yet done by a woman, and do it.",
+      "status": "settled",
+      "sources": [
+        "Standard biographical record; Neta Snook’s memoir"
+      ]
+    },
+    {
+      "id": "snook",
+      "ring": "aviator",
+      "title": "Neta Snook — the teacher",
+      "text": "Earhart's parents set one condition on the lessons: the teacher must be a woman. In Southern California there was exactly one obvious candidate. Neta Snook (1896–1991) was Iowa's first woman aviator, the first woman student taken on at the Curtiss Flying School in Virginia, the first woman to run her own aviation business and to run a commercial airfield — and in January 1921 she was instructing at Kinner Field, Los Angeles, test-flying Bert Kinner's machines in exchange for the field's commercial rights. On January 3, Earhart walked in with her father: 'I want to fly. Will you teach me?' Snook taught her — five hours in Snook's own Canuck, then fifteen more, unpaid, in the Kinner Airster Earhart bought — and in July 1921 rode with her through a takeoff crash into a eucalyptus grove at Goodyear Field; neither was hurt, and Snook found her pupil calmly powdering her nose for the reporters. Snook gave up flying in 1922, when she married, and outlived her student by fifty-four years. Her 1974 memoir is titled by the relationship: I Taught Amelia to Fly.",
+      "status": "settled",
+      "sources": [
+        "Neta Snook Southern, I Taught Amelia to Fly (1974); standard biographical record"
+      ]
+    },
+    {
+      "id": "wings",
+      "ring": "aviator",
+      "title": "First solo, first licence",
+      "text": "The road from passenger to pilot was short and steep. Earhart took her first lesson on January 3, 1921, and soloed that July — six months of balky engines, borrowed money, and a leather coat bought to look the part. In 1923 she took her pilot’s licence from the Fédération Aéronautique Internationale, among the first women in the world to hold one; American women pilots could still be counted in dozens. The licence matters to this brain because of what it certifies about the woman who vanished in 1937: she was not a celebrity who flew. She was a licensed professional of sixteen years’ standing, with thousands of hours in the air, in an era when every one of those hours had been earned against weather, machinery, and opinion. Whatever failed on the last morning, it was not a beginner at the controls.",
+      "status": "settled",
+      "sources": [
+        "Standard biographical record; The Ninety-Nines’ historical record"
+      ]
+    },
+    {
+      "id": "friendship",
+      "ring": "aviator",
+      "title": "'A sack of potatoes'",
+      "text": "In June 1928 the Fokker trimotor Friendship crossed from Newfoundland to Wales with pilot Wilmer Stultz, mechanic Louis Gordon — and Earhart, who had been recruited to keep the log and became, in the headlines, the first woman to fly the Atlantic. She refused the credit with unusual honesty: 'I was just a sack of potatoes,' she said; Stultz had done all the flying. The fame arrived anyway, and she spent the rest of her life in a deliberate project: to earn, solo, the reputation she had been handed as a passenger.",
+      "status": "settled",
+      "sources": [
+        "Standard biographical record; Earhart, 20 Hrs. 40 Min. (1928)"
+      ]
+    },
+    {
+      "id": "books",
+      "ring": "aviator",
+      "title": "The books she wrote",
+      "text": "Earhart wrote her fame as deliberately as she flew it. 20 Hrs. 40 Min. (1928) told the Friendship crossing with the honesty that made her reputation — the passenger’s account, refusing the pilot’s credit — with an introduction by Marion Perkins of Denison House. The Fun of It (1932) was part memoir and part argument: a history of women in aviation and a case for their future in it, closing with the solo Atlantic flight she had just completed. Between the books came the machinery of a public life: lecture tours, newspaper columns, a stint as aviation editor of Cosmopolitan. The writing matters to the record because it is the primary source for the woman herself — her voice, dry, funny, and unsentimental, survives in her own sentences long after the newsreels’ version of her has faded. The third book, the world flight’s, she never finished; it reached the public after her death, in other hands, as Last Flight.",
+      "status": "settled",
+      "sources": [
+        "Earhart, 20 Hrs. 40 Min. (1928) and The Fun of It (1932); Purdue University Archives"
+      ]
+    },
+    {
+      "id": "ninety-nines",
+      "ring": "aviator",
+      "title": "The Ninety-Nines",
+      "text": "In 1929 Earhart raced in the first Women's Air Derby — the 'Powder Puff Derby' — and finished third, and that November she helped found The Ninety-Nines, an organization of women pilots named for its ninety-nine charter members, and became its first president. It was institution-building as much as flying: a standing answer to an industry that treated women in cockpits as novelty. The Ninety-Nines still exists. Of everything she built, it is the piece that never went missing.",
+      "status": "settled",
+      "sources": [
+        "The Ninety-Nines’ own history; standard biographical record"
+      ]
+    },
+    {
+      "id": "putnam-letter",
+      "ring": "aviator",
+      "title": "The letter before the wedding",
+      "text": "Publisher George Palmer Putnam — promoter of Lindbergh's book, impresario of expeditions — pursued her for years, through two of his own marriages' end. She married him on February 7, 1931, only after handing him a letter that set her terms in plain ink: she would not hold him to a medieval code of faithfulness, nor be held to one; she kept her independence as a condition of the marriage. He became her manager, publisher, and tireless promoter. It was, by the evidence of their letters, a partnership of genuine affection negotiated like a contract — both of them would have said that was the same thing.",
+      "status": "settled",
+      "sources": [
+        "The marriage letter, preserved in the Putnam papers; standard biographical record"
+      ]
+    },
+    {
+      "id": "solo-atlantic",
+      "ring": "aviator",
+      "title": "The Atlantic, alone",
+      "text": "On May 20, 1932 — five years to the day after Lindbergh — Earhart took off from Harbor Grace, Newfoundland, alone in a red Lockheed Vega, and flew through ice, a failed altimeter, a leaking fuel gauge, and an exhaust fire to a pasture in Culmore, Northern Ireland, fourteen hours and fifty-six minutes later. The first woman, and only the second person, to fly the Atlantic solo. Congress gave her the Distinguished Flying Cross — its first woman recipient — and the sack of potatoes was a passenger no longer. This was the flight the fame had promised in 1928, now earned in full.",
+      "status": "settled",
+      "sources": [
+        "Standard biographical record; Earhart, The Fun of It (1932)"
+      ]
+    },
+    {
+      "id": "vega-years",
+      "ring": "aviator",
+      "title": "The Vega years — the record book fills",
+      "text": "The red Lockheed Vega was her instrument for five years, and the record book filled steadily. In August 1932, weeks after the Atlantic solo, she flew the Vega from Los Angeles to Newark alone and nonstop — the first woman to cross the continent solo without landing — in nineteen hours and five minutes. The following July she did it again in seventeen hours and seven minutes, breaking her own record. A women’s speed record had come earlier, in 1930, in the same line of work: find the mark not yet set by a woman, and set it. These flights are the context the 1937 attempt is too often denied. The world flight was not a departure from her career; it was its sum — every leg of it a distance she had already flown, in a single-engined aeroplane, over country or ocean, alone.",
+      "status": "settled",
+      "sources": [
+        "Smithsonian National Air and Space Museum biographical record; standard aviation histories"
+      ]
+    },
+    {
+      "id": "firsts-1935",
+      "ring": "aviator",
+      "title": "1935: three firsts",
+      "text": "Her peak year as a record pilot was 1935. In January she flew Honolulu to Oakland alone — the first person, man or woman, to make that Pacific crossing solo. In April she flew Los Angeles to Mexico City, another solo first. In May, Mexico City to Newark, nonstop and alone, a first again. These were not stunts bolted onto a celebrity: they were long overwater and overland navigations in single-engine aircraft, planned and flown by the pilot herself, and they are the reason the 1937 attempt cannot be written off as a publicity flight. She had done the pieces of it before. No one had done them in a row, around the world.",
+      "status": "settled",
+      "sources": [
+        "Smithsonian National Air and Space Museum; standard biographical record"
+      ]
+    },
+    {
+      "id": "autogiro",
+      "ring": "aviator",
+      "title": "The autogiro year",
+      "text": "In 1931 Earhart took up the strangest machine in the sky. The Pitcairn PCA-2 autogiro — an aeroplane with an unpowered rotor turning above it — was aviation's great safety hope, and she became the first woman to solo one, checking out in December 1930. On April 8, 1931, in a PCA-2 borrowed from the Beech-Nut company, she set a world autogiro altitude record of 18,415 feet. She then bought a PCA-2 of her own, sold it on to Beech-Nut, and flew it on their coast-to-coast publicity tour, leaving Newark on May 29 — to arrive in California and learn that John M. Miller had completed the first transcontinental autogiro flight nine days ahead of her. She turned for home aiming at a round-trip record instead, and the attempt ended in crashes, the last a windstorm at Abilene, Texas, that wrecked the machine. The episode is the career in miniature: a new kind of aircraft, a record attempted in public, the first that got away — and the altitude mark, which stood.",
+      "status": "settled",
+      "sources": [
+        "Standard aviation record; contemporary reporting, 1931"
+      ]
+    },
+    {
+      "id": "purdue",
+      "ring": "aviator",
+      "title": "The Flying Laboratory",
+      "text": "In 1935 Earhart joined Purdue University as a visiting faculty member — counselor on careers for women, adviser to its aeronautics department — and the Purdue Research Foundation funded the airplane she called her Flying Laboratory: a twin-engine Lockheed Electra 10E, modified with extra tanks until it could carry 1,151 gallons and fly oceans. It was delivered in July 1936, on her thirty-ninth birthday by the usual account. With it she announced the flight she had been circling for a decade: around the world at the equator, 'just for fun,' as she put it — and to prove what women could be funded to do.",
+      "status": "settled",
+      "sources": [
+        "Purdue University Archives; standard biographical record"
+      ]
+    },
+    {
+      "id": "hazards-letter",
+      "ring": "aviator",
+      "title": "'Quite aware of the hazards'",
+      "text": "Before the first attempt she left a letter with Putnam, to be opened if she did not come back. It is the clearest statement of how she understood her own risk: 'Please know I am quite aware of the hazards. I want to do it because I want to do it. Women must try to do things as men have tried. When they fail, their failure must be but a challenge to others.' She was not deceived about the Pacific leg, and she went anyway, twice. Whatever ended the flight, it did not end a woman who misunderstood what she was attempting.",
+      "status": "settled",
+      "sources": [
+        "The letter to Putnam, preserved in her papers; standard biographical record"
+      ]
+    },
+    {
+      "id": "last-flight",
+      "ring": "aviator",
+      "title": "Last Flight — the book sent home",
+      "text": "All along the road she wrote. The New York Herald Tribune held exclusive rights to her story, and from stop after stop she cabled and telephoned her dispatches home, mailing her diaries, logs and charts after them — the raw material of the book she meant to call World Flight. She never wrote its ending. After the disappearance, George Putnam gathered the dispatches and journals, added accounts by others who had met her along the way, and published the collection in November 1937 as Last Flight (Harcourt, Brace) — a book that ends, in effect, at Lae on July 1, with the aeroplane fuelled and the morning coming. It is the flight in its own voice, and it has carried her version of the journey to every reader since. One caution belongs to the record: historians have long noted that how much of the book is Earhart unedited, and how much is her husband's smoothing hand, cannot now be separated. The tribute and the text are bound in the same covers.",
+      "status": "settled",
+      "sources": [
+        "Last Flight (Harcourt, Brace, 1937); Purdue University Archives"
+      ]
+    },
+    {
+      "id": "putnam-after",
+      "ring": "aviator",
+      "title": "Putnam after — the keeper of the name",
+      "text": "George Putnam’s war did not end in July 1937. He had pressed Washington through the search, and when the search closed he did the two things left to a publisher widower: he printed her — Last Flight in November 1937, assembled from her dispatches, and his own biography, Soaring Wings, in 1939 — and he kept the machinery of her name running. He remarried within the year, as the record notes elsewhere in this brain, and died in 1950. The papers he gathered — her letters, logs, contracts, the archive of the fame they built together — rest today in the collection at Purdue University that bears his name, open to researchers. It is through that archive, and through the books, that most of what this brain knows of her voice survives. The promoter and the husband were the same man; the record he left is both a monument and a source, and this brain reads it as both.",
+      "status": "settled",
+      "sources": [
+        "Purdue University Archives, George Palmer Putnam Collection of Amelia Earhart Papers; standard biographical record"
+      ]
+    },
+    {
+      "id": "noonan-sea",
+      "ring": "navigator",
+      "title": "A boy who went to sea",
+      "text": "Frederick Joseph Noonan was born on April 4, 1893, in Chicago, to Irish parents; his mother died when he was four, and he grew up largely apart from his father. He went to sea in his teens and stayed twenty-two years. [The record conflicts on the start: TIGHAR's biography has him reaching Seattle and shipping out at about thirteen; Wikipedia's account has him signing on at seventeen as an ordinary seaman aboard the British bark Crompton. The disagreement is recorded here rather than settled.] What is not disputed is the career that followed: a dozen ships before the war, rising to quartermaster and bosun's mate, learning the sextant the way sailors had for a century.",
+      "status": "settled",
+      "sources": [
+        "TIGHAR biographical research on Noonan; standard biographical record — the two accounts of his start are both carried in the point"
+      ]
+    },
+    {
+      "id": "noonan-war",
+      "ring": "navigator",
+      "title": "Three ships sunk under him",
+      "text": "In the First World War Noonan served as an officer on munitions ships in the Atlantic — among the most dangerous berths afloat. By the standard account, three vessels were sunk under him by U-boats, and he owed his life once to absence: he missed the sailing of the S/S Cairnhill, which was torpedoed with everything he owned, including his passport, still aboard. He came out of the war a master mariner in the making, with a seaman's unsentimental relationship to risk: the ocean was not an adversary, it was a workplace with weather.",
+      "status": "settled",
+      "sources": [
+        "Standard biographical record of Noonan’s war service"
+      ]
+    },
+    {
+      "id": "noonan-master",
+      "ring": "navigator",
+      "title": "Master mariner",
+      "text": "After the war Noonan stayed at sea and finished what the war had interrupted: a master's license — captain — earned after rounding Cape Horn seven times, three of them under sail. He was tall, very thin, dark auburn-haired, precise in his habits of record. In the late 1920s, in his mid-thirties, he did the thing that defined his second career: he learned to fly, took a pilot's license, and carried the navigator's art — sun lines, star fixes, dead reckoning — up into the air, where almost nobody yet knew how much it would matter.",
+      "status": "settled",
+      "sources": [
+        "Standard biographical record"
+      ]
+    },
+    {
+      "id": "noonan-panam",
+      "ring": "navigator",
+      "title": "Pan Am's pathfinder",
+      "text": "Pan American Airways hired him to teach navigation, manage airports, and then to do something no one had done: chart scheduled air routes across the Pacific. In 1935 Noonan was navigating officer on the survey flights that opened the ocean — in April he navigated the first clipper round trip between San Francisco and Honolulu for Captain Ed Musick — and he went on to lay out the routes to Midway, Wake, Guam, Manila, and Hong Kong, flying at least twenty-one Pan Am crossings and test flights in 1936 alone. When Earhart needed a navigator for the Pacific, there was, on paper, no better-qualified man alive.",
+      "status": "settled",
+      "sources": [
+        "Pan American Airways records; standard biographical record"
+      ]
+    },
+    {
+      "id": "weems-letter",
+      "ring": "navigator",
+      "title": "The Weems letter — two sextants",
+      "text": "DOCUMENTED — and it matters far from this ring. On May 11, 1935, Noonan wrote to his mentor, Lieutenant Commander P. V. H. Weems — the Navy’s great teacher of air navigation — describing the equipment and technique of the Pan Am survey flights. Among the protractors and chronometers stands one sentence: “Two sextants were carried — a Pioneer bubble octant and a mariner’s sextant. The former was used for all sights; the latter carried as a ‘preventer.’” A preventer is a seaman’s backup, carried against the day the primary instrument fails. The letter is the record’s answer to a dismissal made in Fiji in 1941, when the aerial-navigation expert Harold Gatty judged that the sextant box found beside the Gardner Island bones could not have been a modern air navigator’s — Noonan’s own hand, six years earlier, says he carried exactly such an instrument, in exactly such a box, as a matter of professional routine. What the box on the island was is argued in the island ring. Whose trade it belonged to is not in doubt.",
+      "status": "settled",
+      "sources": [
+        "Noonan to P. V. H. Weems, May 11, 1935, quoted in TIGHAR’s research bulletin “Numbers Game” (2008)"
+      ]
+    },
+    {
+      "id": "noonan-mary",
+      "ring": "navigator",
+      "title": "Married in March",
+      "text": "Noonan resigned from Pan Am believing he had risen as far as the company would take him, and on March 27, 1937 — one week after the Luke Field crash ended the first attempt, and knowing the second was being planned — he married Mary Beatrice Martinelli. He was forty-three; it was his second marriage. Within weeks he had signed on as the world flight's sole navigator. The record of his last spring is a man starting two lives at once: a new marriage in California, and a chart table in an Electra, headed east.",
+      "status": "settled",
+      "sources": [
+        "Standard biographical record"
+      ]
+    },
+    {
+      "id": "noonan-method",
+      "ring": "navigator",
+      "title": "The navigator's method",
+      "text": "His craft on the last morning was three centuries old. A navigator takes the sun's altitude with a sextant at a known time; the sight yields not a point but a line — the line of position — at right angles to the sun's bearing. That morning the sun rose bearing 067°, so the line ran 157°–337°. The landfall technique: advance the morning line until it passes through your destination, then fly along it until land appears. It is exact, patient work, and the 8:43 transmission is its fingerprint: Noonan's line, flown as designed. What a line cannot tell you is where along it you are — for that you need a second sight, a radio bearing, or the island itself, in sight.",
+      "status": "settled",
+      "sources": [
+        "Standard navigation practice; the Itasca log’s record of the 8:43 transmission"
+      ]
+    },
+    {
+      "id": "sole-navigator",
+      "ring": "navigator",
+      "title": "Sole navigator",
+      "text": "The original crew plan carried redundancy: Harry Manning, a ship's captain and licensed radio operator fluent in Morse, was to navigate the Pacific legs, with Noonan aboard for the earlier ocean crossings. The Luke Field crash ended that. Manning went back to his ship, and the second attempt flew with one navigator — who was also, by default, the radio plan's weak point, because Noonan, like Earhart, was not proficient in Morse code. Neither the Coast Guard nor the Itasca knew that. The single most consequential personnel fact of the flight is that sentence.",
+      "status": "settled",
+      "sources": [
+        "Standard case record; the Chater report"
+      ]
+    },
+    {
+      "id": "noonan-shadow",
+      "ring": "navigator",
+      "title": "No evidence against him",
+      "text": "Later literature has not always been fair to Noonan. Several accounts report that he drank heavily in the unsettled period after leaving Pan Am, and some writers have speculated — on no contemporaneous document — that drinking or a navigator's error lost the flight. This brain records the speculation because it exists, and records against it the facts: nothing in the documents of 1937 ties alcohol to the flight; no error of his is anywhere demonstrated; and his final reported line of position passes through Howland Island, which is exactly where a correct line should run. The failure that morning was in radios, frequencies, and schedules — systems around both of them — not in the navigator's arithmetic that anyone has ever shown.",
+      "status": "contested",
+      "sources": [
+        "The documentary record of 1937; later literature, as characterised in the point"
+      ]
+    },
+    {
+      "id": "first-attempt",
+      "ring": "road",
+      "title": "The first attempt ends in Honolulu",
+      "text": "The first attempt went west. Earhart left Oakland on March 17, 1937, with navigators Harry Manning and Fred Noonan and adviser Paul Mantz, bound around the world the other way. Three days later, taking off from Luke Field, Honolulu, for Howland Island with a full fuel load, the Electra ground-looped — the landing gear collapsed and the aircraft slewed to a stop, badly damaged, miraculously unburned. No one was hurt. The plane went home to California on a ship, and the attempt went with it.",
+      "status": "settled",
+      "sources": [
+        "Standard case record; the board of investigation’s proceedings, National Archives"
+      ]
+    },
+    {
+      "id": "eastward",
+      "ring": "road",
+      "title": "Eastward, the second time",
+      "text": "The rebuild took two months and changed the flight. Manning left the crew — his leave from his shipping line was ending, and accounts also record friction; the reason is reported both ways. Noonan became sole navigator. Partly for the season's weather, the route was reversed: eastward this time. Earhart and Noonan left Oakland quietly on May 21, 1937, and Miami publicly on June 1, filing cheerful dispatches to the New York Herald Tribune as they went.",
+      "status": "settled",
+      "sources": [
+        "Standard case record; Earhart’s dispatches"
+      ]
+    },
+    {
+      "id": "the-road",
+      "ring": "road",
+      "title": "22,000 miles",
+      "text": "The road ran Miami, San Juan, Venezuela, Brazil, across the Atlantic to Senegal, then Gao, Khartoum, Karachi, Calcutta, Rangoon, Singapore, Bandoeng — twenty-one flying days out of thirty, some 22,000 miles, with about 7,000 to go. The dispatches she filed to the New York Herald Tribune as she went were cheerful and procedural: weather, distances, the aeroplane’s health, the next ocean. Nothing in them suggests a flight in trouble. The world flight, thirty days in, had been the success its planning promised — which is part of the record the last morning must be read against. The failure, when it came, came at the end of the longest overwater leg of all, in the flight’s final third, with the two shortest legs — Howland to Honolulu, Honolulu to Oakland — still theoretically ahead of her.",
+      "status": "settled",
+      "sources": [
+        "Earhart’s Herald Tribune dispatches; standard case record"
+      ]
+    },
+    {
+      "id": "last-stops",
+      "ring": "road",
+      "title": "Darwin and Lae — the last stops",
+      "text": "The road’s end was routine, and the record of it is good. The Electra reached Darwin on June 28, 1937, and Lae, on New Guinea’s east coast, on June 29 — two days of preparation in equatorial heat: the aeroplane serviced and stripped of anything judged useless over open ocean, Noonan rating his chronometer against time signals, forecasts collected and weighed. Earhart filed her last dispatch from Lae and telephoned her husband in California — the last conversation of hers the record holds. They waited on weather and on the chronometer’s rating, and on the morning of July 2, local time, the Electra was fuelled to near its capacity and pointed east. Nothing about the two days suggests haste or disarray. Guinea Airways’ manager filed his own account of them within the month; it is carried in the morning ring, where it belongs — the ground’s half of the last morning.",
+      "status": "settled",
+      "sources": [
+        "The Chater report (July 1937); standard case record"
+      ]
+    },
+    {
+      "id": "the-night",
+      "ring": "morning",
+      "title": "Through the night",
+      "text": "The Electra flew east through the night into headwinds stronger than forecast, under cloud that came and went. Noonan shot the stars when he could and dead-reckoned when he could not. Aboard the Coast Guard cutter Itasca, waiting off Howland, radio operators began logging her scheduled voice reports at 2:45 a.m. ship's time — weather, position, routine — each one stronger than the last. She was coming. What the log also shows, read carefully, is a conversation that never once became two-way.",
+      "status": "settled",
+      "sources": [
+        "The Itasca radio log; standard case record"
+      ]
+    },
+    {
+      "id": "must-be-on-you",
+      "ring": "morning",
+      "title": "'We must be on you'",
+      "text": "At 7:42 a.m., after more than nineteen hours in the air, her voice arrived clear: 'We must be on you but cannot see you. Gas is running low. Have been unable to reach you by radio. We are flying at 1,000 feet.' She believed she had arrived. Below her, if the navigation was right, should have been a two-mile island and a waiting ship; around her was cloud, glare, and an ocean that all looks the same. A second operator's penciled annotation in the log estimated 'only ½ hour left' — the log's guess, not her words.",
+      "status": "settled",
+      "sources": [
+        "The Itasca radio log, 7:42 a.m. entry"
+      ]
+    },
+    {
+      "id": "circling",
+      "ring": "morning",
+      "title": "Strength five, and circling",
+      "text": "At 7:58 a.m. her signal hit strength five, the top of the Itasca's scale — so loud in the radio room that the operator ran out on deck expecting to see the airplane overhead. She reported she was circling: burning the last of the fuel in turns, hunting for an island ten feet high from a thousand feet up, in a sky whose overcast flattened every shadow that might have betrayed it. The deck watch scanned an empty sky. Volume is not distance on a 1937 receiver — but she was close, and everyone listening knew it.",
+      "status": "settled",
+      "sources": [
+        "The Itasca radio log, 7:58 a.m. entry; crew accounts"
+      ]
+    },
+    {
+      "id": "minimum",
+      "ring": "morning",
+      "title": "'Unable to get a minimum'",
+      "text": "At about 8:00 a.m. came the morning's most important sentence: 'We received your signals but unable to get a minimum.' She could hear the Itasca's homing signal — Morse code on 7500 kilocycles — but her loop direction finder could not draw a bearing from it: the frequency was far too high for the instrument, a mismatch built into the plan before she ever left. She asked the ship to take a bearing on her instead and answer by voice. The ship's direction finder could not bear on her frequency either. Each side held half a fix. Neither half could be handed over.",
+      "status": "settled",
+      "sources": [
+        "The Itasca radio log, c. 8:00 a.m. entry; U.S. Naval Institute radio analyses"
+      ]
+    },
+    {
+      "id": "the-line",
+      "ring": "morning",
+      "title": "The line 157 337",
+      "text": "At 8:43 a.m., strength five, the last confirmed transmission: 'We are on the line 157 337. We will repeat this message. We will repeat this on 6210 kilocycles. Wait. Listening on 6210 kilocycles. We are running on line north and south.' Noonan's sunrise sight had given them a line of position running 157° to 337°, advanced to pass through Howland; she was flying along it, looking both ways. A line is a direction, not a place — it runs through Howland, and past it, and on toward other islands. She had been airborne twenty hours and thirteen minutes. Then the frequency went quiet, and it has stayed quiet for almost ninety years.",
+      "status": "settled",
+      "sources": [
+        "The Itasca radio log, 8:43 a.m. entry"
+      ]
+    },
+    {
+      "id": "smoke",
+      "ring": "morning",
+      "title": "Smoke on the water",
+      "text": "The Itasca did everything the plan gave it: it laid down a heavy screen of black boiler smoke as a marker, broadcast voice and Morse on schedule, and kept its direction finder turning. Whether she ever saw the smoke, no one knows — she never said so. When the transmissions stopped, Commander Warner Thompson took his ship to search at once, first to the northwest of Howland, the sector he judged most likely. Later analyses have questioned that choice ever since. The cutter searched its chosen water thoroughly, and found nothing at all.",
+      "status": "settled",
+      "sources": [
+        "The Itasca’s report and log; Commander Thompson’s narrative"
+      ]
+    },
+    {
+      "id": "chater",
+      "ring": "morning",
+      "title": "The Chater report — the ground's record",
+      "text": "If the Itasca's log is the last morning's ear, the Chater report is its ground. Eric Chater, Guinea Airways' manager at Lae, answered a United States government request with a full account of the flight's four days in his care, and it is a primary document of the first rank. It records the Darwin leg's radio muddle — Lae listening on 36 metres while the Electra was sending on 49, which is why no contact was made; the maintenance done under Earhart's own supervision; wireless operator Harry Balfour's day spent chasing time signals so Noonan could rate his chronometer; the test flight on which her direction finder would not give a null on the Lae station, which she put down to being too close to it; and Balfour, as she took off, receiving a revised forecast of stronger headwinds and failing to reach her with it. It also preserves, in plain words, what both fliers told the Lae staff: that neither of them could read Morse at any speed. The report was written within the month, by men with nothing to gain. Where later accounts argue, Chater simply files.",
+      "status": "settled",
+      "sources": [
+        "The Chater report, Guinea Airways, Lae, July 1937"
+      ]
+    },
+    {
+      "id": "electra",
+      "ring": "machine",
+      "title": "NR16020",
+      "text": "The airplane was a Lockheed Model 10E Special, registration NR16020 — an all-metal, twin-engine monoplane with two Pratt & Whitney Wasp engines, gutted and replumbed for distance: extra fuel tanks filled the cabin until she could carry 1,151 gallons, more than three times a standard Electra's load. Earhart called her the Flying Laboratory. She was, by 1937 standards, a serious ocean-crossing machine, flown by a pilot who had crossed the Atlantic alone and navigated by a man who had charted the Pacific. No confirmed fragment of her has ever been found — not a rivet, not a seat, not a wheel — in eighty-nine years of looking.",
+      "status": "settled",
+      "sources": [
+        "Lockheed records; Purdue University Archives; standard case record"
+      ]
+    },
+    {
+      "id": "howland",
+      "ring": "machine",
+      "title": "A runway on a speck",
+      "text": "Howland Island is a territory of the United States sitting almost on the equator: under two miles long, about half a mile wide, and roughly ten feet high — from a cockpit at a thousand feet, in glare or under cloud, very nearly invisible until you are on top of it. In early 1937 a work crew built a landing strip there, Kamakaiwi Field, expressly for this flight, and a few young Hawaiian colonists lived on the island to keep it. The whole Pacific plan narrowed to this: find a ten-foot island after 2,556 miles of ocean, with the fuel that remained. There was no alternate. There was nowhere else to go.",
+      "status": "settled",
+      "sources": [
+        "Standard geographic and case record"
+      ]
+    },
+    {
+      "id": "baker",
+      "ring": "machine",
+      "title": "Baker Island — the other speck",
+      "text": "Howland was not quite alone. Some forty miles to the south-southeast lies Baker Island — another low coral speck, a mile long and a few feet high, planted with its own small colony of Hawaiian settlers under the same American colonisation programme that staffed Howland. It had no landing field in 1937 and no ship waiting off it, but it was the only other land the Electra could have reached that morning, and the search treated it accordingly: it was overflown and examined, and nothing was found there. Modern reconstructions of the last hour use Baker as a boundary — a flight path that crossed it, on the analysts’ reasoning, would have seen land and turned for it, so the water she can have reached excludes the sky above Baker. The island’s role in the case is purely negative, and the brain files it for completeness: two specks, one ocean, and a morning on which neither was seen from the cockpit that was looking for them.",
+      "status": "settled",
+      "sources": [
+        "Standard geographic record; Nauticos flight-path reconstruction summaries"
+      ]
+    },
+    {
+      "id": "itasca-ship",
+      "ring": "machine",
+      "title": "The ship that waited",
+      "text": "Stationed off Howland was the U.S. Coast Guard cutter Itasca, Commander Warner K. Thompson — the flight's ground station, weather office, fuel depot, and rescue ship in one hull. Its orders were to support the landing: report weather, stand radio watch on Earhart's frequencies, make smoke, and take radio bearings to talk her in. Its radio room kept the log that is now the primary document of the disappearance. The Itasca performed its half of the plan as written. The plan itself — the frequencies chosen, the Morse assumed, the schedules kept on different clocks — was where the failure lived.",
+      "status": "settled",
+      "sources": [
+        "U.S. Coast Guard records; the Itasca’s report"
+      ]
+    },
+    {
+      "id": "mantz",
+      "ring": "machine",
+      "title": "Paul Mantz — the adviser",
+      "text": "The first attempt carried a professional. Paul Mantz — Hollywood's leading stunt pilot, a precision flier who ran his own air service — signed on as Earhart's technical adviser, tutored her through the winter in long-distance flying and in the Electra's systems, and rode the first leg as co-pilot: on the Oakland–Honolulu flight of March 17–18, 1937, it was Mantz who, at her request after fifteen hours aloft, made the landing at Wheeler Field. He had always intended to go no farther than Honolulu, and he did not: the Luke Field takeoff three days later was flown without him, and the ground loop that wrecked the Electra ended his connection with the enterprise. The second attempt therefore flew without its professional ballast — no adviser who had drilled the pilot, no second pilot for the longest legs. Mantz went back to the movies, and died in 1965, at work, in the crash of a cobbled-together film aeroplane on The Flight of the Phoenix.",
+      "status": "settled",
+      "sources": [
+        "Standard biographical and case record"
+      ]
+    },
+    {
+      "id": "radios-carried",
+      "ring": "machine",
+      "title": "The radio she carried",
+      "text": "The Electra's radio fit, in the core all researchers accept: a Western Electric transmitter of fifty watts, crystal-set to 500, 3105, and 6210 kilocycles, capable of voice or Morse; a Bendix receiver; and a rotatable loop antenna on the fuselage for taking direction-finding bearings. During the Burbank rebuild after Luke Field, the receiver installation was changed, and Earhart — who was the first to call herself no radio expert — had little time with the new set before the second attempt. The radio was state of the art for a private aircraft in 1937. It was also unfamiliar, and on the last morning the unfamiliarity mattered as much as the machinery.",
+      "status": "settled",
+      "sources": [
+        "Smithsonian National Air and Space Museum; U.S. Naval Institute analyses"
+      ]
+    },
+    {
+      "id": "missing-wire",
+      "ring": "machine",
+      "title": "The missing 250 feet",
+      "text": "An Electra transmitting on 500 kilocycles — the international maritime calling and distress frequency, the one every ship's direction finder was built around — needed a long antenna: a 250-foot wire trailed behind the aircraft on a reel. Before the Pacific legs, that trailing wire was removed and left behind. [Sources differ on where: the Long account and others place the removal at Miami in late May; a Naval Institute account places it in California during the repairs. On July 2, undisputedly, it was not aboard.] The consequence was mechanical, not mysterious: on 500 kilocycles the Electra could put out virtually no signal, so the Itasca could never take the low-frequency bearings its equipment — and the whole homing plan — assumed.",
+      "status": "settled",
+      "sources": [
+        "Elgen Long’s account and U.S. Naval Institute analyses — the removal’s location differs between them, as the point records"
+      ]
+    },
+    {
+      "id": "no-morse",
+      "ring": "machine",
+      "title": "No Morse between them",
+      "text": "The plan assumed Morse code as the connective tissue: the ship would send homing signals in code, the plane would answer in kind, and 500-kilocycle code would carry what voice could not. Neither Earhart nor Noonan was proficient in Morse — Earhart had never mastered it, and it was not Noonan's working skill either. The Itasca's crew did not know this; the Smithsonian states it plainly as 'a fact not known by the crew of the Itasca.' So on the last morning the ship keyed careful Morse into the Pacific, and in the cockpit two people listened to a language neither could read, while their own fluent voices arrived at the ship perfectly — and could not be answered in any form they could use.",
+      "status": "settled",
+      "sources": [
+        "Smithsonian National Air and Space Museum; the Chater report"
+      ]
+    },
+    {
+      "id": "two-clocks",
+      "ring": "machine",
+      "title": "Two clocks",
+      "text": "Even the schedule conspired. Earhart transmitted on a plan built on Greenwich time, at set points in the hour; the Itasca kept ship's zone time, eleven and a half hours behind Greenwich, and its own watch rhythm — and the published reconstructions of exactly how the two schedules interleaved still disagree with each other. What is agreed is the effect: transmissions and listening watches slid past each other all morning, and calls that might have connected were made into receivers that were, at that minute, silent or sending. It is the least dramatic failure in this brain and one of the most certain: two competent organizations, each on time by its own clock.",
+      "status": "settled",
+      "sources": [
+        "The Itasca log and published schedule reconstructions"
+      ]
+    },
+    {
+      "id": "fuel",
+      "ring": "machine",
+      "title": "Fuel arithmetic",
+      "text": "The Electra left Lae with about 1,100 gallons for a flight planned at eighteen to twenty hours. The headwinds took their tax all night. At her last transmission she had been airborne twenty hours and thirteen minutes, and she had already told the Itasca, an hour earlier, 'gas is running low.' Researchers still argue the fine arithmetic — cruise settings, leaning, the Electra's true consumption — and published endurance estimates differ by an hour or more. They do not differ on the shape of the morning: by 8:43 the tanks held minutes-to-an-hour of flying, somewhere over an ocean with one ten-foot island in it. Whatever happened next happened quickly, and close to empty.",
+      "status": "settled",
+      "sources": [
+        "The Chater report (fuel loaded at Lae); published endurance analyses"
+      ]
+    },
+    {
+      "id": "the-sky",
+      "ring": "machine",
+      "title": "The sky that morning",
+      "text": "The weather was not a storm; it was something quieter and worse for the purpose — headwinds stronger than forecast on the way in, broken overcast near Howland, and the flat, shadowless light in which a low coral island simply declines to appear. Earhart searched at a thousand feet, low enough to see the island if she passed over it, too low to see it far. The Itasca poured out black smoke, a man-made cloud meant to mark the spot, and there is no record she ever saw it. Every element of the failure was ordinary. That is the finding the documents support: an accumulation of small, survivable problems, arriving together, at the one point of the flight with no margin for any of them.",
+      "status": "settled",
+      "sources": [
+        "The Itasca’s weather reports; standard case record"
+      ]
+    },
+    {
+      "id": "itasca-log",
+      "ring": "radio",
+      "title": "The Itasca log",
+      "text": "The primary document of this case is not a theory or a memoir. It is a radio log, kept in pencil and typescript by the operators of the cutter Itasca on the morning of July 2, 1937: the times her transmissions were received, the frequencies, the signal strengths on a scale of one to five, and her words, compressed by Morse-era habit into abbreviations. Everything certain about the last morning is in that log or follows from it. Everything after it — every theory in this brain — is an attempt to continue a document that stops at 8:43 a.m.",
+      "status": "settled",
+      "sources": [
+        "The Itasca radio log, National Archives (kept by the ship’s radio watch under Chief Radioman Leo G. Bellarts)"
+      ]
+    },
+    {
+      "id": "bellarts",
+      "ring": "radio",
+      "title": "Bellarts — the hand on the log",
+      "text": "The log has a keeper, and his name belongs in the record. Chief Radioman Leo G. Bellarts ran the Itasca’s radio room on the morning of July 2, 1937; the running record of Earhart’s transmissions — the times, the frequencies, the signal strengths, the compressed words — is substantially the work of his watch, and researchers know the document as the Bellarts log. Bellarts lived to be interviewed about that morning for decades, and his account never changed: the signals were loud, the aeroplane was close, and the ship’s tragedy was that it could hear her perfectly and could not make itself heard in return. He is the human end of the primary document — a young radioman who spent the rest of his life as the custodian of six hours of pencil entries that end, mid-morning, in silence. This brain files him as it files the log: indispensable, and consistent to the last entry he ever gave.",
+      "status": "settled",
+      "sources": [
+        "The Itasca radio log, National Archives; Bellarts’s later interviews, as reported in the case literature"
+      ]
+    },
+    {
+      "id": "first-calls",
+      "ring": "radio",
+      "title": "First calls, growing stronger",
+      "text": "From 2:45 a.m. the Itasca logged her on schedule: weather reports, position reports, the routine traffic of an approaching aircraft — intermittent, then regular, then steadily louder as the night burned off. The rising strength across six hours is the log's quiet graph of a closing distance: whatever else went wrong, the Electra was flying toward Howland, and arriving. There is no support in the log for the idea that she was lost in the broad sense. She was navigating to the island by dead reckoning and sun lines. What she lacked was the last few miles of precision that only the radio could give.",
+      "status": "settled",
+      "sources": [
+        "The Itasca radio log"
+      ]
+    },
+    {
+      "id": "ran-to-deck",
+      "ring": "radio",
+      "title": "The operator ran to the deck",
+      "text": "At 7:58 a.m. her voice came in at strength five — in some accounts of the log, five-plus — the maximum the scale holds. She said she was circling. In the radio room the signal was so strong that the operator on watch ran out onto the deck to look for the airplane with his own eyes, certain it must be overhead. He saw nothing: cloud, glare, empty ocean. It is the morning's most haunting measurement. Her transmitter was close enough to fill the ship's receiver to the top of its scale, and the airplane making it could not be seen from the deck of the ship listening to it.",
+      "status": "settled",
+      "sources": [
+        "The Itasca radio log, 7:58 a.m. entry; crew accounts"
+      ]
+    },
+    {
+      "id": "one-way",
+      "ring": "radio",
+      "title": "Heard, not hearing",
+      "text": "No two-way exchange was ever completed. The Itasca transmitted voice and Morse all morning; the record shows no point at which Earhart answered a question, acknowledged an instruction, or repeated back a bearing. The Smithsonian's judgment is stark: 'It appears she may never have heard any of the Itasca's transmissions.' She did once report receiving their signals — the Morse homing signal she could hear but not use. Voice from the ship, on the frequencies and schedule she was actually listening to, apparently never reached her at all: an antenna and receiver story, told in the Machine ring. She was, in effect, broadcasting to a ship she could not hear, asking it to guide her in.",
+      "status": "settled",
+      "sources": [
+        "Smithsonian National Air and Space Museum assessment; the Itasca log"
+      ]
+    },
+    {
+      "id": "frequencies",
+      "ring": "radio",
+      "title": "The frequency plan — 6210 by day, 3105 by night",
+      "text": "The plan she filed divided her two voice frequencies by the clock: 6210 kilocycles for daylight hours, 3105 for the night. It was a reasonable arrangement on paper — the higher frequency carries farther by day — and the Itasca stood its watches accordingly. What the log shows is the plan and the flight quietly parting company: through the morning of July 2, in full daylight, the ship heard her on 3105, her night frequency, and her 8:43 message promised a repeat on 6210 that the record does not show arriving. Researchers have argued for decades over which side misunderstood the schedule, and the argument may be unresolvable — the messages that set the plan passed through several hands and two navies’ worth of procedure. The brain files the seam itself, because the seam is documented: a plan written in one set of assumptions, a flight flown in another, and a ship listening, at any given minute, on the frequency the plan prescribed rather than the one her voice was using.",
+      "status": "settled",
+      "sources": [
+        "Earhart’s filed radio plan, as reproduced in the Itasca’s report and the case literature; the log’s frequency entries"
+      ]
+    },
+    {
+      "id": "take-a-bearing",
+      "ring": "radio",
+      "title": "'Take a bearing on us'",
+      "text": "Her request at about 8:00 a.m. was exactly right and impossible: take a bearing on us, and answer by voice on 3105. Direction finding needs a steady signal on a frequency the finder can work. Her voice transmissions on 3105 kilocycles were short, and the Itasca's direction finder was built for lower frequencies; on 3105 it could produce nothing reliable. Her own loop, aimed at the ship's 7500-kilocycle homing signal, faced the mirror-image problem — a Naval Institute analysis concluded the frequency she had designated made her set 'inherently incapable' of a bearing. The technology to fix each other's positions existed on both ends of the link. It existed on incompatible frequencies, and that was the same as not existing.",
+      "status": "settled",
+      "sources": [
+        "The Itasca log; U.S. Naval Institute analysis of the direction-finding problem"
+      ]
+    },
+    {
+      "id": "line-of-position",
+      "ring": "radio",
+      "title": "What a line of position is",
+      "text": "A line of position is the navigator's basic fact: one sun sight, honestly worked, tells you that you stand somewhere on a line drawn across the chart — it does not tell you where on the line. Noonan's sunrise line ran 157°–337°; advanced by dead reckoning to pass through Howland, it became the road Earhart announced she was running, north and south. The line passes through Howland Island. Extended southeast, it also passes near the Phoenix Islands, Gardner among them. Every serious theory of the disappearance is, at bottom, a claim about where on that one line the Electra was, and which way she turned along it. The transmission itself refuses to say — and that refusal is the case.",
+      "status": "settled",
+      "sources": [
+        "Standard navigation practice; the Itasca log"
+      ]
+    },
+    {
+      "id": "log-variants",
+      "ring": "radio",
+      "title": "The log’s two tellings",
+      "text": "CONTESTED — in detail, not in substance. The Itasca’s record of the morning survives in more than one version: the radio room’s running log, and the typed transcript folded into Commander Thompson’s official report, with the ship’s other records beside them. The versions agree on the architecture of the morning — the times, the rising strengths, the end at 8:43 — and differ in small things: minutes here and there, compressions expanded differently, and the exact wording of the most famous sentence in the case, which appears across the literature in slightly different forms (“running on line north and south” among them). Researchers who work from the documents argue over which version governs which entry; the differences are real, documented, and small. This brain quotes the log’s commonly accepted readings and files the variants here, as a standing caution: the primary document of the case is a pencil record made under strain, and every quotation from it carries a quiet asterisk.",
+      "status": "contested",
+      "sources": [
+        "The Itasca radio log and the transcript in Thompson’s report, National Archives; Brandenburg’s published comparisons of the versions"
+      ]
+    },
+    {
+      "id": "after-silence",
+      "ring": "radio",
+      "title": "Voices after the silence",
+      "text": "The silence did not hold, or seemed not to. In the days after July 2, stations across the Pacific reported transmissions on Earhart's frequencies: Pan American's direction-finding stations at Midway, Wake, and Hawaii took bearings on an unidentified carrier on several nights, and the bearings crossed near the Phoenix Islands; a station at Nauru reported fragments suggesting land in sight. The Navy took the bearings seriously enough to send the Colorado's planes over the Phoenix group. The official assessment in 1937 held that most reports were hoaxes, misreadings, or other stations — and left a few unexplained. None has ever been proven to be hers. All of them together are the reason this case has a Theories ring at all.",
+      "status": "contested",
+      "sources": [
+        "Pan American Airways direction-finding records; Navy search reports; the 1937 official assessment"
+      ]
+    },
+    {
+      "id": "panam-bearings",
+      "ring": "radio",
+      "title": "The Pan Am bearings — the direction-finding dispute",
+      "text": "CONTESTED — the dispute is the point. In the nights after July 2, Pan American Airways’ direction-finding stations — at Midway, at Wake, and at Mokapu Point in Hawaii — took bearings on an unidentified carrier transmitting on Earhart’s frequencies. In the fullest modern analysis (Brandenburg and Gillespie’s catalogue and analysis for TIGHAR, 2021), bearings were obtained on six transmissions, and four of them crossed in the vicinity of Nikumaroro. If the carrier was the Electra, the aeroplane was on the ground in the Phoenix Islands, engine running to power its transmitter — the single strongest radio argument for the castaway theory. The dispute is over what the bearings are. They were taken on different nights, on signals never authenticated as hers, with the wide error fans inherent to 1937 direction finding at those frequencies; the crossing near Nikumaroro is a retrospective synthesis, assembled by the organisation that holds the Nikumaroro hypothesis, and it has not been independently replicated. The Navy of 1937 took the bearings seriously enough to search the Phoenix group on them, and found nothing it could confirm. Both of those sentences are the record. The bearings exist; what they point at is argued, and this brain leaves the argument standing.",
+      "status": "contested",
+      "sources": [
+        "Brandenburg & Gillespie, “Catalog and Analysis of Radio Signals During the Search for Amelia Earhart in July 1937” (TIGHAR, 2021); Navy search reports; published critiques of the catalogue’s method"
+      ]
+    },
+    {
+      "id": "betty",
+      "ring": "radio",
+      "title": "Betty's notebook",
+      "text": "CONTESTED. In St. Petersburg, Florida, a fifteen-year-old named Betty Klenck listened to her father's shortwave set in the days after July 2 and filled a school notebook with fragments she believed she was hearing from Amelia Earhart: a plane down on a reef, water rising, a man hurt, words and names — 'George,' 'New York City' — half-caught through static. Her father reported it to the Coast Guard at the time; it was not credited. Decades later the notebook survived, and TIGHAR treats it as a credible record of real receptions. Skeptics answer that shortwave fragments, recalled into a narrative, can be made to fit many stories, and that some details sit awkwardly with the known facts. The notebook is real. What it records is disputed, and this brain leaves it exactly there.",
+      "status": "contested",
+      "sources": [
+        "The Klenck notebook; TIGHAR’s published treatment; published sceptical responses"
+      ]
+    },
+    {
+      "id": "catalogue-182",
+      "ring": "radio",
+      "title": "A catalogue of 182",
+      "text": "CONTESTED, as a framing. TIGHAR has catalogued 182 reported receptions of possible Earhart transmissions between the evening of July 2 and July 10, 1937, on her frequencies or their harmonics, and rated each for credibility against radio propagation and content; several dozen pass its criteria as probably genuine, which on TIGHAR's reading means the Electra was on the ground, engine running to charge its batteries, somewhere it could be heard from. The catalogue is careful work. It is also compiled by the organization that holds the Nikumaroro hypothesis, and its ratings are judgments, not measurements; the Navy's contemporary judgment of the same reports was far colder. Both judgments are part of the record. Neither is a proof.",
+      "status": "contested",
+      "sources": [
+        "Brandenburg & Gillespie, “Catalog and Analysis of Radio Signals During the Search for Amelia Earhart in July 1937” (TIGHAR, 2021); the Navy’s 1937 assessments"
+      ]
+    },
+    {
+      "id": "rebuilt-radio",
+      "ring": "radio",
+      "title": "Rebuilding her radio",
+      "text": "In September 2020 the search firm Nauticos tried to turn the log’s adjectives into numbers. Its engineers — radio engineer Tom Vinson’s team, working with Dynamic Aviation — restored a Western Electric 13C transmitter and a Bendix receiver of the Electra’s types, fitted them to a Beech 18, a twin-engined aircraft of similar vintage, and flew measured distances from a boat whose mast matched the Itasca’s antenna height, recording what the log’s strength numbers physically mean for that equipment. Their statistical analysis, they argue, places the Electra within roughly a hundred miles of Howland at her strongest calls — close, north-western water they intend to search, once the expedition is funded. It is an ingenious use of the one quantitative thread the log left. It is also, like everything after 8:43, an argument rather than a finding: its assumptions about antennas, conditions, and her last hour’s flying are exactly the things under dispute, and the ocean it points to has not yet given up an aeroplane.",
+      "status": "contested",
+      "sources": [
+        "Nauticos / Project Amelia reporting, 2020–2026; Purdue University’s account of the equipment match"
+      ]
+    },
+    {
+      "id": "thompson",
+      "ring": "radio",
+      "title": "Warner Thompson — the captain",
+      "text": "Every document in this ring passed across one man's desk. Commander Warner K. Thompson, Itasca's captain, ran the morning from his ship: he recalled the landing party from Howland before her last message arrived, kept smoke over the water to give her a mark, and — acting on a reading of her final transmissions that put half an hour's fuel in her tanks — decided within hours that she had ditched close aboard, and took his ship northwest to search. On July 19 he signed the report that frames everything since: 'Radio Transcripts Earhart Flight,' the log interleaved with his own narrative, for which he received a letter of commendation. The argument over Thompson has never stopped. In 1938, Secretary of the Treasury Henry Morgenthau said privately that releasing the report would finish Earhart's reputation, because it showed how completely she had disregarded the agreed radio plan; later researchers have argued the reverse — that the report's narrative quietly shifts the ship's own share of the failure onto the fliers. Both readings are arguments about the same document. The brain files the man as it files the log: indispensable, and not neutral.",
+      "status": "settled",
+      "sources": [
+        "Thompson’s report, “Radio Transcripts Earhart Flight” (1937); Morgenthau’s remark, as recorded; later researchers’ readings"
+      ]
+    },
+    {
+      "id": "declared-lost",
+      "ring": "search",
+      "title": "Declared lost at sea",
+      "text": "For sixteen days the United States mounted the largest air-sea search in its history to that date — a battleship, an aircraft carrier, some 4,000 men, a quarter of a million square miles — and found no wreckage, no oil, no raft, no trace. On July 19, 1937, Amelia Earhart and Fred Noonan were declared lost at sea. The legal deaths came later and separately: Noonan's in June 1938, Earhart's on January 5, 1939, so that her estate could be settled. The case, as this brain's other rings record, did not close. It has never closed.",
+      "status": "settled",
+      "sources": [
+        "U.S. Navy and Coast Guard search records; standard case record"
+      ]
+    },
+    {
+      "id": "northwest",
+      "ring": "search",
+      "title": "Itasca turns searcher",
+      "text": "The first searcher was the Itasca itself. When the voice stopped, Commander Thompson reasoned from her last words — running on the line, north and south — and took his cutter northwest of Howland, the sector he judged she had most likely reached. It was a defensible reading and it has been second-guessed for eighty-nine years, because the southeast sector, down the line toward the Phoenix Islands, is where the rival theory lives. The Itasca searched its water and found nothing; within days the question outgrew one cutter entirely, and the United States Navy arrived in force.",
+      "status": "settled",
+      "sources": [
+        "The Itasca’s report; standard case record"
+      ]
+    },
+    {
+      "id": "great-search",
+      "ring": "search",
+      "title": "The great search",
+      "text": "From July 2 to July 18, 1937, the United States mounted the largest search for a lost aircraft in its history to that day. The battleship Colorado steamed from Pearl Harbor; the aircraft carrier Lexington brought sixty-three aircraft; cutters and Navy ships — about nine vessels, sixty-six aircraft, some four thousand men in the standard figures — swept more than 250,000 square miles of ocean, an area the Smithsonian compares to Texas, at a cost of about four million dollars. They searched the ocean around Howland and flew over every island within the Electra's reach. They found nothing: no wreckage, no survivors, no oil slick, nothing. The emptiness of that search is a fact every theory must carry.",
+      "status": "settled",
+      "sources": [
+        "U.S. Navy and Coast Guard search records; Smithsonian National Air and Space Museum"
+      ]
+    },
+    {
+      "id": "overflight",
+      "ring": "search",
+      "title": "Signs of recent habitation",
+      "text": "On July 9, three floatplanes from the Colorado, led by Senior Aviator Lt. John O. Lambrecht, flew over the Phoenix Islands. At Gardner Island — uninhabited since the 1890s — Lambrecht reported 'signs of recent habitation were clearly visible,' but repeated circling and zooming drew no answering wave, and the flight went on; no one landed anywhere in the group. He also wrote that Earhart 'could have landed her plane in this lagoon and swam or waded ashore.' The sentence about habitation is the seed of the entire Nikumaroro literature. Against its weight, the record also holds this: Colorado's captain, Friedell, stated that no signs of habitation were seen at Gardner, and Lambrecht used similar words about another island in the same report. What the signs were has never been established.",
+      "status": "contested",
+      "sources": [
+        "Lt. John O. Lambrecht’s report, July 9, 1937; Captain Friedell’s statement, as carried in the case record"
+      ]
+    },
+    {
+      "id": "koshu",
+      "ring": "search",
+      "title": "The Koshu searched too",
+      "text": "The power later accused of capturing Earhart spent July 1937 looking for her, on the record. On July 13, Secretary of State Cordell Hull recorded the Japanese ambassador’s word that Japan had two ships taking part in the search; the Japanese survey ship Koshu worked the Marshall Islands area, and her logs survive. The fact is filed here, in the search ring, because it belongs to the search — and because every capture theory must carry it: a documented Japanese search effort, conducted in cooperation and reported to Washington at the time, in the very waters where the capture is supposed to have happened. Decades later a Japanese journalist traced the Koshu’s surviving crew; their testimony is carried with the Saipan theory, where it does its work. The brain files the ship as it files the Colorado and the Lexington: a searcher, whose empty result is part of the record.",
+      "status": "settled",
+      "sources": [
+        "Hull–Saito memorandum of conversation, July 13, 1937 (in the 2025 National Archives release); Fukiko Aoki, Searching for Amelia (1983), on the Koshu’s logs and crew"
+      ]
+    },
+    {
+      "id": "official-verdict",
+      "ring": "search",
+      "title": "The official verdict",
+      "text": "The Navy and Coast Guard investigation closed with the straightforward conclusion: unable to find Howland Island or to establish radio guidance, the Electra exhausted its fuel, ditched in the ocean near Howland, and sank. That remains the official position of the United States government and the majority view among historians — not because it has been proven by a wreck, but because it asks the record for the fewest additions: the fuel was nearly gone, the signals were strongest at Howland, and no island produced a confirmed trace. The verdict is an assessment of the evidence, honestly labeled here as such. It is not a recovered airplane.",
+      "status": "settled",
+      "sources": [
+        "U.S. Navy and Coast Guard findings, 1937; the position as maintained since"
+      ]
+    },
+    {
+      "id": "declared-dead",
+      "ring": "search",
+      "title": "Declared dead",
+      "text": "The law required endings the ocean would not provide. Fred Noonan was declared dead in absentia on June 20, 1938. Amelia Earhart was declared legally dead on January 5, 1939, by a Los Angeles court, on the petition of George Putnam, so that her estate — royalties, contracts, the Electra's insurance — could be settled. Putnam remarried within the year and kept her books in print. The declarations are administrative facts about property and presumption, and this brain keeps them in the Search ring deliberately: they are what institutions do when a search ends, and they settle nothing about where two people died.",
+      "status": "settled",
+      "sources": [
+        "Court records: Noonan, June 20, 1938; Earhart, January 5, 1939"
+      ]
+    },
+    {
+      "id": "norwich-city",
+      "ring": "island",
+      "title": "The Norwich City — the island’s other wreck",
+      "text": "Gardner Island had a castaway story before Earhart’s name was ever attached to it. On November 29, 1929, the British steamer SS Norwich City wrecked on the island’s north-western reef in a storm; eleven of her thirty-five crew died, and the survivors camped ashore until rescue reached them days later. Her wreck lay on the reef for every later visitor to see — Ballard’s 2019 expedition mapped her debris field — and her dead are the island’s documented alternative cast. When bones were found on the island in 1940, the Norwich City was in the colonial officers’ minds from the first telegram, and the argument has never left: analyst Kenton Spading has argued in print that the 1940 remains fit a Norwich City crewman; Richard Jantz considered that identification in his re-analysis and rejected it. The brain files the ship as the island ring’s control case: before any bone or artifact on Gardner is read as Earhart’s, it must first be read against the wreck that is certainly there.",
+      "status": "settled",
+      "sources": [
+        "Contemporary wreck reports; King, “The Archaeological Context of the 1940 Nikumaroro Bones Discovery” (2017); Spading, “A Lost Sailor or Amelia Earhart?” (2019); Jantz (2018)"
+      ]
+    },
+    {
+      "id": "island-traffic",
+      "ring": "island",
+      "title": "The island’s traffic — the control group",
+      "text": "Every artifact argument on Nikumaroro is an argument against a list, and the list is documented. A copra venture under John Arundel worked the island in the 1880s and was abandoned by the 1890s; the island then stood empty for four decades. Colonial officers Maude and Bevington visited in October 1937, three months after the disappearance, to judge it for settlement. The survey ship USS Bushnell camped a party ashore from late November into December 1939. The Phoenix Islands Settlement Scheme planted its colony in 1938 and stayed until 1963. A Coast Guard LORAN station manned the south-eastern end from 1944 to 1946. Between those entries lie the Norwich City’s survivors in 1929 and the castaways of the theory in 1937 — the only undocumented presence the island is asked to hold. The brain keeps the list in one place so that every shoe, sheet, and sextant box in this ring can be checked against it: an object on Gardner Island has at least six documented ways to have arrived there, and the castaway is the seventh.",
+      "status": "settled",
+      "sources": [
+        "Colonial records; TIGHAR’s historical summaries of the island; King (2017)"
+      ]
+    },
+    {
+      "id": "bones",
+      "ring": "island",
+      "title": "The bones under the ren tree",
+      "text": "In April 1940, laborers clearing land on Gardner Island found a human skull and buried it. That September, Gerald Gallagher — the young British colonial officer running the new settlement — excavated beneath a ren tree at the island’s southeast end and found a partial skeleton, the remains of a camp, part of a woman’s shoe, a bottle of the Benedictine type, and a sextant box. On September 23, 1940, he radioed his superiors that the skeleton was “possibly that of a woman” and wondered, in writing, whether it could be Earhart. The bones went to Fiji for examination — pausing at Tarawa, where the senior medical officer, Dr. Lindsay Isaac, examined them without knowing what they might be and pronounced them an elderly Polynesian male, dead twenty years or more. Gallagher himself was dead within the year. What he found under that tree is the single physical discovery at the center of the modern case — and everything about it since has been argument over measurements, because the bones themselves were lost.",
+      "status": "settled",
+      "sources": [
+        "Gallagher’s telegrams and the bones papers, Kiribati National Archives File 13/9/1; King (2017)"
+      ]
+    },
+    {
+      "id": "bones-papers",
+      "ring": "island",
+      "title": "The bones papers — the file that survived",
+      "text": "The bones were lost; the paperwork was not — it was only mislaid for half a century. The colonial correspondence about the Gardner find, sixteen official communications running from September 1940 into 1941, shows the machinery at work: Gallagher’s telegrams, his superiors’ instruction to keep the matter strictly secret, the Tarawa examination, the famous navigator Harold Gatty’s dismissal of the sextant box, and the closing of the file once Fiji had reported. In 1997 the historian Peter McQuarrie, working on other questions in the Kiribati National Archives at Tarawa, found the folder — “Discovery of Human Remains on Gardner Island,” File 13/9/1 — and TIGHAR’s researchers later augmented it from the Western Pacific High Commission archives in England. The file’s recovery changed the case’s epistemology: the bones story had survived outside the archive for decades as an island tale retold by a coastguardsman in a 1960 newspaper; after 1997 it stood on documents anyone could read, and it was the file — Hoodless’s measurements preserved inside it — that gave the re-arguers of 1998 their numbers. The brain files the papers as the island ring’s second discovery: the bones are gone, but the record of them is the most durable object in the case.",
+      "status": "settled",
+      "sources": [
+        "Kiribati National Archives, File 13/9/1; TIGHAR Tracks (1997), “The Tarawa File”; King (2017)"
+      ]
+    },
+    {
+      "id": "hoodless",
+      "ring": "island",
+      "title": "Hoodless: a stocky male",
+      "text": "On April 4, 1941, Dr. David W. Hoodless, principal of the Central Medical School at Suva, Fiji, examined the thirteen bones from Gardner Island and measured them. His conclusion was unambiguous: a short, stocky male, about five feet five and a half inches — not Amelia Earhart. On the strength of that examination the file effectively closed. Then the bones disappeared — discarded or misplaced in Fiji, perhaps in the war's confusion — leaving Hoodless's seven measurements as the only evidence: four of the skull, and the lengths of a humerus, a radius, and a tibia. Every later argument about the bones is an argument over those seven numbers, conducted by people who cannot examine the bones, about a skeleton no one can produce.",
+      "status": "settled",
+      "sources": [
+        "Hoodless’s report, April 4, 1941, preserved in the bones papers"
+      ]
+    },
+    {
+      "id": "bones-reargued",
+      "ring": "island",
+      "title": "The measurements re-argued",
+      "text": "CONTESTED — in both directions, between named specialists. In 1998, forensic anthropologists Karen Burns and Richard Jantz ran Hoodless's measurements through the FORDISC program and concluded the bones were more likely a taller person of European ancestry — and female: consistent with Earhart. In 2015, Cross and Wright published a detailed defense of Hoodless, arguing the re-analysis misused its methods and that the bones were probably, as he said, a male's. In 2018 Jantz returned with Earhart's own dimensions, estimated from photographs and the inseam of her preserved trousers: the bones, he wrote, resemble Earhart more than 99 percent of a large reference sample, and 'the most convincing argument is that they are hers' — while considering and rejecting the alternatives (a Norwich City crewman; a Pacific Islander). The dispute is genuine, technical, and unsettled. This brain does not settle it: it records that the identification of the Nikumaroro bones is an open scientific argument over seven measurements of lost bones.",
+      "status": "contested",
+      "sources": [
+        "Burns & Jantz (1998); Cross & Wright (2015); Jantz, Forensic Anthropology (2018)"
+      ]
+    },
+    {
+      "id": "sextant-box",
+      "ring": "island",
+      "title": "The sextant box",
+      "text": "CONTESTED — narrowed by documents, not closed. The wooden box found beside the bones was made for a Brandis Navy surveying sextant of about 1918, and it bore two numbers: 3500 and 1542. Noonan navigated with a Brandis-type instrument — his own 1935 letter says he carried a mariner’s sextant as a preventer — and for TIGHAR the box long whispered his name. In October 2018 the numbers were run to ground by the independent researcher John Kada, working from Naval Observatory records: the sextant numbered 1542 had been overhauled and returned in January 1939 to the USS Bushnell — the survey ship whose party camped on Gardner Island for a week that November, months before Gallagher dug. TIGHAR’s executive director conceded in print that the documentation appeared solid. What survives of the argument is narrower than what began it: whether the box that reached the Seven Site was the Bushnell’s lost property or a receptacle reused by someone else — Harold Gatty judged in 1941 that the box had latterly been used “merely as a receptacle” — is not something the documents decide. The box itself, like the bones, is lost. The strongest single whisper in the castaway case has been documented down to an ambiguity, and the brain files it at exactly that weight.",
+      "status": "contested",
+      "sources": [
+        "Gallagher’s telegram of September 23, 1940; Kada, “The Probable Origin of the Nikumaroro Sextant Box” (October 2018); Gillespie’s response in the Earhart Search Forum, October 28, 2018; Ameliapedia’s sextant-box record"
+      ]
+    },
+    {
+      "id": "artifacts",
+      "ring": "island",
+      "title": "The artifact bundle",
+      "text": "CONTESTED — each item. Since 1989 TIGHAR's expeditions to Nikumaroro have gathered a bundle of small finds, none conclusive alone: a riveted aluminum sheet (1991, 'Artifact 2-2-V-1') whose alloy and rivet pattern TIGHAR matches to a repair patch documented on the Electra — and which critics match just as readily to other period aircraft; fragments of a jar of a 1930s American anti-freckle cream, of a brand a freckled Earhart might have carried — in an airplane critics call a flying gas station with no room for amenities; part of a woman's American shoe sole, whose size the two sides read differently; a broken knife, plexiglas, campfire remains. Against every item stands the island's other documented traffic: the Norwich City's survivors in 1929, a 1939 survey party, the settlement from 1938, wartime coastwatchers. No artifact bears a number or mark unique to Earhart, Noonan, or NR16020. The bundle is consistent with the castaway theory. Consistency is what it proves.",
+      "status": "contested",
+      "sources": [
+        "TIGHAR expedition reports, 1989–2017; published critiques"
+      ]
+    },
+    {
+      "id": "aluminum-sheet",
+      "ring": "island",
+      "title": "Artifact 2-2-V-1 — the riveted sheet",
+      "text": "CONTESTED — the most-argued object in the case. In 1991 TIGHAR’s expedition recovered a riveted sheet of aircraft aluminium on Nikumaroro, catalogued as Artifact 2-2-V-1: a piece of period Alclad whose rivet lines and a cut edge TIGHAR’s long analysis matches to a repair patch documented in photographs of NR16020 — a panel fitted over a cabin window area in Miami in 1937, after the Luke Field repairs. In 2014 TIGHAR compared the sheet against the corresponding structure of a surviving Electra 10E and announced the rivet pattern matched. If the identification held, it would be the closest thing the castaway theory has to a serial number. The critics’ answer has been consistent: the sheet’s alloy and rivet spacing are generic to American aircraft of the period, the pattern can be matched to other types that served in the Pacific, and no stamp, number, or unique mark ties this piece of metal to this aeroplane. Both readings are carried in the literature by named analysts; neither has been surrendered. The brain files the sheet as the artifact bundle in miniature: genuinely consistent with the theory, genuinely consistent with several other stories, and decisive for none of them.",
+      "status": "contested",
+      "sources": [
+        "TIGHAR’s Artifact 2-2-V-1 analyses (1991–2014); published critiques of the identification"
+      ]
+    },
+    {
+      "id": "seven-site",
+      "ring": "island",
+      "title": "The Seven Site",
+      "text": "CONTESTED — as interpretation, not as ground. At the island’s south-eastern end, in a clearing beneath the ren tree where the 1940 bones were found, TIGHAR’s archaeologists surveyed and excavated across five campaigns — 1996, 2001, 2007, 2010, 2017. They found the traces of repeated small campfires and the eaten remains of birds, turtle, fish, and clams, together with the scatter of period objects the artifact point carries. TIGHAR reads the clearing — named for its shape on the aerial photographs — as the castaway’s camp: the place where someone with no reason to be there lived off the island’s leanest resources and died. The critics’ reading is drier: the south-eastern end was also the island’s working shore, within reach of the settlement village and the LORAN station, and fires and food bones are what any of its documented occupants would leave. The ground itself is not in dispute; the excavations were real and carefully published. Whose fires they were is the argument, and it is the same argument as everything else on this island, conducted at the scale of a clearing.",
+      "status": "contested",
+      "sources": [
+        "King, “The Archaeological Context of the 1940 Nikumaroro Bones Discovery” (2017); TIGHAR expedition reports"
+      ]
+    },
+    {
+      "id": "dogs",
+      "ring": "island",
+      "title": "The dogs at the Seven Site",
+      "text": "In the summer of 2017 the castaway theory was tested by noses. TIGHAR and the National Geographic Society brought four forensic dogs — border collies Marcy, Piper, Kayle and Berkeley, from the Institute for Canine Forensics — to Nikumaroro, and first proved them on the island's known colonist graves of 1938–63, which all four found: scent, the handlers established, survives in coral. Then the dogs were worked at the Seven Site, at the ren tree where the 1940 bones were found. Each dog, handled separately, alerted at the same spot at the tree's base — the signal for the lingering scent of human remains. The excavation that followed, begun on July 2, the eightieth anniversary, found no bones; soil was taken away for DNA testing, and no identification has ever been published from it. The episode stands in the record exactly so: a positive reading from a validated instrument, and nothing recovered. What died under that tree, the dogs could not say.",
+      "status": "contested",
+      "sources": [
+        "National Geographic / TIGHAR expedition reporting, July 2017; Institute for Canine Forensics"
+      ]
+    },
+    {
+      "id": "loran",
+      "ring": "island",
+      "title": "The LORAN station — the island's other Americans",
+      "text": "DOCUMENTED — and it is the castaway theory's control group. In 1944 the United States Coast Guard built a LORAN navigation station on Nikumaroro's southeast tip — the same end of the island as the Seven Site — and manned it with a few dozen coastguardsmen until 1946. They raised Quonset huts and an antenna field, used the island for informal target practice, bought settler-made boxes inlaid with aircraft aluminium, and left a layer of American material of their own in the island's ground. One of them, Floyd Kilts, heard from a settler the story of the 1940 bones and of the woman they might have been; he retold it to a San Diego newspaper in 1960, years before the colonial file surfaced — which is how the bones story survived outside the archive. The station cuts the artifact argument both ways, and the brain files it whole: it gives the island a second, documented American presence against which stray finds must be checked — and it carried the castaway's story home.",
+      "status": "settled",
+      "sources": [
+        "U.S. Coast Guard LORAN records; Floyd Kilts’s account, San Diego, 1960"
+      ]
+    },
+    {
+      "id": "ballard",
+      "ring": "island",
+      "title": "Ballard at the reef",
+      "text": "In August 2019 the explorer Robert Ballard — the finder of the Titanic — took the research vessel Nautilus to Nikumaroro for National Geographic, and did to the castaway theory what Nauticos did to the official one: he measured it. His team mapped and searched the atoll's reef slope and surrounding waters, the very ground where the Electra, washed off the reef, should lie. They found the Norwich City's debris field, the island's geology in fine detail, and no aircraft. Ballard is careful in his public statements to call the case unsolved; but the reef at Nikumaroro is now among the most thoroughly searched places in this story, and it is empty of any Electra anyone could find.",
+      "status": "settled",
+      "sources": [
+        "National Geographic expedition reporting, August 2019"
+      ]
+    },
+    {
+      "id": "island-today",
+      "ring": "island",
+      "title": "The island today",
+      "text": "The island outlasted every theory about it. The Phoenix Islands Settlement Scheme was wound up in 1963 and its people moved away; Nikumaroro has been uninhabited since, a green ring on an empty ocean, visited by permit and expedition only. It belongs to the Republic of Kiribati and lies inside the Phoenix Islands Protected Area, one of the largest marine reserves on earth. The reef still holds the Norwich City’s ribs; the village site and the LORAN foundations moulder in the scrub; the ren tree’s clearing keeps its own counsel. For the case, the island’s present is a practical fact: every test of the castaway theory is a voyage of weeks to a place with no harbour, no water, and no residents — which is why the theory is examined in expeditions separated by years, and why its evidence has accumulated at the speed of sail rather than the speed of the argument.",
+      "status": "settled",
+      "sources": [
+        "Republic of Kiribati; Phoenix Islands Protected Area records"
+      ]
+    },
+    {
+      "id": "crash-and-sink",
+      "ring": "theories",
+      "title": "Theory: crash and sink",
+      "text": "THEORY — stated as a theory. The official conclusion: out of fuel after twenty hours, unable to see the island or be talked in, the Electra ditched in the open ocean near Howland and sank in water miles deep, and Earhart and Noonan died at the ditching or in the sea after it. Its evidence: the fuel arithmetic; signals at maximum strength near Howland at the end; a quarter-million square miles of 1937 searching that found no trace on any island; the failure of every island search since. Its fullest modern statement is Elgen Long’s (1999), which reads the fuel and radio record to a ditching within roughly a hundred miles of Howland — the water the deep searches have been combing since. Its weakness, stated plainly: the wreck has never been found, and the deep sonar has covered only part of the possible water; and the theory must set aside, as unproven, every post-loss signal report in the catalogue. It is the explanation that requires the fewest additions to the record — which is a reason to rank it first, and not the same thing as proof.",
+      "status": "contested",
+      "sources": [
+        "U.S. Navy and Coast Guard findings (1937); Elgen M. Long, Amelia Earhart: The Mystery Solved (1999); Nauticos search reports"
+      ]
+    },
+    {
+      "id": "castaway",
+      "ring": "theories",
+      "title": "Theory: the castaway island",
+      "text": "THEORY — stated as a theory. Advanced since 1989 by The International Group for Historic Aircraft Recovery (TIGHAR): failing to find Howland, Earhart flew her line southeast some 350 nautical miles to Gardner Island — Nikumaroro — landed the Electra on its reef flat at low tide, and lived there briefly as a castaway, perhaps sending some of the post-loss radio calls, before dying; the plane was later washed off the reef and broken up. Its evidence: the line runs there; the 1940 bones and artifacts; the Pan Am bearings; Lambrecht's 'signs of recent habitation.' Its weaknesses: Ballard's 2019 search of the reef found no aircraft; every artifact has a documented alternative source; the bones are lost and their identification disputed. It is the most evidence-backed alternative to the official verdict, and it is unproven.",
+      "status": "contested",
+      "sources": [
+        "TIGHAR’s published hypothesis and expedition record, 1989–2026"
+      ]
+    },
+    {
+      "id": "saipan",
+      "ring": "theories",
+      "title": "Theory: Saipan",
+      "text": "THEORY — stated as a theory. From the 1960s, CBS reporter Fred Goerner argued that Earhart and Noonan came down in the Japanese-held Marshalls, were captured, and died — or were executed — in custody on Saipan; his 1966 book built the case on islander testimony, including Josephine Blanco Akiyama, who said that as a girl in 1937 she saw a plane fall near Tanapag Harbor and two Americans in Japanese hands, and on later claims by U.S. Marines about a grave and a wreck found in 1944. The testimony exists and is recorded here respectfully. The claim itself is nearly as old as the loss: an Office of Naval Intelligence report of January 1939 already records the rumour that Earhart was a prisoner in the Marshalls, and in 1949 her own mother told a newspaper her daughter had “died in Japan” on a government mission. Against the theory: no Japanese document, record, photograph, or artifact has ever corroborated it; the Marshalls lie far from her fuel state and last line; the Japanese survey ship that searched those waters in July 1937 left logs, and its surviving crew, interviewed by the journalist Fukiko Aoki in the early 1980s, said the ship was never at Mili and found no trace of her; Japan stated in 2017 that it holds no record of her; and the U.S. government states it has no evidence of capture. It stands on testimony alone, contradicted by the archive — and the archive, after the 2025 releases, is essentially complete.",
+      "status": "contested",
+      "sources": [
+        "Fred Goerner, The Search for Amelia Earhart (1966); ONI report, January 7, 1939 (2025 release); Fukiko Aoki, Searching for Amelia (1983); Japanese government statement, 2017"
+      ]
+    },
+    {
+      "id": "the-photograph",
+      "ring": "theories",
+      "title": "The photograph that was too old",
+      "text": "REFUTED — by the record, within two days. In July 2017 the History Channel broadcast 'Amelia Earhart: The Lost Evidence,' built on a photograph found in the U.S. National Archives: a dock at Jaluit Atoll, a woman seated with her back turned, a man standing by a post, a barge said to carry the Electra — presented, with facial-analysis commentary, as Earhart and Noonan alive in Japanese custody. On July 9, 2017, Japanese military-history blogger Kota Yamano published what he had found in about thirty minutes in the National Diet Library: the same photograph, in a Japanese travel book about the South Seas published in October 1935 — nearly two years before the flight. The people on that dock are unidentified, and whoever they were, they were photographed in 1935. The documentary was pulled and never re-aired. This brain keeps the episode as the standard of what a refutation looks like.",
+      "status": "settled",
+      "sources": [
+        "Kota Yamano’s identification, July 9, 2017; the 1935 travel book, National Diet Library; History Channel’s withdrawal of the documentary"
+      ]
+    },
+    {
+      "id": "spy-mission",
+      "ring": "theories",
+      "title": "Theory: the spy mission",
+      "text": "THEORY — stated as a theory, and unsupported. For decades a fringe literature has held that the world flight was cover for American reconnaissance of Japanese Pacific bases, and that this explains both the disappearance and an official cover-up. No document has ever supported it: the flight was among the most publicized undertakings on earth, promoted in newspapers at every stop, and its route did not overfly the mandated islands it was supposedly sent to photograph. In July 2025 the CIA published a review of its records concluding that Earhart 'was not on an intelligence mission' and that nothing in its files 'even hints at such a possibility'; the 2025–26 release of some ten thousand pages of government Earhart records added no evidence of espionage. The theory survives as a theory. The record does not carry it.",
+      "status": "contested",
+      "sources": [
+        "CIA, “Was Amelia Earhart Really a Spy?” (July 16, 2025); the 2025–26 National Archives releases"
+      ]
+    },
+    {
+      "id": "bolam",
+      "ring": "theories",
+      "title": "Theory: she came home",
+      "text": "REFUTED — in court and on documents. The 1970 book Amelia Earhart Lives claimed that Earhart had survived, been repatriated, and was living quietly in New Jersey as Irene Bolam, a banker and former pilot. Bolam denied it, sued for defamation, and the publisher withdrew the book. Her documented life — records spanning the years before, during, and after 1937 — contradicts the identification at every checkable point. The claim is kept in this brain because it was widely believed and widely sold, and because its end is instructive: it was not argued down, it was documented down, by the ordinary records of an ordinary woman's life.",
+      "status": "settled",
+      "sources": [
+        "Court record of Bolam’s suit; the book’s withdrawal by its publisher; her documented life record"
+      ]
+    },
+    {
+      "id": "new-britain",
+      "ring": "theories",
+      "title": "Theory: New Britain",
+      "text": "CONTESTED — and unverified. In 1945 an Australian patrol operating near Rabaul, New Britain, reportedly came on a wrecked aircraft engine in the jungle; decades later, engineer David Billings argued that a serial prefix noted at the time matched the Electra's Pratt & Whitney engines, and produced a wartime map on which the find had been marked. New Britain lies far west of the Lae–Howland track, the wreck was never relocated, no part of it survives, and the serial argument has never been independently verified. The claim is recorded here for completeness — it is part of the case's literature — with its status stated as plainly as its content: a report, a map, an argument, and no airplane.",
+      "status": "contested",
+      "sources": [
+        "David Billings’s published claim and wartime map; the case literature’s assessments"
+      ]
+    },
+    {
+      "id": "deep-search",
+      "ring": "longsearch",
+      "title": "Searching the deep",
+      "text": "The water northwest of Howland is more than three miles deep, and since 2002 the firm Nauticos, led by former Navy submariner David Jourdan, has taken sonar down to it. Its 2002 and 2006 expeditions mapped some 3,610 square miles of seafloor — an area about the size of Connecticut — in the sector where the crash-and-sink reading of the radio log says the Electra should lie. They found the usual archaeology of a battlefield ocean and no aeroplane. The rebuilt-radio analysis of 2020 redrew the target smaller and closer; as of late 2026 Jourdan was raising funds for one more expedition on it, priced in his public estimates at six to ten million dollars. The deep searches matter to the record whichever theory a reader favours: they are the crash-and-sink theory submitting itself to measurement, and so far the measurement is silence.",
+      "status": "settled",
+      "sources": [
+        "Nauticos expedition reports, 2002 and 2006; Jourdan’s public statements, 2025–26"
+      ]
+    },
+    {
+      "id": "the-rock",
+      "ring": "longsearch",
+      "title": "The plane that was a rock",
+      "text": "In January 2024 the exploration company Deep Sea Vision announced that sonar surveying about a hundred miles from Howland, some 16,000 feet down, had imaged a plane-shaped object it presented as possibly Earhart's Electra; the announcement circled the world. In November 2024 the company went back with a camera and reported, with far less publicity, that the object was a natural rock formation — plane-shaped, and a rock. This brain keeps the episode because it is the modern search in miniature: a real survey, a genuinely suggestive image, a claim made at the speed of publicity, and a refutation made by the claimants themselves when they went and looked. That last part is to their credit, and it is how the record is supposed to correct itself.",
+      "status": "settled",
+      "sources": [
+        "Deep Sea Vision’s announcements, January and November 2024; Smithsonian Magazine, December 2024"
+      ]
+    },
+    {
+      "id": "files-opened",
+      "ring": "longsearch",
+      "title": "The files opened",
+      "text": "In the autumn of 2025 the United States government released its remaining Earhart files. Directed on September 26, 2025, the National Archives posted the records in batches — 4,624 pages on November 14, 3,715 on November 25, 1,810 on December 17, and a final few pages in January 2026: 10,196 pages in all, Navy and Coast Guard correspondence, the Itasca logs, intelligence files, and the public’s decades of letters and theories. Alongside them, the Central Intelligence Agency published its review of the oldest speculation of all: that Earhart had been flying a spy mission. Its conclusion, in its own words: she was not on an intelligence mission, and “no extant information in Agency records even hints at such a possibility.” The released files document the search, the bureaucracy, the rumours as they arrived. They contain no evidence of capture, no evidence of espionage, and no answer to the only question that matters. The archive is now essentially complete. The ocean has not reciprocated.",
+      "status": "settled",
+      "sources": [
+        "National Archives, “Records Related to Amelia Earhart” — release batches, November 2025–January 2026; CIA, “Was Amelia Earhart Really a Spy?” (July 16, 2025)"
+      ]
+    },
+    {
+      "id": "taraia",
+      "ring": "longsearch",
+      "title": "The Taraia Object — trees",
+      "text": "CLAIM MADE AND ANSWERED — by the claimants. In 2020, satellite imagery of Nikumaroro's lagoon showed a pale, wing-shaped form off the Taraia peninsula; the Archaeological Legacy Institute argued it had lain there since at least 1938 and could be the Electra, settled in the lagoon. On July 2, 2025 — eighty-eight years to the day — ALI and Purdue University, Earhart's own university, announced an expedition to look. Kiribati permits and the cyclone season postponed it a year; a team of seventeen finally sailed from Tarawa on October 6, 2026, and surveyed the object with sonar and magnetometer. On October 18, 2026, the expedition published its answer: the Taraia Object was most likely a cluster of large trees, its metallic sheen a carbonate coating; most of the surrounding debris had washed away, one unidentified steel tube of some thirty inches was recovered, and no conclusive evidence connected anything in the lagoon to the Electra. The claim had been made at the speed of publicity; the correction was made by the claimants, on the scene, at the cost of a Pacific crossing. As with the plane that was a rock, the record is better for their having gone.",
+      "status": "settled",
+      "sources": [
+        "Archaeological Legacy Institute / Purdue University expedition releases, July 2025 and October 2026; National Geographic and CNN reporting, October 2026"
+      ]
+    },
+    {
+      "id": "search-standing",
+      "ring": "longsearch",
+      "title": "The search as it stands — the end of 2026",
+      "text": "Ninety years on, the search is a standing institution with several fronts, and its state can be stated plainly. Near Howland: Deep Sea Vision, having cleared some 7,700 square miles by late 2024 and lost its best target to a rock, says it will search on; Nauticos holds a refined target area from the rebuilt-radio analysis and a price — six to ten million dollars — it has not yet raised. At Nikumaroro: the Archaeological Legacy Institute and Purdue, having ruled out the Taraia Object with their own hands, state their continued commitment to the castaway hypothesis and to returning; TIGHAR maintains the hypothesis it has held since 1989. In the archive: the government’s files are open and complete, and they settled nothing. No expedition, on any theory, has produced a confirmed trace of Earhart, Noonan, or NR16020. The search continues because the question is genuinely unanswered — and because each generation’s instruments are better than the last generation’s, which is the one argument for continuing that needs no theory at all.",
+      "status": "settled",
+      "sources": [
+        "Deep Sea Vision statements (2024); Nauticos statements (2025–26); ALI / Purdue releases (October 2026); National Archives (2025–26)"
+      ]
+    },
+    {
+      "id": "unknowns",
+      "ring": "frontier",
+      "title": "What remains unknown",
+      "text": "Stated plainly, as the record stands at the end of 2026. Where the Electra came down, and where it is now: unknown. Where Amelia Earhart died, and where Fred Noonan died, and on what day: unknown. Whether any transmission after 8:43 a.m. on July 2, 1937, was hers: unknown. Whether the bones measured in Fiji in 1941 were hers, his, or a stranger's: disputed between specialists, over bones that no longer exist. What Lambrecht saw on Gardner Island: unknown. Why she never heard the Itasca: several documented causes, no single proven one. What would settle the case is equally plain — the wreck of NR16020, identifiable beyond argument, or remains identified by DNA against the family reference samples held for that purpose. Until one of those exists, this brain's position is the record's position: the flight is documented to 8:43 a.m., and after that, honestly, no one knows.",
+      "status": "open",
+      "sources": [
+        "The record as it stands at the end of 2026"
+      ]
+    },
+    {
+      "id": "what-would-settle",
+      "ring": "frontier",
+      "title": "What would settle it",
+      "text": "The case is not short of evidence; it is short of a certain kind of evidence, and the kind can be named. The wreck of NR16020, found and identified beyond argument — a serialled component, the aeroplane’s structure in the right water — would settle where the flight ended, and with it most of what is argued here. Remains identified by DNA against the family reference samples held for that purpose would settle where a person died, as the bones argument never could over seven measurements of a lost skeleton. Nothing else on offer — no artifact without a unique mark, no bearing without authentication, no photograph, no testimony — has shown the power to close the case, and the history in this brain suggests none will: each such exhibit has been absorbed into the argument instead of ending it. Until one of the two settling objects exists, every position in the theories ring remains a position. The brain leaves this point open because the road it describes is real, and blocked, and might not always be.",
+      "status": "open",
+      "sources": [
+        "The record as it stands at the end of 2026"
+      ]
+    },
+    {
+      "id": "still-open",
+      "ring": "frontier",
+      "title": "Why the case stays open",
+      "text": "The case stays open for a structural reason, and the reason is worth stating as plainly as the facts. Every strand of the evidence is genuine, and no strand is decisive. The radio log is real, and it ends one sentence too early. The fuel was nearly gone, and “nearly” has carried ninety years of argument. The bearings crossed near an island, and bearings can be made to cross in several places. Bones were found where a castaway could have died, and the bones are lost, and the island had other dead. The two standing endings each explain most of the record and neither explains all of it: crash-and-sink must wave away the post-loss signals; the castaway must wave away an empty reef. A case closes when one strand becomes decisive, and decisiveness is a property this record has so far refused to grow. That is not a failure of the investigators, several of whom have given the question their working lives. It is the shape of the evidence itself — and the honest name for the shape is the one this ring carries: open.",
+      "status": "open",
+      "sources": [
+        "The record as it stands at the end of 2026"
+      ]
+    },
+    {
+      "id": "memorial",
+      "ring": "frontier",
+      "title": "Her name on the light",
+      "text": "The geography remembers her in two places. On Howland Island, the day beacon that marks the speck for shipping still carries her name — the Earhart Light, heir of the light raised for her flight and destroyed in the war that followed. And the organisation she founded in 1929, the Ninety-Nines, still gathers women pilots in her name, the piece of her building that never went missing. Between those two markers — a light on an empty island, a living institution — lies the whole of this brain: a woman who meant to be back for summer school, a navigator who had charted the ocean he vanished over, six hours of a voice growing stronger, and a line on a chart that runs, still, north and south through everything we know. The record ends at 8:43. The names at either end of it do not.",
+      "status": "settled",
+      "sources": [
+        "U.S. Coast Guard and Howland Island records; The Ninety-Nines"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "atchison",
+      "to": "toronto",
+      "why": "The war took her to Toronto in 1917; that point carries the next chapter."
+    },
+    {
+      "from": "atchison",
+      "to": "canary",
+      "why": "The Atchison tomboy became a pilot in California; the Canary is where the records begin."
+    },
+    {
+      "from": "toronto",
+      "to": "denison",
+      "why": "Toronto’s hospital work had a Boston sequel: the settlement house where the famous call found her."
+    },
+    {
+      "from": "toronto",
+      "to": "ten-minutes",
+      "why": "The airmen she listened to at Armour Heights made the 1920 ride a matter of time."
+    },
+    {
+      "from": "denison",
+      "to": "friendship",
+      "why": "The call at Denison House led to the Friendship flight and the fame she spent a decade earning back."
+    },
+    {
+      "from": "denison",
+      "to": "books",
+      "why": "Perkins’s introduction stands at the front of Earhart’s first book."
+    },
+    {
+      "from": "ten-minutes",
+      "to": "canary",
+      "why": "The ten-minute ride became lessons, then an aeroplane of her own."
+    },
+    {
+      "from": "ten-minutes",
+      "to": "snook",
+      "why": "Her teacher was the one woman in California who could be asked."
+    },
+    {
+      "from": "canary",
+      "to": "snook",
+      "why": "The Canary’s seller and Earhart’s teacher were the same person."
+    },
+    {
+      "from": "canary",
+      "to": "wings",
+      "why": "The altitude record came within sixteen months of her first solo."
+    },
+    {
+      "from": "snook",
+      "to": "canary",
+      "why": "Snook sold Earhart the yellow Kinner and taught her in it."
+    },
+    {
+      "from": "snook",
+      "to": "wings",
+      "why": "The licensing road that began with Snook’s five hours in the Canuck."
+    },
+    {
+      "from": "wings",
+      "to": "canary",
+      "why": "The licence followed the Canary’s altitude record by a year."
+    },
+    {
+      "from": "wings",
+      "to": "ninety-nines",
+      "why": "The licensed few of 1923 became the organised many of 1929."
+    },
+    {
+      "from": "friendship",
+      "to": "denison",
+      "why": "The call that began the Friendship story reached her at Denison House."
+    },
+    {
+      "from": "friendship",
+      "to": "solo-atlantic",
+      "why": "The solo Atlantic flight of 1932 is the debt this flight created, repaid."
+    },
+    {
+      "from": "friendship",
+      "to": "books",
+      "why": "Her account of the crossing became her first book."
+    },
+    {
+      "from": "books",
+      "to": "friendship",
+      "why": "The first book is the Friendship flight in her own words."
+    },
+    {
+      "from": "books",
+      "to": "last-flight",
+      "why": "The unfinished third book is carried at the end of this ring."
+    },
+    {
+      "from": "books",
+      "to": "putnam-letter",
+      "why": "The publisher of both books became her husband."
+    },
+    {
+      "from": "ninety-nines",
+      "to": "wings",
+      "why": "The organisation gathered the small licensed generation she came from."
+    },
+    {
+      "from": "ninety-nines",
+      "to": "memorial",
+      "why": "Of everything she built, the Ninety-Nines is the piece that never went missing."
+    },
+    {
+      "from": "putnam-letter",
+      "to": "books",
+      "why": "Putnam published her books before he married her."
+    },
+    {
+      "from": "putnam-letter",
+      "to": "putnam-after",
+      "why": "His half of the story after 1937 is carried in the long search ring."
+    },
+    {
+      "from": "putnam-letter",
+      "to": "last-flight",
+      "why": "The book he assembled after her death closes this ring."
+    },
+    {
+      "from": "solo-atlantic",
+      "to": "friendship",
+      "why": "The 1928 crossing she refused credit for is the debt this flight repaid."
+    },
+    {
+      "from": "solo-atlantic",
+      "to": "vega-years",
+      "why": "The Vega that carried her across the Atlantic carried the record years that followed."
+    },
+    {
+      "from": "vega-years",
+      "to": "solo-atlantic",
+      "why": "The Vega years open with the Atlantic flight in the same aeroplane."
+    },
+    {
+      "from": "vega-years",
+      "to": "firsts-1935",
+      "why": "The 1935 firsts are the Vega years’ peak, flown in the same spirit."
+    },
+    {
+      "from": "firsts-1935",
+      "to": "vega-years",
+      "why": "The 1935 firsts crown the record years that began in the Vega."
+    },
+    {
+      "from": "firsts-1935",
+      "to": "purdue",
+      "why": "The 1935 season brought the Purdue appointment and the Flying Laboratory."
+    },
+    {
+      "from": "autogiro",
+      "to": "solo-atlantic",
+      "why": "The autogiro year sits between the Friendship fame and the Atlantic solo."
+    },
+    {
+      "from": "autogiro",
+      "to": "firsts-1935",
+      "why": "The pattern — a new machine, a record attempted in public — repeats in 1935."
+    },
+    {
+      "from": "purdue",
+      "to": "electra",
+      "why": "The Flying Laboratory Purdue funded is carried in the machine ring."
+    },
+    {
+      "from": "purdue",
+      "to": "hazards-letter",
+      "why": "With the aeroplane came the announcement, and the letter left behind."
+    },
+    {
+      "from": "hazards-letter",
+      "to": "putnam-letter",
+      "why": "The letter’s recipient was the husband of the marriage letter."
+    },
+    {
+      "from": "hazards-letter",
+      "to": "the-line",
+      "why": "The hazard she named arrived on the last morning, on the line."
+    },
+    {
+      "from": "last-flight",
+      "to": "books",
+      "why": "The third book completes the writing carried earlier in this ring."
+    },
+    {
+      "from": "last-flight",
+      "to": "last-stops",
+      "why": "The book ends at Lae, where the road ring ends too."
+    },
+    {
+      "from": "last-flight",
+      "to": "putnam-after",
+      "why": "The man who assembled Last Flight carried her name forward for thirteen more years."
+    },
+    {
+      "from": "putnam-after",
+      "to": "last-flight",
+      "why": "Last Flight was his first act of keeping."
+    },
+    {
+      "from": "putnam-after",
+      "to": "files-opened",
+      "why": "The government’s files joined his archive in public only in 2025."
+    },
+    {
+      "from": "noonan-sea",
+      "to": "noonan-war",
+      "why": "The sea apprenticeship led straight into the wartime Atlantic."
+    },
+    {
+      "from": "noonan-sea",
+      "to": "noonan-master",
+      "why": "Twenty-two years at sea ended in a master’s licence."
+    },
+    {
+      "from": "noonan-war",
+      "to": "noonan-master",
+      "why": "He came out of the war a master mariner in the making."
+    },
+    {
+      "from": "noonan-war",
+      "to": "noonan-shadow",
+      "why": "The fairness question this ring closes with begins with the man the war made."
+    },
+    {
+      "from": "noonan-master",
+      "to": "noonan-panam",
+      "why": "The master mariner carried the sextant into the air at Pan Am."
+    },
+    {
+      "from": "noonan-master",
+      "to": "weems-letter",
+      "why": "His mentor Weems taught the art he perfected; the 1935 letter shows the kit it used."
+    },
+    {
+      "from": "noonan-panam",
+      "to": "weems-letter",
+      "why": "His own 1935 letter to Weems describes the survey navigator’s instruments."
+    },
+    {
+      "from": "noonan-panam",
+      "to": "sole-navigator",
+      "why": "The Pacific charting is why the second attempt could fly with him alone."
+    },
+    {
+      "from": "noonan-panam",
+      "to": "noonan-method",
+      "why": "The method he practised over the Pacific is the next point’s subject."
+    },
+    {
+      "from": "weems-letter",
+      "to": "noonan-panam",
+      "why": "The letter was written from inside the Pan Am survey work."
+    },
+    {
+      "from": "weems-letter",
+      "to": "sextant-box",
+      "why": "The letter answers Gatty’s dismissal inside the sextant-box argument."
+    },
+    {
+      "from": "weems-letter",
+      "to": "noonan-method",
+      "why": "The bubble octant took the sights; the method point explains what they yielded."
+    },
+    {
+      "from": "noonan-mary",
+      "to": "eastward",
+      "why": "The marriage and the second attempt were planned in the same spring."
+    },
+    {
+      "from": "noonan-mary",
+      "to": "declared-dead",
+      "why": "The law’s ending for Noonan came in June 1938."
+    },
+    {
+      "from": "noonan-method",
+      "to": "the-line",
+      "why": "The 8:43 transmission is this method’s fingerprint, flown as designed."
+    },
+    {
+      "from": "noonan-method",
+      "to": "line-of-position",
+      "why": "The radio ring carries the fuller explanation of what a line can and cannot say."
+    },
+    {
+      "from": "noonan-method",
+      "to": "weems-letter",
+      "why": "The instruments of the method are listed in his letter to Weems."
+    },
+    {
+      "from": "sole-navigator",
+      "to": "no-morse",
+      "why": "The personnel fact and the Morse failure are the same fact seen from two ends."
+    },
+    {
+      "from": "sole-navigator",
+      "to": "first-attempt",
+      "why": "The crew plan changed because the first attempt ended at Luke Field."
+    },
+    {
+      "from": "sole-navigator",
+      "to": "noonan-panam",
+      "why": "His Pan Am record is what made a sole navigator thinkable."
+    },
+    {
+      "from": "noonan-shadow",
+      "to": "noonan-war",
+      "why": "The documented career the speculation must answer is carried in this ring."
+    },
+    {
+      "from": "noonan-shadow",
+      "to": "noonan-method",
+      "why": "His final line runs through Howland — the arithmetic was not the failure."
+    },
+    {
+      "from": "noonan-shadow",
+      "to": "two-clocks",
+      "why": "The failures the record does show were systemic: frequencies, schedules, Morse."
+    },
+    {
+      "from": "first-attempt",
+      "to": "eastward",
+      "why": "The wreck at Luke Field reversed the route and rebuilt the crew."
+    },
+    {
+      "from": "first-attempt",
+      "to": "mantz",
+      "why": "The first attempt’s professional adviser flew only its first leg."
+    },
+    {
+      "from": "first-attempt",
+      "to": "sole-navigator",
+      "why": "Manning’s departure after Luke Field made Noonan sole navigator."
+    },
+    {
+      "from": "eastward",
+      "to": "the-road",
+      "why": "The eastward road itself is the next point."
+    },
+    {
+      "from": "eastward",
+      "to": "noonan-mary",
+      "why": "Noonan married in the same spring the second attempt was planned."
+    },
+    {
+      "from": "the-road",
+      "to": "last-stops",
+      "why": "Darwin and Lae, the last two stops, close the road."
+    },
+    {
+      "from": "the-road",
+      "to": "last-flight",
+      "why": "The dispatches became the substance of Last Flight."
+    },
+    {
+      "from": "the-road",
+      "to": "eastward",
+      "why": "The road began with the quiet Oakland departure and the public one at Miami."
+    },
+    {
+      "from": "last-stops",
+      "to": "the-road",
+      "why": "The last stops complete the 22,000 miles."
+    },
+    {
+      "from": "last-stops",
+      "to": "chater",
+      "why": "Chater’s report is the ground record of these days and the last morning."
+    },
+    {
+      "from": "last-stops",
+      "to": "the-night",
+      "why": "From Lae the flight passed into the night leg toward Howland."
+    },
+    {
+      "from": "the-night",
+      "to": "first-calls",
+      "why": "The log’s rising signal strengths are the radio ring’s graph of this night."
+    },
+    {
+      "from": "the-night",
+      "to": "the-sky",
+      "why": "The sky she flew through is carried in the machine ring."
+    },
+    {
+      "from": "the-night",
+      "to": "fuel",
+      "why": "The headwinds of this night spent the fuel the arithmetic counts."
+    },
+    {
+      "from": "must-be-on-you",
+      "to": "circling",
+      "why": "Fifteen minutes later she was at strength five and circling."
+    },
+    {
+      "from": "must-be-on-you",
+      "to": "one-way",
+      "why": "She asked for help from a ship she could not hear."
+    },
+    {
+      "from": "must-be-on-you",
+      "to": "itasca-log",
+      "why": "The words stand in the log; the radio ring carries the document itself."
+    },
+    {
+      "from": "circling",
+      "to": "ran-to-deck",
+      "why": "The radio ring carries the deck run as the morning’s most haunting measurement."
+    },
+    {
+      "from": "circling",
+      "to": "minimum",
+      "why": "Two minutes later came the sentence about the minimum."
+    },
+    {
+      "from": "circling",
+      "to": "the-sky",
+      "why": "The overcast that hid the island is carried in the machine ring."
+    },
+    {
+      "from": "minimum",
+      "to": "take-a-bearing",
+      "why": "Her request and its impossibility are the radio ring’s bearing point."
+    },
+    {
+      "from": "minimum",
+      "to": "radios-carried",
+      "why": "The loop and the receiver behind the failed minimum are in the machine ring."
+    },
+    {
+      "from": "minimum",
+      "to": "frequencies",
+      "why": "The frequency mismatch had been built into the plan she filed."
+    },
+    {
+      "from": "the-line",
+      "to": "line-of-position",
+      "why": "What a line of position is — and is not — is the radio ring’s explainer."
+    },
+    {
+      "from": "the-line",
+      "to": "noonan-method",
+      "why": "The line is Noonan’s method, announced in his navigator’s own terms."
+    },
+    {
+      "from": "the-line",
+      "to": "unknowns",
+      "why": "Everything after this transmission is the open frontier."
+    },
+    {
+      "from": "smoke",
+      "to": "northwest",
+      "why": "Thompson’s search choice, made within hours, opens the search ring."
+    },
+    {
+      "from": "smoke",
+      "to": "thompson",
+      "why": "The captain who laid the smoke also wrote the report that frames the case."
+    },
+    {
+      "from": "smoke",
+      "to": "itasca-ship",
+      "why": "The ship that waited is carried in the machine ring."
+    },
+    {
+      "from": "chater",
+      "to": "last-stops",
+      "why": "Chater’s four days of care for the flight are the road’s last stops."
+    },
+    {
+      "from": "chater",
+      "to": "no-morse",
+      "why": "Chater preserves the plain statement that neither flier could read Morse."
+    },
+    {
+      "from": "chater",
+      "to": "missing-wire",
+      "why": "The Darwin radio muddle in Chater’s account is the wire story’s companion."
+    },
+    {
+      "from": "electra",
+      "to": "purdue",
+      "why": "Purdue’s funding bought the aeroplane this point describes."
+    },
+    {
+      "from": "electra",
+      "to": "fuel",
+      "why": "The tanks that filled her cabin set the last morning’s arithmetic."
+    },
+    {
+      "from": "electra",
+      "to": "what-would-settle",
+      "why": "No confirmed fragment of her has ever been found; what would settle the case begins with her."
+    },
+    {
+      "from": "howland",
+      "to": "baker",
+      "why": "Howland’s twin speck, forty miles south, is the only other land in reach."
+    },
+    {
+      "from": "howland",
+      "to": "itasca-ship",
+      "why": "The ship stationed off the speck is the next point."
+    },
+    {
+      "from": "howland",
+      "to": "the-sky",
+      "why": "Why a ten-foot island hides is the sky point’s subject."
+    },
+    {
+      "from": "baker",
+      "to": "howland",
+      "why": "Baker is Howland’s twin; the destination itself is the previous point."
+    },
+    {
+      "from": "baker",
+      "to": "overflight",
+      "why": "The 1937 overflights checked Baker with the other islands in reach."
+    },
+    {
+      "from": "baker",
+      "to": "rebuilt-radio",
+      "why": "The rebuilt-radio analysis uses Baker as one of its boundary conditions."
+    },
+    {
+      "from": "itasca-ship",
+      "to": "itasca-log",
+      "why": "The ship’s radio room kept the log the radio ring is built on."
+    },
+    {
+      "from": "itasca-ship",
+      "to": "smoke",
+      "why": "The smoke the ship laid is carried in the morning ring."
+    },
+    {
+      "from": "itasca-ship",
+      "to": "thompson",
+      "why": "Her captain’s report frames the whole radio record."
+    },
+    {
+      "from": "mantz",
+      "to": "first-attempt",
+      "why": "Mantz’s connection with the enterprise ended with the Luke Field ground loop."
+    },
+    {
+      "from": "mantz",
+      "to": "radios-carried",
+      "why": "The professional the second attempt flew without had drilled her in the Electra’s systems."
+    },
+    {
+      "from": "radios-carried",
+      "to": "missing-wire",
+      "why": "The set’s reach on the distress frequency depended on the wire that was left behind."
+    },
+    {
+      "from": "radios-carried",
+      "to": "minimum",
+      "why": "The unfamiliar receiver is part of why no minimum could be drawn."
+    },
+    {
+      "from": "radios-carried",
+      "to": "rebuilt-radio",
+      "why": "The 2020 rebuild tested this exact equipment against the log."
+    },
+    {
+      "from": "missing-wire",
+      "to": "radios-carried",
+      "why": "The wire served the transmitter this point’s neighbour describes."
+    },
+    {
+      "from": "missing-wire",
+      "to": "take-a-bearing",
+      "why": "Without the wire, the ship’s low-frequency bearings were impossible from the start."
+    },
+    {
+      "from": "missing-wire",
+      "to": "chater",
+      "why": "The ground record at Lae shows the radio troubles beginning days earlier."
+    },
+    {
+      "from": "no-morse",
+      "to": "sole-navigator",
+      "why": "The Morse gap and the sole-navigator fact are one fact from two ends."
+    },
+    {
+      "from": "no-morse",
+      "to": "two-clocks",
+      "why": "Morse was one of two connective failures; the clocks were the other."
+    },
+    {
+      "from": "no-morse",
+      "to": "one-way",
+      "why": "The morning’s one-way traffic is this failure made audible."
+    },
+    {
+      "from": "two-clocks",
+      "to": "frequencies",
+      "why": "The schedules and the frequencies were the plan’s two mismatched halves."
+    },
+    {
+      "from": "two-clocks",
+      "to": "first-calls",
+      "why": "The log’s timetable is where the slippage can be watched happening."
+    },
+    {
+      "from": "fuel",
+      "to": "the-night",
+      "why": "The headwinds that taxed the fuel blew through this night."
+    },
+    {
+      "from": "fuel",
+      "to": "crash-and-sink",
+      "why": "The fuel arithmetic is the crash-and-sink theory’s first exhibit."
+    },
+    {
+      "from": "fuel",
+      "to": "electra",
+      "why": "The capacity the arithmetic starts from is the Electra’s own."
+    },
+    {
+      "from": "the-sky",
+      "to": "howland",
+      "why": "The island the sky hid is carried two points back."
+    },
+    {
+      "from": "the-sky",
+      "to": "circling",
+      "why": "She circled at a thousand feet inside this sky, looking down."
+    },
+    {
+      "from": "the-sky",
+      "to": "smoke",
+      "why": "The smoke marker was laid into this same flattened light."
+    },
+    {
+      "from": "itasca-log",
+      "to": "bellarts",
+      "why": "The log’s keeper has his own point, next in this ring."
+    },
+    {
+      "from": "itasca-log",
+      "to": "thompson",
+      "why": "The log reached the world inside Thompson’s report."
+    },
+    {
+      "from": "itasca-log",
+      "to": "first-calls",
+      "why": "The log’s contents, hour by hour, follow in this ring."
+    },
+    {
+      "from": "bellarts",
+      "to": "itasca-log",
+      "why": "The document he kept is the previous point."
+    },
+    {
+      "from": "bellarts",
+      "to": "ran-to-deck",
+      "why": "The deck run at strength five happened on his watch."
+    },
+    {
+      "from": "bellarts",
+      "to": "log-variants",
+      "why": "The log’s surviving versions are the next-but-one point’s subject."
+    },
+    {
+      "from": "first-calls",
+      "to": "the-night",
+      "why": "The same hours are carried as narrative in the morning ring."
+    },
+    {
+      "from": "first-calls",
+      "to": "two-clocks",
+      "why": "The schedule the calls were made on is the clocks point’s subject."
+    },
+    {
+      "from": "first-calls",
+      "to": "ran-to-deck",
+      "why": "The rising strengths end at the deck run."
+    },
+    {
+      "from": "ran-to-deck",
+      "to": "circling",
+      "why": "The same transmission is carried as event in the morning ring."
+    },
+    {
+      "from": "ran-to-deck",
+      "to": "bellarts",
+      "why": "The operator’s watch was Bellarts’s."
+    },
+    {
+      "from": "ran-to-deck",
+      "to": "rebuilt-radio",
+      "why": "What strength five physically means is what the 2020 rebuild set out to measure."
+    },
+    {
+      "from": "one-way",
+      "to": "no-morse",
+      "why": "The Morse she could not read was half of this one-way street."
+    },
+    {
+      "from": "one-way",
+      "to": "must-be-on-you",
+      "why": "She broadcast her need to a ship she could not hear; the plea is in the morning ring."
+    },
+    {
+      "from": "one-way",
+      "to": "frequencies",
+      "why": "The frequencies she listened on were part of the same design failure."
+    },
+    {
+      "from": "frequencies",
+      "to": "two-clocks",
+      "why": "The frequency seam and the clock seam are the plan’s two halves."
+    },
+    {
+      "from": "frequencies",
+      "to": "one-way",
+      "why": "Listening on the wrong frequency is one road to the one-way morning."
+    },
+    {
+      "from": "frequencies",
+      "to": "the-line",
+      "why": "The final message promised a repeat on the day frequency; none is recorded."
+    },
+    {
+      "from": "take-a-bearing",
+      "to": "minimum",
+      "why": "The request itself is carried in the morning ring."
+    },
+    {
+      "from": "take-a-bearing",
+      "to": "missing-wire",
+      "why": "The ship’s finder needed the low-frequency signal the missing wire prevented."
+    },
+    {
+      "from": "take-a-bearing",
+      "to": "line-of-position",
+      "why": "A bearing was the second sight the line of position needed."
+    },
+    {
+      "from": "line-of-position",
+      "to": "noonan-method",
+      "why": "The navigator’s method point covers the same ground from the chart table."
+    },
+    {
+      "from": "line-of-position",
+      "to": "the-line",
+      "why": "The transmission that announced the line is in the morning ring."
+    },
+    {
+      "from": "line-of-position",
+      "to": "castaway",
+      "why": "Extended southeast, the line reaches the Phoenix group — the castaway theory’s first premise."
+    },
+    {
+      "from": "log-variants",
+      "to": "itasca-log",
+      "why": "The document whose versions these are opens this ring."
+    },
+    {
+      "from": "log-variants",
+      "to": "thompson",
+      "why": "One of the two tellings is the transcript inside Thompson’s report."
+    },
+    {
+      "from": "log-variants",
+      "to": "the-line",
+      "why": "The sentence whose wording varies is the last transmission."
+    },
+    {
+      "from": "after-silence",
+      "to": "panam-bearings",
+      "why": "The bearings inside these reports have their own disputed point, next in this ring."
+    },
+    {
+      "from": "after-silence",
+      "to": "catalogue-182",
+      "why": "The full catalogue of reported receptions is carried two points on."
+    },
+    {
+      "from": "after-silence",
+      "to": "overflight",
+      "why": "The Navy acted on the bearings: the Colorado’s planes went to the Phoenix group."
+    },
+    {
+      "from": "panam-bearings",
+      "to": "after-silence",
+      "why": "The bearings are one strand of the post-silence reports."
+    },
+    {
+      "from": "panam-bearings",
+      "to": "catalogue-182",
+      "why": "The bearings analysis is a companion to the 182-signal catalogue."
+    },
+    {
+      "from": "panam-bearings",
+      "to": "castaway",
+      "why": "The bearings are the castaway theory’s strongest radio exhibit."
+    },
+    {
+      "from": "panam-bearings",
+      "to": "crash-and-sink",
+      "why": "The crash-and-sink theory must answer them: its answer is that none is proven hers."
+    },
+    {
+      "from": "betty",
+      "to": "catalogue-182",
+      "why": "Betty’s notebook is the most famous single entry in the catalogue’s territory."
+    },
+    {
+      "from": "betty",
+      "to": "castaway",
+      "why": "TIGHAR reads the notebook as a castaway’s transmissions overheard."
+    },
+    {
+      "from": "catalogue-182",
+      "to": "panam-bearings",
+      "why": "The bearings drawn from the catalogue’s signals are the previous point."
+    },
+    {
+      "from": "catalogue-182",
+      "to": "betty",
+      "why": "The notebook is the catalogue’s most argued single case."
+    },
+    {
+      "from": "catalogue-182",
+      "to": "after-silence",
+      "why": "The catalogue is the modern form of the 1937 post-silence reports."
+    },
+    {
+      "from": "rebuilt-radio",
+      "to": "ran-to-deck",
+      "why": "The rebuild set out to measure the strength-five call."
+    },
+    {
+      "from": "rebuilt-radio",
+      "to": "deep-search",
+      "why": "The analysis aims the deep search’s next expedition."
+    },
+    {
+      "from": "rebuilt-radio",
+      "to": "baker",
+      "why": "The reconstruction uses Baker Island as one of its boundary conditions."
+    },
+    {
+      "from": "thompson",
+      "to": "itasca-log",
+      "why": "Every document in this ring passed across his desk, the log first."
+    },
+    {
+      "from": "thompson",
+      "to": "log-variants",
+      "why": "His report carries one of the log’s two tellings."
+    },
+    {
+      "from": "thompson",
+      "to": "northwest",
+      "why": "His first search decision is the search ring’s opening argument."
+    },
+    {
+      "from": "declared-lost",
+      "to": "great-search",
+      "why": "The sixteen days of searching are the next points in this ring."
+    },
+    {
+      "from": "declared-lost",
+      "to": "official-verdict",
+      "why": "The declaration and the verdict arrived together in July 1937."
+    },
+    {
+      "from": "declared-lost",
+      "to": "declared-dead",
+      "why": "The legal deaths followed separately, in 1938 and 1939."
+    },
+    {
+      "from": "northwest",
+      "to": "thompson",
+      "why": "The reasoning was Thompson’s; his report is in the radio ring."
+    },
+    {
+      "from": "northwest",
+      "to": "smoke",
+      "why": "The decision followed within hours of the smoke and the silence."
+    },
+    {
+      "from": "northwest",
+      "to": "deep-search",
+      "why": "The north-western water is where the deep sonar fleets have worked."
+    },
+    {
+      "from": "great-search",
+      "to": "declared-lost",
+      "why": "The search’s end is the declaration point that opens this ring."
+    },
+    {
+      "from": "great-search",
+      "to": "overflight",
+      "why": "The search’s island half — the Colorado’s overflights — is the next point."
+    },
+    {
+      "from": "great-search",
+      "to": "koshu",
+      "why": "Japan’s two ships searched their own sector of the same ocean."
+    },
+    {
+      "from": "overflight",
+      "to": "castaway",
+      "why": "The habitation sentence is the castaway theory’s seed document."
+    },
+    {
+      "from": "overflight",
+      "to": "panam-bearings",
+      "why": "The overflight was the Navy acting on the Pan Am bearings."
+    },
+    {
+      "from": "overflight",
+      "to": "baker",
+      "why": "Baker was among the specks the overflights examined."
+    },
+    {
+      "from": "overflight",
+      "to": "island-traffic",
+      "why": "What “habitation” could have meant on Gardner is checked against the island’s traffic."
+    },
+    {
+      "from": "koshu",
+      "to": "great-search",
+      "why": "The Koshu’s sector lay alongside the American armada’s."
+    },
+    {
+      "from": "koshu",
+      "to": "saipan",
+      "why": "The Koshu’s crew, interviewed in the 1980s, answer the capture theory directly."
+    },
+    {
+      "from": "official-verdict",
+      "to": "crash-and-sink",
+      "why": "The verdict restated as a theory, with its evidence and weakness weighed, is in the theories ring."
+    },
+    {
+      "from": "official-verdict",
+      "to": "great-search",
+      "why": "The verdict rests partly on the great search’s emptiness."
+    },
+    {
+      "from": "official-verdict",
+      "to": "files-opened",
+      "why": "The 2025–26 releases left the verdict exactly where it stood."
+    },
+    {
+      "from": "declared-dead",
+      "to": "noonan-mary",
+      "why": "Noonan’s widow had been married to him for fifteen months."
+    },
+    {
+      "from": "declared-dead",
+      "to": "declared-lost",
+      "why": "The declarations followed the search’s end by one and two years."
+    },
+    {
+      "from": "norwich-city",
+      "to": "bones",
+      "why": "The 1940 find must first be read against this wreck’s dead."
+    },
+    {
+      "from": "norwich-city",
+      "to": "bones-reargued",
+      "why": "Spading’s crewman argument and Jantz’s rejection meet in the re-argued point."
+    },
+    {
+      "from": "norwich-city",
+      "to": "ballard",
+      "why": "Ballard’s team mapped the Norwich City debris field in 2019."
+    },
+    {
+      "from": "norwich-city",
+      "to": "island-traffic",
+      "why": "The wreck is the first entry in the island’s documented traffic."
+    },
+    {
+      "from": "island-traffic",
+      "to": "norwich-city",
+      "why": "The list’s first wreck is the previous point."
+    },
+    {
+      "from": "island-traffic",
+      "to": "artifacts",
+      "why": "The artifact bundle is weighed against this list, item by item."
+    },
+    {
+      "from": "island-traffic",
+      "to": "sextant-box",
+      "why": "The Bushnell survey’s week ashore is the sextant box’s rival provenance."
+    },
+    {
+      "from": "island-traffic",
+      "to": "loran",
+      "why": "The LORAN station is the list’s most productive American layer."
+    },
+    {
+      "from": "bones",
+      "to": "bones-papers",
+      "why": "The file that preserved the find is the next point."
+    },
+    {
+      "from": "bones",
+      "to": "hoodless",
+      "why": "The Fiji examination that closed the file in 1941 follows."
+    },
+    {
+      "from": "bones",
+      "to": "norwich-city",
+      "why": "The colonial officers weighed the Norwich City’s dead from the first telegram."
+    },
+    {
+      "from": "bones",
+      "to": "seven-site",
+      "why": "The tree’s clearing is the Seven Site, excavated in our own time."
+    },
+    {
+      "from": "bones",
+      "to": "dogs",
+      "why": "The forensic dogs were worked at this tree in 2017."
+    },
+    {
+      "from": "bones-papers",
+      "to": "bones",
+      "why": "The find the file documents is the previous point."
+    },
+    {
+      "from": "bones-papers",
+      "to": "hoodless",
+      "why": "The measurements the file preserved are Hoodless’s."
+    },
+    {
+      "from": "bones-papers",
+      "to": "bones-reargued",
+      "why": "The 1998 re-argument was built from this file’s numbers."
+    },
+    {
+      "from": "bones-papers",
+      "to": "loran",
+      "why": "The story’s survival outside the archive ran through a LORAN coastguardsman."
+    },
+    {
+      "from": "hoodless",
+      "to": "bones",
+      "why": "The bones he measured are the find two points back."
+    },
+    {
+      "from": "hoodless",
+      "to": "bones-papers",
+      "why": "His report survives because the file survived."
+    },
+    {
+      "from": "hoodless",
+      "to": "bones-reargued",
+      "why": "The re-argument over his seven numbers is the next point."
+    },
+    {
+      "from": "bones-reargued",
+      "to": "hoodless",
+      "why": "The measurements under argument are Hoodless’s seven."
+    },
+    {
+      "from": "bones-reargued",
+      "to": "norwich-city",
+      "why": "The Norwich City crewman is the alternative Jantz weighed and rejected."
+    },
+    {
+      "from": "bones-reargued",
+      "to": "what-would-settle",
+      "why": "Only DNA against a family reference could end this argument; the bones for it are lost."
+    },
+    {
+      "from": "sextant-box",
+      "to": "weems-letter",
+      "why": "Noonan’s letter establishes that the box fits his trade; the numbers establish the rival provenance."
+    },
+    {
+      "from": "sextant-box",
+      "to": "island-traffic",
+      "why": "The Bushnell’s week ashore is in the island’s traffic list."
+    },
+    {
+      "from": "sextant-box",
+      "to": "bones",
+      "why": "The box was found beside the bones."
+    },
+    {
+      "from": "artifacts",
+      "to": "aluminum-sheet",
+      "why": "The bundle’s most-argued single item has its own point, next in this ring."
+    },
+    {
+      "from": "artifacts",
+      "to": "island-traffic",
+      "why": "Every item is checked against the island’s documented traffic."
+    },
+    {
+      "from": "artifacts",
+      "to": "castaway",
+      "why": "The bundle is the castaway theory’s material exhibit."
+    },
+    {
+      "from": "aluminum-sheet",
+      "to": "artifacts",
+      "why": "The sheet is the bundle’s headline item."
+    },
+    {
+      "from": "aluminum-sheet",
+      "to": "electra",
+      "why": "The patch it is matched to was fitted to this aeroplane in Miami."
+    },
+    {
+      "from": "aluminum-sheet",
+      "to": "first-attempt",
+      "why": "The patch existed because of the Luke Field wreck and the rebuild."
+    },
+    {
+      "from": "seven-site",
+      "to": "bones",
+      "why": "The site is the bones’ clearing."
+    },
+    {
+      "from": "seven-site",
+      "to": "dogs",
+      "why": "The dogs were worked here in 2017."
+    },
+    {
+      "from": "seven-site",
+      "to": "artifacts",
+      "why": "The scatter found here is the artifact bundle."
+    },
+    {
+      "from": "seven-site",
+      "to": "island-traffic",
+      "why": "The rival occupants are the traffic list’s entries."
+    },
+    {
+      "from": "dogs",
+      "to": "bones",
+      "why": "The dogs were worked where the bones were found."
+    },
+    {
+      "from": "dogs",
+      "to": "seven-site",
+      "why": "The alert came at the ren tree in the Seven Site."
+    },
+    {
+      "from": "loran",
+      "to": "bones-papers",
+      "why": "Kilts’s retelling is how the bones story survived outside the archive."
+    },
+    {
+      "from": "loran",
+      "to": "island-traffic",
+      "why": "The station is the traffic list’s most productive layer."
+    },
+    {
+      "from": "loran",
+      "to": "artifacts",
+      "why": "Settler-made boxes inlaid with aircraft aluminium are this station’s souvenir trade."
+    },
+    {
+      "from": "ballard",
+      "to": "castaway",
+      "why": "The reef search was the castaway theory submitting to measurement."
+    },
+    {
+      "from": "ballard",
+      "to": "norwich-city",
+      "why": "The debris field Ballard mapped was the Norwich City’s."
+    },
+    {
+      "from": "ballard",
+      "to": "deep-search",
+      "why": "Ballard at the reef and Nauticos in the deep are the two theories’ twin tests."
+    },
+    {
+      "from": "island-today",
+      "to": "seven-site",
+      "why": "The clearing waits between expeditions."
+    },
+    {
+      "from": "island-today",
+      "to": "taraia",
+      "why": "The 2026 expedition is the latest of the voyages this point describes."
+    },
+    {
+      "from": "island-today",
+      "to": "memorial",
+      "why": "The island is one of the two places her name is kept by geography; the other is Howland."
+    },
+    {
+      "from": "crash-and-sink",
+      "to": "official-verdict",
+      "why": "The theory in its official form is in the search ring."
+    },
+    {
+      "from": "crash-and-sink",
+      "to": "fuel",
+      "why": "Its first exhibit is the fuel arithmetic."
+    },
+    {
+      "from": "crash-and-sink",
+      "to": "deep-search",
+      "why": "Its test is the deep sonar’s silence so far."
+    },
+    {
+      "from": "crash-and-sink",
+      "to": "panam-bearings",
+      "why": "The bearings are the exhibit it must answer."
+    },
+    {
+      "from": "castaway",
+      "to": "line-of-position",
+      "why": "The theory begins where the line runs: southeast, to the Phoenix group."
+    },
+    {
+      "from": "castaway",
+      "to": "bones",
+      "why": "Its central physical exhibit is the 1940 find."
+    },
+    {
+      "from": "castaway",
+      "to": "ballard",
+      "why": "Its reef test came back empty in 2019."
+    },
+    {
+      "from": "castaway",
+      "to": "taraia",
+      "why": "Its lagoon test came back trees in 2026."
+    },
+    {
+      "from": "saipan",
+      "to": "koshu",
+      "why": "The Koshu’s search and logs are carried in the search ring."
+    },
+    {
+      "from": "saipan",
+      "to": "the-photograph",
+      "why": "The theory’s one photographic exhibit collapsed in 2017."
+    },
+    {
+      "from": "saipan",
+      "to": "spy-mission",
+      "why": "The capture story and the spy story grew up together; the archive answers both."
+    },
+    {
+      "from": "the-photograph",
+      "to": "saipan",
+      "why": "The photograph was the Saipan theory’s flagship exhibit."
+    },
+    {
+      "from": "the-photograph",
+      "to": "files-opened",
+      "why": "The episode is the standard the 2025 file releases were measured against — and met differently."
+    },
+    {
+      "from": "spy-mission",
+      "to": "files-opened",
+      "why": "The releases that answer the theory are carried in the long search ring."
+    },
+    {
+      "from": "spy-mission",
+      "to": "saipan",
+      "why": "The spy story and the capture story share a root system."
+    },
+    {
+      "from": "bolam",
+      "to": "the-photograph",
+      "why": "The two refuted claims are this ring’s pair of object lessons."
+    },
+    {
+      "from": "bolam",
+      "to": "unknowns",
+      "why": "Bolam’s case shows a claim the record could close; the unknowns are the ones it cannot."
+    },
+    {
+      "from": "new-britain",
+      "to": "the-road",
+      "why": "New Britain lies far west of the road this ring’s flight actually flew."
+    },
+    {
+      "from": "new-britain",
+      "to": "unknowns",
+      "why": "The claim stands in the inventory of the unverified."
+    },
+    {
+      "from": "deep-search",
+      "to": "northwest",
+      "why": "The sector searched is the one Thompson chose first, extended downward."
+    },
+    {
+      "from": "deep-search",
+      "to": "rebuilt-radio",
+      "why": "The 2020 analysis retargeted the search."
+    },
+    {
+      "from": "deep-search",
+      "to": "crash-and-sink",
+      "why": "The silence is the theory’s open account."
+    },
+    {
+      "from": "deep-search",
+      "to": "search-standing",
+      "why": "The fundraising state of the search is in this ring’s closing point."
+    },
+    {
+      "from": "the-rock",
+      "to": "taraia",
+      "why": "The rock and the trees are the modern search’s twin episodes."
+    },
+    {
+      "from": "the-rock",
+      "to": "crash-and-sink",
+      "why": "The sonar target was announced inside the crash-and-sink theory’s ocean."
+    },
+    {
+      "from": "files-opened",
+      "to": "spy-mission",
+      "why": "The CIA review is the spy theory’s documentary answer."
+    },
+    {
+      "from": "files-opened",
+      "to": "official-verdict",
+      "why": "The releases left the 1937 verdict untouched."
+    },
+    {
+      "from": "files-opened",
+      "to": "putnam-after",
+      "why": "The government’s archive joined Putnam’s in public eighty-eight years on."
+    },
+    {
+      "from": "taraia",
+      "to": "castaway",
+      "why": "The expedition sailed inside the castaway theory’s frame and reported against its own hope."
+    },
+    {
+      "from": "taraia",
+      "to": "the-rock",
+      "why": "Taraia and the rock are the same lesson, learned twice in two years."
+    },
+    {
+      "from": "taraia",
+      "to": "island-today",
+      "why": "The voyage the point describes is the island’s present tense."
+    },
+    {
+      "from": "search-standing",
+      "to": "deep-search",
+      "why": "The Howland front of the standing search."
+    },
+    {
+      "from": "search-standing",
+      "to": "taraia",
+      "why": "The Nikumaroro front, after its 2026 test."
+    },
+    {
+      "from": "search-standing",
+      "to": "files-opened",
+      "why": "The archive front, now complete."
+    },
+    {
+      "from": "search-standing",
+      "to": "still-open",
+      "why": "Why the institution endures is the frontier ring’s subject."
+    },
+    {
+      "from": "unknowns",
+      "to": "what-would-settle",
+      "why": "What would close the inventory is the next point."
+    },
+    {
+      "from": "unknowns",
+      "to": "the-line",
+      "why": "The inventory begins where the log ends: 8:43 a.m."
+    },
+    {
+      "from": "unknowns",
+      "to": "bolam",
+      "why": "One claim in this case was documented down; the unknowns are those that cannot be."
+    },
+    {
+      "from": "what-would-settle",
+      "to": "electra",
+      "why": "The wreck that would settle it is this aeroplane."
+    },
+    {
+      "from": "what-would-settle",
+      "to": "bones-reargued",
+      "why": "The DNA test is the one the bones argument has always needed."
+    },
+    {
+      "from": "what-would-settle",
+      "to": "unknowns",
+      "why": "The inventory this point answers is the previous one."
+    },
+    {
+      "from": "still-open",
+      "to": "unknowns",
+      "why": "The itemised ignorance is the ring’s first point."
+    },
+    {
+      "from": "still-open",
+      "to": "crash-and-sink",
+      "why": "One standing ending, and what it must wave away."
+    },
+    {
+      "from": "still-open",
+      "to": "castaway",
+      "why": "The other standing ending, and what it must wave away."
+    },
+    {
+      "from": "still-open",
+      "to": "search-standing",
+      "why": "The institution the openness sustains is the long search’s closing point."
+    },
+    {
+      "from": "memorial",
+      "to": "ninety-nines",
+      "why": "The living institution is carried in the aviator ring."
+    },
+    {
+      "from": "memorial",
+      "to": "howland",
+      "why": "The light stands on the island she never saw."
+    },
+    {
+      "from": "memorial",
+      "to": "the-line",
+      "why": "The line the memorial closes on is the last transmission."
+    },
+    {
+      "from": "core",
+      "to": "solo-atlantic",
+      "why": "The core claim begins with the aviator: the Atlantic flown alone, the fame earned in full."
+    },
+    {
+      "from": "core",
+      "to": "noonan-panam",
+      "why": "The navigator as the Pacific’s pathfinder: he charted the routes he vanished over."
+    },
+    {
+      "from": "core",
+      "to": "the-road",
+      "why": "Twenty-two thousand miles of the road, flown and filed, before the Pacific."
+    },
+    {
+      "from": "core",
+      "to": "the-line",
+      "why": "The last confirmed words: a line of position, not a place."
+    },
+    {
+      "from": "core",
+      "to": "missing-wire",
+      "why": "The missing 250 feet: the plan’s quietest failure, and the machine ring’s hinge."
+    },
+    {
+      "from": "core",
+      "to": "itasca-log",
+      "why": "The primary document: a pencil log that stops at 8:43 a.m."
+    },
+    {
+      "from": "core",
+      "to": "great-search",
+      "why": "The largest search in American history to that day found nothing at all."
+    },
+    {
+      "from": "core",
+      "to": "bones",
+      "why": "The single physical discovery at the centre of the modern case."
+    },
+    {
+      "from": "core",
+      "to": "crash-and-sink",
+      "why": "The official theory: the fewest additions to the record, and no wreck to show."
+    },
+    {
+      "from": "core",
+      "to": "taraia",
+      "why": "The newest test of the island, answered by the claimants themselves in 2026."
+    },
+    {
+      "from": "core",
+      "to": "unknowns",
+      "why": "The frontier: the inventory of what the record does not hold, stated plainly."
+    }
+  ],
+  "genesis_sha256": "4cb5efd566f1a59b2cc8491da3bb0f5395a5531608d1593b72d70dc9212be29c",
+  "patches": []
+}
