@@ -1,0 +1,2986 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "3f3938c1-2001-42f8-a200-19f97dc08d7d",
+  "title": "Sodder Children",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "parent": "SBF 1.0 parent: “THE SODDER CHILDREN CASE BRAIN” — the Elsewhere book sodder-brain.html in the live repository VeritasO/mystery-brains, whose embedded brain is identical, point for point, with the standalone sodder.case.brain (both fetched live from GitHub at build time; the local tree is stale and was not used). This 2.0 genesis is minted from it, restructured from 7 rings / 74 memories into 9 rings, and refreshed against the record through December 2026.",
+    "sources": [
+      "The SBF 1.0 parent book (above), itself built from the contemporary record and the family’s accounts as preserved in the standard retellings",
+      "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+      "Stacy Horn, “Mystery of Missing Children Haunts W.Va. Town,” National Public Radio (2005), and her contemporaneous notes",
+      "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), citing Abbott, Horn, the Charleston Gazette-Mail and the FBI correspondence the family kept — used as corroboration, never as sole carrier",
+      "West Virginia death certificates for the five children (issued 30 December 1945), as reported in the 2026 record-checking at mysterypage.org — the certificates’ names, ages and stated cause",
+      "Report of Marshall T. Newman, Smithsonian Institution (September 1949), as quoted in the case record",
+      "Crime Junkie, “Update: The Sodder Children” (7 September 2026), carrying Miranda Weeks’s two years of archival research; Smithsonian Magazine’s update of 30 November 2026; A&E, “Did 5 Sodder Children Actually Die in a 1945 Christmas Fire, or Were They Taken?” (23 December 2026)",
+      "The forensic and cremation record on burned bone (thermal decomposition of hydroxyapatite; crematorium practice), as summarised in standard references retrieved December 2026"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the case. The documented record — the family, the night’s timeline as testified, the official acts, the searches — is filed settled; family testimony is labelled testimony and filed at its strength; disputed readings are filed contested with the counter-reading in the same point or its wired pair; theories are labelled theories and accuse no one — every candidacy and organisation named in the literature is carried as allegation with the record’s answer (no charge was ever brought against anyone in connection with the fire). Unknowns are filed as open lacunae. The five children are carried as people first, and their parents’ grief plainly, never sensationalised. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "eCsMj44Bfpuenwtz03Tp3qpaX3xZvVesVU+J9ZCJylSkWsBh2HwaTGduEnBGkNFvmobK42u8wKuXs/DE3xAxCg=="
+  },
+  "preamble": "A sphere brain on the disappearance of the Sodder children: George and Jennie Sodder and their ten children first — the Italian immigrants who built a respected life outside Fayetteville, West Virginia — then the night of Christmas Eve 1945, told as the record testifies it: the wrong-number call at half past midnight, the thud on the roof, the smoke, the stairs already burning, and a father in a dark yard defeated by a missing ladder, two dead trucks and a frozen barrel; the official finding of faulty wiring and the family’s objections, item by item; the five who vanished — Maurice, Martha Lee, Louis, Jennie Irene and Betty Dolly — named and held one by one; the bones question, with the cremation science and the Smithsonian’s “very strange” beside the empty ashes; the sightings and letters across forty years, none verified and none disproved; the theories, each labelled a theory and accusing no one; the billboard on Route 16 that asked a highway for thirty-seven years; and the question as the fifth generation of the family still asks it. The official ruling that the five died in the fire and the family’s belief that they were taken stand side by side, each labelled for what it is.",
+  "core": {
+    "id": "core",
+    "title": "THE CASE — one breath",
+    "text": "On Christmas Eve 1945, in a timber house two miles north of Fayetteville, West Virginia, George and Jennie Sodder went to bed with nine of their ten children at home — the tenth, Joe, away in the military. The little ones had stayed up late with new toys. At half past midnight came a wrong-number call; at one, a thud on the roof; at half past one, Jennie woke to smoke, and the staircase to the children’s floor was already burning. George, Jennie and four of the children got out. The other five — Maurice, fourteen; Martha Lee, twelve; Louis, nine; Jennie Irene, eight; Betty Dolly, five — were never seen again, and when the ashes were sifted, no trace of them was found: no bone, no tooth, nothing. Within the week an inquest blamed faulty wiring and the state issued death certificates. The family spent the rest of their lives — a dig, a Smithsonian report that called the empty ashes very strange, detectives, a billboard on Route 16, a photograph in the mail twenty-two years later — refusing to let the question close. George died in 1969 still asking; Jennie in 1989; Sylvia, the youngest, carried it to 2021; her descendants carry it still. It has never closed. This brain holds the record: the family, the night, the fire, the five, the bones, the sightings, the theories labelled as theories, and the search."
+  },
+  "rings": [
+    {
+      "id": "family",
+      "name": "THE FAMILY"
+    },
+    {
+      "id": "night",
+      "name": "THE NIGHT"
+    },
+    {
+      "id": "fire",
+      "name": "THE FIRE"
+    },
+    {
+      "id": "five",
+      "name": "THE MISSING FIVE"
+    },
+    {
+      "id": "bones",
+      "name": "THE BONES QUESTION"
+    },
+    {
+      "id": "sightings",
+      "name": "THE SIGHTINGS"
+    },
+    {
+      "id": "theories",
+      "name": "THE THEORIES"
+    },
+    {
+      "id": "search",
+      "name": "THE SEARCH"
+    },
+    {
+      "id": "open",
+      "name": "THE OPEN QUESTIONS"
+    }
+  ],
+  "memories": [
+    {
+      "id": "george",
+      "ring": "family",
+      "title": "George Sodder — the father",
+      "text": "George Sodder was born Giorgio Soddu in Tula, Sardinia, in 1895, and came to the United States in 1908, a boy of thirteen, with an older brother who went back home as soon as the two had cleared customs. For the rest of his life George would not say much about why he had left. He worked on the Pennsylvania railroads, then as a driver in Smithers, West Virginia, then built his own trucking company — fill dirt first, then coal — and became, in one local official’s words, head of “one of the most respected middle-class families around.” He was also a man of strong opinions, plainly expressed, and his strident opposition to Mussolini had made him arguments in Fayetteville’s Italian immigrant community. Everything the family did after the fire — the digging, the billboard, the decades of questions — began with George’s refusal to accept the first answer he was given.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "jennie",
+      "ring": "family",
+      "title": "Jennie Sodder — the mother",
+      "text": "Jennie Sodder, née Cipriani, was a storekeeper’s daughter from Smithers who had emigrated from Italy in her own childhood; she married George in 1922. She is the night’s chief witness: it was Jennie who took the strange telephone call, Jennie who heard the sound on the roof, Jennie who woke to smoke and raised the house. Afterwards she became the search’s keeper in its quiet forms — the garden she tended on the filled site for the rest of her life, the black she wore in mourning from the fire until her death, and the envelope she opened in 1967 that held a stranger’s photograph of a young man she believed was her son. The record gives her fewer public words than George. It gives her the night, and the keeping.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "italy",
+      "ring": "family",
+      "title": "From Italy to West Virginia",
+      "text": "Both Sodders were Italian immigrants — George from Sardinia, Jennie from an Italian childhood carried to Smithers — and the family they raised stood in a Fayetteville that itself held a large Italian immigrant population. The roots matter to this case for exactly one reason, and this brain keeps it in its place: decades of theorising would reach back across the Atlantic, to George’s outspoken contempt for Mussolini and the fascists, to explain what happened on Christmas Eve. That reach is theory, filed on the theories ring and labelled. What is record is simpler: two immigrants who crossed an ocean as children, married in West Virginia in 1922, had the first of ten children in 1923, and built a respected life two miles north of Fayetteville.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "marriage",
+      "ring": "family",
+      "title": "Married 1922 — the life they built",
+      "text": "George and Jennie married in 1922 and settled outside Fayetteville, in a two-storey timber-frame house two miles north of town, on the road that is now State Route 16. Their first child came in 1923; ten followed in all, the last, Sylvia, in 1942. George’s business prospered — hauling fill dirt to construction sites, then coal from the region’s mines — and the family’s standing rose with it. It is worth holding the plain shape of this before the night arrives: twenty-two years of marriage, ten children, a house, a business, a name in the town. The fire did not fall on a marginal household. It fell on a family at the height of everything it had built.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "house",
+      "ring": "family",
+      "title": "The house — two miles north of town",
+      "text": "The Sodder home was a two-storey timber-frame house standing two miles north of Fayetteville. George’s business office was on the ground floor — the room where the fire would be found, around the telephone line and the fuse box. The children slept upstairs; the five who vanished slept in the upstairs rooms, and the staircase was their road down. The house burned so completely that by morning it had collapsed into its own basement — the totality of that destruction is itself one of the case’s contested facts, argued over ever since by everyone who has weighed what the ashes did and did not hold. The family never rebuilt on the site. What stands there in this brain is the house as the record gives it: office below, children above, and one staircase between them and the night.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "business",
+      "ring": "family",
+      "title": "The trucking business",
+      "text": "George’s company hauled fill dirt and coal around Fayetteville, and its trucks stood beside the house every night — the same two trucks George would try, and fail, to start while the house burned. The business had made the family comfortable and George a man of standing; it had also made him a man with an office in his house, a telephone line to it, and regular dealings with drivers, job-seekers and strangers. Two of the night’s visitors in the months before — a man seeking work who warned about fuse boxes, and the insurance salesman sent by George’s former employer — came to the house through the ordinary doors of business. The theories ring returns to both. Here the business stands as what it was: the family’s livelihood, parked beside its home.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "ten-children",
+      "ring": "family",
+      "title": "Ten children",
+      "text": "Ten children: Joe, John, Marion, George Jr., Maurice, Martha, Louis, Jennie, Betty and Sylvia — born between 1923 and 1942. On Christmas Eve 1945 nine of them were home; Joe, the second-oldest son, was away in the military. Of the nine in the house, four got out — Marion, John, George Jr. and little Sylvia. Five did not, and no trace of them was ever found. The rest of this brain is the space between those numbers: four saved, five gone, and two parents who spent the remainder of their lives refusing to let the second number be the end of the story. The five are held one by one on their own ring, because the case begins with who they were.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "joe",
+      "ring": "family",
+      "title": "Joe — the son who was away",
+      "text": "One of the ten was not in the house that night, and the roster is incomplete without him. Joe, the second-oldest son, twenty-one in 1945, had left home to serve in the military during the war and was still away at Christmas — by a descendant’s account given in 2026, in North Carolina awaiting discharge. The house the fire took held nine children, not ten: four who escaped, five who did not. Of Joe himself the record preserves little — no account of that night from him, no large place in the search’s long story as the retellings kept it. This brain names him because the family’s count demands it, and leaves the quiet around him as it found it: the tenth child, absent from the night that defined his family.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Crime Junkie, “Update: The Sodder Children” (7 September 2026), carrying Miranda Weeks’s family research"
+      ]
+    },
+    {
+      "id": "marion",
+      "ring": "family",
+      "title": "Marion — the eldest daughter",
+      "text": "Marion, the eldest daughter — nineteen by the standard account — worked at a dime store in downtown Fayetteville. On Christmas Eve she surprised her younger brothers and sisters with new toys she had bought them, the gifts that persuaded the little ones to beg for a later bedtime. She fell asleep on the living-room couch that night, one reason she, of the older children, was downstairs when the fire was found; in the escape she grabbed Sylvia and ran. It was Marion who ran to a neighbour’s house to telephone the fire department when the family’s own line would not serve. Her account of the evening, like her parents’, never changed in all the years she was asked for it.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "john",
+      "ring": "family",
+      "title": "John — the eldest son at home",
+      "text": "John, twenty-two, was the eldest son in the house that night; he had spent Christmas Eve day working with his father and his brother George Jr., and was asleep when the fire came. In the escape he said for years that he had called up the stairs to the children above — in some tellings, that he had tried physically to wake them — and in later years he held the memory less certainly. After George’s death, John was the one surviving child who would not carry the search: except to say that the family should accept what happened and move on with their lives, he never talked about the night again. Both halves of that stand in this brain — the boy who shouted up a burning stairwell, and the man who chose silence — because the record holds both, and they are the same person.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "george-jr",
+      "ring": "family",
+      "title": "George Jr. — sixteen",
+      "text": "George Jr., sixteen, had worked Christmas Eve day with his father and John and was asleep early, like them. He got out with his parents and stood with his father in the yard through the night’s failed rescues — the window, the ladder that was not there, the trucks that would not start. The record keeps him mostly at his father’s shoulder, which is where a sixteen-year-old would have been. His later place in the search is quieter than Marion’s or Sylvia’s; the family’s public keeping fell to others. He stands here as the record holds him: a working son of the business, one of the four who got out.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "sylvia",
+      "ring": "family",
+      "title": "Sylvia — the youngest",
+      "text": "Sylvia, born in 1942, was the baby of the family — two years old in her parents’ telling, three in the standard account’s arithmetic, and this brain carries the variance rather than choosing. She slept that night in her parents’ room, went to bed with her mother, and was carried out of the fire — by Jennie in the family’s first telling, grabbed by Marion in the escape in another; the record holds both hands. She grew up in the shadow of the billboard and the search, the last of the children to leave home, and became in time the search’s last keeper: “I experienced their grief for a long time,” she told the Charleston Gazette-Mail in 2013. She believed all her life that her five siblings had survived the fire. Her own point on the search ring carries her to 2021.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Charleston Gazette-Mail reporting, as carried in the case record"
+      ]
+    },
+    {
+      "id": "christmas-eve",
+      "ring": "night",
+      "title": "Christmas Eve at the Sodder house",
+      "text": "The Sodder home was full on Christmas Eve 1945: George and Jennie and nine of their ten children. Marion came from the dime store with toys for the younger ones; the children were so excited that they asked to stay up past their usual bedtime, and at ten o’clock Jennie said they could — as long as Maurice and Louis, the two oldest boys still awake, remembered to put the cows in and feed the chickens before they went to bed themselves. George, John and George Jr., tired from a day’s work, were already asleep. Jennie took Sylvia up to bed. It was, by every account the family ever gave, an ordinary, happy night — and its ordinariness is part of the record, because nothing in it warned anyone.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "stay-up",
+      "ring": "night",
+      "title": "The children stay up late",
+      "text": "The five who vanished were the children who stayed up. Maurice, fourteen, and Louis, nine, were the boys charged with the cows and the chickens; Martha, Jennie and Betty stayed up with them among the new toys. When Jennie came down at half past midnight to answer the telephone, she noticed the lights still on and the curtains not drawn — the two things the children normally attended to when they stayed up later than their parents — and Marion asleep on the couch. She assumed the others had gone up to their bedrooms, closed the curtains, turned out the lights, and went back to bed. That assumption, made in a dark house by a tired mother, is the last ordinary act of the night. Where the five actually were at half past midnight, no one alive has ever said.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "the-call",
+      "ring": "night",
+      "title": "The call at half past midnight",
+      "text": "At half past midnight the telephone rang, and Jennie woke and answered it. The caller was a woman whose voice she did not recognise, asking for a name she was not familiar with, with laughter and the clink of glasses behind her; Jennie remembered the woman’s “weird laugh.” She told the caller she had the wrong number and hung up. The call stood in the family’s telling for decades as the night’s first strange note, and some accounts have tried to connect it to the fire. Investigators later located the woman who made it, and she confirmed it had been a wrong number on her part. This brain files the call as Jennie testified it, and its answer beside it: a wrong number, traced and confirmed — strange only because of what followed.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "roof-sound",
+      "ring": "night",
+      "title": "The sound on the roof",
+      "text": "At one in the morning Jennie woke again, to the sound of an object hitting the house’s roof with a loud bang, and then a rolling noise. She listened, heard nothing more, and went back to sleep. Half an hour later she woke to the smell of smoke. The sound on the roof became one of the case’s fixed points. George later connected it to a green object Sylvia found in the brush the following spring, and the family came to claim the fire had started on the roof. The sound itself stands in Jennie’s testimony; everything built on it is interpretation, and this brain files it as such — the thud and the rolling are record; the thrown thing is a claim.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "smoke",
+      "ring": "night",
+      "title": "Smoke in the house",
+      "text": "At half past one, Jennie woke to smoke. She found the room George used for his office on fire — the flames around the telephone line and the fuse box, in the standard account’s placing. She woke George, who ran outside to try to fight the fire; she woke Marion, who grabbed Sylvia and ran; Jennie went to the bottom of the stairs and yelled up to the children. There was no answer she could hear, and the stairway itself was already aflame. The fire’s first prize was the staircase — the only road between the parents and the five children upstairs — and by the time anyone stood at its foot, it was nearly impassable. Everything after this point in the night is rescue attempted from outside a burning house.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "escape",
+      "ring": "night",
+      "title": "Six get out",
+      "text": "George, Jennie, Marion, John, George Jr. and Sylvia escaped the burning house — six people, of the eleven who had been in it. They yelled to the children upstairs and heard no response; they could not go up, because the stairs were burning. No one outside the house that night reported seeing the five come out. What the six did next fills the rest of this ring: a father barefoot in a December yard, breaking a window, hunting for a ladder that was not there, climbing into trucks that would not start, while his house burned down in three-quarters of an hour. The escape is the night’s hinge: everyone who could tell the story got out, and everyone the story is about did not.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "john-call",
+      "ring": "night",
+      "title": "What John did at the stairs",
+      "text": "John’s part in the escape carried a wound in it for the rest of his life. For years he said he had shouted up the stairs to wake the children; the local author George Bragg, writing in 2012, believed John’s original account — that he had tried physically to awaken his siblings before fleeing — was the truth. In later years John himself held the memory less certainly, and admitted he could not be sure any of them heard, or be certain of the attempt at all. This brain files the dispute exactly there: a young man woken into smoke, a stairwell already in flame, and a memory that grief and eighty years have handled. Whether he shouted, and whether shouting could have been heard, are among the questions no answer will now settle.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "george-attempts",
+      "ring": "night",
+      "title": "George tries the walls",
+      "text": "George ran barefoot around his burning house trying every way back in. He attempted to climb the outside wall and broke open a window, cutting his arm. He and his sons meant to use a ladder to reach the second floor, and to pull the trucks up to the house and climb to the attic window from them. Every plan failed within minutes, and their failures are the mechanical heart of the mystery: a ladder missing from its place, a water barrel frozen solid, two sound trucks dead under his hands. George’s attempts are not in dispute — the cut arm, the broken window, the yard in the dark are in every account. What the failures mean is the argument the rest of this brain carries.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "ladder-gone",
+      "ring": "night",
+      "title": "The ladder is not there",
+      "text": "The ladder George kept resting against the house was not in its usual spot, and could not be found nearby. In the dark and the smoke he searched for it and failed; the climb to the upstairs windows died there. A missing ladder proves nothing by itself — ladders get moved. But George had kept it against that wall as his way up, and its absence that night has never been explained. Weeks later the family found it where no one had put it for use: at the bottom of an embankment, seventy-five feet from the house. The finding has its own point on the fire ring. This point holds the night itself: the father, the wall, and the empty place where the ladder belonged.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "trucks",
+      "ring": "night",
+      "title": "The trucks will not start",
+      "text": "George tried to pull both of his business trucks up to the house to climb from them to the attic window, and neither would start — though both had worked perfectly the day before. He tried to drag one into place and could not. George believed for the rest of his life that the trucks had been tampered with, perhaps by the same hand he believed had cut the telephone line. The counter-reading arrived late and from inside the family’s own circle: one of George’s sons-in-law told the Charleston Gazette-Mail in 2013 that he had come to believe George and his sons, in their haste, had flooded the engines. Both readings stand in this brain. The fact of that night is only this: two engines, sound the day before, dead in the yard while the house burned.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Charleston Gazette-Mail (2013), as carried in the case record"
+      ]
+    },
+    {
+      "id": "frozen-barrel",
+      "ring": "night",
+      "title": "The frozen barrel",
+      "text": "A water barrel that might have been used on the fire was frozen solid — December in the West Virginia hills. It is the smallest of the night’s failures and the only one nobody has ever theorised: ice needs no agent. It stands in this brain because it completes the pattern as the family lived it — the telephone dead, the ladder gone, the trucks silent, the water ice — and because its plainness is a kind of evidence in itself. Not everything that failed that night failed strangely. Some of it was only winter.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "neighbour-call",
+      "ring": "night",
+      "title": "Raising the alarm",
+      "text": "The Sodders could not reach a telephone inside the house, so Marion ran to a neighbour’s house to call the Fayetteville fire department. A driver on the nearby road had also seen the flames and called from a tavern; the calls failed — the operator could not be reached, or the telephone was broken, the accounts differing. Either the neighbour or the passing motorist eventually got through to the fire department from another telephone in the centre of town. The confusion is itself the record: on the night it mattered most, Fayetteville’s telephones failed the Sodders from three directions at once — their own line dead in the office wall, and the town’s alarm a matter of running and luck.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "fire-department",
+      "ring": "night",
+      "title": "The fire department comes at eight",
+      "text": "The volunteer fire department did not reach the house until about eight o’clock that morning — hours after the building had collapsed into its basement. The department was low on manpower because of the war, and it raised its men by a telephone tree, one firefighter calling the next. Chief F. J. Morris said the next day that the already slow response was further hampered by his own inability to drive the fire truck: he had to wait until someone who could drive was available. By the time water arrived there was nothing left to save and, seemingly, no one left to rescue. The delay is documented; what it cost is unknowable, because the house had burned down in forty-five minutes, long before any department of that era could have been raised, driven two miles, and set to work. The family never read it that way, and their reading stands on the theories ring.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "morris",
+      "ring": "night",
+      "title": "F. J. Morris — the fire chief",
+      "text": "The man the town’s alarm ran through has a name, and the record gives it: F. J. Morris, chief of Fayetteville’s volunteer fire department. It was Morris who started the telephone tree, Morris who could not drive the truck, and Morris who came to the Sodders by ten that morning with the department’s word: no bones had been found, as might have been expected if the children had been in the house as it burned. Morris believed the five had died in the fire, and said the fire had been hot enough to burn their bodies completely. That judgment — a fire chief’s, given on the morning itself — is the seed of the official account, and the family spent forty years arguing with it. The same chief stands at the centre of a much later story George told about a buried box; that story is George’s account, layered in rumour, and it is filed where it belongs, on the theories ring. This point holds the documented man.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "forty-five",
+      "ring": "night",
+      "title": "Forty-five minutes",
+      "text": "The six who got out had no choice, in the end, but to watch: the house burned down and collapsed over the next forty-five minutes. A fierce, fast fire in a two-storey timber house at Christmas. The brevity matters because of what it is asked to explain — a fire hot enough, sustained enough, to leave no trace of five children — and because the record complicates it: the fire went on smouldering in the collapsed basement long after the flames were done, through the rest of the night. Both halves stand in this brain. The house fell in forty-five minutes; its ashes were still hot at dawn; and what those two facts together can and cannot do to a child’s bones is the bones ring’s whole question.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Stacy Horn, “Mystery of Missing Children Haunts W.Va. Town,” National Public Radio (2005), and her contemporaneous notes"
+      ]
+    },
+    {
+      "id": "official-cause",
+      "ring": "fire",
+      "title": "The official cause: faulty wiring",
+      "text": "The local coroner convened an inquest the day after George bulldozed the site, and it held that the fire was an accident caused by “faulty wiring.” The finding closed the question as far as the authorities were concerned, and it has never been withdrawn. George contested it for the rest of his life: he had recently had the house rewired, when an electric stove was installed, and the local electric company had said afterwards that it was safe; and the family’s Christmas lights had stayed on through the fire’s early stages, when an electrical fault should have killed the power. The inquest also carried a fact the family learned later and never forgave: among its jurors sat the business partner of the man who, that October, had threatened George that his house would burn and his children be destroyed. The ruling stands in this brain as exactly what it is — an official conclusion, reached within the week, that the family never accepted.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "certificates",
+      "ring": "fire",
+      "title": "Declared dead — the certificates of 30 December",
+      "text": "Death certificates for the five children were issued on 30 December 1945, five days after the fire. The certificates, as the 2026 record-checking reports them, give the date of death as 25 December at half past one in the morning, and the cause as “fire or suffocation,” due to “home burned.” The local newspaper contradicted itself in a single story — stating that all the bodies had been found, then reporting that only part of one body was recovered. The funeral was held on 2 January 1946; George and Jennie were too grief-stricken to attend, and their surviving children went without them. The speed of the paper became one of the family’s standing grievances: the case was closed in law almost before the ashes were cold. Legally, the five were dead. Evidentially, nothing had been produced. The Sodders lived in the gap between those two sentences for the rest of their lives.",
+      "status": "settled",
+      "sources": [
+        "West Virginia death certificates for the five children (30 December 1945), as reported in the 2026 record-checking at mysterypage.org; Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "lights-on",
+      "ring": "fire",
+      "title": "The lights were still on",
+      "text": "As the family fled, the downstairs lights — the Christmas lights among them — were still burning in the burning house. Jennie had seen them herself at half past midnight, still on, when the children should have turned them out. The family returned to the detail for decades: if faulty wiring had started the fire, the power should have failed. It is an argument, not a proof — a house’s circuits can fail in parts, and a fire can begin in one branch while another stays live. But it was never officially answered either, and it stands in the record as the family’s first and simplest objection to the official cause: the current was alive in a house said to have been killed by its wiring.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "rewired",
+      "ring": "fire",
+      "title": "The rewired house — and the visitor’s warning",
+      "text": "George’s puzzlement at the wiring finding began before the fire. The house had just been rewired when an electric stove was installed, and the electric company had pronounced it safe. In the weeks before Christmas, a visitor to the house — a man ostensibly seeking work — had taken the occasion to go around to the back and warn George that a pair of fuse boxes would “cause a fire someday.” George was puzzled by the observation at the time, given the new wiring. After the fire, the warning read differently. This brain files the visit as the record gives it: a documented visit, a documented warning, and a meaning that exists only in hindsight. The fuse box is also where Jennie found the fire — the office, around the telephone line and the fuse box — which is why the warning has never stopped echoing.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "cut-line",
+      "ring": "fire",
+      "title": "The cut telephone line",
+      "text": "A telephone repairman told the Sodders that the house’s telephone line had not burned through in the fire, as they had first thought, but had been cut — by someone willing and able to climb fourteen feet up the pole and reach two feet out from it to do so. That is the family’s account of the repairman’s finding, carried in every retelling since. If true, someone disabled the house’s only telephone before or during the fire — the single most concrete suggestion of a deliberate hand that night. But the line’s story does not end with the repairman, and the next point carries its complication: a man was arrested, and said the cutting was his, and gave it an innocent — if never explained — reason.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "block-tackle",
+      "ring": "fire",
+      "title": "The man who said he cut the line",
+      "text": "A man whom neighbours had seen stealing a block and tackle from the Sodder property around the time of the fire was identified and arrested. He admitted the theft — and claimed he had been the one who cut the telephone line, thinking it was a power line. He denied having anything to do with the fire. Why he would have wanted to cut any utility line to the Sodder house while stealing from it has never been explained, and Jennie answered the claim in 1968 with the family’s logic: if he had cut the power line, as he said he meant to, she and George and the four children who escaped would never have been able to see to get out. The claim stands in this brain unresolved in both directions: it gives the cut line a confessed cutter with a muddled reason, and it satisfies no one — not the family, who doubted it, and not the record, which never charged him with anything about the fire.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "ladder-found",
+      "ring": "fire",
+      "title": "The ladder, found later",
+      "text": "The ladder George could not find in the dark was found afterwards — at the bottom of an embankment seventy-five feet from the house. A ladder moved for innocent reasons and a ladder moved to strand a family look identical in the record. What matters is the pair of facts, neither disputed: George’s recollection placed it against the house, where he kept it; the morning placed it nowhere he could reach; and the weeks after placed it seventy-five feet away, down a bank. Who moved it, when, and why, the record does not say. It is filed here as the family filed it — in the ledger of things that were somewhere else on exactly the wrong night.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "trucks-after",
+      "ring": "fire",
+      "title": "The trucks, afterwards",
+      "text": "George maintained for the rest of his life that his trucks had been tampered with that night. The record holds no examination that proved it, and no confession that claimed it. What it holds, late, is the family’s own second thought: a son-in-law’s 2013 view that George and his sons probably flooded the engines in their haste — carburettors drowned by frightened hands working the pedals in the dark. Engines do flood, especially in frantic hands. The trucks therefore stand in this brain at exactly their evidence strength: a failure that night, undisputed; a cause, disputed between a father’s certainty and his own family’s later doubt.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Charleston Gazette-Mail (2013), as carried in the case record"
+      ]
+    },
+    {
+      "id": "balls-of-fire",
+      "ring": "fire",
+      "title": "“Balls of fire” — the bus driver’s account",
+      "text": "Evidence soon emerged — the standard account’s careful phrasing — that the fire might not have started in an electrical fault. The driver of a bus that passed through Fayetteville late on Christmas Eve said he had seen some people throwing “balls of fire” at the house. The account was never tested: no thrower was identified, no device was recovered from the scene, and the driver’s sighting stands alone in the record. It is filed here at its strength — one witness, reported after the fact, uncorroborated — because the family built on it, and because a brain that omitted it would be tidier than the record it serves.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "green-object",
+      "ring": "fire",
+      "title": "The green object in the brush",
+      "text": "A few months after the fire, when the snow had melted, Sylvia — three years old, playing in the brush near the site — found a small, hard, dark-green, rubber ball-like object. George, recalling his wife’s account of the loud thud on the roof, said it looked like a “pineapple bomb” hand grenade or some other incendiary device used in combat. No expert examination of the object is in the record; no chain of custody survives; the object itself is gone from the record as completely as the children. What stands is a child’s find, a father’s identification of it, and the use the family made of both. This brain files the object as found and the identification as George’s claim, and keeps the two apart.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "roof-origin",
+      "ring": "fire",
+      "title": "The family’s claim: the fire started on the roof",
+      "text": "The family later claimed that, contrary to the fire marshal’s conclusion, the fire had started on the roof. The claim assembles Jennie’s thud and rolling sound, the bus driver’s balls of fire, and the green object Sylvia found. By the time the claim was made there was no way to prove it — the site had been bulldozed within the week, at the family’s own hands, in grief. This brain files the roof origin as what it is: the family’s construction from three real fragments, none of which the record can join for them. The fragments are points of their own in this brain. The join is labelled a claim wherever it appears.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "what-survived",
+      "ring": "fire",
+      "title": "What the ashes kept",
+      "text": "When the family and the firefighters picked through the cooled ashes, they found the remains of household things: appliances warped but still recognisable, fragments of the tin roof. What they did not find, in the basement where the house had fallen, was any part of the five children — no bones, no teeth, nothing any examiner identified as human remains. The contrast between what the fire spared and what it supposedly took entire is the factual centre of the mystery, and Jennie sharpened it herself: she read a newspaper account of a similar house fire that killed a family of seven, in which skeletal remains of all the victims were reported found. Her house had kept its appliances. It had not kept her children.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "basement-filled",
+      "ring": "fire",
+      "title": "The basement filled in",
+      "text": "Chief Morris told George to leave the site undisturbed, so the state fire marshal’s office could investigate properly. After four days, George and Jennie could not bear the sight of it any more, and George bulldozed five feet of dirt over the site, meaning to make it a memorial garden for the children. The act was grief, and it was also irreversible: whatever the ashes held was sealed under fill dirt, and every later search of the site has had to dig down through George’s own memorial to reach the evidence. It also mattered in a way no one intended — the one set of human bones the site ever yielded most likely arrived inside that fill. The filled basement is therefore two points in one: the family’s first monument, and the investigation’s first loss.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "newspaper-contradiction",
+      "ring": "fire",
+      "title": "The newspaper’s two stories",
+      "text": "The local newspaper, in a single story, stated that all the bodies had been found — and then, later in the same story, reported that only part of one body was recovered. Neither statement was ever resolved into the record; Morris’s word to the family was that no bones had been found, and another account holds that the firefighters did find a few bone fragments and internal organs and chose not to tell the family. This brain files the contradiction as a fact about the record itself: within days, the printed account of the ashes disagreed with itself, and the disagreement has never been closed. It is one reason the family trusted paper so little, ever after.",
+      "status": "contested",
+      "sources": [
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "five-named",
+      "ring": "five",
+      "title": "The five, named together",
+      "text": "Maurice, fourteen. Martha Lee, twelve. Louis, nine. Jennie Irene, eight. Betty Dolly, five. They are named together here the way the family always named them — on the billboard, in the rewards, in the letters — and they are held one by one in the points that follow, because the case begins with who they were, not with what may have been done. Five children went to sleep in their own house on Christmas Eve, in the upstairs rooms, among new toys. None of them was ever seen again by any verified witness, and none of them was ever found. Everything else in this brain is argument. This point is the ground the argument stands on.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "West Virginia death certificates (30 December 1945), for the full names and ages"
+      ]
+    },
+    {
+      "id": "maurice",
+      "ring": "five",
+      "title": "Maurice — fourteen",
+      "text": "Maurice, fourteen, was the oldest of the five who slept upstairs that night, and one of the two boys charged with putting the cows in and feeding the chickens before bed. He stands at the head of the missing on every list the family ever made — first on the billboard, first in the rewards. His age matters once more, later, in a laboratory’s arithmetic: when the only bones the site ever yielded were aged at sixteen or seventeen, the question was whether they could be his, at fourteen — and the Smithsonian’s answer was that such maturity in a boy of fourteen and a half was possible, although not probable. Nothing of Maurice was found in the ashes. No verified sight of him was ever had again — though a 1967 tip claimed he was living in Texas, and that claim has its own point among the sightings.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "martha",
+      "ring": "five",
+      "title": "Martha Lee — twelve",
+      "text": "Martha Lee, twelve, was the oldest of the missing girls. In the years after the fire, reported sightings reached for her name more than once — a woman in St. Louis claimed Martha was being held in a convent there, a lead George followed to nothing — and the Charleston hotel account attached to her and her siblings together. None of it was ever confirmed. Martha’s name stayed on the family’s billboard for nearly four decades, in the second place of the five, between her elder brother and her younger. She stands in this brain as the record holds her: a twelve-year-old who stayed up late with the new toys on Christmas Eve, and of whom the world afterwards produced claims, and no trace.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "louis",
+      "ring": "five",
+      "title": "Louis — nine",
+      "text": "Louis was nine — the death certificates give nine, five days short of ten, though some summaries round him to ten, and this brain follows the certificates with the variance flagged. He was the second of the boys charged with the animals that night, and he became, twenty-two years later, the missing child the family thought they saw again: in 1967 a photograph arrived in the mail showing a young man whose face the Sodders believed was Louis grown. The belief could never be tested — no one could find the young man in the photograph, or prove who he was. Louis’s point holds both: the boy who vanished at nine, and the face that came back by post more than twenty years later.",
+      "status": "settled",
+      "sources": [
+        "West Virginia death certificates (30 December 1945), as reported in the 2026 record-checking; Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "jennie-irene",
+      "ring": "five",
+      "title": "Jennie Irene — eight",
+      "text": "Jennie Irene, eight, shared her mother’s name and the upstairs rooms with her brothers and sisters. She is the least described of the five in the surviving accounts — no famous sighting carries her name, and no photograph arrived for her. Her point in this brain is the record’s quiet about her, which is itself a fact of the case: five children vanished, and the world found stories for some and none for others. What is known of her is the plainest list — eight years old, home for Christmas, up late with the toys, asleep upstairs. This brain leaves her exactly there, in the family’s keeping, and does not invent a story to fill the quiet.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "betty",
+      "ring": "five",
+      "title": "Betty Dolly — five",
+      "text": "Betty Dolly, five, was the youngest of the missing — small enough that the fire’s defenders and doubters alike have argued over what such a fire could leave of her. Years later George saw a magazine photograph of a group of young ballet dancers in New York, one of whom he believed was Betty. He drove to the girl’s school and demanded, repeatedly, to see her, and was refused. Whether the girl was Betty is unknowable; the episode is recorded because it shows the search’s method and its cruelty — a father’s recognition, with no way on earth to test it. Betty’s face stayed on the billboard until it came down: the smallest of the five photographs, asking the road the longest question.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "upstairs",
+      "ring": "five",
+      "title": "The upstairs rooms",
+      "text": "The five slept upstairs — in the standard account, in two bedrooms at opposite ends of the hall — reached by the single staircase that rose past George’s office. It matters, plainly, that they were children of fourteen, twelve, nine, eight and five, asleep after a late Christmas Eve, in a house whose stairs were the fire’s first prize. It matters, too, that no one who got out heard them: no answer came down those stairs to Jennie’s shouting, in any account, from any of the six who survived. Where the five were when the fire was found — asleep in those rooms, already overcome, or already gone — is the empty centre of the record, and this brain does not fill it. It files the rooms, the stairs, and the silence.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "absence",
+      "ring": "five",
+      "title": "The empty places",
+      "text": "Five children went to sleep in their own house on Christmas Eve and were never seen again — not alive by any verified witness, not dead by any recovered trace. The law closed their file inside a week; their family never closed it at all. This ring has held them one by one, because the case begins with who they were. What follows in this brain — the bones, the sightings, the theories, the search — is everything the world did with their absence. The absence itself is simple, and it has not changed in eighty years: five children, a burned house, and nothing found.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "ages-record",
+      "ring": "five",
+      "title": "The ages, exactly — and where they vary",
+      "text": "Because this case is told and retold, its small numbers drift, and this brain pins them where the paper pins them. The death certificates give Maurice fourteen, Martha twelve, Louis nine — five days short of ten — Jennie eight and Betty five, with the date of death 25 December 1945 at half past one. Some later summaries list Louis as ten; the certificates and the Smithsonian narrative’s nine-year-old are followed here. Sylvia, who survived, was born in 1942 and is carried as two in her parents’ telling and three in the standard account’s — the variance is flagged in her own point rather than silently chosen. Marion is nineteen in the standard account, younger in some retellings. These are small things. In a case built of small things argued for eighty years, they are the kind this brain refuses to sand down.",
+      "status": "settled",
+      "sources": [
+        "West Virginia death certificates (30 December 1945), as reported in the 2026 record-checking at mysterypage.org; Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "no-bones",
+      "ring": "bones",
+      "title": "No bones",
+      "text": "The family sifted the ashes of their own house looking for their children, and found none. No bone, no tooth, no fragment was ever recovered from the site and identified as belonging to any of the five — not in the firefighters’ search on Christmas morning, not in the family’s sifting, not in the professional dig four years later, not ever. The only human bones the ground ever yielded were four vertebrae that the Smithsonian aged older than Maurice and cleared of any touch of fire. Everything else in this case is argument. This is the ground the argument stands on.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "cursory-search",
+      "ring": "bones",
+      "title": "The search of the ashes — how thorough was it?",
+      "text": "Against the family’s reading stands a documented weakness in the official one: the Christmas-morning search may simply have been poor. Stacy Horn, reporting for NPR at the sixtieth anniversary, set it out plainly: the fire had gone on smouldering all night after the collapse, two hours was not enough time to search the ash thoroughly, and the firefighters may not have known what to look for. Other fire professionals, in the case record, concluded the search had been cursory at best. And one account holds that fragments and organs were in fact found and withheld from the family. This brain files the weakness at its strength: it does not prove the children died in the fire. It proves the search that found nothing cannot, by itself, prove they did not.",
+      "status": "contested",
+      "sources": [
+        "Stacy Horn, “Mystery of Missing Children Haunts W.Va. Town,” National Public Radio (2005), and her contemporaneous notes",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "jennie-tests",
+      "ring": "bones",
+      "title": "Jennie’s experiments",
+      "text": "Jennie Sodder tested the fire chief’s judgment herself. She burned small piles of animal bones to see whether they would be completely consumed; none ever were — each time she was left with charred bones. The experiments were a grieving mother’s, done at a kitchen’s scale, and this brain does not file them as laboratory science. It files them as what they were: the first attempt anyone made to check the official claim against the physical world, made by the person with the most reason to want the checking honest. The crematorium worker she consulted gave her the professional version of the same answer, and it stands in the next point.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "crematorium-worker",
+      "ring": "bones",
+      "title": "The crematorium worker’s answer",
+      "text": "An employee of a local crematorium told Jennie that human bones remain even after bodies are burned at two thousand degrees Fahrenheit for two hours — far longer and far hotter than the Sodder house fire could have been. The figure is the family’s preserved account of professional advice, and it is broadly what the cremation record shows: a modern cremator, working at sustained furnace heat for hours, still does not reduce a body to ash by burning alone. What it leaves is bone — brittle, calcined fragments — which are then ground by machine into the powder families receive. The worker’s answer is filed here as the family received it, and the modern science stands beside it in its own point.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "cremation-science",
+      "ring": "bones",
+      "title": "What fire does to bone — the modern record",
+      "text": "Bone is roughly seventy per cent mineral — hydroxyapatite — and thirty per cent organic matter, mostly collagen. Fire takes the two halves differently. The collagen burns away at a few hundred degrees; the mineral does not melt or vanish — it dehydrates, chars, and at sustained high heat calcines into brittle white fragments, chemically altered but still present, still bone, until it is mechanically ground. House fires commonly burn at temperatures well below the mineral’s breakdown, and unevenly, with cooler pockets. Even crematoria, at furnace heat for hours, leave calcined fragments that must be pulverised by machine. That is the modern record, and it is the strongest physical support the family’s doubt has: a forty-five-minute wood fire should, in the ordinary course of things, have left the skeletons of five children. The record’s counters — a long smoulder, a poor search, a sealed and disturbed site — are filed in their own points, and they are real. They answer the finding of nothing. They do not repeal the physics.",
+      "status": "settled",
+      "sources": [
+        "The forensic and cremation record as summarised in standard references on burned bone (thermal decomposition of hydroxyapatite; crematorium practice), retrieved December 2026"
+      ]
+    },
+    {
+      "id": "fire-duration",
+      "ring": "bones",
+      "title": "How long did the fire burn?",
+      "text": "The family’s account gives the house forty-five minutes from standing to collapsed. The sceptical record adds the night: after the collapse, the fire went on smouldering in the basement through the remaining hours of darkness, a deep bed of ash and ruin still hot at dawn. Duration is the hinge of the bones question, because bone answers to heat multiplied by time. A short, fierce fire should leave skeletons; a long, deep smoulder under a fallen house is a harder furnace to reckon — though still not a crematorium, and still never shown to have consumed a single identified fragment. This brain files the duration as genuinely double: forty-five minutes of flame, a night of smoulder, and no agreement the record can force between them.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Stacy Horn, “Mystery of Missing Children Haunts W.Va. Town,” National Public Radio (2005), and her contemporaneous notes"
+      ]
+    },
+    {
+      "id": "dig-1949",
+      "ring": "bones",
+      "title": "The dig of 1949",
+      "text": "In August 1949, George persuaded Oscar Hunter, a Washington, D.C. pathologist, to supervise a proper excavation of the site — the only professional search the ground ever had. The diggers worked down through the five feet of fill George had bulldozed over the basement and into the ash beneath. They found damaged coins, a dictionary that had belonged to the children, and several small bone fragments determined to be human vertebrae. Nothing else of the five. The dig is the case’s one controlled experiment, and its result cuts in the direction the family said it would: under professional eyes, the ground gave up the children’s possessions and a stranger’s bones — and no child.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "dictionary",
+      "ring": "bones",
+      "title": "What else the dig found — the children’s dictionary",
+      "text": "The 1949 excavation is remembered for the vertebrae, but bones were not all it brought up. Working down through the fill and the ash beneath it, the dig recovered small things the fire had left: damaged coins, and a dictionary that had belonged to the children — partly burned, and still a dictionary. The finds matter for their ordinariness. Paper and print are among the first things a fierce fire takes, yet the children’s book survived in the ground of a house said to have burned hot enough to leave nothing of the children themselves. This brain does not make the dictionary prove anything; the sceptical reading — that a collapsed, buried house cooks unevenly and spares pockets — is filed with the theories. It files the find as a find: in the only professional excavation the site ever had, the children’s possessions were recoverable, and the children were not.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "vertebrae",
+      "ring": "bones",
+      "title": "The vertebrae",
+      "text": "Several small bone fragments came up in the 1949 dig, determined to be human vertebrae. They were the only human remains the Sodder ground has ever produced, and they went to Washington — to the Smithsonian Institution, and to a specialist named Marshall T. Newman. What Newman found is the next point, and it is the closest thing this case has to laboratory science. This point holds only the finding itself: four vertebrae, in the fill and ash of a burned house, where five children were said to have burned entire. Everything about them — their age, their state, their road into that ground — was against the simple story, as Newman himself would say.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "smithsonian",
+      "ring": "bones",
+      "title": "The Smithsonian’s answer — Marshall T. Newman’s report",
+      "text": "Marshall T. Newman, a specialist at the Smithsonian Institution, reported on the fragments in September 1949. They were four lumbar vertebrae, all from one individual. “Since the transverse recesses are fused, the age of this individual at death should have been 16 or 17 years,” the report said; “the top limit of age should be about 22,” since the centra, which normally fuse at twenty-three, were still unfused. Maurice, the eldest of the five, had been fourteen — though the report allowed that a boy of fourteen and a half might, improbably, show such maturity. The bones showed no sign of ever having been exposed to flame. And Newman said the quiet part aloud: it was “very strange” that these were the only bones found, since a wood fire of such short duration should have left full skeletons of all the children behind. His conclusion was that the vertebrae had most likely arrived in the fill dirt George had spread over the site. The examination settled one thing only: the only bones ever recovered from the Sodder ground were not, in any ordinary reading, the children’s.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Report of Marshall T. Newman, Smithsonian Institution (September 1949), as quoted in the case record"
+      ]
+    },
+    {
+      "id": "fill-dirt",
+      "ring": "bones",
+      "title": "The fill dirt — and the Mount Hope claim",
+      "text": "Newman’s conclusion gave the vertebrae a road into the ground: the five feet of fill George had bulldozed over the site in December 1945. The detective C. C. Tinsley later supposedly confirmed the road’s far end — that the bone fragments had come from a cemetery in nearby Mount Hope — but could not explain why they had been taken from there, or how they came to be in dirt hauled to the Sodder site. The claim is filed at its strength: a “supposedly,” at one remove, unexplained. What it establishes, if it holds, is only that stray bones enter such a site more easily than anyone in 1945 imagined — which is the counter-theory’s favourite exhibit, and is filed there too.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "bones-lost",
+      "ring": "bones",
+      "title": "The bones, returned — and lost",
+      "text": "The Smithsonian returned the vertebrae to George in September 1949, according to its records — one 2026 record-checking gives his signing for them on 20 September. Their current location is unknown. The loss is a small fact with a long shadow: the only physical evidence the case ever produced cannot now be re-examined, and the DNA testing that a later age would reach for first has nothing to reach for. The bones that were not the children’s are gone; the children, whose bones were never found, are gone in a different way. This brain records the loss plainly, because the case’s future — if it has one — will be poorer for it.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Smithsonian Institution records, as carried in the case record; the 2026 record-checking at mysterypage.org"
+      ]
+    },
+    {
+      "id": "passing-car",
+      "ring": "sightings",
+      "title": "The woman at the roadside — a passing car",
+      "text": "One woman who had been watching the fire from the road said she had seen some of the missing children peering out of a passing car while the house was still burning. It is the earliest of the sightings and the least testable: a face at a car window, at night, in the confusion of a fire, reported afterwards. No car was traced; no child was confirmed. The account stands in this brain as the sightings ring’s first exhibit and its pattern in miniature — a glimpse, vivid to the woman who had it, that could never be carried one step further by anyone.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "rest-stop",
+      "ring": "sightings",
+      "title": "Breakfast the next morning — the rest stop",
+      "text": "Another woman, at a rest stop between Fayetteville and Charleston, said she had served the missing children breakfast the morning after the fire, and noted a car with Florida licence plates in the parking lot. Like the Charleston hotel account it is a serving woman’s memory, offered after the fact; like it, it was investigated in the family’s long search and never confirmed, and never explained either. The Florida plates gave the search a direction it would follow for years. This brain files the breakfast as it files the car window: a report, honestly come by as far as anyone can tell, that ends exactly where it begins.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "charleston",
+      "ring": "sightings",
+      "title": "The Charleston hotel — Ida Crutchfield’s statement",
+      "text": "About a week after the fire — so the account runs — the children were seen at a hotel in Charleston, some fifty miles away. The woman who ran the hotel, Ida Crutchfield, said in a statement that four of the children had come in around midnight with two men and two women, all appearing to be “of Italian extraction”; that when she tried to speak with the children, one of the men looked at her in a hostile manner and began talking rapidly in Italian, and the whole party stopped talking to her; and that they left early the next morning. The statement’s own history is part of its weight: Crutchfield came forward years later — she had first seen photographs of the children two years after the fire, and gave her account long after that — and investigators today do not consider her story credible on exactly that ground. This brain carries the account whole, and its weakness whole, in the same point: it set the pattern for forty years of sightings, and it cannot bear the weight the family once laid on it.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "florida-leads",
+      "ring": "sightings",
+      "title": "Leads to Florida",
+      "text": "The Florida plates at the rest stop were the first of many threads running south. Over the years, reports and tips drew George to Florida more than once; when he heard that a relative of Jennie’s in Florida had children who looked similar to his, the relative had to prove the children were his own before George was satisfied. Nothing he found there — or anywhere — survived checking. The Florida leads stand in this brain for the geography of the search: wherever a letter pointed, George went, and the map of his fatherhood after 1945 is a map of other people’s sightings.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "new-york-photo",
+      "ring": "sightings",
+      "title": "The ballet photograph — Betty in New York",
+      "text": "Some years after the fire, George saw a magazine photograph of a group of young ballet dancers in New York City, one of whom he believed was Betty. He drove all the way to the girl’s school, where his repeated demands to see the girl himself were refused. Whether the girl was Betty is unknowable. The episode is recorded here, as in Betty’s own point, because it shows the search’s method and its cruelty in one act: a father’s recognition, in newsprint, with no way on earth to test it — and a school, protecting a child who was somebody’s, refusing the test. Both refusals were reasonable. Only one of them has been remembered as heartless, and this brain declines to remember it so.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "letters",
+      "ring": "sightings",
+      "title": "The letters",
+      "text": "For years the family received letters and tips: people who believed they had seen one of the children, people with theories, people claiming knowledge they would share for money. A woman in St. Louis claimed Martha was held in a convent there. A bar patron in Texas claimed to have overheard two people making incriminating statements about a Christmas Eve fire in West Virginia. Each letter had to be weighed — a cruel arithmetic in which ignoring a true one was unthinkable and chasing false ones endless. None of them ever produced a child, a name that checked out, or an answer. The family kept them anyway. The letters are filed here as a class, because their meaning is collective: they are the sound of a question the country could hear, asking itself, for decades.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "fbi",
+      "ring": "sightings",
+      "title": "The FBI — Hoover’s letter, and the jurisdiction that came late",
+      "text": "George wrote to the FBI asking it to investigate what he considered a kidnapping. Director J. Edgar Hoover answered personally: “Although I would like to be of service, the matter related appears to be of local character and does not come within the investigative jurisdiction of this bureau.” If the local authorities requested the Bureau’s help, he added, he would of course direct agents to assist — but the Fayetteville police and fire departments declined to do so. The correspondence became one of the case’s standing symbols: help that existed, one invitation away, uninvited. The story has a second act the family’s telling sometimes drops: after the 1950 state hearings, the FBI did decide it had jurisdiction, as a possible interstate kidnapping, and followed leads for two years before dropping the case as fruitless. Federal help came, late, and found what everyone else had found. Both acts stand in this brain.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "detectives",
+      "ring": "sightings",
+      "title": "Private detectives — C. C. Tinsley",
+      "text": "George hired private detectives over the years — C. C. Tinsley, of Gauley Bridge, is the name the accounts preserve — and spent money the family could measure in a business’s profits on following leads. Tinsley’s work produced two of the case’s durable threads: he informed the family that the insurance salesman who had threatened George had sat on the coroner’s jury, and he carried the rumour of the chief’s buried box back to George. The detectives’ work produced reports, journeys and hopes, but never a verified fact about the children’s fate. Their presence in the record matters for what it proves about the search: it was not a family’s fantasy but a funded, staffed, decades-long investigation that still found nothing solid.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "houston-1967",
+      "ring": "sightings",
+      "title": "Houston, 1967 — the men who denied it",
+      "text": "In 1967 George went to the Houston area on another tip. A woman there had written to the family saying that Louis had revealed his true identity to her one night after drinking too much, and that he and Maurice were both living in Texas somewhere. George and his son-in-law Grover Paxton could not reach the woman; the Houston police helped them find the two men she had indicated — and the men denied being the missing sons. Paxton said years later that doubts about that denial lingered in George’s mind for the rest of his life. The episode is the sightings’ pattern at its most complete: a named claim, a journey, a confrontation, a denial — and a father who drove home unable to be sure the denial was true.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "photo-1967",
+      "ring": "sightings",
+      "title": "The photograph in the mail — 1967",
+      "text": "In 1967 an envelope arrived for Jennie, postmarked Central City, Kentucky, with no return address. Inside was a photograph of a young man of around thirty, dark-haired, with features strongly resembling Louis’s — Louis would have been in his thirties if he had survived. On the back was written: “Louis Sodder. I love brother Frankie. Ilil boys. A90132 or 35” — puzzling in itself, since the Sodders had no son named Frankie, and a message no one has ever decoded. Some retellings date the envelope 1968, the year Jennie spoke of the search to the Charleston Gazette-Mail; the standard account’s chronology places the letter in 1967, and this brain follows it with the variance noted. The photograph is the most famous object in the case: the family added it to the billboard and hung an enlargement over their fireplace. Proof to the family; to everyone else, a face, a hand, and a code — none of them identified, ever.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "photo-detective",
+      "ring": "sightings",
+      "title": "The trail from the photograph",
+      "text": "The family hired another private detective to go to Central City, Kentucky, and look into the letter. He never reported back to the Sodders, and they were unable to locate him afterwards. Some family retellings send the errand further — an investigator despatched toward Italy, following the photograph’s suggestion of the old country — and produce nothing verifiable from that road either; this brain carries the Sicily errand as a retelling variant, not as the documented trail, which ends in Kentucky with a detective who vanished into his own assignment. Either way, the photograph remains what it was: a face the family recognised, a message no one can read, a sender no one has found.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "pattern",
+      "ring": "sightings",
+      "title": "The pattern of sightings",
+      "text": "Laid end to end, the sightings share a shape: a glimpse in the first days, letters in the first years, a confrontation in Houston, a photograph two decades on — each vivid, each just beyond verification, none ever leading to a door that could be knocked on twice. Sightings of missing children follow this pattern in many cases, which is why this brain holds them as reports, not evidence: they prove the search was alive, not that the children were. The honest sentence about the whole ring is the one the family’s own history forces: in eighty years, no sighting of any of the five has ever been verified — and none has ever been disproved in a way that closed the family’s question either. Both halves are the record.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "sylvia-belief",
+      "ring": "sightings",
+      "title": "Sylvia grows up believing",
+      "text": "Sylvia Sodder grew up among the letters, the detectives and the billboard, and she believed what they implied: that her brothers and sisters had lived past that Christmas Eve. Her belief was not evidence, and this brain does not file it as any. But the sightings’ longest effect was on her — the youngest child, who got out, spent her life as the sister of five children who, somewhere, might have grown up too. “She promised my grandparents she wouldn’t let the story die,” her daughter said in 2006, “that she would do everything she could.” The promise and the belief stand together in her point on the search ring. Here they stand as the sightings’ human residue: eighty years of reports that proved nothing, and formed a life.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "theory-fire-deaths",
+      "ring": "theories",
+      "title": "THEORY — They died in the fire",
+      "text": "The official theory, and still the simplest: the five children died upstairs in the fire, and their remains were consumed, scattered or lost in the collapse, the ash, the cursory search and the sealing of the site. It is the conclusion the coroner’s inquest reached within the week and the one the authorities have never withdrawn; in the twenty-first century it is also the conclusion most outside examiners reach — Stacy Horn judged it the most plausible solution, and a West Virginia University fire expert told A&E in December 2026 that he believes all five died in the fire. Its difficulty is the one the family pressed for forty years: the complete absence of any identified remains, in a fire that left appliances recognisable in the same ashes, against a Smithsonian report that called that absence very strange. This brain files the theory first because the record files it first. It does not file it as proven.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Stacy Horn, “Mystery of Missing Children Haunts W.Va. Town,” National Public Radio (2005), and her contemporaneous notes",
+        "A&E, “Did 5 Sodder Children Actually Die in a 1945 Christmas Fire, or Were They Taken?” (23 December 2026)"
+      ]
+    },
+    {
+      "id": "theory-kidnapping",
+      "ring": "theories",
+      "title": "THEORY — They were taken",
+      "text": "The family’s theory: the children were taken from the house that night — woken or carried out before or during the fire, by people who cut the telephone line, moved the ladder, and set or used the fire as cover. In its later, gentler form, held by the surviving children and grandchildren, the children may have been taken by someone who knew about a planned arson and told them they would be safe if they left the house — and may afterwards have stayed away, even knowing their parents lived, to keep them from harm. The theory explains the empty ashes and the night’s anomalies at a stroke. What it has never produced, in all the decades since, is a single verified trace of any of the five alive after that night. It stands in this brain as the family held it: a belief that organised a lifetime of searching, labelled a theory because that is what, on the evidence, it remains.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "theory-arson",
+      "ring": "theories",
+      "title": "THEORY — The fire was set",
+      "text": "Separate from who might have taken the children stands the theory that the fire itself was deliberate. Its evidence is the night’s ledger: a telephone line reportedly cut, a ladder moved seventy-five feet, a sound on the roof, a bus driver’s balls of fire, trucks that would not start, lights that stayed on, and a wiring explanation the family never accepted. Each item has an innocent reading, and this brain has filed those readings in the same points — a confessed line-cutter with a muddled reason, engines a son-in-law believed were flooded, a wrong number traced and confirmed. The theory is the claim that together the items have no innocent reading. No arson charge was ever brought, and no incendiary evidence was ever produced. It stands as a claim built of real fragments, which is not the same as a finding.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "insurance-man",
+      "ring": "theories",
+      "title": "The salesman’s warning — October 1945",
+      "text": "In October 1945, by George’s account as the standard record carries it, his former employer sent a life insurance salesman to the house to press George to raise the house insurance. George refused. The former employer then warned him that his house “[would go] up in smoke … and your children are going to be destroyed,” attributing it all to “the dirty remarks you have been making about Mussolini.” The family remembered the warning after the fire and reported it; Tinsley later established that the salesman himself had sat on the coroner’s jury that ruled the fire an accident. A threat remembered after a disaster is evidence of a kind, but a slippery kind — and this brain files the visit exactly as the record holds it: George’s account, preserved in the standard telling, of a warning no investigation ever traced to an act. The man was never charged with anything in connection with the fire.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "insurance-raised",
+      "ring": "theories",
+      "title": "The policy raised without the family’s knowledge",
+      "text": "The standard account carries a further fact from the same quarter: the former employer was also a co-signer on the family’s home insurance, and had increased it from fifteen hundred dollars to seventeen fifty before the fire, without the family’s consent or knowledge. Like the warning, it comes to the record through the family’s account as the standard telling preserves it; like the warning, it was never made the basis of any charge. It is filed here because the family filed it — as part of the pattern that persuaded them the fire had a human author with a local address — and it is labelled, as they could not label it, an untested strand in a theory, not a finding about a man.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "watcher-car",
+      "ring": "theories",
+      "title": "The car watching the children",
+      "text": "In the weeks before Christmas 1945, George’s older sons noticed a strange car parked along the main highway through town, its occupants watching the younger Sodder children as they returned from school. The detail comes from the family’s account, preserved in the standard telling; no car was ever identified, and no occupant was ever named. It is the theories ring’s quietest exhibit and its most cinematic — which is exactly why this brain files it carefully: a noticed car is a fact of a family’s memory; a surveillance is an interpretation of it. Both are carried, and the line between them is drawn in the point itself.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "theory-sicily",
+      "ring": "theories",
+      "title": "THEORY — The Sicilian connection",
+      "text": "George came to believe the taking, if it happened, reached back to Italy: he had spoken out against Mussolini and the fascists, and in this theory the children were taken by men with Sicilian Mafia connections — as retaliation, or, in the family’s later form, as extortion against George, with the children perhaps taken back to Italy. Its supports are the insurance salesman’s warning, the Italian spoken in the Charleston hotel account, and the photograph’s Italian suggestion. No document, witness or investigation has ever confirmed it — the FBI’s own two-year kidnapping investigation found nothing to carry it — and no one has ever been charged under it. This brain files it as George’s belief and his descendants’ inheritance of that belief, not as a finding, and it accuses no organisation and no person by holding it.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "theory-extortion",
+      "ring": "theories",
+      "title": "THEORY — Warned out, and kept away",
+      "text": "The surviving children and grandchildren, theorising into the twenty-first century, shaped the family’s belief into its gentlest form: that the children may have been taken by someone who knew about a planned arson and told them they would be safe if they left the house — and that, if they survived and later learned their parents and siblings were alive, they may have avoided contact in order to keep them from harm. The form matters because it answers the theory’s hardest question — why, in eighty years, no grown child ever came home — with the only answer love could build: that staying away was protection. It is filed as what it is, the family’s own construction, offered by them as possibility and carried by this brain with its label on.",
+      "status": "contested",
+      "sources": [
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "chief-box",
+      "ring": "theories",
+      "title": "The chief’s box — a story in layers",
+      "text": "Late in the 1960s the case acquired its strangest story, and this brain files it in its layers, because the layers are the point. First layer: rumours around Fayetteville said that Chief Morris, despite his report that no remains had been found, had in fact found a heart, packed it into a metal box, and secretly buried it. Second: Morris had apparently confessed this to a local minister, who confirmed it to George. Third: George and Tinsley confronted Morris, who showed them where he had buried the box; they dug it up and took its contents to a funeral director, who told them it was fresh beef liver that had never been exposed to fire. Fourth: further rumours said Morris afterwards admitted the liver had not come from the fire at all — that he had placed it there hoping the Sodders would find it and be satisfied their children had died. No layer of this is corroborated beyond George’s account and the rumour-chain that carried it; Morris is long beyond answering. It stands here exactly as that: the case’s darkest exhibit against its own fire chief, built entirely of other people’s words.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "theory-local-failure",
+      "ring": "theories",
+      "title": "THEORY — The town failed them",
+      "text": "The family’s grievance against Fayetteville’s authorities hardened into its own theory: that the investigation was bungled, indifferent, or worse — a fire department that came at eight, an inquest that ruled within the week with the salesman on its jury, a site left to be bulldozed, an FBI offer left uninvited for years. Whether the failure was incompetence, the limits of a small wartime town, discomfort with a prosperous immigrant family, or something darker was never established. What is documented is the failure’s outline — the delay, the speed, the cursory search, the uninvited Bureau. Its motives are theory, and this brain files the grievance as the family’s, with the documented outline and the unproven motives kept separate inside the same point.",
+      "status": "contested",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Stacy Horn, “Mystery of Missing Children Haunts W.Va. Town,” National Public Radio (2005), and her contemporaneous notes"
+      ]
+    },
+    {
+      "id": "remains-consumed",
+      "ring": "theories",
+      "title": "THEORY — The fire explains the ashes",
+      "text": "The sceptical counter-theory holds that the mystery is partly an artefact of its own site: that a fierce collapse into a basement, a night of deep smoulder, a two-hour search by men who may not have known what to look for, and then five feet of fill bulldozed over everything, could lose, scatter or bury remains that a modern excavation might have found — and that the stray vertebrae of 1949 show how easily outside bones enter such a ground. On this reading the anomalies are a frightened night’s ordinary chaos, remembered for decades under grief’s magnification. It is the strongest answer to the family — the answer most modern examiners lean toward — and it, too, has never been proven: no excavation under modern method has ever been made, and the one modern fire expert quoted in 2026 said only an excavation could settle it. This brain files the counter-theory as a theory, with its strength and its limit in the same point.",
+      "status": "contested",
+      "sources": [
+        "Stacy Horn, “Mystery of Missing Children Haunts W.Va. Town,” National Public Radio (2005), and her contemporaneous notes",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier",
+        "A&E (23 December 2026), for the fire expert’s excavation remark"
+      ]
+    },
+    {
+      "id": "sceptical-reading",
+      "ring": "theories",
+      "title": "The examiners who lean the other way",
+      "text": "The case’s modern examiners, taken together, lean against the family — and this brain gives their leaning its own point rather than letting it seep. Stacy Horn, for NPR in 2005, judged the children’s death in the fire the most plausible solution, while writing that there is “enough genuine weirdness about this whole thing … that if someday it is learned that the children did not die in the fire I won’t be shocked.” George Bragg, a local author, reached the fire conclusion by way of John’s original account. In December 2026 a West Virginia University fire-service expert, Mark Lambert, told A&E he believes all five died in the fire — and that only a modern excavation could settle it. The leaning is real, and so is its unanimous footnote: none of them claims the record proves it. A brain that carried only the family’s doubt would be as false as one that carried only this.",
+      "status": "contested",
+      "sources": [
+        "Stacy Horn, “Mystery of Missing Children Haunts W.Va. Town,” National Public Radio (2005), and her contemporaneous notes",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier",
+        "A&E (23 December 2026)"
+      ]
+    },
+    {
+      "id": "janutolo-2026",
+      "ring": "theories",
+      "title": "The 2026 research — a name, and its answer",
+      "text": "In September 2026 the case’s record grew for the first time in years. Miranda Weeks, a great-great-granddaughter of George and Jennie, presented two years of archival and family research — dozens of pages of case records never previously published — in a Crime Junkie update. The research names the former employer of the insurance strand as Fiorenzo Janutolo, revisits his alleged confrontation with George over insurance some two months before the fire, and records that the family once sought a lawsuit against him and could find no Fayetteville lawyer to take it. Janutolo was never charged in connection with the fire or the disappearance. The update also carried his family’s answer: his granddaughter pushed back on the allegations, describing a watchmaker who built a jewellery store, a lumberyard and commercial property. This brain files the name because the public record of 2026 carries it — as allegation, with its answer, and with the standing fact that no charge ever followed it.",
+      "status": "contested",
+      "sources": [
+        "Crime Junkie, “Update: The Sodder Children” (7 September 2026), carrying Miranda Weeks’s research; A&E (23 December 2026)"
+      ]
+    },
+    {
+      "id": "standing-theories",
+      "ring": "theories",
+      "title": "Where the theories stand",
+      "text": "Eighty years on, every theory of the Sodder case stands exactly where it stood in 1946: none proven, none demolished, each feeding on the same small set of facts — an empty ash pit, a cut wire, a missing ladder, a photograph. The official theory has the inquest, the examiners’ lean, and simplicity. The family’s theory has the empty ashes, the Smithsonian’s “very strange,” and eighty years of a family’s certainty. Between them the record has never been able to move. This ring has labelled them theories because that is what they are. The case is unresolved, and any telling that resolves it is telling more than the record knows.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "garden",
+      "ring": "search",
+      "title": "The garden on the ashes",
+      "text": "In the spring after the fire, the Sodders planted flowers in the soil bulldozed over the house, as they had said they would. Jennie tended the garden carefully for the rest of her life — forty-three more years of it. The family treated the plot as sacred ground: the basement where her children may or may not have died, kept as a garden instead of a ruin. It is the search’s quiet counterpart. The billboard asked the world; the garden simply refused to let the place become ordinary ground. When the family speaks of the site now, it is the garden they name — the fire’s ground, answered with flowers, by the woman who had woken to the smoke.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "reward",
+      "ring": "search",
+      "title": "The reward — five thousand, doubled",
+      "text": "The family had flyers printed with the children’s pictures and offered five thousand dollars for information that would settle the case for even one of the children — soon doubled to ten thousand — and kept the offer standing for decades. Rewards draw cranks as reliably as witnesses, and the Sodders sifted both for the rest of their lives. No claim on the reward was ever paid out on a verified fact. The money’s real function was the billboard’s: to say, in public and in figures, that the question was still open and the family was still asking it.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "billboard",
+      "ring": "search",
+      "title": "The billboard on Route 16",
+      "text": "In 1952 the Sodders put up a billboard at the site of the house — and another along the highway near Ansted — carrying the five children’s photographs, their names and descriptions, the story in brief, and the reward. The site sign stood beside the road that is now State Route 16 for thirty-seven years, weathered and renewed, asking every passing stranger the family’s question; in time it became a landmark for traffic through Fayetteville, as familiar to generations of West Virginians as the town itself. When the 1967 photograph came, the family added the young man’s face to it, leaving out where it had come from for fear he might come to harm. The billboard came down only after Jennie’s death in 1989, its vigil complete. It is the case’s most famous monument, and it was never anything but a question, asked at the roadside, in the open, for nearly forty years.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "george-searching",
+      "ring": "search",
+      "title": "George, searching",
+      "text": "George spent the rest of his life as the search’s engine: hiring detectives, driving to sightings from Florida to New York to Houston, writing to the FBI, digging his own house’s ground in 1949 and sending its bones to the Smithsonian, sending men to Kentucky and, in the retellings, to Sicily. He found nothing he could prove, and he never once, by any account, considered stopping. Late in 1968 he told the Charleston Gazette-Mail that the lack of information had been “like hitting a rock wall — we can’t go any further,” and vowed to continue in the same breath: “Time is running out for us. But we only want to know. If they did die in the fire, we want to be convinced. Otherwise, we want to know what happened to them.” The search was the form his fatherhood took after Christmas Eve 1945.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "hearings-1950",
+      "ring": "search",
+      "title": "The hearings of 1950 — “hopeless”",
+      "text": "The 1949 dig and its findings attracted national attention, and the West Virginia Legislature held two hearings on the case in 1950. Afterwards, Governor Okey L. Patteson and the state police superintendent, W. E. Burchett, told the Sodders the case was “hopeless,” and closed it at the state level. The FBI then took the jurisdiction Hoover had once conditioned — a possible interstate kidnapping — and followed fruitless leads for two years before dropping it. The sequence is the official story in miniature: attention, sympathy, effort, and then the word hopeless, delivered to a family that had already decided the word did not apply to them. The state closed the case in 1950. The billboard went up in 1952.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "george-dies",
+      "ring": "search",
+      "title": "George dies, 1969",
+      "text": "George Sodder died in 1969, twenty-four years after the fire, believing his five children had been taken and might still be alive somewhere in the world. He had spent the second half of his life and much of his fortune failing to prove it. Nothing in his obituary’s plain facts — immigrant, trucker, father of ten — carries the weight of those twenty-four years; this brain carries it for him. He died with the question exactly where he had found it on Christmas morning: unanswered, and — in his keeping — unanswerable by surrender. The search passed to Jennie, who had twenty years of it left.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "jennie-black",
+      "ring": "search",
+      "title": "Jennie in black — and Jennie dies, 1989",
+      "text": "After George’s death Jennie stayed in the family home, putting up fencing around it and adding rooms, and for the rest of her life she wore black in mourning and tended the garden at the site of the former house. She died in 1989, forty-three years after the night she woke to smoke. With her death the billboard’s keeping ended — the sign that had asked the road for the children since 1952 came down, weathered and worn. In the family’s iconography she is the search’s second engine: quieter than George, and just as unwilling to close the question. The woman who heard the roof-sound outlived everyone else who heard the night at first hand except her youngest child.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "john-silence",
+      "ring": "search",
+      "title": "John’s silence",
+      "text": "One surviving child declined the search, and his refusal belongs in its record. After George’s death, Jennie and the surviving children — except John — continued to seek answers. John never talked about the night of the fire except to say that the family should accept what happened and move on with their lives. His siblings did not read the silence as indifference, and this brain does not either: the eldest son at home had stood at the foot of the burning stairs at twenty-two, and his answer to the family’s question was the opposite of theirs. The search was never unanimous, even in the family. That, too, is part of its honesty.",
+      "status": "settled",
+      "sources": [
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "sylvia-carries",
+      "ring": "search",
+      "title": "Sylvia carries it",
+      "text": "Sylvia, who had been carried out of the fire as a small child, became the search’s last keeper. She spoke for the family in the case’s modern retellings, kept her belief that her siblings had survived, and answered the same questions her parents had answered — for journalists, for documentaries, for the online forums where the case now lives. “I was the last one of the kids to leave home,” she recalled in 2013. “I experienced their grief for a long time.” She and her father had often stayed up late, she said, talking about what might have happened. The case’s memory now ran in a single lifetime: hers, the one that began in the burning house.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Charleston Gazette-Mail (2013), as carried in the case record"
+      ]
+    },
+    {
+      "id": "sylvia-dies",
+      "ring": "search",
+      "title": "Sylvia dies, 2021",
+      "text": "Sylvia Sodder Paxton died on 21 April 2021, aged seventy-nine — seventy-five years after the fire — the last surviving of the Sodder children, and the last living witness of Christmas Eve 1945. She died believing her five siblings had survived that night. With her went the last first-hand memory of the fire: the last person who had been in the house, however small, however carried. The questions she carried did not die with her; they passed to her children and grandchildren, and to the record. But the search changed its nature at her death — from a family’s living memory into a family’s inherited keeping, which is a different, quieter thing, and the descendants’ point carries it from here.",
+      "status": "settled",
+      "sources": [
+        "Charleston Gazette-Mail obituary of Sylvia Paxton (2021), as carried in the case record"
+      ]
+    },
+    {
+      "id": "descendants",
+      "ring": "search",
+      "title": "The descendants — the keeping continues",
+      "text": "The surviving Sodder children, joined by their own children, publicised the case into the twenty-first century, and after Sylvia’s death the keeping passed fully to the next generations. Her daughter Jennie Henthorn grew up driving past the billboard and speaks for the family still. In 2024 a great-great-granddaughter, Miranda Weeks, began two years of work in archives and family records, unearthing dozens of pages of case records never previously published; her research anchored the case’s September 2026 retelling, and the Smithsonian updated its account that November with material from her, including a 1953 letter in which Jennie Sodder told the governor she would not give up. Weeks’s own summary, given to A&E in December 2026, is the family’s position in its fifth generation: “No one in my family ever believed that they died in the fire.” She acknowledged, in the same account, that she has no evidence proving what happened. Both sentences stand in this brain, together, as the family now stands.",
+      "status": "settled",
+      "sources": [
+        "Crime Junkie (7 September 2026); Smithsonian Magazine, updated 30 November 2026; A&E (23 December 2026)"
+      ]
+    },
+    {
+      "id": "media-century",
+      "ring": "search",
+      "title": "The case in the century’s telling",
+      "text": "The case has been retold in every medium its century offered, and the retellings have become part of its record. Stacy Horn carried it to NPR at its sixtieth anniversary in 2005; Karen Abbott’s Smithsonian history of 2012 remains its standard telling, updated in 2024 and again in November 2026; the History Channel examined it in 2022; the Crime Junkie update of September 2026 brought new archival pages into public view; A&E returned to it days before its eighty-first anniversary in December 2026. Each telling has moved small facts — a date here, an age there — and this brain has corrected its parent where the record moved, and flagged the variances it could not close. The retellings are also the search’s continuation by other means: the billboard is down, and the question it asked is now asked by podcasts and magazines, to a larger road.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "Stacy Horn, “Mystery of Missing Children Haunts W.Va. Town,” National Public Radio (2005), and her contemporaneous notes",
+        "History Channel, History’s Greatest Mysteries (2022); Crime Junkie (2026); A&E (2026)"
+      ]
+    },
+    {
+      "id": "question-stands",
+      "ring": "search",
+      "title": "The question stands",
+      "text": "The Sodder case remains what it has been since 1945: officially closed, evidentially open. No remains identified, no sighting verified, no confession, no proof — only a family that asked, in public, for eighty years, and a record that has never answered. The billboard is down, the witnesses are gone, and the question is still being asked by the fifth generation, in the family’s own spirit: organise what is known, label what is only believed, and leave the centre empty where the answer should be. This brain is one more keeping of that question, made the same way.",
+      "status": "settled",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "q-where",
+      "ring": "open",
+      "title": "Where were the five at half past one?",
+      "text": "The record’s empty centre can be stated as one question. When Jennie stood at the foot of the burning stairs at half past one and yelled up, where were Maurice, Martha, Louis, Jennie and Betty? Asleep in the upstairs rooms, in the official reading, already beyond answering. Somewhere on the road, in the family’s — taken before or during the fire by people never identified. The record contains no observation that decides between the two, and every other question in this ring is a tributary of this one. It is filed open because it is open: the single fact the whole case turns on is a fact nobody saw.",
+      "status": "open",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "q-fire-cause",
+      "ring": "open",
+      "title": "What started the fire?",
+      "text": "Faulty wiring, said the inquest, within the week. Arson, said the family, for forty years. The record holds a recently rewired house pronounced safe, a fire found at the fuse box, lights burning that should have died, a visitor’s advance warning about those same fuse boxes, a thud on the roof, and a bus driver’s balls of fire. It holds no fire marshal’s excavation, no incendiary evidence, and no charge. A modern determination is probably no longer possible: the scene was bulldozed in 1945 and dug once, for bones, in 1949. The cause of the fire that defines the case is therefore filed where the record leaves it — officially answered, evidentially open.",
+      "status": "open",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "q-bones",
+      "ring": "open",
+      "title": "Could the fire have left nothing?",
+      "text": "The bones question, stated cleanly: is there a course the fire of 25 December 1945 could have taken that leaves no identifiable fragment of five children, while leaving appliances recognisable and a paper dictionary recoverable? The cremation record says fire alone does not do this. The sceptical record answers with duration, smoulder, collapse, a cursory search and a disturbed site. Newman, the one scientist who examined the ground’s only bones, called the absence very strange — and still concluded the children’s bones were simply not there to find. Both the physics and its counters are in this brain, in their points. The question they make together has never been closed by evidence, only by preference, and it is filed open.",
+      "status": "open",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The forensic and cremation record, as carried in the bones ring"
+      ]
+    },
+    {
+      "id": "q-line-ladder",
+      "ring": "open",
+      "title": "The line, the ladder, the trucks",
+      "text": "Three failures of equipment stand in a row on the night’s ledger, and the open question is whether they are a row at all. The telephone line: cut, by a repairman’s finding — and cut, by a thief’s confession, innocently and stupidly, if his word is taken. The ladder: moved seventy-five feet, by no hand ever named. The trucks: dead that night, by tampering in George’s belief, by flooding in his son-in-law’s. Any one failure is ordinary. The family’s question — the question this brain cannot answer and will not dismiss — is what the three are doing together, on the one night when each of them was the difference between a rescue attempted and a rescue impossible.",
+      "status": "open",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "q-photo",
+      "ring": "open",
+      "title": "Who is the man in the photograph?",
+      "text": "A young man of about thirty, dark-haired, leaning toward the camera, photographed against a dark background, posted from Central City, Kentucky, in 1967, with five children’s worth of hope written on the back of his picture. The family believed he was Louis. No one has ever identified him — not the detective sent to find him, who vanished himself; not the decades of publication since, though his face has been seen by millions. If he was a stranger, he lived a life somewhere, photographed once, and never knew what his face became. If he was Louis, the silence after the photograph is the case’s cruellest fact. The question is filed open, with the man’s anonymity intact: this brain does not name him, because nobody can.",
+      "status": "open",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "q-sightings",
+      "ring": "open",
+      "title": "What would a sighting have to be?",
+      "text": "Eighty years of sightings produced no verification, and the open question behind them is methodological: in a case like this, what could ever count? A sighting that arrives with a name that checks, an address that answers, a person who submits to being known — none ever did. The Charleston account arrived years late and photograph-taught; the Houston men arrived in person and denied; the photograph arrived without a sender. It is possible that the five died in 1945 and every sighting is the pattern grief makes. It is possible that one of them was true and unverifiable, which in evidence is the same as false. The question of what proof would even look like, this late, is filed open — because the family’s descendants are still, in 2026, collecting the reports.",
+      "status": "open",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "q-john",
+      "ring": "open",
+      "title": "What happened at the stairs?",
+      "text": "John Sodder’s memory stands at the case’s human centre, and it will not settle. If he shouted, or reached the upstairs rooms, and the children did not answer, the official reading darkens: children who could not answer at half past one were already gone from the world before the fire took the stairs. If he did not — if the memory is a brother’s wish, assembled later — the night is simpler and no less terrible. John himself, late in life, would not certify the memory, and chose silence about the whole night. The question is filed open in his honour as much as in the record’s: some uncertainties are not gaps in the evidence. They are what the evidence did to a person.",
+      "status": "open",
+      "sources": [
+        "Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)",
+        "The case history at en.wikipedia.org/wiki/Sodder_children_disappearance (retrieved December 2026), itself citing Abbott (Smithsonian), Horn (NPR, 2005) and the Charleston Gazette-Mail — used as corroboration, never as sole carrier"
+      ]
+    },
+    {
+      "id": "q-excavation",
+      "ring": "open",
+      "title": "Would a modern excavation settle it?",
+      "text": "The one test the case has never had is a modern one: a forensic excavation of the site under present method, of the kind the 2026 fire expert invoked when he said only an excavation could settle whether the children died in the fire. The ground has been filled, dug once, gardened for forty years and built around; the vertebrae that might have anchored a laboratory comparison are lost; and any fragment found now would have to be aged, fired-tested and DNA-matched against a family whose direct witnesses are gone — though descendants live, and DNA keeps what paper cannot. Whether the family would want the ground opened again, and whether a county would permit it, are questions this brain does not presume to answer. It files the possibility, because the experts themselves filed it: the case’s last experiment is one nobody has run.",
+      "status": "open",
+      "sources": [
+        "A&E (23 December 2026), for the fire expert’s remark; Karen Abbott, “The Children Who Went Up in Smoke,” Smithsonian Magazine (2012; updated 2024 and 30 November 2026)"
+      ]
+    },
+    {
+      "id": "q-records",
+      "ring": "open",
+      "title": "The records still surfacing",
+      "text": "The case’s archive is not closed. In 2026 Miranda Weeks’s research brought dozens of pages of case records into public view that had never been published — after eighty years, the file is still growing. The FBI’s two-year kidnapping investigation, the state’s 1950 hearings, the Smithsonian’s correspondence, the family’s letters: some are public, some are family-held, and some are simply unlooked-for in the boxes where small cities keep their paper. What a full archival census might hold — a fire marshal’s report never quoted, a statement never retold — is unknown, and is the most practical of this ring’s questions: it can, in principle, still be answered by looking. The descendants are looking.",
+      "status": "open",
+      "sources": [
+        "Crime Junkie (7 September 2026); Smithsonian Magazine, updated 30 November 2026"
+      ]
+    },
+    {
+      "id": "q-record",
+      "ring": "open",
+      "title": "The record itself — what kind of thing survives",
+      "text": "It is worth stating plainly what “the record” means in this brain, because the case is often told as if its evidence were a single solid thing. It is not. It is an inquest taken over a bulldozed site; death certificates issued in five days; a newspaper that contradicted itself in one story; a fire chief’s morning judgment; family testimony preserved because the family preserved it; a pathologist’s dig and a Smithsonian report; and eighty years of retelling in which a date, an age, and a boy’s years drift by ones. Inside it, the small disagreements breed: a photograph dated 1967 and 1968; a youngest child aged two and three; a ladder’s mover and a wire’s cutter both claimed and doubted. This brain has carried those disagreements unsanded wherever they matter, because they are the record’s honest texture: an eighty-year-old case does not come with clean edges, and a telling that gives it clean edges has made them up.",
+      "status": "settled",
+      "sources": [
+        "The record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "q-answer",
+      "ring": "open",
+      "title": "What any answer must answer",
+      "text": "This brain ends where George Sodder ended: with the list of things an answer would have to explain, all at once. A house recently rewired, burned from its fuse box or its roof. A telephone line cut fourteen feet up a pole. A ladder seventy-five feet from its wall. Two trucks dead for one night. Lights burning in a house killed by its wiring. A fire that left appliances, a tin roof and a paper dictionary — and no bone of five children that any search, professional or grieving, could find. A chief’s morning certainty, a jury with the salesman on it, certificates in five days. A hotel room in Charleston, a denial in Houston, a photograph from Kentucky with a dead boy’s name on its back. Any account of the Sodder case that answers some of these by forgetting the others is a story, not a solution. The record holds all of them at once, unsolved, and so — deliberately, and in the open — does this brain.",
+      "status": "open",
+      "sources": [
+        "The whole record, as carried in this brain"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "george",
+      "to": "jennie",
+      "why": "Husband and wife: the search’s two engines, from the same Italian beginning."
+    },
+    {
+      "from": "george",
+      "to": "business",
+      "why": "The man and his company: the trucking firm was George built into an income."
+    },
+    {
+      "from": "george",
+      "to": "insurance-man",
+      "why": "The opinions and their price: George’s anti-Mussolini talk stands behind the warning he was given that autumn."
+    },
+    {
+      "from": "george",
+      "to": "george-searching",
+      "why": "The father and the searcher: the man of 1945, and what he spent the rest of his life doing."
+    },
+    {
+      "from": "jennie",
+      "to": "george",
+      "why": "Wife and husband: she kept the garden; he worked the roads; the question was one."
+    },
+    {
+      "from": "jennie",
+      "to": "the-call",
+      "why": "The witness and her first strange sound: the call came to Jennie, in the dark, hours before the smoke."
+    },
+    {
+      "from": "jennie",
+      "to": "roof-sound",
+      "why": "The witness and her second: the thud on the roof, and the rolling after it."
+    },
+    {
+      "from": "jennie",
+      "to": "garden",
+      "why": "The mother and the ground: the garden was Jennie’s form of the search."
+    },
+    {
+      "from": "jennie",
+      "to": "photo-1967",
+      "why": "The mother and the envelope: the photograph was addressed to her."
+    },
+    {
+      "from": "italy",
+      "to": "george",
+      "why": "The roots and the son of Tula: George’s crossing, in his own point."
+    },
+    {
+      "from": "italy",
+      "to": "marriage",
+      "why": "The roots and the marriage: Italy behind them, Smithers where they met their life."
+    },
+    {
+      "from": "italy",
+      "to": "theory-sicily",
+      "why": "The roots and the theory built on them: the Atlantic reach, labelled as theory where it belongs."
+    },
+    {
+      "from": "marriage",
+      "to": "italy",
+      "why": "The marriage and its beginnings: two immigrant childhoods behind one West Virginia household."
+    },
+    {
+      "from": "marriage",
+      "to": "house",
+      "why": "The marriage and the house it filled: two miles north of town, on the Route 16 road."
+    },
+    {
+      "from": "marriage",
+      "to": "ten-children",
+      "why": "The marriage and its arithmetic: ten children between 1923 and 1942."
+    },
+    {
+      "from": "house",
+      "to": "marriage",
+      "why": "The house and the life inside it: the address the marriage built."
+    },
+    {
+      "from": "house",
+      "to": "smoke",
+      "why": "The house and its staircase: the fire took the office and the stairs first."
+    },
+    {
+      "from": "house",
+      "to": "forty-five",
+      "why": "The house and its burning: forty-five minutes from standing to basement."
+    },
+    {
+      "from": "house",
+      "to": "garden",
+      "why": "The house and what replaced it: never rebuilt — a garden, kept for life."
+    },
+    {
+      "from": "business",
+      "to": "george",
+      "why": "The business and its builder: George’s company, in the man’s own point."
+    },
+    {
+      "from": "business",
+      "to": "trucks",
+      "why": "The business and its machines on the one night they would not start."
+    },
+    {
+      "from": "business",
+      "to": "rewired",
+      "why": "The business and the visitor: the man seeking work who walked around the back and warned of fire."
+    },
+    {
+      "from": "ten-children",
+      "to": "joe",
+      "why": "The ten and the absent one: Joe completes the count, and corrects it — nine were home."
+    },
+    {
+      "from": "ten-children",
+      "to": "marion",
+      "why": "The ten, one by one among the saved, begin with the eldest daughter."
+    },
+    {
+      "from": "ten-children",
+      "to": "five-named",
+      "why": "The ten and the five: the roster whole, and the five named together."
+    },
+    {
+      "from": "ten-children",
+      "to": "absence",
+      "why": "The arithmetic and its wound: four saved, five gone, no trace."
+    },
+    {
+      "from": "joe",
+      "to": "ten-children",
+      "why": "Joe and the count: his absence is the roster’s correction."
+    },
+    {
+      "from": "joe",
+      "to": "escape",
+      "why": "Joe and the escape: six people got out of a house of eleven because the tenth child was away."
+    },
+    {
+      "from": "marion",
+      "to": "christmas-eve",
+      "why": "The daughter and the evening: Marion’s toys are the night’s first fact."
+    },
+    {
+      "from": "marion",
+      "to": "escape",
+      "why": "The daughter in the escape: asleep on the couch, then out with Sylvia in her arms."
+    },
+    {
+      "from": "marion",
+      "to": "neighbour-call",
+      "why": "The daughter and the alarm: it was Marion who ran to the neighbour’s telephone."
+    },
+    {
+      "from": "john",
+      "to": "george-jr",
+      "why": "Brothers: the two working sons, asleep early after a day with their father."
+    },
+    {
+      "from": "john",
+      "to": "john-call",
+      "why": "The man and his memory: what John said he did at the stairs, and how its certainty changed."
+    },
+    {
+      "from": "john",
+      "to": "john-silence",
+      "why": "The man and his refusal: John’s answer to the search was to decline it."
+    },
+    {
+      "from": "george-jr",
+      "to": "john",
+      "why": "The younger working brother, beside the elder."
+    },
+    {
+      "from": "george-jr",
+      "to": "george-attempts",
+      "why": "The son at the father’s shoulder through the attempts on the house."
+    },
+    {
+      "from": "sylvia",
+      "to": "jennie",
+      "why": "The baby and the mother: Sylvia went to bed in Jennie’s arms and came out of the fire in the family’s."
+    },
+    {
+      "from": "sylvia",
+      "to": "green-object",
+      "why": "The baby grown a few months older: it was Sylvia who found the green object in the brush that spring."
+    },
+    {
+      "from": "sylvia",
+      "to": "sylvia-carries",
+      "why": "The youngest and the keeping: the baby of 1945 became the search’s last witness."
+    },
+    {
+      "from": "christmas-eve",
+      "to": "marion",
+      "why": "The evening and its gifts: Marion’s toys set the late bedtime in motion."
+    },
+    {
+      "from": "christmas-eve",
+      "to": "stay-up",
+      "why": "The evening and its permission: ten o’clock, and the chores named as the price."
+    },
+    {
+      "from": "christmas-eve",
+      "to": "ten-children",
+      "why": "The evening and its houseful: nine children home, one away."
+    },
+    {
+      "from": "stay-up",
+      "to": "christmas-eve",
+      "why": "The permission and its condition: the late night was granted at ten."
+    },
+    {
+      "from": "stay-up",
+      "to": "the-call",
+      "why": "The staying-up and the call: it was on her way back to bed that Jennie read the house’s signs."
+    },
+    {
+      "from": "stay-up",
+      "to": "upstairs",
+      "why": "The assumption and the rooms: Jennie believed the five were in the upstairs bedrooms."
+    },
+    {
+      "from": "the-call",
+      "to": "jennie",
+      "why": "The call and its witness: the night’s testimony is Jennie’s from the first sound."
+    },
+    {
+      "from": "the-call",
+      "to": "stay-up",
+      "why": "The call and the dark house: lights on, curtains open, Marion asleep — the signs Jennie read on her way back to bed."
+    },
+    {
+      "from": "the-call",
+      "to": "letters",
+      "why": "The call and the decades: the night began with a voice on the telephone; the search continued in letters."
+    },
+    {
+      "from": "roof-sound",
+      "to": "the-call",
+      "why": "Sound after sound: the laugh on the telephone, then the bang on the roof."
+    },
+    {
+      "from": "roof-sound",
+      "to": "green-object",
+      "why": "The sound and the object: George joined the spring’s green ball to the winter’s thud."
+    },
+    {
+      "from": "roof-sound",
+      "to": "roof-origin",
+      "why": "The sound and the claim built on it: the family’s roof-origin reading, filed as claim."
+    },
+    {
+      "from": "smoke",
+      "to": "roof-sound",
+      "why": "The smoke and the sound before it: half an hour between the thud and the waking."
+    },
+    {
+      "from": "smoke",
+      "to": "house",
+      "why": "The smoke and the staircase: the office below, the children above, the fire between."
+    },
+    {
+      "from": "smoke",
+      "to": "escape",
+      "why": "The discovery and the flight are one motion."
+    },
+    {
+      "from": "escape",
+      "to": "smoke",
+      "why": "The flight follows the discovery by minutes."
+    },
+    {
+      "from": "escape",
+      "to": "john-call",
+      "why": "The escape and the shouting: what John did at the stairs stands inside the escape’s account."
+    },
+    {
+      "from": "escape",
+      "to": "george-attempts",
+      "why": "Out of the house, George turned straight back towards it."
+    },
+    {
+      "from": "escape",
+      "to": "joe",
+      "why": "The escape and the absent brother: six got out of a house of eleven because Joe was away."
+    },
+    {
+      "from": "john-call",
+      "to": "john",
+      "why": "The memory and the man: his point among the family holds the later silence too."
+    },
+    {
+      "from": "john-call",
+      "to": "escape",
+      "why": "The attempt inside the escape: the stairs were the escape’s closed door."
+    },
+    {
+      "from": "john-call",
+      "to": "q-john",
+      "why": "The memory and the question it leaves: what a brother could have done stands open."
+    },
+    {
+      "from": "george-attempts",
+      "to": "escape",
+      "why": "The attempts follow the escape: out, and immediately back towards the walls."
+    },
+    {
+      "from": "george-attempts",
+      "to": "ladder-gone",
+      "why": "The first rescue plan dies on the missing ladder."
+    },
+    {
+      "from": "george-attempts",
+      "to": "trucks",
+      "why": "The second rescue plan dies on the dead engines."
+    },
+    {
+      "from": "george-attempts",
+      "to": "frozen-barrel",
+      "why": "The smallest failure: the water that was ice."
+    },
+    {
+      "from": "ladder-gone",
+      "to": "george-attempts",
+      "why": "The ladder inside the attempts: its absence is the first failure."
+    },
+    {
+      "from": "ladder-gone",
+      "to": "ladder-found",
+      "why": "The ladder missing in the dark and the ladder found at the embankment are one object in two lights."
+    },
+    {
+      "from": "trucks",
+      "to": "business",
+      "why": "The trucks and their work: the business’s machines, beside the house as always."
+    },
+    {
+      "from": "trucks",
+      "to": "george-attempts",
+      "why": "The trucks inside the attempts: the second plan, and its failure."
+    },
+    {
+      "from": "trucks",
+      "to": "trucks-after",
+      "why": "The engines that failed in the night and the tampering George believed in: one machine, two readings."
+    },
+    {
+      "from": "frozen-barrel",
+      "to": "george-attempts",
+      "why": "The barrel among the attempts: the last and plainest of the failures."
+    },
+    {
+      "from": "neighbour-call",
+      "to": "marion",
+      "why": "The alarm and the daughter who ran for it."
+    },
+    {
+      "from": "neighbour-call",
+      "to": "cut-line",
+      "why": "The alarm and the dead line: why the call had to be made from a neighbour’s house at all."
+    },
+    {
+      "from": "neighbour-call",
+      "to": "fire-department",
+      "why": "The alarm and its answer: raised at last, and answered at eight in the morning."
+    },
+    {
+      "from": "fire-department",
+      "to": "neighbour-call",
+      "why": "The department and the alarm that reached it at last."
+    },
+    {
+      "from": "fire-department",
+      "to": "morris",
+      "why": "The department and its chief: the phone tree was Morris’s to start, and the truck was not his to drive."
+    },
+    {
+      "from": "fire-department",
+      "to": "theory-local-failure",
+      "why": "The eight o’clock arrival is the first exhibit in the family’s case against the town."
+    },
+    {
+      "from": "morris",
+      "to": "fire-department",
+      "why": "The chief and his department: the documented machinery of the late arrival."
+    },
+    {
+      "from": "morris",
+      "to": "no-bones",
+      "why": "The chief and the empty ashes: it was Morris who first told the family no bones had been found."
+    },
+    {
+      "from": "morris",
+      "to": "chief-box",
+      "why": "The documented chief, and the story later told about him — the two are kept apart on purpose."
+    },
+    {
+      "from": "forty-five",
+      "to": "house",
+      "why": "The burning and the building: a timber house’s speed is a fact of its making."
+    },
+    {
+      "from": "forty-five",
+      "to": "fire-duration",
+      "why": "The forty-five minutes and the night of smoulder: the duration dispute in one edge."
+    },
+    {
+      "from": "forty-five",
+      "to": "what-survived",
+      "why": "The fire’s brevity measured by what it failed to consume."
+    },
+    {
+      "from": "official-cause",
+      "to": "rewired",
+      "why": "The ruling and the rewiring: the house had been rewired and passed as safe."
+    },
+    {
+      "from": "official-cause",
+      "to": "lights-on",
+      "why": "The ruling and the family’s first answer: the lights were still burning."
+    },
+    {
+      "from": "official-cause",
+      "to": "insurance-man",
+      "why": "The ruling and its juror: the threatener’s business partner sat on the jury that called it accident."
+    },
+    {
+      "from": "official-cause",
+      "to": "certificates",
+      "why": "The ruling and its paper: the inquest’s accident, and the certificates that followed in days."
+    },
+    {
+      "from": "certificates",
+      "to": "official-cause",
+      "why": "The certificates and the inquest: two official acts inside one week."
+    },
+    {
+      "from": "certificates",
+      "to": "no-bones",
+      "why": "The certificates and the ground they were issued over: no remains had been found."
+    },
+    {
+      "from": "certificates",
+      "to": "ages-record",
+      "why": "The certificates and their arithmetic: the ages the paper carries."
+    },
+    {
+      "from": "lights-on",
+      "to": "official-cause",
+      "why": "The lights and the ruling they argue with."
+    },
+    {
+      "from": "lights-on",
+      "to": "the-call",
+      "why": "The lights and their witness: Jennie saw them burning when she came down to the telephone."
+    },
+    {
+      "from": "lights-on",
+      "to": "theory-arson",
+      "why": "The lights as the arson reading’s first plank."
+    },
+    {
+      "from": "rewired",
+      "to": "business",
+      "why": "The visitor came through the business’s ordinary door: a man seeking work."
+    },
+    {
+      "from": "rewired",
+      "to": "official-cause",
+      "why": "The rewiring against the ruling: new wires, pronounced safe, blamed within the week."
+    },
+    {
+      "from": "rewired",
+      "to": "smoke",
+      "why": "The warning and the finding: the fire was found at the fuse box the visitor had named."
+    },
+    {
+      "from": "cut-line",
+      "to": "neighbour-call",
+      "why": "The cut line and the alarm it forced to a neighbour’s house."
+    },
+    {
+      "from": "cut-line",
+      "to": "block-tackle",
+      "why": "The cut and its claimant: the arrested man who said he did it, thinking it a power line."
+    },
+    {
+      "from": "cut-line",
+      "to": "theory-arson",
+      "why": "The cut wire as the arson theory’s most concrete plank."
+    },
+    {
+      "from": "block-tackle",
+      "to": "cut-line",
+      "why": "The claimant and the cut: one wire, a repairman’s finding, and a thief’s confession that explains neither."
+    },
+    {
+      "from": "block-tackle",
+      "to": "theory-arson",
+      "why": "The claimant against the theory: the arson reading must carry a confessed, innocent-minded cutter."
+    },
+    {
+      "from": "ladder-found",
+      "to": "ladder-gone",
+      "why": "The found ladder completes the missing one: one object, two places, no mover named."
+    },
+    {
+      "from": "trucks-after",
+      "to": "trucks",
+      "why": "Afterwards against the night: the tampering belief and the flooding doubt face each other."
+    },
+    {
+      "from": "balls-of-fire",
+      "to": "roof-sound",
+      "why": "The driver’s balls of fire and Jennie’s thud: two accounts of something arriving at the house from the air."
+    },
+    {
+      "from": "balls-of-fire",
+      "to": "green-object",
+      "why": "The sighting and the object: the balls of fire are the green ball’s alleged company."
+    },
+    {
+      "from": "balls-of-fire",
+      "to": "theory-arson",
+      "why": "The sighting inside the arson reading: its most dramatic, and least tested, exhibit."
+    },
+    {
+      "from": "green-object",
+      "to": "sylvia",
+      "why": "The finder: the youngest child, a few months on from the night, in the brush by the ashes."
+    },
+    {
+      "from": "green-object",
+      "to": "roof-sound",
+      "why": "The object and the sound it was joined to: George’s joining, labelled as his."
+    },
+    {
+      "from": "green-object",
+      "to": "roof-origin",
+      "why": "The object inside the roof-origin claim: its only physical exhibit."
+    },
+    {
+      "from": "roof-origin",
+      "to": "roof-sound",
+      "why": "The claim and its first fragment: the sound Jennie testified."
+    },
+    {
+      "from": "roof-origin",
+      "to": "green-object",
+      "why": "The claim and its exhibit: the green object, George’s identification upon it."
+    },
+    {
+      "from": "roof-origin",
+      "to": "basement-filled",
+      "why": "The claim and its impossibility: the ground that might have answered was filled within days."
+    },
+    {
+      "from": "what-survived",
+      "to": "forty-five",
+      "why": "What survived measures the fire that made the ashes."
+    },
+    {
+      "from": "what-survived",
+      "to": "no-bones",
+      "why": "What the ashes kept, and what they did not, are the same sifted ground."
+    },
+    {
+      "from": "what-survived",
+      "to": "dictionary",
+      "why": "What survived, at depth: the professional dig found the children’s book in the same ground."
+    },
+    {
+      "from": "basement-filled",
+      "to": "garden",
+      "why": "The fill and the garden planted in it: the memorial the fill was for."
+    },
+    {
+      "from": "basement-filled",
+      "to": "fill-dirt",
+      "why": "The fill and its passenger: the vertebrae’s likeliest road into the ground."
+    },
+    {
+      "from": "basement-filled",
+      "to": "dig-1949",
+      "why": "The fill and the dig: 1949 had to go down through 1945’s five feet."
+    },
+    {
+      "from": "newspaper-contradiction",
+      "to": "morris",
+      "why": "The contradiction and the chief’s word: no bones, by ten that morning, against print that said otherwise twice."
+    },
+    {
+      "from": "newspaper-contradiction",
+      "to": "cursory-search",
+      "why": "The contradiction and the search it describes: fragments found and withheld is one of the accounts the critics must carry."
+    },
+    {
+      "from": "newspaper-contradiction",
+      "to": "q-record",
+      "why": "The contradiction as the record’s texture in miniature."
+    },
+    {
+      "from": "five-named",
+      "to": "maurice",
+      "why": "The five, one by one, begin with the eldest."
+    },
+    {
+      "from": "five-named",
+      "to": "betty",
+      "why": "The five, one by one, end with the youngest."
+    },
+    {
+      "from": "five-named",
+      "to": "ten-children",
+      "why": "The five inside the ten: the roster whole, and the five together."
+    },
+    {
+      "from": "five-named",
+      "to": "billboard",
+      "why": "The five and their monument: the billboard named them together for thirty-seven years."
+    },
+    {
+      "from": "maurice",
+      "to": "five-named",
+      "why": "Maurice inside the five: the eldest of the named."
+    },
+    {
+      "from": "maurice",
+      "to": "stay-up",
+      "why": "Maurice and the chores: the cows and chickens were his and Louis’s charge."
+    },
+    {
+      "from": "maurice",
+      "to": "smithsonian",
+      "why": "Maurice and the vertebrae: his fourteen years against the bones’ sixteen or seventeen."
+    },
+    {
+      "from": "maurice",
+      "to": "houston-1967",
+      "why": "Maurice in the Texas tip: the brothers said to be living, and the men who denied it."
+    },
+    {
+      "from": "martha",
+      "to": "five-named",
+      "why": "Martha inside the five: second of the named, eldest of the girls."
+    },
+    {
+      "from": "martha",
+      "to": "charleston",
+      "why": "Martha and the hotel account: the sighting that gathered her with her siblings."
+    },
+    {
+      "from": "martha",
+      "to": "letters",
+      "why": "Martha among the leads: the St. Louis convent claim is the letters’ pattern in one instance."
+    },
+    {
+      "from": "louis",
+      "to": "five-named",
+      "why": "Louis inside the five: third of the named."
+    },
+    {
+      "from": "louis",
+      "to": "stay-up",
+      "why": "Louis and the chores: the animals were his charge with Maurice."
+    },
+    {
+      "from": "louis",
+      "to": "photo-1967",
+      "why": "The boy of nine and the photographed young man: Louis’s two faces."
+    },
+    {
+      "from": "louis",
+      "to": "ages-record",
+      "why": "Louis and the arithmetic: nine on the certificates, ten in some summaries — the variance in its own point."
+    },
+    {
+      "from": "jennie-irene",
+      "to": "five-named",
+      "why": "Jennie inside the five: fourth of the named."
+    },
+    {
+      "from": "jennie-irene",
+      "to": "jennie",
+      "why": "Namesake and mother: the daughter who carried Jennie’s name."
+    },
+    {
+      "from": "jennie-irene",
+      "to": "absence",
+      "why": "Jennie and the absence: the quiet around her is the absence at its plainest."
+    },
+    {
+      "from": "betty",
+      "to": "five-named",
+      "why": "Betty inside the five: the youngest of the named."
+    },
+    {
+      "from": "betty",
+      "to": "new-york-photo",
+      "why": "Betty and the photograph in print: recognition, refused its test."
+    },
+    {
+      "from": "betty",
+      "to": "billboard",
+      "why": "Betty and the billboard: the smallest face on the sign."
+    },
+    {
+      "from": "upstairs",
+      "to": "stay-up",
+      "why": "The rooms and the assumption: Jennie believed the five had gone up to them."
+    },
+    {
+      "from": "upstairs",
+      "to": "smoke",
+      "why": "The rooms and the stairs between: the fire stood at the staircase’s foot."
+    },
+    {
+      "from": "upstairs",
+      "to": "absence",
+      "why": "The rooms and the centre they hold: where the five were is the record’s empty middle."
+    },
+    {
+      "from": "absence",
+      "to": "five-named",
+      "why": "The absence and the named: the five together are this point’s ground."
+    },
+    {
+      "from": "absence",
+      "to": "no-bones",
+      "why": "The absence and its physical form: the empty ashes."
+    },
+    {
+      "from": "absence",
+      "to": "q-where",
+      "why": "The absence and the question it becomes on the open ring."
+    },
+    {
+      "from": "ages-record",
+      "to": "certificates",
+      "why": "The ages and the paper that carries them."
+    },
+    {
+      "from": "ages-record",
+      "to": "louis",
+      "why": "The ages and their one real variance: Louis, nine or ten."
+    },
+    {
+      "from": "ages-record",
+      "to": "sylvia",
+      "why": "The ages and the survivor’s variance: Sylvia, two or three."
+    },
+    {
+      "from": "ages-record",
+      "to": "q-record",
+      "why": "The ages as the record’s texture: small numbers, honestly carried."
+    },
+    {
+      "from": "no-bones",
+      "to": "absence",
+      "why": "No bones is the absence in physical form."
+    },
+    {
+      "from": "no-bones",
+      "to": "morris",
+      "why": "No bones and its first telling: Morris brought the word by ten that morning."
+    },
+    {
+      "from": "no-bones",
+      "to": "what-survived",
+      "why": "No bones against what the ashes kept: appliances recognisable, children absent."
+    },
+    {
+      "from": "no-bones",
+      "to": "theory-fire-deaths",
+      "why": "The official theory must carry the empty ashes; this is where it carries them."
+    },
+    {
+      "from": "no-bones",
+      "to": "theory-kidnapping",
+      "why": "The family’s theory begins exactly where the bones are not."
+    },
+    {
+      "from": "cursory-search",
+      "to": "no-bones",
+      "why": "The weak search and the empty result: the nothing was found by men who may not have known how to look."
+    },
+    {
+      "from": "cursory-search",
+      "to": "newspaper-contradiction",
+      "why": "The withheld-fragments account lives in the same contradiction as the newspaper’s two stories."
+    },
+    {
+      "from": "cursory-search",
+      "to": "fire-duration",
+      "why": "The smoulder behind the weak search: the ashes were hot and deep all night."
+    },
+    {
+      "from": "jennie-tests",
+      "to": "no-bones",
+      "why": "The experiments and the emptiness they were testing."
+    },
+    {
+      "from": "jennie-tests",
+      "to": "crematorium-worker",
+      "why": "The kitchen test and the professional answer: Jennie asked both fires."
+    },
+    {
+      "from": "crematorium-worker",
+      "to": "jennie-tests",
+      "why": "The professional answer confirms the kitchen one, in the family’s account."
+    },
+    {
+      "from": "crematorium-worker",
+      "to": "cremation-science",
+      "why": "The worker’s figure and the modern record: two thousand degrees, two hours, and bone remaining."
+    },
+    {
+      "from": "cremation-science",
+      "to": "crematorium-worker",
+      "why": "The science behind the worker’s answer Jennie was given in 1946."
+    },
+    {
+      "from": "cremation-science",
+      "to": "fire-duration",
+      "why": "The science and its condition: temperature means little without duration, and duration is disputed."
+    },
+    {
+      "from": "cremation-science",
+      "to": "remains-consumed",
+      "why": "The science and the counter-theory that must absorb it."
+    },
+    {
+      "from": "fire-duration",
+      "to": "forty-five",
+      "why": "The flame’s measure, in the night ring’s own point."
+    },
+    {
+      "from": "fire-duration",
+      "to": "cremation-science",
+      "why": "Duration against the science: the smoulder is the counter-theory’s best physical fact."
+    },
+    {
+      "from": "fire-duration",
+      "to": "cursory-search",
+      "why": "Duration and the search: the same hot ashes that argue consumption also excuse the searchers."
+    },
+    {
+      "from": "dig-1949",
+      "to": "basement-filled",
+      "why": "The dig went down through the fill the grief of 1945 had laid."
+    },
+    {
+      "from": "dig-1949",
+      "to": "dictionary",
+      "why": "The dig and its smallest find: the children’s book, in its own point."
+    },
+    {
+      "from": "dig-1949",
+      "to": "vertebrae",
+      "why": "The dig and its bones: four vertebrae, and where they went next."
+    },
+    {
+      "from": "dictionary",
+      "to": "dig-1949",
+      "why": "The dictionary inside the dig: the find beside the bones."
+    },
+    {
+      "from": "dictionary",
+      "to": "what-survived",
+      "why": "The dictionary at depth answers the appliances in the ash: the same contrast, proven underground."
+    },
+    {
+      "from": "dictionary",
+      "to": "cremation-science",
+      "why": "The dictionary and the science: paper survived where bone is said not to have."
+    },
+    {
+      "from": "vertebrae",
+      "to": "dig-1949",
+      "why": "The vertebrae came out of the dig’s ground."
+    },
+    {
+      "from": "vertebrae",
+      "to": "smithsonian",
+      "why": "The vertebrae and their examination: Washington’s answer."
+    },
+    {
+      "from": "smithsonian",
+      "to": "vertebrae",
+      "why": "The report and its objects: four vertebrae, one person, no fire."
+    },
+    {
+      "from": "smithsonian",
+      "to": "maurice",
+      "why": "The report and its arithmetic: sixteen or seventeen against Maurice’s fourteen."
+    },
+    {
+      "from": "smithsonian",
+      "to": "fill-dirt",
+      "why": "The report and its conclusion: the fill is where Newman put the bones’ origin."
+    },
+    {
+      "from": "smithsonian",
+      "to": "bones-lost",
+      "why": "The report and its objects’ fate: returned to George that September, and lost to the record since."
+    },
+    {
+      "from": "fill-dirt",
+      "to": "smithsonian",
+      "why": "The fill is Newman’s conclusion before it is Tinsley’s claim."
+    },
+    {
+      "from": "fill-dirt",
+      "to": "basement-filled",
+      "why": "The fill and its laying: George’s own bulldozer carried the ground the bones were found in."
+    },
+    {
+      "from": "fill-dirt",
+      "to": "remains-consumed",
+      "why": "The fill as the counter-theory’s exhibit: stray bones prove the site was never sealed evidence."
+    },
+    {
+      "from": "bones-lost",
+      "to": "smithsonian",
+      "why": "The lost bones are the report’s objects: examined, returned, and unkept."
+    },
+    {
+      "from": "bones-lost",
+      "to": "q-excavation",
+      "why": "The loss and the future: what a modern dig could and could not recover now."
+    },
+    {
+      "from": "passing-car",
+      "to": "escape",
+      "why": "The car against the escape: the six saw no one come out; the roadside witness saw faces already gone."
+    },
+    {
+      "from": "passing-car",
+      "to": "pattern",
+      "why": "The car inside the pattern: the first glimpse, and the least testable."
+    },
+    {
+      "from": "rest-stop",
+      "to": "charleston",
+      "why": "Two serving witnesses, two mornings: the rest stop and the hotel are the sightings’ twin beginnings."
+    },
+    {
+      "from": "rest-stop",
+      "to": "florida-leads",
+      "why": "The plates and the road south: the search’s geography begins here."
+    },
+    {
+      "from": "charleston",
+      "to": "martha",
+      "why": "The hotel children were read as Martha and her siblings."
+    },
+    {
+      "from": "charleston",
+      "to": "rest-stop",
+      "why": "The hotel and the rest stop: the two breakfast-and-midnight witnesses."
+    },
+    {
+      "from": "charleston",
+      "to": "pattern",
+      "why": "The hotel inside the pattern: the most detailed sighting, and its dated weakness."
+    },
+    {
+      "from": "charleston",
+      "to": "theory-sicily",
+      "why": "The Italian spoken at the Charleston hotel fed the Sicilian theory."
+    },
+    {
+      "from": "florida-leads",
+      "to": "rest-stop",
+      "why": "The plates pointed the search south first."
+    },
+    {
+      "from": "florida-leads",
+      "to": "george-searching",
+      "why": "Florida was George’s road more than once: the leads and the man who drove them."
+    },
+    {
+      "from": "new-york-photo",
+      "to": "betty",
+      "why": "The photograph and the daughter it was read as."
+    },
+    {
+      "from": "new-york-photo",
+      "to": "letters",
+      "why": "Recognition by paper: the photograph in print, and the letters by post, are one instrument."
+    },
+    {
+      "from": "letters",
+      "to": "martha",
+      "why": "The convent claim reached for Martha by name."
+    },
+    {
+      "from": "letters",
+      "to": "reward",
+      "why": "The standing reward is one reason the letters kept coming."
+    },
+    {
+      "from": "letters",
+      "to": "pattern",
+      "why": "The letters inside the pattern: vivid, unverifiable, unending."
+    },
+    {
+      "from": "fbi",
+      "to": "hearings-1950",
+      "why": "The Bureau’s second act followed the state’s hearings: jurisdiction accepted, leads followed, nothing found."
+    },
+    {
+      "from": "fbi",
+      "to": "theory-local-failure",
+      "why": "The uninvited Bureau is the town-failure theory’s standing symbol — with its second act attached."
+    },
+    {
+      "from": "fbi",
+      "to": "detectives",
+      "why": "The help the Bureau conditioned, and the help George simply bought."
+    },
+    {
+      "from": "detectives",
+      "to": "insurance-man",
+      "why": "The detective and the juror: Tinsley joined the salesman to the inquest."
+    },
+    {
+      "from": "detectives",
+      "to": "chief-box",
+      "why": "The detective and the box: the rumour reached George through Tinsley’s enquiries."
+    },
+    {
+      "from": "detectives",
+      "to": "george-searching",
+      "why": "The detectives were George’s search, professionalised."
+    },
+    {
+      "from": "houston-1967",
+      "to": "maurice",
+      "why": "The Texas men were indicated as Maurice and Louis: Maurice’s half of the claim."
+    },
+    {
+      "from": "houston-1967",
+      "to": "louis",
+      "why": "The Texas men were indicated as Louis and Maurice: Louis’s half of the claim."
+    },
+    {
+      "from": "houston-1967",
+      "to": "pattern",
+      "why": "Houston inside the pattern: claim, journey, denial, doubt — the whole shape in one trip."
+    },
+    {
+      "from": "photo-1967",
+      "to": "louis",
+      "why": "The photographed man was believed to be Louis grown."
+    },
+    {
+      "from": "photo-1967",
+      "to": "jennie",
+      "why": "The envelope was addressed to the mother, and she opened it."
+    },
+    {
+      "from": "photo-1967",
+      "to": "photo-detective",
+      "why": "The photograph and its pursuit: the detective sent after it, who never reported back."
+    },
+    {
+      "from": "photo-1967",
+      "to": "billboard",
+      "why": "The photograph joined the billboard: the grown face beside the children’s."
+    },
+    {
+      "from": "photo-detective",
+      "to": "photo-1967",
+      "why": "The pursuit belongs to the photograph: the trail is the picture’s second mystery."
+    },
+    {
+      "from": "photo-detective",
+      "to": "theory-sicily",
+      "why": "The Sicily errand, where the retellings send it, feeds the Sicilian theory’s second wind."
+    },
+    {
+      "from": "pattern",
+      "to": "passing-car",
+      "why": "The pattern begins with the car window: the first glimpse."
+    },
+    {
+      "from": "pattern",
+      "to": "charleston",
+      "why": "The pattern’s fullest statement: the hotel account, with its dated weakness."
+    },
+    {
+      "from": "pattern",
+      "to": "houston-1967",
+      "why": "The pattern’s fullest test: a denial George could neither accept nor refute."
+    },
+    {
+      "from": "pattern",
+      "to": "q-sightings",
+      "why": "The pattern and the question: what a sighting would have to be, to count."
+    },
+    {
+      "from": "sylvia-belief",
+      "to": "sylvia",
+      "why": "The believer was the baby of the house: her own point among the family."
+    },
+    {
+      "from": "sylvia-belief",
+      "to": "sylvia-carries",
+      "why": "The belief and the keeping: Sylvia’s promise, carried to 2021."
+    },
+    {
+      "from": "theory-fire-deaths",
+      "to": "no-bones",
+      "why": "The theory must carry the empty ashes; this is where it carries them."
+    },
+    {
+      "from": "theory-fire-deaths",
+      "to": "official-cause",
+      "why": "The theory and its paper: the inquest’s accident is this theory’s official form."
+    },
+    {
+      "from": "theory-fire-deaths",
+      "to": "sceptical-reading",
+      "why": "The theory’s modern examiners stand in their own point."
+    },
+    {
+      "from": "theory-fire-deaths",
+      "to": "remains-consumed",
+      "why": "The theory’s mechanism: how the remains are said to have been lost."
+    },
+    {
+      "from": "theory-kidnapping",
+      "to": "no-bones",
+      "why": "The taking begins exactly where the bones are not."
+    },
+    {
+      "from": "theory-kidnapping",
+      "to": "theory-arson",
+      "why": "The taking and its cover: the set fire is this theory’s machinery."
+    },
+    {
+      "from": "theory-kidnapping",
+      "to": "passing-car",
+      "why": "The taking and its first glimpse: if they were taken, the passing car is what being taken looked like."
+    },
+    {
+      "from": "theory-kidnapping",
+      "to": "pattern",
+      "why": "The taking against the pattern: eighty years of sightings, none verified."
+    },
+    {
+      "from": "theory-arson",
+      "to": "cut-line",
+      "why": "The arson ledger’s most concrete plank: the cut wire."
+    },
+    {
+      "from": "theory-arson",
+      "to": "block-tackle",
+      "why": "The ledger’s complication: the cutter who confessed, and meant a power line."
+    },
+    {
+      "from": "theory-arson",
+      "to": "balls-of-fire",
+      "why": "The ledger’s most dramatic exhibit: the driver’s account."
+    },
+    {
+      "from": "theory-arson",
+      "to": "lights-on",
+      "why": "The ledger’s first argument: the burning lights."
+    },
+    {
+      "from": "insurance-man",
+      "to": "george",
+      "why": "The warning was aimed at the man: his remarks about Mussolini were its stated cause."
+    },
+    {
+      "from": "insurance-man",
+      "to": "official-cause",
+      "why": "The warning and the jury: the salesman sat in judgment on the fire he had been sent to warn about insuring against."
+    },
+    {
+      "from": "insurance-man",
+      "to": "detectives",
+      "why": "The jury fact reached the family through Tinsley’s work."
+    },
+    {
+      "from": "insurance-man",
+      "to": "insurance-raised",
+      "why": "The warning and the policy: the same employer’s hand in the house’s insurance."
+    },
+    {
+      "from": "insurance-raised",
+      "to": "insurance-man",
+      "why": "The policy and the warning are the same strand: one employer, two acts, no charge."
+    },
+    {
+      "from": "watcher-car",
+      "to": "ten-children",
+      "why": "The watched children were the school-age five and their brothers: the roster under a stranger’s eye."
+    },
+    {
+      "from": "watcher-car",
+      "to": "theory-kidnapping",
+      "why": "The car inside the taking theory: its only pre-fire exhibit."
+    },
+    {
+      "from": "theory-sicily",
+      "to": "italy",
+      "why": "The theory reaches back to the family’s roots: the Atlantic crossing in reverse."
+    },
+    {
+      "from": "theory-sicily",
+      "to": "insurance-man",
+      "why": "The theory’s earliest seed: a salesman’s warning that named Mussolini."
+    },
+    {
+      "from": "theory-sicily",
+      "to": "charleston",
+      "why": "The theory’s sighting: the Italian spoken at the Charleston hotel."
+    },
+    {
+      "from": "theory-sicily",
+      "to": "photo-detective",
+      "why": "The theory’s second wind: the errand the retellings send toward Sicily."
+    },
+    {
+      "from": "theory-extortion",
+      "to": "theory-kidnapping",
+      "why": "The gentle form belongs to the taking theory: its answer to the silence of the grown children."
+    },
+    {
+      "from": "theory-extortion",
+      "to": "pattern",
+      "why": "The gentle form against the pattern: it exists because no sighting ever verified."
+    },
+    {
+      "from": "chief-box",
+      "to": "morris",
+      "why": "The story’s subject is the documented chief of the night ring: the two points are kept apart on purpose."
+    },
+    {
+      "from": "chief-box",
+      "to": "detectives",
+      "why": "The rumour reached George through Tinsley’s enquiries around Fayetteville."
+    },
+    {
+      "from": "chief-box",
+      "to": "theory-local-failure",
+      "why": "The box is the town-failure theory’s darkest single exhibit."
+    },
+    {
+      "from": "theory-local-failure",
+      "to": "fire-department",
+      "why": "The grievance’s first exhibit: the eight o’clock arrival."
+    },
+    {
+      "from": "theory-local-failure",
+      "to": "fbi",
+      "why": "The grievance’s standing symbol: Hoover’s conditioned offer, and its late second act."
+    },
+    {
+      "from": "theory-local-failure",
+      "to": "cursory-search",
+      "why": "The grievance’s documented core: the search the professionals called cursory."
+    },
+    {
+      "from": "remains-consumed",
+      "to": "cremation-science",
+      "why": "The counter-theory must absorb the physics: bone survives fire; sites lose bone."
+    },
+    {
+      "from": "remains-consumed",
+      "to": "fill-dirt",
+      "why": "The counter-theory’s favourite exhibit: the vertebrae that arrived in fill."
+    },
+    {
+      "from": "remains-consumed",
+      "to": "cursory-search",
+      "why": "The counter-theory’s mechanism: the search that could not have found what it missed."
+    },
+    {
+      "from": "remains-consumed",
+      "to": "q-excavation",
+      "why": "The counter-theory’s own limit: it asks for a dig that has never happened."
+    },
+    {
+      "from": "sceptical-reading",
+      "to": "theory-fire-deaths",
+      "why": "The examiners are the fire theory’s modern voice."
+    },
+    {
+      "from": "sceptical-reading",
+      "to": "john-call",
+      "why": "Bragg’s road to the fire runs through John’s first account of the stairs."
+    },
+    {
+      "from": "janutolo-2026",
+      "to": "insurance-man",
+      "why": "The 2026 research names the man the older record carried by role."
+    },
+    {
+      "from": "janutolo-2026",
+      "to": "descendants",
+      "why": "The researcher is the search’s fifth generation: Weeks’s work is the descendants’ point in action."
+    },
+    {
+      "from": "janutolo-2026",
+      "to": "q-records",
+      "why": "The unpublished pages are the open ring’s newest door."
+    },
+    {
+      "from": "standing-theories",
+      "to": "theory-fire-deaths",
+      "why": "The stalemate’s one side: the fire, officially and plausibly."
+    },
+    {
+      "from": "standing-theories",
+      "to": "theory-kidnapping",
+      "why": "The stalemate’s other side: the taking, believed and unproven."
+    },
+    {
+      "from": "standing-theories",
+      "to": "question-stands",
+      "why": "The stalemate and the search’s open door are the same ending."
+    },
+    {
+      "from": "garden",
+      "to": "basement-filled",
+      "why": "The garden was planted in the fill: the memorial the bulldozing was for."
+    },
+    {
+      "from": "garden",
+      "to": "jennie",
+      "why": "The garden’s keeper was the mother, for the rest of her life."
+    },
+    {
+      "from": "garden",
+      "to": "house",
+      "why": "The garden stands where the house stood: the address, kept sacred."
+    },
+    {
+      "from": "reward",
+      "to": "letters",
+      "why": "The reward is one reason the letters kept coming."
+    },
+    {
+      "from": "reward",
+      "to": "billboard",
+      "why": "The reward and the billboard are one instrument: ask, and pay for the answer."
+    },
+    {
+      "from": "reward",
+      "to": "george-searching",
+      "why": "The reward was George’s money; the searching was George’s life."
+    },
+    {
+      "from": "billboard",
+      "to": "five-named",
+      "why": "The billboard named the five together: its text is the roster’s public form."
+    },
+    {
+      "from": "billboard",
+      "to": "reward",
+      "why": "The billboard carried the reward in its text."
+    },
+    {
+      "from": "billboard",
+      "to": "photo-1967",
+      "why": "The billboard received the photograph: the grown face added to the children’s."
+    },
+    {
+      "from": "billboard",
+      "to": "jennie-black",
+      "why": "The billboard’s keeping ended with Jennie’s death: the sign came down after 1989."
+    },
+    {
+      "from": "george-searching",
+      "to": "george",
+      "why": "The searcher was the father: his point among the family is this point’s first half."
+    },
+    {
+      "from": "george-searching",
+      "to": "florida-leads",
+      "why": "George’s roads ran south to Florida more than once."
+    },
+    {
+      "from": "george-searching",
+      "to": "houston-1967",
+      "why": "George’s roads ran to Houston in 1967, and home again unconvinced."
+    },
+    {
+      "from": "george-searching",
+      "to": "george-dies",
+      "why": "The searching ended only with the searcher, in 1969."
+    },
+    {
+      "from": "hearings-1950",
+      "to": "dig-1949",
+      "why": "The hearings followed the dig: the Smithsonian’s “very strange” is what Charleston was asked to hear."
+    },
+    {
+      "from": "hearings-1950",
+      "to": "fbi",
+      "why": "The hearings unlocked the Bureau’s jurisdiction: the second act of the FBI point."
+    },
+    {
+      "from": "hearings-1950",
+      "to": "billboard",
+      "why": "The state closed the case in 1950; the family answered with a billboard in 1952."
+    },
+    {
+      "from": "george-dies",
+      "to": "george-searching",
+      "why": "The death closes the searching: the engine stops in 1969."
+    },
+    {
+      "from": "george-dies",
+      "to": "jennie-black",
+      "why": "The search’s second engine outlived the first by twenty years."
+    },
+    {
+      "from": "jennie-black",
+      "to": "jennie",
+      "why": "The woman in black was the mother of the family ring: the same Jennie, forty years on."
+    },
+    {
+      "from": "jennie-black",
+      "to": "garden",
+      "why": "The mourning and the garden were one keeping."
+    },
+    {
+      "from": "jennie-black",
+      "to": "billboard",
+      "why": "The billboard came down when its keeper died."
+    },
+    {
+      "from": "jennie-black",
+      "to": "sylvia-carries",
+      "why": "With Jennie’s death the question passed to the youngest."
+    },
+    {
+      "from": "john-silence",
+      "to": "john",
+      "why": "The silence belongs to the man: his point among the family holds the boy at the stairs too."
+    },
+    {
+      "from": "john-silence",
+      "to": "sylvia-carries",
+      "why": "The silence and the keeping are the siblings’ two answers: John’s no, Sylvia’s promise."
+    },
+    {
+      "from": "sylvia-carries",
+      "to": "sylvia",
+      "why": "The keeper was the baby of 1945: her own point among the family."
+    },
+    {
+      "from": "sylvia-carries",
+      "to": "sylvia-belief",
+      "why": "The keeping grew out of the belief the sightings formed in her."
+    },
+    {
+      "from": "sylvia-carries",
+      "to": "sylvia-dies",
+      "why": "The keeping ended with the keeper, in 2021."
+    },
+    {
+      "from": "sylvia-dies",
+      "to": "sylvia-carries",
+      "why": "The death closes the keeping: the last keeper, to the end of her life."
+    },
+    {
+      "from": "sylvia-dies",
+      "to": "descendants",
+      "why": "The question passed to the children and grandchildren: the keeping after the witnesses."
+    },
+    {
+      "from": "sylvia-dies",
+      "to": "absence",
+      "why": "With the last witness gone, the absence belongs wholly to the record."
+    },
+    {
+      "from": "descendants",
+      "to": "sylvia-dies",
+      "why": "The descendants inherit at Sylvia’s death: the keeping after the last witness."
+    },
+    {
+      "from": "descendants",
+      "to": "janutolo-2026",
+      "why": "Weeks’s research is the 2026 record’s engine: her name for the employer stands in its own point."
+    },
+    {
+      "from": "descendants",
+      "to": "media-century",
+      "why": "The descendants and the retellings: the family now works through the media the case lives in."
+    },
+    {
+      "from": "media-century",
+      "to": "descendants",
+      "why": "The retellings now run on the descendants’ research and consent."
+    },
+    {
+      "from": "media-century",
+      "to": "ages-record",
+      "why": "The retellings are why the small numbers needed pinning."
+    },
+    {
+      "from": "media-century",
+      "to": "question-stands",
+      "why": "The retellings are the question’s present form."
+    },
+    {
+      "from": "question-stands",
+      "to": "standing-theories",
+      "why": "The question stands because the theories stand: the stalemate is the ending."
+    },
+    {
+      "from": "question-stands",
+      "to": "five-named",
+      "why": "The question belongs to the five: the named children are its ground and its close."
+    },
+    {
+      "from": "q-where",
+      "to": "absence",
+      "why": "The question is the absence, asked directly."
+    },
+    {
+      "from": "q-where",
+      "to": "upstairs",
+      "why": "The question’s scene: the rooms, the stairs, the silence."
+    },
+    {
+      "from": "q-where",
+      "to": "q-answer",
+      "why": "The question heads the inventory any answer must answer."
+    },
+    {
+      "from": "q-fire-cause",
+      "to": "official-cause",
+      "why": "The answered form of the question: the inquest’s wiring."
+    },
+    {
+      "from": "q-fire-cause",
+      "to": "theory-arson",
+      "why": "The contested form: the family’s set fire."
+    },
+    {
+      "from": "q-fire-cause",
+      "to": "rewired",
+      "why": "The question’s hardest fact: new wiring, pronounced safe, blamed within the week."
+    },
+    {
+      "from": "q-bones",
+      "to": "cremation-science",
+      "why": "The question’s physics: what fire does to bone."
+    },
+    {
+      "from": "q-bones",
+      "to": "remains-consumed",
+      "why": "The question’s counter: what a site can do to bone."
+    },
+    {
+      "from": "q-bones",
+      "to": "smithsonian",
+      "why": "The question’s one laboratory voice: Newman’s “very strange.”"
+    },
+    {
+      "from": "q-line-ladder",
+      "to": "cut-line",
+      "why": "The row’s first item: the cut wire and its two tellers."
+    },
+    {
+      "from": "q-line-ladder",
+      "to": "ladder-found",
+      "why": "The row’s second item: the ladder at the embankment."
+    },
+    {
+      "from": "q-line-ladder",
+      "to": "trucks-after",
+      "why": "The row’s third item: the trucks, and the family’s own doubt."
+    },
+    {
+      "from": "q-photo",
+      "to": "photo-1967",
+      "why": "The question belongs to the photograph: the envelope, the face, the code."
+    },
+    {
+      "from": "q-photo",
+      "to": "photo-detective",
+      "why": "The question’s pursuit: the trail that ended in Kentucky."
+    },
+    {
+      "from": "q-sightings",
+      "to": "pattern",
+      "why": "The question behind the pattern: eighty years of the unverifiable."
+    },
+    {
+      "from": "q-sightings",
+      "to": "charleston",
+      "why": "The question’s hardest case: the fullest sighting, and its dated weakness."
+    },
+    {
+      "from": "q-john",
+      "to": "john-call",
+      "why": "The question is the memory’s own point, contested there and open here."
+    },
+    {
+      "from": "q-excavation",
+      "to": "remains-consumed",
+      "why": "The excavation is the counter-theory’s own requested test."
+    },
+    {
+      "from": "q-excavation",
+      "to": "bones-lost",
+      "why": "The excavation and its handicap: the comparison bones are lost."
+    },
+    {
+      "from": "q-excavation",
+      "to": "dig-1949",
+      "why": "The excavation and its predecessor: the 1949 dig is the standard a new one would be measured against."
+    },
+    {
+      "from": "q-records",
+      "to": "janutolo-2026",
+      "why": "The surfacing records’ first fruit: a name, with its answer."
+    },
+    {
+      "from": "q-records",
+      "to": "descendants",
+      "why": "The lookers are the fifth generation: the descendants’ point."
+    },
+    {
+      "from": "q-records",
+      "to": "q-record",
+      "why": "The records and the texture they will join when they surface."
+    },
+    {
+      "from": "q-record",
+      "to": "ages-record",
+      "why": "The texture in miniature: the pinned ages, and the variances flagged beside them."
+    },
+    {
+      "from": "q-record",
+      "to": "newspaper-contradiction",
+      "why": "The texture in print: one story, two findings."
+    },
+    {
+      "from": "q-record",
+      "to": "media-century",
+      "why": "The texture and its makers: each retelling moves something small."
+    },
+    {
+      "from": "q-answer",
+      "to": "q-where",
+      "why": "The inventory and the centre it prices: every item is a fact in search of one grammar."
+    },
+    {
+      "from": "q-answer",
+      "to": "q-bones",
+      "why": "The inventory and its physical core: the ashes’ emptiness."
+    },
+    {
+      "from": "q-answer",
+      "to": "q-photo",
+      "why": "The inventory and its most famous object: the photograph."
+    },
+    {
+      "from": "core",
+      "to": "george",
+      "why": "The centre: the case in one breath begins with the father, and his refusal."
+    },
+    {
+      "from": "core",
+      "to": "christmas-eve",
+      "why": "The centre: the last ordinary evening is the core’s opening scene."
+    },
+    {
+      "from": "core",
+      "to": "official-cause",
+      "why": "The centre: the official word — faulty wiring — is the core’s first dispute."
+    },
+    {
+      "from": "core",
+      "to": "five-named",
+      "why": "The centre: the five, named together, are the core’s ground."
+    },
+    {
+      "from": "core",
+      "to": "no-bones",
+      "why": "The centre: the empty ashes are the fact everything in the core argues from."
+    },
+    {
+      "from": "core",
+      "to": "charleston",
+      "why": "The centre: the first great sighting stands for the hope the core reports."
+    },
+    {
+      "from": "core",
+      "to": "theory-fire-deaths",
+      "why": "The centre holds the official theory at its middle, labelled."
+    },
+    {
+      "from": "core",
+      "to": "theory-kidnapping",
+      "why": "The centre holds the family’s theory beside it, labelled."
+    },
+    {
+      "from": "core",
+      "to": "billboard",
+      "why": "The centre: the billboard is the core’s monument — the question asked of a highway."
+    },
+    {
+      "from": "core",
+      "to": "q-where",
+      "why": "The centre: the case in one breath ends in the question this point holds open."
+    },
+    {
+      "from": "core",
+      "to": "q-answer",
+      "why": "The centre and the close: the inventory any answer must answer is the core’s list, itemised."
+    }
+  ],
+  "genesis_sha256": "75b88ba961a27ee2977435a4f3b3e8761296c87605e53b6972746e932c803df9",
+  "patches": []
+}
