@@ -24,6 +24,28 @@
    },
    "patches": [],
    "blurb": "A sphere brain on mathematics: the numbers and how they were admitted, one scandal at a time; algebra's road from clay recipes to pure structure; geometry from Euclid's page to the shape of spacetime; the calculus and the fight over its parentage; infinity, tamed and then found untameable; proof, its monuments and its limits; chance, the youngest branch; the primes and their patterns; the symbols themselves, each with an inventor and a birthday; the makers, named and nameless; and the questions still open, stated exactly."
+  },
+  {
+   "brain_id": "8eb5701b-c8ec-4ca9-b1e6-3494a1553fab",
+   "title": "The Ocean",
+   "file": "the-ocean.sbf2.brain",
+   "bytes": 182017,
+   "points": 172,
+   "synapses": 267,
+   "rings": 11,
+   "editions": 1,
+   "genesis_sha256": "586d0b28250bff07120f5a377d5e83fe885714901e631415d50f486b053060d7",
+   "head_sha256": "586d0b28250bff07120f5a377d5e83fe885714901e631415d50f486b053060d7",
+   "file_sha256": "139e35c8387f35dc4c1bd2c8339cb6f9d52e7ba7a62dcd7340d2a9a466e83595",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "1QdeeUwBB8HkYXOb4jQhKruGn2j6GVsR16UA7LkVnA5MBA/wV8WHtWog6Q8kMOy4p6dsD7U1RuJ80wztM+OFBA=="
+   },
+   "patches": [],
+   "blurb": "A sphere brain on the ocean: the one connected sea that covers most of the Earth — its size and salt, its stacked depths of falling light, its currents and its weather, the floor beneath it and how that floor is made, the life in its sunlight and the stranger life in its dark, the great wanderers, the long human history of crossing and sounding it, what we now take from it and spill into it, and the questions it has not yet answered."
   }
  ]
 }
