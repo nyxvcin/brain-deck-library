@@ -1,0 +1,2251 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "5c3f2e43-7cfe-41f0-8dab-cdb59b3a993f",
+  "title": "The Great Wave off Kanagawa",
+  "preamble": "A sphere brain on The Great Wave off Kanagawa — Katsushika Hokusai's woodblock print of about 1831, from the Thirty-six Views of Mount Fuji: the most reproduced image in Japanese art, mapped the way it actually exists. Here is the image: a claw of foam over three fishing boats, Fuji small and still in the hollow, the moment before the wave breaks, held for nearly two centuries. Here is the maker: an old man of seventy-one who had changed his name thirty times, working in a four-trade workshop whose carver and printers are anonymous. Here is the making: cherry blocks, a blue key, hand-wiped gradations, a publisher printing to demand until the wood wore out. Here is the blue: a Berlin laboratory accident of 1704, shipped through Nagasaki, that made the picture possible and keeps it vivid while its period rivals fade. Here are the impressions: thousands printed, the blocks lost, 111 survivors photographed and sequenced into eight states by a modern census that reads their breaks like a diary — from the first crisp sheets to the last pink boats. And here is the world it conquered: Paris in 1867, Van Gogh's letter, Debussy's cover, the emoji in every pocket, and the thousand-yen note of 2024 that carried it home. The estimates are labelled estimates, the readings labelled readings; the questions the record does not close are held open at the rim.",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "The Great Wave — the SBF 1.0 parent brain (Elsewhere line), fetched live from github.com/VeritasO/mystery-brains on 2026-12-30, with its book page (great-wave-brain.html)",
+      "The Metropolitan Museum of Art — the collection records for its four impressions (JP1847, JP10, JP2569, JP2972) and the scientific research of Leona and colleagues (2020)",
+      "The British Museum — the collection record for 1906,1220,0.533, and Korenberg, \"The Great Wave: spot the difference\", the census of 111 impressions and its eight states",
+      "Keyes and Morse (2015), for the dating \"probably late 1831\", via the British Museum record; Keyes, for the series' announcement for the New Year of 1831",
+      "Cartwright and Nakamura, \"What kind of a wave is Hokusai's Great wave off Kanagawa?\", Notes and Records of the Royal Society 63 (2009), 119–135; Dudley and Dias (2013), the follow-up",
+      "Van Gogh, letter 676 to Theo, 8 September 1888 — the Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+      "The Bank of Japan — Governor Ueda's remarks on the introduction of the new notes, 3 July 2024; the National Printing Bureau, on the 2020 passport",
+      "Christie's, New York (March 2023) and Sotheby's, Hong Kong (November 2025), the two record sales, as reported by the houses",
+      "LEGO, the product record for set 31208, Hokusai – The Great Wave (1,810 pieces, 2023)",
+      "Guth, Hokusai's Great Wave: The Art and Craft of Making Meaning (2015) — corroboration and refresh, never sole carrier",
+      "The reference record (en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa and its cited sources, retrieved December 2026), used as corroboration and refresh, never as sole carrier"
+    ],
+    "method": "Genesis minted from the live SBF 1.0 parent: all 72 parent points carried in the parent's seven rings, 17 carried texts refreshed where the record is more exact or has moved (the boats' crew and course from Cartwright and Nakamura 2009, the dating dossier, the noodle price in Korenberg's measure, the impressions hierarchy rebuilt on the British Museum census, the Met's four sheets, the auction record carried past 2023 to the Hong Kong sale of November 2025, Van Gogh's \"claws\" restored to Theo, the LEGO count corrected to 1,810 pieces, the banknote and passport record made exact), and 27 points added — the 2009 wave-science paper, the design's ancestors, the second wave, the reading-direction question, the Fuji-ko congregation, the output estimate, the stroke, the school, the cherry, the printing order, the block's wear, the infrared finding, the two blues, the census itself, the pink boats, the survival disagreement, Chicago's sheet, the vanished clouds, Bing, Hayashi, Riviere, the Araki poster, the home obscurity, the Sumida museum, and the closing open question. Documented fact is filed settled; estimates are labelled estimates inside their points; argued claims are contested, with claimant and disputant named; interpretation is labelled a reading wherever it appears. No personal material of any kind."
+  },
+  "rings": [
+    {
+      "id": "image",
+      "name": "The Image"
+    },
+    {
+      "id": "hokusai",
+      "name": "The Artist"
+    },
+    {
+      "id": "making",
+      "name": "The Making"
+    },
+    {
+      "id": "blue",
+      "name": "The Blue"
+    },
+    {
+      "id": "impressions",
+      "name": "The Impressions"
+    },
+    {
+      "id": "world",
+      "name": "The World"
+    },
+    {
+      "id": "questions",
+      "name": "The Questions"
+    }
+  ],
+  "core": {
+    "id": "core",
+    "title": "A wave that never breaks",
+    "text": "Katsushika Hokusai designed this print around 1831, when he was about seventy-one, as one of the Thirty-six Views of Mount Fuji: a storm wave rearing over three fishing boats, its claw of foam reaching for a mountain rendered small, blue, and perfectly still at the composition's heart. It is an image about impermanence — a wave has one second to live — that became the most permanent picture Japan ever made. Because it is a woodblock print, it exists not as one object but as a crowd of impressions, each inked and pressed by hand, each slightly itself: the blocks that printed them are lost, a modern census has photographed 111 survivors and learned to date them by their wounds, and the design now rides on the nation's thousand-yen notes. This sphere maps the wave the way it actually exists: as a design, a process, a pigment, a crowd of copies, a world's obsession, and a set of open questions. The wave never breaks. Neither, so far, does its run."
+  },
+  "memories": [
+    {
+      "id": "img-claw",
+      "ring": "image",
+      "title": "The claw of water",
+      "text": "The wave is drawn as a claw — a curling crest whose foam breaks into separate talons reaching down toward the boats. Hokusai had been drawing waves for decades, in sketchbooks and earlier prints, and this is the culmination: water given the anatomy of a predator. The crest's curve is almost a circle, and inside that circle, at the still point, sits Fuji. The composition's drama is therefore double: the eye rides the great arc of the wave and lands, again and again, on the tiny unmoving mountain. Critics call it the most recognisable composition in Japanese art. It works because it is really two pictures — violence in the foreground, eternity behind it — locked in one frame.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)",
+        "The museum records named in the points"
+      ]
+    },
+    {
+      "id": "img-boats",
+      "ring": "image",
+      "title": "The three boats",
+      "text": "Under the wave ride three long, narrow oshiokuri-bune — fast cargo boats that carried fresh fish from the Izu and Boso peninsulas to Edo's markets. The scientists who measured the print (Cartwright and Nakamura, 2009) place the boats in Edo Bay off present-day Kanagawa, in Yokohama, heading south toward Sagami Bay to collect the catch they would sell in the capital. Each boat carries eight rowers and two more crew — thirty men are in the picture, twenty-two of them visible, the rest hidden by hulls and water — their bodies bent double in rhythm, heads down against the spray. Hokusai draws them with documentary care: these are working boats on a working run, caught in the worst second of their working lives. The men are not posing for allegory; that is what makes the allegory work. The boats' long diagonals, slanting down to the right, are also the composition's escape route — everything in the print is sliding out from under the crest.",
+      "status": "settled",
+      "sources": [
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)"
+      ]
+    },
+    {
+      "id": "img-fuji",
+      "ring": "image",
+      "title": "Fuji, small and still",
+      "text": "Mount Fuji appears in every print of the Thirty-six Views, but never smaller or quieter than here: a low blue triangle with a snowcap, placed just below the wave's trough, so that the wave's foam echoes the snow and the snow answers the foam. The print's deepest joke is scale. The sacred mountain — the series' entire subject, the pilgrims' goal, the symbol of permanence — is the least dramatic thing in the picture, while a few tonnes of seawater get the monument treatment. Hokusai, seventy-one and calling himself an old man mad about art, knew exactly what he was doing: impermanence, magnified, is what the eye loves; permanence sits still and lets it pass.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)",
+        "The museum records named in the points"
+      ]
+    },
+    {
+      "id": "img-spray",
+      "ring": "image",
+      "title": "The spray — the wave coming apart",
+      "text": "Look at the crest closely: the foam does not blur, it fragments. Hokusai breaks the wave's lip into distinct droplets and fingers of white, each one carved and printed as its own shape, so the wave is visibly dissolving at the moment of its greatest power. This is the print's physics and its philosophy in a single detail — the thing at its peak is already coming apart. The droplets also do graphic work: scattered across the upper frame, they rhyme with the snow on Fuji and with the flecks of the grey sky, binding the composition. Later copyists and parodists always keep the spray; it is the wave's signature, more identifying than the wave itself.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)",
+        "The museum records named in the points"
+      ]
+    },
+    {
+      "id": "img-signature",
+      "ring": "image",
+      "title": "The signature — a name changed again",
+      "text": "In the upper left corner, the cartouche gives the series and the design — 'From the Thirty-six Views of Mount Fuji: Under the Wave off Kanagawa' — and the signature: 'by the brush of Hokusai, changing his name to Iitsu.' Hokusai used more than thirty art names across his life, shedding them like skins; Iitsu was the name of his sixties and the Fuji series. The cartouche is worth a point of its own because it makes the print a labelled document: title, series, author, all in the frame. When the world reproduces the wave, it usually keeps the cartouche too — the signature has become part of the image, an Edo-period trademark riding inside the artwork it authenticates.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)",
+        "The museum records named in the points"
+      ]
+    },
+    {
+      "id": "img-frame",
+      "ring": "image",
+      "title": "The composition — an arc and a void",
+      "text": "The print is an oban, roughly 25 by 37 centimetres — a sheet you could hold in two hands — and its composition is a lesson in what fits in one. The wave's arc sweeps from the lower left up and over, filling two-thirds of the frame; beneath the arc is a hollow, a dark trough where the boats ride; behind the hollow, the small mountain. Art historians point out the near-circle the wave and trough describe, with Fuji near its centre — a geometry that lets the picture feel both violent and perfectly balanced. Western artists who encountered it in the 1860s were stunned by exactly this: maximum drama, minimum means, nothing where it doesn't need to be.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)",
+        "The museum records named in the points"
+      ]
+    },
+    {
+      "id": "img-moment",
+      "ring": "image",
+      "title": "The moment chosen — before, not after",
+      "text": "Hokusai freezes the one moment a wave cannot hold: the crest at full height, curled, not yet fallen. A fraction later the picture is over — the boats are swamped or through, the water is just water. Everything in the print leans on this suspension. It is worth noting that no photograph of a real wave looks quite like this; the print is a construction, assembled from decades of wave studies into a single ideal monster. That is not a defect but the method: ukiyo-e was never reportage. The Great Wave is best read as a portrait of a wave — the way a portrait is of a person: true to the sitter, arranged by the artist, and impossible as a snapshot.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)",
+        "The museum records named in the points"
+      ]
+    },
+    {
+      "id": "img-scale",
+      "ring": "image",
+      "title": "Scale — how big is this water?",
+      "text": "If the boats are drawn to life — and their type is known, about twelve to fifteen metres long — the wave's face stands roughly ten to twelve metres high: a three-storey wall of water. The estimate is Cartwright and Nakamura's (2009), and it comes with their correction built in: Hokusai stretched the picture's vertical scale by about thirty per cent — Fuji's slopes prove it — so the height is computed after the design is shrunk back to nature. What survives the arithmetic is a genuine storm sea of the kind the open Pacific off Kanagawa delivers: a plunging breaker, in their reading a rogue-ish one, rather than a tsunami, which has a different, longer shape. The estimate is a reading, and this brain files it as one — but it is a reading with rulers in it. Hokusai, who never saw the ocean from a boat in a storm so far as we know, got the proportions right from the shore, the sketchbook, and the reports of men who had.",
+      "status": "contested",
+      "sources": [
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)"
+      ]
+    },
+    {
+      "id": "img-sea",
+      "ring": "image",
+      "title": "The sea off Kanagawa",
+      "text": "Kanagawa was a post station on the Tokaido road, on the shore of Edo Bay near modern Yokohama; the print's viewpoint is out at sea, looking back toward the coast with Fuji beyond — a viewpoint no traveller on the road could occupy, invented for the picture. The boats are crossing open water toward the capital's markets, and the sea state is the Pacific in a temper: short, steep, wind-driven waves, white everywhere. Hokusai sets the scene precisely enough to name it and loosely enough to universalise it. Every coast on earth has this water on some day of the year. The title says Kanagawa; the picture says anywhere, which is one reason it now hangs everywhere.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)",
+        "The museum records named in the points"
+      ]
+    },
+    {
+      "id": "img-fear",
+      "ring": "image",
+      "title": "Terror and beauty, in that order",
+      "text": "The print's emotional register is double and always has been: it is a picture of men about to die that gives viewers pleasure. The oarsmen's peril is real in the fiction — some of them, the picture implies, will not reach Edo — yet the wave is gorgeous, the blue is serene, the mountain is calm. This tension is the ukiyo-e contract: the floating world is beautiful because it is passing, and dangerous for the same reason. Modern uses keep choosing one register — the wave as climate dread, the wave as surf-brand exuberance, the wave as pure decoration. The original refuses to choose. This brain files the doubleness as the design's core fact: every later reading is a selection from it, not a summary of it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)",
+        "The museum records named in the points"
+      ]
+    },
+    {
+      "id": "img-science",
+      "ring": "image",
+      "title": "The paper — Cartwright and Nakamura, 2009",
+      "text": "The print has been measured by scientists, and the measurement is a paper: Julyan H. E. Cartwright and Hisami Nakamura, \"What kind of a wave is Hokusai's Great wave off Kanagawa?\", Notes and Records of the Royal Society 63 (2009), pages 119–135. Their verdict: not a tsunami but an extreme plunging breaker, probably a rogue wave — a single steep wall of storm water of the kind that rises without warning in open sea. Their method is this brain's method: take the picture seriously as evidence. From the boats' known length they scale the wave; from Fuji's true slopes they catch the artist stretching the vertical by about thirty per cent; from the geography they place the scene in Edo Bay off present-day Kanagawa in Yokohama, the boats heading south to gather fish. A follow-up study (Dudley and Dias, 2013) proposed a mechanism — directional focusing, wave trains converging like light through a lens. The wave in the print is invented; the wave in the paper is real. Both statements stand, and the second exists because the first was drawn by a man who had looked at water all his life.",
+      "status": "settled",
+      "sources": [
+        "Cartwright and Nakamura, \"What kind of a wave is Hokusai's Great wave off Kanagawa?\", Notes and Records of the Royal Society 63 (2009), 119–135",
+        "Dudley and Dias, \"On Hokusai's Great wave off Kanagawa: localization, linearity and a rogue wave\" (2013)"
+      ]
+    },
+    {
+      "id": "img-ancestors",
+      "ring": "image",
+      "title": "The wave's ancestors — a motif of fifty years",
+      "text": "The Great Wave had ancestors in its maker's own hand. As early as about 1805, a quarter-century before the Fuji series, Hokusai designed a cargo boat labouring under a great clawing wave — the same kind of boat, the same curling crest, the same drama of small men and large water, with no mountain yet to watch it. Between that early essay and 1831 lie decades of wave studies: the Manga's pages of breaking water, waves off Choshi and a dozen other coasts, water drawn in every mood the Pacific owns. The Fuji design is therefore not an inspiration struck once but a motif worried at for half a working life, until the series gave it its frame — and Fuji gave it its still point. When the world calls the wave a bolt of genius, the record answers: it was a habit of genius, fifty years deep.",
+      "status": "settled",
+      "sources": [
+        "Guth, Hokusai's Great Wave: The Art and Craft of Making Meaning (2015)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "img-second-wave",
+      "ring": "image",
+      "title": "The second wave — the echo in the foreground",
+      "text": "There are two waves in the picture. The great one fills the sky; the second, smaller, rolls in the lower foreground — a dark curl with its own white crest, echoing the monster above it at a fraction of the scale, so the eye is given the wave's shape twice: once as threat, once as rhythm. Between them lies the trough where the boats ride. The echo is the composition's music: motif and repeat, the way the foam rhymes with Fuji's snow. It also does quiet documentary work — a real storm sea is a train of waves, not a soloist, and Hokusai, who drew water all his life, knew that the sea sends its waves in companies. The great wave is the one the world remembers; the small one is the one that makes it believable.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The print itself, in any early impression"
+      ]
+    },
+    {
+      "id": "img-reading-direction",
+      "ring": "image",
+      "title": "Reading it backwards — the first audience's order",
+      "text": "CONTESTED, AS A READING OF THE READING: the Art Institute of Chicago points out that the print's first audience read Japanese text from right to left — and, the suggestion runs, read pictures that way too. A Japanese viewer of 1831 would meet the boats first, low at the right, and travel left into the claw; a modern Western eye starts at the left, meets the wave first, and finds the men afterwards. Same sheet, two orders of terror: in one the danger is discovered, in the other it is descended into. No document records how Edo viewers actually scanned the sheet, so this brain files the point as the museum offers it — a likelihood about looking, not a fact about the object — and keeps it because it changes what a careful viewer does next: read the wave both ways.",
+      "status": "contested",
+      "sources": [
+        "The Art Institute of Chicago, \"10+ Things to Know about The Great Wave\"",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hok-life",
+      "ring": "hokusai",
+      "title": "A life in names — thirty of them",
+      "text": "Hokusai was born in Edo in 1760, in the Honjo district, and died in 1849 — a working life of nearly seventy years that spans the whole late Edo period. He is filed in history under one name, but he used more than thirty: Shunro, Sori, Kako, Hokusai, Taito, Iitsu, Manji, and others, marking each turn of style or fortune with a new signature. The Great Wave belongs to the Iitsu period, the years around seventy when, by his own account, his art finally began to understand living things. The names matter to this brain because they are the artist's own filing system: a one-man archive, re-catalogued by its author every decade or so, as if he knew posterity would need the help.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-apprentice",
+      "ring": "hokusai",
+      "title": "Apprentice — from lending library to carver's bench",
+      "text": "The boy's path into art was through the trades: at about six he was drawing; in his early teens he worked at a lending library — a boy surrounded by printed books — then apprenticed to a woodblock carver, learning the medium from the knife's side before the brush's. At eighteen he entered the studio of Katsukawa Shunsho, a master of actor prints, and took the name Shunro. The carving apprenticeship is the detail this brain underlines: Hokusai knew, in his hands, what a block could and could not do. When, fifty years later, he drew a wave's foam as separate droplets, he was drawing something he himself could have cut.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-expelled",
+      "ring": "hokusai",
+      "title": "Expelled — the education of a restless student",
+      "text": "When Shunsho died in 1793, his successor expelled the young Hokusai — the story goes that the offence was studying other schools in secret: Kano painting, Chinese styles, even Western prints. Expulsion made him. The decades after are a self-directed survey of everything available in Edo: Rinpa colour, Chinese literati brushwork, Dutch copperplate perspective, the whole ukiyo-e market of actors, beauties, erotica, and guidebooks. He was poor, proud, and intermittently famous, designing under name after name. The Great Wave's fusion — Japanese subject, Western-influenced depth, a graphic boldness learned from advertising his own exhibitions — is the expelled student's diploma, presented at seventy-one.",
+      "status": "contested",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-manga",
+      "ring": "hokusai",
+      "title": "Hokusai Manga — the sketchbooks",
+      "text": "In 1814 Hokusai published the first volume of the Hokusai Manga — 'random sketches' — model books of drawings: wrestlers, waves, animals, ghosts, bathers, waterfalls, every gesture and object in Edo life, drawn at speed. Fifteen volumes appeared across the century, many posthumous. The Manga taught generations of Japanese students to draw, and when the books reached Europe they landed like a dispatch from another visual civilisation: the French word for the whole Japanese print phenomenon would eventually be joined by this borrowed word, manga, for Japan's own comics. The wave studies live in these sketchbooks. The Great Wave of 1831 is the Manga's doodles, promoted to a masterpiece by forty years of looking.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-oldman",
+      "ring": "hokusai",
+      "title": "The old man mad about art",
+      "text": "In his seventies Hokusai signed himself Gakyo Rojin Manji — 'the old man mad about pictures' — and wrote the most famous artist's statement in Japanese art, appended to One Hundred Views of Mount Fuji (1834). At six, he says, he had a mania for drawing; at fifty he had published designs but nothing of value; at seventy-three he began to understand the structure of birds, animals, and plants; at eighty his art would progress; at ninety he would penetrate the mystery; at a hundred and ten, every dot and line would be alive. It is funny, arrogant, and completely serious — a work schedule drawn up by a man in his seventies for the next forty years. He got nineteen of them.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-deathbed",
+      "ring": "hokusai",
+      "title": "The deathbed wish — ten more years",
+      "text": "Hokusai died in Edo in the spring of 1849, aged eighty-eight by Western count. His last words are reported as a wish entirely in character: 'If heaven would grant me ten more years — just five more years — I could become a real artist.' The story comes down through the accounts of those around him and has the polish of legend, but no one has ever doubted its fitness; it is the old man's statement from 1834, cashed at the end. He died poor, in rented rooms, having moved house more than ninety times, leaving a daughter, a mountain of drawings, and one wave that was, at the time, simply a successful print in a popular series. The immortality was still in the post.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-oei",
+      "ring": "hokusai",
+      "title": "Oei — the daughter in the studio",
+      "text": "Katsushika Oi — called Oei — was Hokusai's daughter by his second marriage, herself a professional artist of real standing, known for beauties and night scenes and a handling of light her father's circle admired. She lived with him in his last decades, worked beside him, and by several accounts assisted on commissions; father and daughter were a two-person studio of glorious squalor, too busy drawing to cook or clean. Modern scholarship asks, without yet answering, how much of the late work is hers — an open question this brain files on the Questions ring as well. What is documented is her own signed work and her reputation in her lifetime. The studio that made the late Fuji views had two brushes in it.",
+      "status": "open",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-fire",
+      "ring": "hokusai",
+      "title": "Fire, poverty, and ninety moves",
+      "text": "Hokusai's biography reads like a warning about the economics of genius: chronically poor despite fame, indifferent to money to the point of legend — he is said to have paid debts with drawings and wrapped fees in paper he then sketched on — he moved house more than ninety times, sometimes to dodge creditors, sometimes whim. In 1839 a fire destroyed his studio and much of his accumulated work; he was nearly eighty and simply continued. The precarity matters to the prints: ukiyo-e was commercial work, sold cheap to townspeople, and the Great Wave was a product in a competitive market before it was a masterpiece. Masterpieces made for the poster trade have a different honesty than salon paintings, and this one wears it proudly.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-series",
+      "ring": "hokusai",
+      "title": "Thirty-six Views of Mount Fuji — the series",
+      "text": "Around 1830 the publisher Nishimuraya Yohachi, of the house of Eijudo, issued Hokusai's Thirty-six Views of Mount Fuji — landscape prints of the sacred mountain seen from across the provinces, in all weathers and seasons. The series was announced for the New Year of 1831, and the Great Wave belongs to its first designs. It rode two booms at once: a Fuji pilgrimage craze among Edo townspeople, and the new fashion for prints in imported Prussian blue. It sold so well that ten further designs were added, making the 'thirty-six' forty-six. The Great Wave is now incomparably the most famous of them — though in its own day the series' admirers may have prized others, like the Red Fuji. Series context matters: the wave was made to be one view among many, a single sheet in a traveller's album of the mountain.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-west",
+      "ring": "hokusai",
+      "title": "The student of the West",
+      "text": "Hokusai's art is a two-way mirror. He studied European prints — Dutch copperplates entering through Nagasaki — and absorbed single-point perspective and low horizons decades before Japan opened; his Fuji series uses Western depth inside Japanese flatness, which is exactly why it looked so startlingly modern to Europeans later. The influence then reversed: his prints taught Paris about cropping, diagonals, and flat colour. This brain keeps the exchange on the artist's ring because it explains the wave's double citizenship: a picture that was already half in conversation with Europe was ready, thirty years after its making, to be adopted there as a revelation. Translation, for this image, was never a barrier; it was the medium.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-redfuji",
+      "ring": "hokusai",
+      "title": "Red Fuji — Fine Wind, Clear Morning",
+      "text": "The Wave has a twin, and the twin is its opposite. Gaifū kaisei — 'South Wind, Clear Sky', usually Englished as Fine Wind, Clear Morning — is a design of the same Thirty-six Views, dated with the series to about 1830–32, and the only other one the whole world knows by sight. Mount Fuji fills the sheet: red-brown under the first sun of a clear early-autumn morning, snow still lying in the summit gullies, a dark band of woodland at its foot, and above it a sky graded from deep blue down to pale, crossed by rows of small clouds — the sky's three blues answering the mountain's three hues. There are no boats, no people, no buildings; it is the emptiest design in the series, and the literature counts it among the simplest and most outstanding of all Japanese prints. Where the Wave makes Fuji small, blue and still beneath violence, Red Fuji makes it everything, in perfect calm — and a red Fuji caught at dawn is counted a lucky sight in Japan. The print also teaches the impressions lesson in its sharpest form: the earliest sheets look faded beside the versions usually seen, yet stand closer to Hokusai's conception; the strong red that gave the print its common name is benigara, Bengal red, laid on more heavily in later printings. One mystery it keeps to itself: the other views name their vantage points, but no location is recorded for this one. Nobody knows where we are standing.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-hyakkei",
+      "ring": "hokusai",
+      "title": "One Hundred Views of Mount Fuji — the sequel in ink",
+      "text": "The colour series made the mountain his; the book is what he did with it next. Fugaku hyakkei — One Hundred Views of Mount Fuji — is a picture book in three volumes, 102 designs printed not in colour but in black ink and graded greys, most of them spread across a double page. The first volume appeared in 1834 and the second in 1835, from Nishimuraya Yohachi, the house that had issued the Thirty-six Views; the third followed only in the late 1840s, brought out by Eirakuya Tōshirō of Nagoya — the publisher of the Hokusai Manga — who also acquired the earlier blocks and reissued the first volumes beside it. Its date is conventionally given as 1849, the year of Hokusai's death, but the record does not fix it, and this brain leaves it unfixed. The mountain is the constant and everything else is the subject: Fuji in pure landscape and in myth, Fuji in all weathers, Fuji above the work of farmers, porters, craftsmen and pilgrims — above all, ordinary people living their lives in its presence. The first volume closes with the postface this brain files as the old man's own statement of intent. Counted with the Manga as one of the most influential Japanese books in the West, and among the most exceptional e-hon Japan produced, the Hyakkei is the Wave's true sequel: the same mountain, a hundred more times, in ink alone.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The standard biographies and catalogues named in the points"
+      ]
+    },
+    {
+      "id": "hok-dates",
+      "ring": "hokusai",
+      "title": "The dating dossier — New Year 1831, probably late",
+      "text": "The date of this design is a small dossier. The series was announced by Eijudo for the New Year of 1831, and the Great Wave is among its first-published designs; the British Museum, following Keyes and Morse (2015), dates the print \"probably late 1831\"; the Metropolitan Museum dates its impressions more cautiously, 1830–32. No document names the day the drawing was made or the first sheet pulled — ukiyo-e kept no such records — so every label's \"c. 1831\" is a verdict built from advertisements, the series' publishing history, and the states of the blocks. This brain dates its points because the format asks for dates, and files the dossier here so the approximation is never mistaken for a document. The window is narrow and the wave is in it: that is what the record holds.",
+      "status": "settled",
+      "sources": [
+        "The British Museum collection record for 1906,1220,0.533 (production date after Keyes and Morse, 2015)",
+        "The Met collection record for JP1847 (dated 1830–32)",
+        "Keyes, on the series' announcement for the New Year of 1831"
+      ]
+    },
+    {
+      "id": "hok-fuji-cult",
+      "ring": "hokusai",
+      "title": "Fuji-ko — the congregation the series served",
+      "text": "The series had a congregation. In the late Edo period the worship of Mount Fuji was organised by confraternities — Fuji-ko — societies of townspeople who pooled money, sent representatives to climb the sacred mountain in season, and raised miniature Fujis, Fujizuka, on mounds in the city so the stay-at-homes could climb too. A print series offering the mountain from thirty-six vantage points was, among other things, a pilgrimage in an album: the views of a journey most buyers would make rarely, or by proxy, or never. This is the demand Nishimuraya Yohachi was publishing into — devotion, tourism, and civic pride in one market — and it explains the series' success better than taste alone. The wave's first audience did not see a landscape with a mountain in it. They saw their mountain, with weather on it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The standard histories of the Fuji cult and the Edo print market"
+      ]
+    },
+    {
+      "id": "hok-output",
+      "ring": "hokusai",
+      "title": "Thirty thousand works — the wave in its ocean",
+      "text": "ESTIMATE, LABELED: Hokusai's lifetime output is conventionally reckoned at some thirty thousand works — prints, paintings, drawings, and illustrations for scores of books — across a career of nearly seventy years. The number is an estimate and is filed as one; no catalogue counts them all, and the fires took their share. But its scale is the point: the Great Wave is one design among tens of thousands, made by the most productive image-maker of his century in Japan, in a trade where productivity was survival. Posterity's habit of treating the wave as a singular miracle survives contact with the oeuvre poorly. It is better understood as the highest wave of an ocean of work — which is, this brain notes, exactly how its maker would have filed it: he signed the Fuji series as one more turn of the wheel, and was already drawing the next thing.",
+      "status": "settled",
+      "sources": [
+        "The Sumida Hokusai Museum and the standard biographies, for the conventional estimate",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hok-seventy",
+      "ring": "hokusai",
+      "title": "Seventy-one — the arithmetic checks",
+      "text": "The arithmetic of the old man: Hokusai was born in 1760 — the British Museum's dates for him are 1760–1849 — so the Fuji series found him at seventy or seventy-one by Western count, and a year or two older by the Japanese count of the time, which made a newborn one and everyone a year older each New Year. His own chronology agrees with the documents: the statement of 1834 says that at seventy-three he began to understand the structure of living things, which places his seventy-third year just after the series — the wave was designed on the threshold of the understanding he claimed for himself. When this brain calls him seventy-one at the wave, it is using his own ledger, checked against the record: an old man by any century's measure, at the start of the decade he considered his apprenticeship's end.",
+      "status": "settled",
+      "sources": [
+        "The British Museum's artist record for Katsushika Hokusai (1760–1849)",
+        "The postface to One Hundred Views of Mount Fuji (1834)"
+      ]
+    },
+    {
+      "id": "hok-illness",
+      "ring": "hokusai",
+      "title": "The stroke — what the man did next",
+      "text": "The wave was designed by a man who had already been struck down once. In the late 1820s — the biographies put it around 1827–28 — Hokusai suffered a stroke that partly paralysed him; he treated himself, the story goes, with a remedy of his own devising, and recovered enough to work at full stretch again. The Fuji series, begun within a few years of the attack, is therefore convalescent work only in the calendar sense: nothing in it is diminished. This brain files the illness plainly, as part of the record of the body that held the brush — and, following the rule it keeps for all its artists, never as an explanation of the art. The wave is not the stroke's product. It is what the man did next, which is a different and better story.",
+      "status": "settled",
+      "sources": [
+        "The standard biographies (Forrer; Guth), for the illness of the late 1820s",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hok-school",
+      "ring": "hokusai",
+      "title": "The school — a name with pupils in it",
+      "text": "Hokusai was a school as well as a man. Across his career he took pupils in numbers — Totoya Hokkei, Teisei Hokuba, and many more carried his \"Hoku-\" name element into their own signatures — lent and passed on art names as the trade allowed, and published the Manga as, in effect, an open textbook for anyone who would learn to draw as he drew. The Katsushika line continued after his death in students and in his daughter's independent career. The point matters to the wave because ukiyo-e authorship was always partly corporate: a famous name was a workshop's brand, and the signature in the cartouche names the brand's head. The single-genius story the West later told about Hokusai is true about the design and incomplete about the making — which is why this brain keeps both the school and the carver on the record beside him.",
+      "status": "settled",
+      "sources": [
+        "The standard histories of the Katsushika school",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "mak-team",
+      "ring": "making",
+      "title": "Four trades in one print",
+      "text": "A woodblock print is a committee's work. The artist (eshi) drew the design in ink; the carver (horishi) pasted the drawing face-down on a cherry block and cut the lines in relief, destroying the original drawing in the process; the printer (surishi) inked the blocks and pressed each sheet by hand; the publisher (hanmoto) financed, coordinated, and sold. The Great Wave's blocks were cut and printed by masters whose names are not recorded — Hokusai's signature is on the print; the carver who turned foam into separate droplets with a knife is anonymous. This brain states the division plainly because it is the medium's first fact: 'a Hokusai' is a workshop product, and its quality is four crafts deep.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-keyblock",
+      "ring": "making",
+      "title": "The key block and the colour blocks",
+      "text": "The process starts with the key block: the full line drawing, carved in cherry wood, printed in black or — for the blue-dominated Fuji series — often in a blue key. Then the artist marks proofs with colour instructions, and a separate block is carved for each colour: for the Great Wave, blocks for the deep blue of the wave's body, the paler blue of the sea and Fuji, the grey of the sky, the pale pink-grey tones, the boats' colour. Each block carries the kento registration marks — an L-shaped corner and a straight cut — that align every sheet across every impression. The system is elegant and unforgiving: a carver's error in any block prints in every copy, forever.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-baren",
+      "ring": "making",
+      "title": "The baren — printing by hand",
+      "text": "Japanese printing used no press. The printer laid the dampened sheet on the inked block and rubbed its back with a baren — a flat, corded pad — transferring pigment by hand pressure. Pressure is expression: a skilled surishi could deepen a tone, feather an edge, or wipe a gradation directly on the block before each pull. This is why no two impressions of the Great Wave are identical, and why connoisseurs can rank them: the same blocks, in different sessions and different hands, yield prints of different weather. The hand-pressing also capped editions at human scale — a printer might finish a few hundred good impressions of a block in a run — which is why 'edition size' for ukiyo-e is a modern question the period never asked.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-bokashi",
+      "ring": "making",
+      "title": "Bokashi — gradation wiped by hand",
+      "text": "The soft shading in the Great Wave — the sky darkening at the top edge, the wave's body deepening toward its base, the grey wash of the trough — is bokashi: pigment applied and wiped on the block by the printer's hand before each impression, so the gradation lives partly in the block and partly in the wrist. Bokashi is the surishi's signature technique, the place where printing becomes painting. It is also a dating tool: gradations vary between impressions in ways that help scholars sequence printings. When you see a reproduction of the wave, the smooth gradients are the flattest part of the lie — in a real impression, that sky was wiped by a person, once, for that sheet alone.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-paper",
+      "ring": "making",
+      "title": "Washi — the sheet itself",
+      "text": "The prints were made on washi, Japanese paper of kozo (mulberry) fibre — strong, slightly warm in tone, sized to take damp printing without tearing. The Great Wave's format is the standard oban, about 25 by 37 centimetres. Paper is a quiet ring-member of every print's biography: sheets were trimmed by sellers, pasted into albums, backed, framed, foxed, and faded according to their storage. Two impressions from the same session can now look like different prints because their papers lived different lives. Connoisseurship of the wave begins, before any talk of line or colour, with the object in the hand: this sheet, this paper, this survival.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-publisher",
+      "ring": "making",
+      "title": "The publisher — Nishimuraya Yohachi",
+      "text": "The money and the risk were the publisher's. Nishimuraya Yohachi, head of the Eijudo house, commissioned the Thirty-six Views, paid the artist, carver, and printers, held the blocks, and decided how long to keep printing from them. His seal appears on the prints. Publishing in Edo was a speculative trade in fashion: a series could die in a season or, like this one, be extended by ten designs and reprinted for years. The Great Wave's existence as a mass object — thousands of sheets, sold for about the price of a bowl of noodles by the usual comparison — is the publisher's doing. Art history files the artist's name in the title; the economics that put the wave in a thousand homes were Eijudo's.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-runs",
+      "ring": "making",
+      "title": "Runs, not editions — printing to demand",
+      "text": "Ukiyo-e blocks were printed while they sold. There was no fixed edition, no numbering, no destruction of blocks after a limited run: a successful design might be printed in sessions across years, the blocks wearing a little with each session, until demand or the wood gave out. For the Thirty-six Views this means the Great Wave exists along a timeline — crisp early impressions with unbroken lines and full colour, through later, wearier printings with breaks in the key block's lines and simplified colour. The timeline is the connoisseur's map of the whole impressions ring: 'early' and 'late' are not praise and blame but positions on one block's working life, read from the evidence each sheet carries.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-blocks",
+      "ring": "making",
+      "title": "The blocks' fate — lost to the record",
+      "text": "What happened to the original cherry blocks of the Great Wave is not documented. Woodblocks were capital: they were stored, sold, pawned, recut, and eventually worn smooth, burned, or discarded; Edo's fires and the trade's indifference consumed most of the era's blocks, and famous survivals are rare. Later ages made new blocks — skilled recuttings from fine impressions — and printed honest reproductions from them, which continue today. But Hokusai's own wood, the cherry that his drawing was pasted to and destroyed into, has no known resting place. The image survived by multiplication; the matrix did not. Every impression is therefore also a relic of a lost object — the negative that no museum will ever show you.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-anon",
+      "ring": "making",
+      "title": "The anonymous masters",
+      "text": "Somewhere in the records of Edo there were a carver and printers whose hands are in every Great Wave ever pulled, and their names are gone. Carvers signed their work rarely; printers almost never. Yet the print's miracles are theirs as much as Hokusai's: the foam's droplets exist because a carver could cut them; the sky's gradation because a printer could wipe it. Modern scholarship increasingly says so, and exhibitions now credit the trades. This brain gives them a point of their own, unnamed as history left them — the workshop's ghosts, present in every impression, and a standing correction to the single-genius story the signature cartouche seems to tell.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-cost",
+      "ring": "making",
+      "title": "The price of a wave — a bowl of noodles",
+      "text": "A standard ukiyo-e print in the 1830s sold for roughly the price of a bowl of noodles — the comparison is a cliché of the literature because it is approximately true; the British Museum's Capucine Korenberg, who knows the object best, puts it at about two helpings of noodles. The Great Wave was cheap, fashionable ephemera for townspeople: bought, pinned up, pasted in albums, worn out, thrown away. That ephemerality is why early impressions in fine condition are now treasure: the survival rate of noodle-priced paper across two centuries of fires, wars, and housekeeping is the impressions ring's quiet statistic. The world's most valuable wave began as one of its most disposable objects, and the market's reversal — from lunch money to millions — is a later ring's story.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The British Museum's research on the print's production and wear",
+        "The craft literature named in the points"
+      ]
+    },
+    {
+      "id": "mak-cherry",
+      "ring": "making",
+      "title": "Cherry — the wood that holds a hairline",
+      "text": "The blocks were cherry — mountain cherry, yamazakura — chosen because its grain is fine, even, and hard enough to hold a ridge a hair wide through thousands of impressions, yet soft enough to cut all day. The planks were seasoned, planed smooth, and used on both faces; a design's set of blocks was a small library of boards, the key block carrying the drawing's lines in raised ridges, each colour block carrying one colour's shapes. The choice of wood is the medium's quiet foundation: the foam's droplets exist because cherry can be cut into islands that small and survive the baren's pressure; the cartouche's hairline border exists because cherry can hold it — and its breaking, years into the run, is the wood's diary of its own working life, which the census on the impressions ring has learned to read.",
+      "status": "settled",
+      "sources": [
+        "The craft literature on ukiyo-e block-cutting",
+        "The British Museum's research on the print's blocks"
+      ]
+    },
+    {
+      "id": "mak-colour-order",
+      "ring": "making",
+      "title": "Eight passes — how a sheet earns its colours",
+      "text": "A sheet earned its colours one block at a time. The printer worked through the set in order — key block first, laying down the lines, then the colour blocks in sequence, the sheet lifted, aligned on the kento marks, and pressed for each colour in turn, with bokashi gradations wiped onto their blocks fresh for every single impression. A finished Great Wave is therefore not one printing but a small ceremony repeated eight or more times over the same sheet, without a mistake, by hand. Multiply by a session's hundreds of sheets and the printer's day becomes legible: this was skilled piecework at industrial rhythm, and the variations connoisseurs prize — a sky wiped deeper here, a tone thinner there — are the fingerprints of that rhythm, not flaws in it.",
+      "status": "settled",
+      "sources": [
+        "The craft literature on ukiyo-e printing",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "mak-wear",
+      "ring": "making",
+      "title": "How a block wears — the cartouche goes first",
+      "text": "Blocks wear the way coins do: the finest raised work goes first. On the Great Wave's key block the most delicate ridges are the double border of the title cartouche — two hairlines of cherry standing proud of the surface, struck by the baren thousands of times. The census has established the order of the damage: breaks appear in the cartouche's border first, in a fixed sequence; then a break near the peak of Mount Fuji; then a break in the wave's outline behind the right-hand boat. Everything else that varies between impressions — a paler sky, a heavier line — is inking and pressure, weather rather than climate. This is why the wear is evidence and not damage in the historian's sense: the block kept a diary of the run in its own body, and every surviving sheet is a page torn from a different year of it.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "mak-one-ink",
+      "ring": "making",
+      "title": "One ink — the infrared finding",
+      "text": "The British Museum put its flagship impression under infrared light, and the examination answered a question the eye cannot ask: the outlines, the title cartouche, the signature, and the darkest passages of the sea were all printed from the same ink — one blue-black, laid down by the key block in a single pass. It confirms in the laboratory what the series' look declares: the Fuji views' key blocks were printed not in black but in the blue family itself, so the drawing and the deepest water are one material, and the whole image is built inside a single colour's range. Forensics of this kind is the impressions ring's new instrument: the sheets are being read now at wavelengths Edo never knew, and they keep answering.",
+      "status": "settled",
+      "sources": [
+        "The British Museum's imaging of impression 1906,1220,0.533 (infrared reflectance)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "blu-invented",
+      "ring": "blue",
+      "title": "Prussian blue — Berlin, by accident",
+      "text": "Prussian blue, the first modern synthetic pigment, was discovered in Berlin around 1704–1706 by the colour-maker Johann Jacob Diesbach, working with the alchemist Johann Konrad Dippel: a batch of red lake pigment, contaminated with animal oil, came out the deepest blue Europe had ever manufactured. Chemically it is ferric ferrocyanide; commercially it was a revolution — an intense, stable blue at a fraction of the cost of ultramarine from Afghan lapis. The recipe was published in London in 1724 and the pigment spread through the world's trade like a rumour. A century later it reached Japan in quantity, and a seventy-year-old print designer seized on it. The Great Wave's blue is therefore a Berlin laboratory accident, industrialised — the most 'natural' image in Japanese art is painted with chemistry.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-arrival",
+      "ring": "blue",
+      "title": "The road to Edo — Dutch ships and Chinese junks",
+      "text": "Japan's seclusion policy admitted foreign trade through narrow gates: the Dutch at Dejima in Nagasaki harbour, and Chinese merchants alongside. Prussian blue — bero, from 'Berlin' — came through those gates, first in small, expensive amounts that painters used sparingly, then, by the 1820s, in quantities and at prices that let print publishers build whole pictures on it. Imported pigments were prestige goods; a print flaunting the new blue was advertising its modernity. The timing is the series' luck and design: the Fuji views were conceived just as bero became cheap enough to flood a page with. Five years earlier, the Great Wave could not have been a commercial object; five years later, everyone was doing it.",
+      "status": "contested",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-fade",
+      "ring": "blue",
+      "title": "The blue that stays",
+      "text": "Prussian blue had a second virtue beyond price: permanence. The traditional blue of Japanese prints, dayflower (aobana), is a fugitive — it fades in light to a grey ghost, which is why so many earlier prints look washed of their skies. Indigo was sturdier but duller. Bero kept its depth. This is why the Great Wave still blazes in early impressions while its period rivals have gone pale: the pigment outlasted the paper's other colours, and the image's modern fame rests partly on this chemistry. There is an irony the impressions ring keeps meeting: the prints that survive best are not necessarily the ones Edo loved most — they are the ones whose materials refused to die.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-aizurie",
+      "ring": "blue",
+      "title": "Aizuri-e — the blue-print fashion",
+      "text": "Around 1830 Edo print fashion ran to aizuri-e — 'blue-printed pictures,' designs executed mainly or entirely in shades of blue, showing off the imported pigment the way a new car shows off its paint. Hokusai's Thirty-six Views opened as a contribution to the fashion: the first designs are dominated by bero, the Great Wave most of all. Fashion is the right frame for the series' birth — this was a commercial style, quickly taken up by rivals including Hiroshige, whose own blue landscapes followed within a few years. That the fashion's souvenir became the canonical image of Japan is a familiar art-history accident: the masterpiece was a product launch, and the product was a colour.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-palette",
+      "ring": "blue",
+      "title": "The wave's palette — blues against grey",
+      "text": "Count the Great Wave's colours and the audacity is in the restraint: the key lines and the wave printed in Prussian blue in more than one strength — a deep tone for the crest's body, lighter for the sea's surface and Fuji — a grey for the sky with its hand-wiped darkening at the top, a pale pink-grey in the sky's band, the warm buff of the boats and the oarsmen's skin and clothes. Nearly everything is blue or blue's neighbour; the warm notes are small and low, down where the men are. The palette is the meaning: cold immensity above, small warm life below. Printers varied the balance between sessions — some skies print greyer, some bluer — so the palette, too, has an early and a late life.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-chemistry",
+      "ring": "blue",
+      "title": "The chemistry — iron and cyanide, safely bound",
+      "text": "Prussian blue is ferric ferrocyanide — iron bound with cyanide groups into an intensely coloured, remarkably stable lattice. The cyanide is locked in the structure, not free; the pigment is so benign in the body that modern medicine uses pharmaceutical-grade Prussian blue as an antidote for certain heavy-metal poisonings. As a printing pigment it is transparent enough for layered tones, strong enough to carry a design almost alone, and lightfast enough to embarrass organic dyes. For the technically minded, this point is the wave's material passport: Fe4[Fe(CN)6]3, synthesised in Berlin, shipped through Nagasaki, wiped onto cherry wood in Edo, and still, two centuries on, the bluest thing in the museum.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-rivals",
+      "ring": "blue",
+      "title": "The rivals in blue — Hiroshige and the flood",
+      "text": "Hokusai's blue Fuji views opened a market, and the market filled. Hiroshige — a generation younger, the other giant of the landscape print — issued his own Thirty-six Views of Mount Fuji in the 1850s and blue-soaked masterpieces like the Fifty-three Stations of the Tokaido in the 1830s, where bero seas and skies became his signature weather. Publishers commissioned blue landscapes from every studio; the colour became the look of the 1830s print trade. This brain files the rivalry because it calibrates the Great Wave's achievement: dozens of artists had the same pigment, the same blocks, the same buyers. One of them made this wave. The blue was a fashion; the design was not.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-name",
+      "ring": "blue",
+      "title": "Bero — the name is a map",
+      "text": "In Japanese the pigment was called bero — a phonetic borrowing of 'Berlin' (Berurin), the city of its invention, filtered through Dutch trade pronunciation. The word is a tiny atlas: Berlin to Amsterdam to Nagasaki to Edo, four ports in three syllables. Japanese also called it, in fuller form, 'Berlin blue.' Hokusai's circle knew exactly what it was and where it came from — imported modernity was the point of it, as legible to an Edo buyer as a foreign logo is now. When scholars describe the Fuji series as a dialogue between Japan and the West, the pigment's name is the dialogue's first word: the wave is blue in a language borrowed for the purpose.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-advert",
+      "ring": "blue",
+      "title": "Blue as the selling point",
+      "text": "The Fuji series was marketed on its colour. The deep, even, weatherproof blue was the novelty an Edo print-buyer could see across a shop: these landscapes looked different from everything else on the rack, and the difference was imported chemistry. Some print historians go further and read the series' blues as a deliberate brand — Eijudo's house style for the 1830s. Either way, the commercial logic and the artistic logic coincide, which is ukiyo-e in a sentence: the pigment that sold the print is the pigment that makes it great. The Great Wave is a masterpiece with a marketing department, and this brain declines to pretend otherwise — the noodle-price sheet and the museum icon are the same object at different ages.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-later",
+      "ring": "blue",
+      "title": "The blue after — from wave to world colour",
+      "text": "Prussian blue's career did not stop at the print: it became the blue of blueprints — the cyanotype process that copied engineers' drawings for a century uses the same iron chemistry — and of inks, paints, and laundry blueing across the industrial world. When the Great Wave conquered Western art, it carried its Berlin pigment with it into the European imagination, where the colour already meant modernity. There is a pleasing circularity the World ring develops: Europe synthesised the blue, Japan made it immortal, and Europe received it back as the colour of the Japanese image it could not stop copying. Pigments travel like stories. This one travelled like the wave itself.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The pigment literature named in the points",
+        "The Met's scientific research (Leona and colleagues, 2020)"
+      ]
+    },
+    {
+      "id": "blu-two-blues",
+      "ring": "blue",
+      "title": "Two blues — the import and the native, layered",
+      "text": "The wave is not one blue but two, and the second is the native one. In 2020 the Metropolitan Museum's scientific research department (Marco Leona and colleagues) analysed its impressions spectroscopically and found the design printed with Prussian blue and traditional indigo together — the imported synthetic and the plant dye of the older Japanese palette, layered in the same sheet. The partnership is a small history of the moment: bero was the fashion and the selling point, but the workshops still reached for indigo where its qualities served, and the most modern image of 1831 is, materially, a collaboration between the new chemistry and the old vat. It also gives conservators a diagnostic: the two blues age differently, and an impression's blues can now testify about its printing and its life in the light.",
+      "status": "settled",
+      "sources": [
+        "Leona and colleagues, the Met's scientific research on its impressions (2020)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "imp-census",
+      "ring": "impressions",
+      "title": "How many waves exist?",
+      "text": "ESTIMATE, LABELED: nobody counted at the time. The blocks were printed to demand over years, and the British Museum's researchers, reading the wear, put the run as high as some eight thousand impressions; survival across two centuries of fire, war, damp, and ephemera's natural fate leaves a small remainder — the modern census described on this ring has photographed 111 original impressions, and estimates of the total surviving run from that floor to Timothy Clark's \"many hundreds\". Museums hold most of the famous ones — the Met, the British Museum, the Art Institute of Chicago, and dozens more each hold impressions — and fine early examples still surface at auction. The honest figure is a range with a shrug in it, and this brain prints it that way: thousands made, a remnant left, a handful supreme.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census and \"spot the difference\" study",
+        "The Met's collection records for its four impressions",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "imp-early",
+      "ring": "impressions",
+      "title": "Early impressions — reading the wear",
+      "text": "Connoisseurs sequence Great Wave impressions the way geologists read strata, from the blocks' own ageing — and the British Museum's census has now made the sequence exact. Early pulls show the key block's fine ridges unbroken: no breaks in the title cartouche's double border, none near the peak of Mount Fuji, none in the wave's outline behind the right-hand boat; colours full and correctly ordered, the pale clouds present in the sky, gradations smooth. As the wood wore, the ridges broke in a fixed order — the cartouche first — lines thinned, small details softened, and printers adjusted; the census resolves the whole run into eight states. None of this makes late impressions worthless — they are the same design, honestly printed — but the market and the museums agree on the hierarchy, and the evidence is visible to any eye shown two impressions side by side. The wave, uniquely among great images, carries its own chronology printed into every copy.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census"
+      ]
+    },
+    {
+      "id": "imp-met",
+      "ring": "impressions",
+      "title": "The Met's wave — the people's impression",
+      "text": "The Metropolitan Museum of Art holds four impressions of the Great Wave — not one sheet but a small crowd — and in the age of open access one of them has become the default Great Wave of the internet: the fine early impression from the H. O. Havemeyer Collection, bequeathed by Mrs Havemeyer in 1929 (JP1847, 25.7 by 37.9 centimetres), released by the Met under CC0. It is the file the world's articles, slideshows, and bedroom posters are printed from; the census, for its part, counts the Met's 1936 Mansfield sheet (JP2569) among the very earliest state, without a break anywhere. There is a democracy in that worth a point: the impression most humans have seen is not behind glass for them but on their screens, free, at full resolution. Hokusai's publisher sold the wave for noodle money to anyone who walked in; the Met, two centuries later, restored the arrangement.",
+      "status": "settled",
+      "sources": [
+        "The Met's collection records (JP1847; JP10; JP2569; JP2972)"
+      ]
+    },
+    {
+      "id": "imp-bm",
+      "ring": "impressions",
+      "title": "The British Museum's wave",
+      "text": "The British Museum holds three impressions, and its flagship — bought in 1906 from the novelist and collector Arthur Morrison (museum number 1906,1220,0.533; 24.6 by 36.8 centimetres) — is one of the celebrated early ones, though the census reads its cartouche and places it mid-sequence, in the fourth of eight states: crisp lines, deep colour, and a provenance of the Japonisme era, when London and Paris collectors were buying the best of Edo's output as it dispersed. The Museum's Japanese galleries have made the design a fixture of the national imagination in Britain; for many visitors it is the collection's single most recognised object. Provenance is the impressions ring's connective tissue: each great copy has a biography — which dealer, which collector, which bequest — and the biographies map the image's westward journey precisely. The BM's wave is both a print and a document of 1906 taste — and, in the census, a measuring instrument.",
+      "status": "settled",
+      "sources": [
+        "The British Museum collection record for 1906,1220,0.533",
+        "Korenberg, the British Museum's Great Wave census"
+      ]
+    },
+    {
+      "id": "imp-auction",
+      "ring": "impressions",
+      "title": "The auction record — $2.8 million",
+      "text": "In March 2023, at Christie's in New York, an early impression of the Great Wave sold for 2.76 million dollars against an estimate of half a million — a record for the design, and for Hokusai at auction; the seller's family had owned the sheet since the early 1900s, and the specialist Matthi Forrer placed it beyond doubt among the twenty or so best impressions surviving. The record stood for less than three years: in November 2025, at Sotheby's Hong Kong, an early impression from the Okada Museum of Art's collection sold for 21.72 million Hong Kong dollars — about 2.79 million US dollars — after an eight-minute bidding battle. The sales are the market's verdict on the impressions hierarchy: condition, earliness, colour, and provenance priced in public. It is also, this brain notes without scolding, a strange terminus for ephemera — the disposable object become a vault asset, twice over, in two currencies.",
+      "status": "settled",
+      "sources": [
+        "Christie's, New York, March 2023",
+        "Sotheby's, Hong Kong, November 2025"
+      ]
+    },
+    {
+      "id": "imp-recut",
+      "ring": "impressions",
+      "title": "Recut editions — the honest copies",
+      "text": "When original blocks wear out or vanish, the Japanese tradition has an honourable answer: recut them. Skilled carvers, working from fine impressions, have re-created the Great Wave's blocks in the twentieth century and since, and publishers have printed careful reproductions — sold as reproductions, at reproduction prices. These are not fakes; they are the medium's own continuity, the same craft lineage re-performing the design. Confusion begins only when recut or machine-printed copies are passed off as period impressions, which is why the diagnostics on this ring exist. A recut wave on a Kyoto workshop's paper is a legitimate descendant; a laser print in an old-looking frame is a lie. The tradition itself knows the difference, and prices it.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census and \"spot the difference\" study",
+        "The Met's collection records for its four impressions",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "imp-fakes",
+      "ring": "impressions",
+      "title": "Fakes and the diagnostics that catch them",
+      "text": "The Great Wave is among the most faked images on earth, at every level from tourist-shop posters (honest merchandise) to artificially aged prints offered as Edo-period impressions (fraud). The defences are the object's own facts: paper fibre and age, the key block's wear pattern matching a known state, pigment behaviour, the exact dimensions and registration, provenance paperwork. Experts authenticate impressions the way the Dracula brain's hunters collated documents — no single sign suffices; the file must agree with itself. This brain's rule for buyers is the museum's rule for itself: an impression without a biography is a story, and stories about this wave are the one commodity in oversupply.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census and \"spot the difference\" study",
+        "The Met's collection records for its four impressions",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "imp-condition",
+      "ring": "impressions",
+      "title": "Condition — each sheet's biography",
+      "text": "Hold two impressions side by side and you are reading two lives. One spent a century in an album, dark and safe: colour like the day it was printed, margins full. Another hung in light: the fugitive colours fled, the paper browned, a worm crossed the sky in 1890 and left his tunnel. Trimming, backing, mounting, foxing, a collector's seal stamped in a corner — every event is recorded on the sheet. Condition is why 'the Great Wave' cannot be pointed to, only instanced: the design is one, the objects are many, and each object is an archive of its own survival. The impressions ring is this brain's most material ring — the place where the image stops being an idea and becomes paper, with everything paper suffers.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census and \"spot the difference\" study",
+        "The Met's collection records for its four impressions",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "imp-albums",
+      "ring": "impressions",
+      "title": "Albums and dispersal — how the wave travelled",
+      "text": "Prints left Japan in albums and bundles: bought up by dealers in Yokohama after the ports opened, carried to the Paris Exposition of 1867 and the world's fairs after it, sold through curio shops to artists and collectors. Many impressions survive because they were pasted into albums — protected, forgotten, and rediscovered when the albums were broken up by dealers a century later, each sheet then entering a museum or a sale with 'from an album' in its biography. The dispersal explains the map of holdings today: the wave is in Honolulu and Hamburg, Boston and Brisbane, because the nineteenth century's curio trade was thorough. An image designed for Edo shopkeepers became, by logistics, the world's common property — before copyright ever got a vote.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census and \"spot the difference\" study",
+        "The Met's collection records for its four impressions",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "imp-digital",
+      "ring": "impressions",
+      "title": "The digital impression — infinite and free",
+      "text": "The latest printing session of the Great Wave is the internet's. High-resolution scans — the Met's CC0 file above all — are struck off by the million: prints, phone cases, shower curtains, lecture slides, this brain's own posters. Digital reproduction has no block wear and no early or late; every copy is the same impression, which quietly falsifies the medium's nature even as it fulfils the medium's purpose — multiplication. Hokusai's publisher wanted the wave in every home in Edo and priced it accordingly; the scan wants it in every pocket on earth and prices it at zero. The impressions ring closes by honouring the continuity: the newest impressions are files, and they are, by the standards of 1831, simply the best-selling edition yet.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census and \"spot the difference\" study",
+        "The Met's collection records for its four impressions",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "imp-korenberg",
+      "ring": "impressions",
+      "title": "The census — 111 sheets, eight states",
+      "text": "The census that now exists is one scientist's patience. Capucine Korenberg of the British Museum gathered photographs of 111 original impressions of the Great Wave — from museum databases, auction records, dealers, and the open internet — and compared them ridge by ridge, following a method pioneered by Roger Keyes, whose twenty-one states of the design she reduced to the eight that systematic damage supports. The diagnostics are three: breaks in the title cartouche's double border, appearing in a fixed order; a break near the peak of Mount Fuji; and a break in the wave's outline behind the right-hand boat. Of her 111 sheets, seven show no cartouche damage at all — the run's first mornings — sixteen had been retouched by later hands, and twenty-six had lost their sky's clouds to light. The work turned a connoisseur's intuition into a chronology any eye can check, and it is the foundation everything on this ring now stands on.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, \"The Great Wave: spot the difference\", the British Museum's research blog and census",
+        "Keyes, whose twenty-one states the census revised"
+      ]
+    },
+    {
+      "id": "imp-pink",
+      "ring": "impressions",
+      "title": "The pink boats — the run's last chapter",
+      "text": "At the very end of the run, the boats turn pink. Four of the latest known impressions print the boats and their crews in a pinkish tone and give the sky clouds of a different drawing — evidence that, late in the design's commercial life, some of the colour blocks had worn past use and been recut by another hand, working from an impression rather than from Hokusai's lost instructions. The pink sheets are not fakes and not errors; they are the design's old age, printed honestly from replacement wood, and the census prizes them as the run's final chapter. They also close the argument of the making ring: a woodblock edition is not an event but a lifespan, and this one's lasted long enough for its own blocks to die and be succeeded.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "imp-survival",
+      "ring": "impressions",
+      "title": "How many survive — three answers, filed together",
+      "text": "CONTESTED, BECAUSE THE SOURCES SPREAD: how many Great Waves survive is a number the record gives three ways. The census has located and photographed 111 original impressions — that is a floor, not a count. Timothy Clark, the British Museum's longtime curator of Japanese art, estimates that \"many hundreds\" survive. The Sotheby's text for the November 2025 record sale says about 130 survive. The spread is not carelessness; it is the shape of the evidence — nobody knows what sits in uncatalogued albums and private hands, and \"survive\" itself shifts meaning between located, catalogued, and extant. This brain files the disagreement rather than a winner: 111 documented, plausibly several hundred in the world, and the question held open on the Questions ring where it belongs.",
+      "status": "contested",
+      "sources": [
+        "Korenberg, the British Museum's census (111 located)",
+        "Timothy Clark, as quoted by the British Museum (\"many hundreds\")",
+        "Sotheby's, the November 2025 sale text (\"about 130 survive\")"
+      ]
+    },
+    {
+      "id": "imp-chicago",
+      "ring": "impressions",
+      "title": "Chicago's wave — the Buckingham sheet",
+      "text": "The Art Institute of Chicago holds one of the celebrated early impressions, from the Clarence Buckingham Collection — the great Chicago bequest that made the museum a capital of the Japanese print in America. Its sheet is the one the Institute teaches from: crisp ridges, full colour, the clouds still in the sky. The point is filed because the map of the wave's survival is also a map of early twentieth-century American collecting — Havemeyer in New York, Buckingham in Chicago, the great Boston collections beside them — fortunes made in the industrial century buying the floating world's paper and giving it to the public. The wave crossed the Pacific twice: once as cargo for artists, once as treasure for museums. Chicago's impression is a document of the second crossing.",
+      "status": "settled",
+      "sources": [
+        "The Art Institute of Chicago's collection record for its impression",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "imp-clouds",
+      "ring": "impressions",
+      "title": "The vanished clouds — what light ate",
+      "text": "Look for the clouds. In early impressions the sky carries pale horizontal clouds — thin bands of a pinkish-grey tone drifting above the wave — and in most impressions you will not find them: the pigment was fugitive, and light has eaten them out of sheet after sheet across two centuries of hanging and handling. The census counted the loss exactly: of its 111 impressions, twenty-six had lost their clouds entirely. The detail reorders the familiar image: the empty sky of the world's reproductions is partly an artefact of fading, and the print Edo bought had weather in its upper air that the modern eye rarely sees. Condition, on this ring, is not a footnote to the image. It is one of the image's authors.",
+      "status": "settled",
+      "sources": [
+        "Korenberg, the British Museum's Great Wave census",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "wrl-japonisme",
+      "ring": "world",
+      "title": "Japonisme — Paris falls for the floating world",
+      "text": "In 1872 the critic Philippe Burty coined the word Japonisme for Europe's growing obsession with Japanese art — but the obsession was older: prints had been arriving since the 1850s, famously including the story of Félix Bracquemond finding Hokusai's Manga used as packing paper in a crate of porcelain in 1856. Whether or not the packing-paper tale is exact, its moral is true: Japanese prints entered Europe as cargo, cheap and unregarded, and were recognised first by artists, who saw in them a complete alternative to academic painting. The Great Wave was among the images that did the converting. Within a generation, no ambitious painter in Paris was innocent of it.",
+      "status": "contested",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The Bank of Japan's issue remarks (3 July 2024)",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "wrl-expo",
+      "ring": "world",
+      "title": "1867 — the Paris Exposition",
+      "text": "The Exposition Universelle of 1867 gave Japan its first great Western stage: a pavilion, crafts, and prints, shown to millions — the shogunate's and the Satsuma domain's rival displays arriving just as the old order at home collapsed. Artists and collectors bought Japanese objects by the armful; dealers like Siegfried Bing built businesses on the traffic. The exposition circuit — Paris 1867, Vienna 1873, Philadelphia 1876, Paris again in 1878 — was the wave's second sea road, this one made of railway crates and customs sheds. What the Demeter did for a fictional count, the world's fairs did for the floating world: landed it, alive, in the capitals of the West.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The Bank of Japan's issue remarks (3 July 2024)",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "wrl-vangogh",
+      "ring": "world",
+      "title": "Van Gogh — 'these waves are claws'",
+      "text": "Vincent van Gogh, who copied Hiroshige's prints in oils and papered his imagination with Japan, wrote to his brother Theo from Arles on 8 September 1888 (letter 676) about Hokusai — and the famous sentence turns out to be a quotation: \"the waves are claws and the ship is caught in them, you can feel it\" was Theo's phrase, which Vincent throws back at him in agreement, adding that Hokusai wrings that cry from you by line and drawing alone, and that exact colour or exact drawing would never produce such sensations. No European artist absorbed the lesson more completely — the high horizon, the cropped foreground, the flat patterning of his late landscapes are the Fuji series naturalised in Provence; a later suggestion (Martin Bailey's) that the Great Wave's swirl stands behind The Starry Night's sky is filed here as a suggestion, not a document. Van Gogh knew the wave the way Europe knew it, through the print trade's dispersal. His letters are the World ring's best primary source: an eyewitness account of the image working on a genius in real time.",
+      "status": "settled",
+      "sources": [
+        "Letter 676, to Theo, 8 September 1888 — the Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)"
+      ]
+    },
+    {
+      "id": "wrl-monet",
+      "ring": "world",
+      "title": "Monet's wall at Giverny",
+      "text": "Claude Monet collected Japanese prints by the hundred — more than two hundred still hang at Giverny, room after room of Hokusai, Hiroshige, and Utamaro, bought from Paris dealers across his career. The founder of Impressionism lived inside a gallery of ukiyo-e, and the traffic of influence is written across his own work: the series paintings, the water gardens, the cropped and serial looking. Monet's collection matters to this brain because it shows the wave's conquest at its most concrete — not manifestos but walls: the prints were furniture in the houses where modern art was invented. When the Giverny prints were catalogued, the Great Wave's companions were all there: the whole floating world, retired to Normandy.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The Bank of Japan's issue remarks (3 July 2024)",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "wrl-goncourt",
+      "ring": "world",
+      "title": "Goncourt's Hokusai — the first monograph",
+      "text": "Edmond de Goncourt — novelist, diarist, and the most obsessive collector of Japanese art in Paris — published his monograph on Hokusai in 1896, the first book-length study of the artist in any Western language, working from his own collection and the dealer-scholar Hayashi Tadamasa's knowledge. Goncourt owned a celebrated impression of the Great Wave. The monograph is a landmark of the afterlife: the packing-paper artist of 1856 had become, in forty years, a subject for the French literary establishment's most refined pen. Goncourt's diaries, meanwhile, record the buying — the prices, the rivalries, the mania — a collector's log as vivid as any captain's, and this brain's favourite document of the craze from inside.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The Bank of Japan's issue remarks (3 July 2024)",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "wrl-debussy",
+      "ring": "world",
+      "title": "Debussy — the wave on the score",
+      "text": "When Claude Debussy's La Mer was first published by Durand in 1905, its cover carried the Great Wave — the crest cropped to fill the page, at the composer's own wish; he kept a print of the wave framed in his study, where it presided over his work. It is the image's most elegant conquest: the French orchestral sea wearing the Japanese wave as its face, in the years when Debussy was also absorbing gamelan and remaking Western music's sense of colour. The cover did for musicians what the expositions did for painters — it made the wave the default emblem of the sea itself in European art. Play La Mer today in a concert hall and the programme note will likely show you Hokusai: the association is now load-bearing, a century and more on.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The Bank of Japan's issue remarks (3 July 2024)",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "wrl-design",
+      "ring": "world",
+      "title": "The design grammar — what Europe learned",
+      "text": "The wave's deepest influence is grammatical. From Hokusai and his peers, European art took the high horizon and the plunging viewpoint; the foreground object cropped by the frame's edge; flat, unmodulated colour as structure rather than poverty; the diagonal as an engine; empty space as a positive element. You can watch the grammar migrate — into poster art, into Art Nouveau's whiplash lines, into the layout of the modern picture book and, eventually, the modern screen. The Great Wave is the grammar's most quoted sentence. This brain files influence at the level of syntax, not homage: the wave did not just give the world a picture to love; it gave the world new ways to arrange every picture after it.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The Bank of Japan's issue remarks (3 July 2024)",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "wrl-emoji",
+      "ring": "world",
+      "title": "The emoji — the wave in every pocket",
+      "text": "In 2010 the Unicode Consortium encoded emoji U+1F30A, 'water wave' — and the glyph the world's platforms drew for it is, unmistakably, Hokusai's: a curling blue crest with white foam claws, seen from the same side, in the same posture. A design cut into cherry wood in Edo in 1831 became, 179 years later, a character in the universal keyboard — typed billions of times, by people most of whom could not name its author. There is no higher rung on the afterlife ladder this brain tracks: not the museum, not the auction record, but absorption into the alphabet. The wave is now a letter. Hokusai, who changed his own name thirty times, would perhaps have appreciated joining everyone else's.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The Bank of Japan's issue remarks (3 July 2024)",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "wrl-remix",
+      "ring": "world",
+      "title": "The remix age — LEGO, murals, and memes",
+      "text": "The twenty-first century treats the wave as public clay: LEGO's Art set rebuilt it in 1,810 pieces in 2023; street artists scale it to building sides; it is redrawn for climate marches, album covers, tattoos, and ten thousand memes. After the 2011 Tohoku tsunami, Japanese commentators noted the image's new weight at home — a beloved icon that now also pictures a real national wound — and its use is sometimes debated, sometimes embraced as resilience's emblem. The remixes are filed here without ranking: a design that began as shop-counter ephemera has become a folk property of the whole species, and folk properties get remixed. That is not the death of the masterpiece. By the evidence of 1831, it is the masterpiece working as designed.",
+      "status": "settled",
+      "sources": [
+        "The SBF 1.0 parent book",
+        "The Bank of Japan's issue remarks (3 July 2024)",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "wrl-banknote",
+      "ring": "world",
+      "title": "The thousand-yen note — the wave goes home",
+      "text": "On 3 July 2024 the Bank of Japan began issuing its new series of notes, and the reverse of the thousand-yen note carries the Great Wave — Hokusai's design, printed by the state, in every wallet in the country; the note's face carries the bacteriologist Kitasato Shibasaburo. Japanese passports had already taken the series home: since February 2020 their visa pages carry the Thirty-six Views, twenty-four designs in the ten-year passport, sixteen in the five-year. The journey completes a circle this brain finds perfect: a print sold for the price of a bowl of noodles became, two centuries later, money itself. The wave that Europe adopted as the emblem of Japan has been formally adopted by Japan as its own emblem — repatriated by acclaim. Of all the impressions on the impressions ring, the banknote is the largest edition ever struck, and the only one that is legal tender.",
+      "status": "settled",
+      "sources": [
+        "The Bank of Japan, Governor Ueda's remarks on the new notes (3 July 2024)",
+        "The National Printing Bureau, on the 2020 passport"
+      ]
+    },
+    {
+      "id": "wrl-bing",
+      "ring": "world",
+      "title": "Bing — the merchant of the wave",
+      "text": "Siegfried Bing was the wave's great merchant. The German-born Paris dealer opened his shop to Japanese art in the 1870s, travelled to Japan, published the journal Le Japon Artistique from 1888, and in 1890 mounted the landmark exhibition of ukiyo-e at the Ecole des Beaux-Arts — hundreds of prints, Hokusai at their head — that taught Paris the canon it still uses. Bing sold to the collectors, advised the museums, and later turned his gallery to Art Nouveau, carrying the Japanese grammar into the new style's very rooms. Between the exposition crates and the artists' studios stands this middleman, and the afterlife is partly his work: images do not conquer capitals unassisted. They are imported, priced, hung, and argued for — by dealers.",
+      "status": "settled",
+      "sources": [
+        "The standard histories of Japonisme and of the Bing gallery",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "wrl-hayashi",
+      "ring": "world",
+      "title": "Hayashi — the interpreter",
+      "text": "Hayashi Tadamasa (1853–1906) was the wave's interpreter to Paris. He came to France for the Exposition of 1878 as a young employee of a Japanese trading company, stayed, learned the language and the market, and became the era's great dealer-scholar of Japanese art: he sold prints and objects to the collectors and museums of Europe, advised Edmond de Goncourt's monograph on Hokusai, and assembled a collection whose sale in 1902 was an event of the Paris season. The Japonisme story is usually told as Europe discovering Japan; Hayashi is the correction — a Japanese expert choosing what Europe would see, pricing it, and explaining it. The Great Wave reached the West through many hands. Some of the most important were Japanese.",
+      "status": "settled",
+      "sources": [
+        "The standard histories of Hayashi Tadamasa and the Paris trade",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "wrl-riviere",
+      "ring": "world",
+      "title": "Riviere — thirty-six views of another tower",
+      "text": "Henri Riviere paid the series the sincerest compliment available to a printmaker: he copied its form entire. His Thirty-six Views of the Eiffel Tower, published in 1902, is a suite of colour lithographs showing the new iron tower from across Paris in all weathers — Hokusai's conceit, his serial structure, and much of his grammar, transplanted to the modern monument of another capital, by a French artist who collected and studied Japanese prints. The compliment is filed because it isolates what travelled: not the wave as a picture but the series as an idea — one landmark, thirty-six weathers, a city seen through its emblem. The Great Wave is the suite's most famous sheet, but the suite is what Europe's artists took, and Riviere's taking is the proof of the taking's scale.",
+      "status": "settled",
+      "sources": [
+        "Riviere, Les Trente-six vues de la Tour Eiffel (1902)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "wrl-araki",
+      "ring": "world",
+      "title": "The Paralympic poster — the state chooses the wave",
+      "text": "When Tokyo hosted the Olympic and Paralympic Games — the Games of 2020, held in 2021 — the official Paralympic poster was given to the manga artist Araki Hirohiko, and he reached for the wave: \"The Sky above The Great Wave off the Coast of Kanagawa\" shows sporting gods descending through a sea of storm clouds drawn in Hokusai's foam and claws. The British Museum, filing the poster, treats it as the design's certificate of naturalisation: the image a state chooses when it must say \"Japan\" to the whole world at once, drawn by the hand of the country's most baroque living cartoonist. Between the noodle-price sheet and the state poster lie the expositions, the emoji, and the banknote — but the poster is the afterlife's most official portrait of itself.",
+      "status": "settled",
+      "sources": [
+        "The British Museum, on the Tokyo 2020 official posters",
+        "The Tokyo 2020 official art poster programme"
+      ]
+    },
+    {
+      "id": "wrl-obscurity",
+      "ring": "world",
+      "title": "A success, not a shrine — the wave at home",
+      "text": "At home, the wave began as a success, not a shrine. In Edo it was a fashionable sheet in a hit series — printed in the thousands, sold cheap, pasted up and thrown away like its kind. Nothing in the record shows Tokugawa Japan singling it out as the national image; that elevation happened abroad, in the Japonisme decades, when European artists and collectors decided this design was Japan. The canonisation then travelled home: by the early twentieth century Japanese collectors and museums were acquiring fine impressions in a market the West had made, and the twentieth century completed the re-import — the wave as Japan's emblem is a homecoming, not a birthright. This brain files the sequence plainly because it explains the banknote: a state does not put a merely old image on its money. It puts the image the world already believes is its face.",
+      "status": "settled",
+      "sources": [
+        "Guth, Hokusai's Great Wave (2015)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "wrl-sumida",
+      "ring": "world",
+      "title": "The Sumida museum — a fixed address at last",
+      "text": "The wave has a home address now. In November 2016 the Sumida Hokusai Museum opened in Tokyo's Sumida ward — the district of the artist's birth, a few streets from where he was born in Honjo — a permanent museum for a man who moved house more than ninety times and kept almost nothing. Its angular aluminium building holds his prints and paintings in rotating displays; no single impression of the Great Wave lives there on permanent view, because works on paper rest in the dark between showings, in Sumida as everywhere. The museum is filed as the afterlife's institutional chapter: the district that produced the floating world's most restless tenant has built him, at last, a fixed address — and fills it, fittingly, with a procession of the multiples he made to be everywhere at once.",
+      "status": "settled",
+      "sources": [
+        "The Sumida Hokusai Museum, Tokyo (opened November 2016)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "qst-date",
+      "ring": "questions",
+      "title": "The exact year — c. 1831, and the 'c.' is honest",
+      "text": "OPEN QUESTION: the Great Wave is conventionally dated to about 1831, within the Thirty-six Views' publication span of roughly 1830 to 1832 — but no document dates the individual design, and scholars have argued the order and timing of the series' first designs from publisher's advertisements, paper, and states of the blocks. The 'circa' in every museum label is not vagueness; it is the record's true shape. This brain prints dates for its points because the format demands them, and flags this one as an approximation wearing a date's clothing — the same discipline it applies to folklore in other brains. What is certain is the window: Hokusai was about seventy-one, the bero was newly cheap, and the series was new. Within two years either way, the wave is the wave.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "qst-original",
+      "ring": "questions",
+      "title": "Which is 'the' original? — a question that dissolves",
+      "text": "OPEN QUESTION, DISSOLVED: visitors to museums ask which Great Wave is the real one, and the honest answer is that the question belongs to painting, not print. The work's original — Hokusai's ink drawing, the hanshita — was pasted to the key block and cut away by the carver: destroyed as a condition of the art. What exists is the edition: hundreds of impressions, each an original print, ranked by the blocks' ageing rather than by authenticity. The drawing's destruction is not a loss to mourn but the medium's definition — ukiyo-e originality is plural. This brain keeps the question on the ring because it is the one every newcomer brings, and because its dissolution is the single most useful thing a print can teach a painting-educated eye.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "qst-viewpoint",
+      "ring": "questions",
+      "title": "Where are we standing? — the impossible viewpoint",
+      "text": "OPEN QUESTION: the print looks toward Fuji from off the Kanagawa coast — but from where, exactly? The viewer floats above the sea at wave height, closer to the boats than any boat could safely be, with a sightline to the mountain that geographers have tried to fix on the map with partial success. Readings multiply: a point in Edo Bay on the boats' own route; a purely constructed vantage, since ukiyo-e viewpoints are routinely impossible; a deliberate god's-eye that makes the viewer complicit — we watch the oarsmen's danger from the wave's own shoulder, dry and safe. The geography is named and the viewpoint is invented, and holding both facts at once is the correct way to look at the picture. The question stays open because the print was built to leave it so.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "qst-tsunami",
+      "ring": "questions",
+      "title": "Not a tsunami — the mislabel that won't die",
+      "text": "CORRECTION, DOCUMENTED: the wave is persistently called a tsunami in popular writing, and the scientists who have studied the print say it is not one. The study is Cartwright and Nakamura's (Notes and Records of the Royal Society, 2009): a tsunami in open water is a long, low swell — ships barely notice it; the catastrophe comes at the shore. Hokusai's wave is a steep, breaking storm sea — a plunging breaker, in their reading an extreme or rogue one — consistent with the boats' behaviour and the sea state around them. After the real tsunami of 11 March 2011 devastated Japan's northeast coast, the mislabel gained a poignancy that makes correcting it feel pedantic; this brain corrects it anyway, gently, because the distinction is the difference between weather and geology — and because the print, properly read, is about the sea's ordinary violence, which needs no exaggeration.",
+      "status": "settled",
+      "sources": [
+        "Cartwright and Nakamura, Notes and Records of the Royal Society 63 (2009)"
+      ]
+    },
+    {
+      "id": "qst-height",
+      "ring": "questions",
+      "title": "How high? — the rulers come out",
+      "text": "READING, LABELED: from the boats' known size, researchers estimate the wave's face at roughly ten to twelve metres — the height of a three-storey building. The estimate assumes Hokusai drew the boats to scale against the water, which the rest of his practice supports but cannot prove; a designer may enlarge a wave for effect, and this designer demonstrably arranged his viewpoint in defiance of geography. The number is therefore filed as a well-built reading, not a measurement. It earns its place on the ring because it disciplines the imagination: not a hundred-metre apocalypse, not a ripple — a real, survivable-by-luck storm wave of the open Pacific, of the size that Edo's boatmen genuinely feared. The terror is documentary-sized.",
+      "status": "contested",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "qst-census",
+      "ring": "questions",
+      "title": "The census that doesn't exist",
+      "text": "OPEN QUESTION, NARROWED: when this brain's parent was written, no census of surviving Great Wave impressions existed at all. One has now been begun, and it is this ring's best news: the British Museum's Capucine Korenberg gathered photographs of 111 original impressions and sequenced them by block wear. But 111 located is not a census — impressions in private hands, in uncatalogued albums, in regional collections worldwide, are still counted by nobody, and survival estimates run from that floor to \"many hundreds\". A complete census is buildable — the diagnostics are known, the institutions are cooperative — and this brain records the narrowed gap as an invitation: the wave's true population is one of the few basic facts about a world-famous artwork that a determined researcher could still be the first to establish.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "qst-blocks",
+      "ring": "questions",
+      "title": "Where are the blocks?",
+      "text": "OPEN QUESTION: the cherry blocks from which the Great Wave was printed have no documented fate. Blocks were working capital — stored by publishers, sold with businesses, recut when worn, and in the end vulnerable to fire, flood, and the scrap heap; Edo burned regularly, and the nineteenth century's upheavals scattered what fire spared. It is possible that worn remnants survived into the modern era unrecognised; it is more likely they are simply gone, as almost all ukiyo-e blocks are gone. The question matters beyond sentiment: a rediscovered block would be the closest thing to the destroyed drawing — the design's negative, in the carver's hand. Until one surfaces, the impressions themselves are the only primary evidence, which is why this brain treats each sheet as a document.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "qst-oei",
+      "ring": "questions",
+      "title": "Oei's hand — how much of 'Hokusai' is his daughter?",
+      "text": "OPEN QUESTION: Katsushika Oei lived and worked with her father through the last decades, assisted in the studio, and was a formidable artist under her own name — and the documentary record does not apportion the late work between them. Scholars have begun asking, with increasing seriousness, whether parts of celebrated late 'Hokusai' designs — the years of the Fuji series and after — carry her brush in ways the signatures conceal. No consensus exists, and the evidence may never permit one; studio practice was collaborative by design, and the cartouche names the brand, not the shift rota. The question is filed here, open, as a standing caution against the single-name story: the wave's author function was a household, and one of its members was a woman history nearly filed under her father's name alone.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "qst-title",
+      "ring": "questions",
+      "title": "The title — 'under the wave,' not 'the great wave'",
+      "text": "OPEN QUESTION OF NAMING: the print's actual title, in its cartouche, is 'Under the Wave off Kanagawa' — one of the Thirty-six Views of Mount Fuji, a series title that makes Fuji, not the wave, the subject. 'The Great Wave' is a nickname the world bestowed later, in the Japonisme decades, when the design escaped its series and travelled alone. The nickname is a small act of reinterpretation: it promotes the wave from weather to protagonist and demotes the sacred mountain to scenery — exactly the misreading, or re-reading, the composition invites. Museums now title it both ways. This brain uses the famous name and files the true one here, because the gap between them is the whole afterlife in miniature: the world renamed the picture after the part it loved.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "qst-meaning",
+      "ring": "questions",
+      "title": "What does it mean? — the readings shelf",
+      "text": "READINGS, LABELED: impermanence, say the Buddhists' heirs — a wave is the floating world's own emblem, gorgeous because it is already falling. Terror and the sublime, say the Romantics' heirs. Nature's indifference to the small warm lives beneath it, say the moderns; Japan's encounter with the foreign — the imported blue, the Western depth — say the historians of 1831; climate dread and resilience, say the twenty-first century, hanging it on both sides of the argument. The design supports every reading and ratifies none, which is the mark of the strongest images: they are load-bearing for whatever century leans on them. This brain's own reading is filed as one among them: a working sea, a still mountain, and the exact second before the world changes — the moment every other ring of this sphere has been circling.",
+      "status": "contested",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "qst-why",
+      "ring": "questions",
+      "title": "OPEN — why this one?",
+      "text": "OPEN. Why this one? Of the forty-six designs of the Thirty-six Views, the world took the wave — not the Red Fuji, its equal in the series and its superior in Edo's own weather-lore; not the waterfalls, not the bridges. The mechanisms are all on the record and none is sufficient: the composition's violence and stillness in one frame; the blue arriving at its fashionable hour; the expositions landing it in Paris at the exact decade Paris was remaking painting; Debussy's cover; the museums' walls; the emoji; the banknote — each amplifier real, the sum still short of a reason, since a hundred designs shared most of them. This brain leaves the question standing, as it leaves the wave: suspended at the moment before it breaks, which is where the design has lived for nearly two centuries.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "img-claw",
+      "why": "The Core is the claw: the wave that never breaks begins as a shape — foam talons over a still mountain."
+    },
+    {
+      "from": "core",
+      "to": "hok-oldman",
+      "why": "The Core's maker is the old man mad about art: the wave is a seventy-one-year-old's self-assessment, drawn in water."
+    },
+    {
+      "from": "core",
+      "to": "mak-team",
+      "why": "The Core's object is a committee's product: four trades stand between the drawing and every sheet the world owns."
+    },
+    {
+      "from": "core",
+      "to": "blu-invented",
+      "why": "The Core's colour is a Berlin accident: without Prussian blue's arrival and price collapse, there is no blue wave to make eternal."
+    },
+    {
+      "from": "core",
+      "to": "imp-census",
+      "why": "The Core exists in the plural: hundreds of surviving impressions, no original — the census point is the Core's ontology."
+    },
+    {
+      "from": "core",
+      "to": "wrl-emoji",
+      "why": "The Core's farthest reach is the alphabet: the wave as a typed character is the never-breaking made literal."
+    },
+    {
+      "from": "core",
+      "to": "qst-original",
+      "why": "The Core's founding question dissolves on inspection: a print has no single original, and the sphere is built on that fact."
+    },
+    {
+      "from": "core",
+      "to": "img-fuji",
+      "why": "The Core's still point is Fuji: small, blue, unmoving — the permanence the wave is measured against."
+    },
+    {
+      "from": "core",
+      "to": "mak-blocks",
+      "why": "The Core's matrix is lost: the blocks' unknown fate is why every impression must be treated as primary evidence."
+    },
+    {
+      "from": "core",
+      "to": "wrl-banknote",
+      "why": "The Core's latest impression is legal tender: the thousand-yen note is the wave's run, still in progress."
+    },
+    {
+      "from": "img-claw",
+      "to": "img-boats",
+      "why": "The claw needs something to threaten: the boats beneath the talons give the shape its stake and its scale."
+    },
+    {
+      "from": "img-boats",
+      "to": "img-fuji",
+      "why": "Boats and mountain are the picture's two stillnesses: men rowing in rhythm, Fuji not moving at all, between them the wave."
+    },
+    {
+      "from": "img-fuji",
+      "to": "img-spray",
+      "why": "Foam and snow rhyme across the frame: the spray's droplets are Fuji's snowcap, scattered — the composition's quietest device."
+    },
+    {
+      "from": "img-spray",
+      "to": "img-signature",
+      "why": "The spray and the signature share the top of the sheet: the wave's dissolution and the artist's name, both breaking into the sky."
+    },
+    {
+      "from": "img-signature",
+      "to": "img-frame",
+      "why": "The cartouche sits inside the frame it labels: title, series, and author are part of the composition, not captions to it."
+    },
+    {
+      "from": "img-frame",
+      "to": "img-moment",
+      "why": "The arc-and-void geometry exists to hold one suspended second: the frame is a trap built for a moment."
+    },
+    {
+      "from": "img-moment",
+      "to": "img-scale",
+      "why": "The frozen moment invites the ruler: because the wave hangs still forever, scientists can measure what a photograph never caught."
+    },
+    {
+      "from": "img-scale",
+      "to": "img-sea",
+      "why": "Scale grounds the scene: ten metres of water belongs to a real coast — the sea off Kanagawa, with its working traffic."
+    },
+    {
+      "from": "img-sea",
+      "to": "img-fear",
+      "why": "The named sea and the universal fear are the same water: Kanagawa's storm is every coast's, which is why the terror travels."
+    },
+    {
+      "from": "hok-life",
+      "to": "hok-apprentice",
+      "why": "The thirty names begin in the trades: the lending library and the carver's bench are the archive's first entries."
+    },
+    {
+      "from": "hok-apprentice",
+      "to": "hok-expelled",
+      "why": "The apprentice's restlessness got him expelled: the studio's loss was the floating world's gain."
+    },
+    {
+      "from": "hok-expelled",
+      "to": "hok-manga",
+      "why": "The expelled student became his own school: the Manga is the curriculum he wrote for himself, published for everyone."
+    },
+    {
+      "from": "hok-manga",
+      "to": "hok-oldman",
+      "why": "The sketchbooks ripen into the old man's doctrine: forty years of looking stand behind the 1834 statement."
+    },
+    {
+      "from": "hok-oldman",
+      "to": "hok-deathbed",
+      "why": "The work schedule meets its deadline: the deathbed wish is the 1834 programme, asking for an extension."
+    },
+    {
+      "from": "hok-deathbed",
+      "to": "hok-oei",
+      "why": "The studio he left behind was Oei's: the daughter who shared his rooms inherited the questions his death opened."
+    },
+    {
+      "from": "hok-oei",
+      "to": "hok-fire",
+      "why": "Father and daughter worked through the squalor together: the fires and the ninety moves were her biography too."
+    },
+    {
+      "from": "hok-fire",
+      "to": "hok-series",
+      "why": "Poverty explains the series' economics: the Fuji views were commercial work by a master who needed them to sell."
+    },
+    {
+      "from": "hok-series",
+      "to": "hok-west",
+      "why": "The series is where the Western study pays off: perspective learned from Dutch plates, spent on the sacred mountain."
+    },
+    {
+      "from": "mak-team",
+      "to": "mak-keyblock",
+      "why": "The committee's first act is the key block: the drawing's destruction into lines is where the four trades begin."
+    },
+    {
+      "from": "mak-keyblock",
+      "to": "mak-baren",
+      "why": "Blocks exist to be printed: the baren's hand pressure is where the carved lines become weather."
+    },
+    {
+      "from": "mak-baren",
+      "to": "mak-bokashi",
+      "why": "Hand printing makes hand gradation possible: bokashi is the baren's art one step earlier, on the block itself."
+    },
+    {
+      "from": "mak-bokashi",
+      "to": "mak-paper",
+      "why": "Gradation lands on washi: the wiped sky and the mulberry sheet are one material decision, made together."
+    },
+    {
+      "from": "mak-paper",
+      "to": "mak-publisher",
+      "why": "Paper by the bale is the publisher's ledger: Eijudo bought the sheets the workshop turned into waves."
+    },
+    {
+      "from": "mak-publisher",
+      "to": "mak-runs",
+      "why": "The publisher's risk becomes the print run's shape: printing to demand is a financing decision before it is an aesthetic one."
+    },
+    {
+      "from": "mak-runs",
+      "to": "mak-blocks",
+      "why": "Runs end where the wood does: the blocks' wear closes the edition that no contract ever fixed."
+    },
+    {
+      "from": "mak-blocks",
+      "to": "mak-anon",
+      "why": "The lost blocks belonged to the anonymous: carver and printers are as absent from the record as their cherry wood."
+    },
+    {
+      "from": "mak-anon",
+      "to": "mak-cost",
+      "why": "Anonymous hands, noodle prices: the workshop's economics and its anonymity are the same fact — this was trade work."
+    },
+    {
+      "from": "blu-invented",
+      "to": "blu-arrival",
+      "why": "Berlin's accident takes the trade routes: the pigment's biography is a shipping itinerary ending at Nagasaki."
+    },
+    {
+      "from": "blu-arrival",
+      "to": "blu-fade",
+      "why": "The import earned its place by lasting: bero displaced dayflower because light could not eat it."
+    },
+    {
+      "from": "blu-fade",
+      "to": "blu-aizurie",
+      "why": "A permanent blue could carry a whole fashion: aizuri-e is the fade-resistance, marketed."
+    },
+    {
+      "from": "blu-aizurie",
+      "to": "blu-palette",
+      "why": "The fashion narrows to one palette: the wave's blues-against-grey is aizuri-e at its most disciplined."
+    },
+    {
+      "from": "blu-palette",
+      "to": "blu-chemistry",
+      "why": "The palette is a chemistry set: iron and cyanide, bound and benign, in three strengths of blue."
+    },
+    {
+      "from": "blu-chemistry",
+      "to": "blu-rivals",
+      "why": "The chemistry was available to all: Hiroshige's blues are the same lattice, differently imagined."
+    },
+    {
+      "from": "blu-rivals",
+      "to": "blu-name",
+      "why": "The rivals shared the borrowed word: bero named the fashion every studio was buying."
+    },
+    {
+      "from": "blu-name",
+      "to": "blu-advert",
+      "why": "A foreign name was a selling point: the pigment's passport was printed, in effect, on the series' posters."
+    },
+    {
+      "from": "blu-advert",
+      "to": "blu-later",
+      "why": "The selling point outlived the series: the blue went on to blueprints and the world's inks, carrying the wave's colour with it."
+    },
+    {
+      "from": "imp-census",
+      "to": "imp-early",
+      "why": "The census divides by state: of the hundreds surviving, the early impressions are the stratum everyone counts first."
+    },
+    {
+      "from": "imp-early",
+      "to": "imp-met",
+      "why": "The Met's sheet is the early state's ambassador: crisp lines, full colour, and a CC0 licence."
+    },
+    {
+      "from": "imp-met",
+      "to": "imp-bm",
+      "why": "New York and London hold sibling sheets: the two impressions' provenances together map the collecting century."
+    },
+    {
+      "from": "imp-bm",
+      "to": "imp-auction",
+      "why": "The museum's hierarchy is the market's: the BM's kind of sheet is what the Christie's rostrum prices at millions."
+    },
+    {
+      "from": "imp-auction",
+      "to": "imp-recut",
+      "why": "High prices summon the copies: the recut tradition answers demand the original blocks no longer can."
+    },
+    {
+      "from": "imp-recut",
+      "to": "imp-fakes",
+      "why": "Honest copies define the dishonest ones: recut editions sold as such are the line that fakes cross."
+    },
+    {
+      "from": "imp-fakes",
+      "to": "imp-condition",
+      "why": "Diagnostics are condition read forensically: paper, wear, and pigment together convict or clear a sheet."
+    },
+    {
+      "from": "imp-condition",
+      "to": "imp-albums",
+      "why": "Albums wrote many sheets' biographies: pasted in, kept dark, broken up, dispersed — condition is album history."
+    },
+    {
+      "from": "imp-albums",
+      "to": "imp-digital",
+      "why": "The album's heir is the scan: dispersal by crate became dispersal by file, and the print run never ended."
+    },
+    {
+      "from": "wrl-japonisme",
+      "to": "wrl-expo",
+      "why": "The word followed the fairs: Burty named in 1872 what the 1867 Exposition had already done to Paris."
+    },
+    {
+      "from": "wrl-expo",
+      "to": "wrl-vangogh",
+      "why": "The expositions stocked the studios: Van Gogh's Japan came through the dealers the fairs created."
+    },
+    {
+      "from": "wrl-vangogh",
+      "to": "wrl-monet",
+      "why": "Van Gogh's letters and Monet's walls are the craze's two records: the wave felt in prose, the prints lived with in Normandy."
+    },
+    {
+      "from": "wrl-monet",
+      "to": "wrl-goncourt",
+      "why": "Monet collected pictures; Goncourt collected the artist: the monograph of 1896 is the collection habit turned literary."
+    },
+    {
+      "from": "wrl-goncourt",
+      "to": "wrl-debussy",
+      "why": "Goncourt's Paris is Debussy's: the wave moves from the collector's shelf to the composer's study to the score's cover."
+    },
+    {
+      "from": "wrl-debussy",
+      "to": "wrl-design",
+      "why": "La Mer's cover taught the grammar to musicians: flat colour and the cropped crest, binding music's sea to Hokusai's."
+    },
+    {
+      "from": "wrl-design",
+      "to": "wrl-emoji",
+      "why": "The grammar ends in the glyph: a century of cropping and flattening made the wave ready to be a character."
+    },
+    {
+      "from": "wrl-emoji",
+      "to": "wrl-remix",
+      "why": "A letter in the alphabet gets remixed like one: LEGO and murals are the emoji's logic at larger sizes."
+    },
+    {
+      "from": "wrl-remix",
+      "to": "wrl-banknote",
+      "why": "The folk property is ratified by the state: Japan's banknote is the remix age's official seal."
+    },
+    {
+      "from": "qst-date",
+      "to": "qst-original",
+      "why": "The uncertain year and the dissolved original are the same lesson: print history deals in windows and plurals, not moments and uniques."
+    },
+    {
+      "from": "qst-original",
+      "to": "qst-viewpoint",
+      "why": "No original, no viewpoint: the picture's object and its vantage are both constructions, honestly admitted."
+    },
+    {
+      "from": "qst-viewpoint",
+      "to": "qst-tsunami",
+      "why": "The invented viewpoint frames a real sea-state: storm water, correctly observed, from a place no one stood."
+    },
+    {
+      "from": "qst-tsunami",
+      "to": "qst-height",
+      "why": "Correct the wave's kind and you can estimate its size: storm physics first, then the rulers."
+    },
+    {
+      "from": "qst-height",
+      "to": "qst-census",
+      "why": "Estimates govern this ring: the wave's height and its population are both honest ranges, labeled as such."
+    },
+    {
+      "from": "qst-census",
+      "to": "qst-blocks",
+      "why": "The missing census and the missing blocks are twin gaps: we cannot count the children or find the parent."
+    },
+    {
+      "from": "qst-blocks",
+      "to": "qst-oei",
+      "why": "The lost matrix and the uncredited hand are the record's two silences: wood and daughter, both unfiled."
+    },
+    {
+      "from": "qst-oei",
+      "to": "qst-title",
+      "why": "Authorship and naming are both unsettled: whose brush, whose title — the questions ring keeps them side by side."
+    },
+    {
+      "from": "qst-title",
+      "to": "qst-meaning",
+      "why": "The nickname opened the meaning: once the wave, not Fuji, was the subject, every century could re-read it."
+    },
+    {
+      "from": "img-boats",
+      "to": "hok-series",
+      "why": "The boats are Fuji-viewers too: working traffic crossing the sacred mountain's own sea, inside its own series."
+    },
+    {
+      "from": "img-claw",
+      "to": "wrl-vangogh",
+      "why": "Van Gogh named the claw: 'these waves are claws' is the image point, confirmed by its greatest reader."
+    },
+    {
+      "from": "img-spray",
+      "to": "mak-keyblock",
+      "why": "The droplets are a carving feat: each fleck of foam is a decision the key block's knife had to survive."
+    },
+    {
+      "from": "img-fuji",
+      "to": "blu-palette",
+      "why": "Fuji's blue is the palette's quietest note: the mountain wears the light strength of the same pigment as the wave's depths."
+    },
+    {
+      "from": "img-moment",
+      "to": "qst-viewpoint",
+      "why": "The suspended second is seen from nowhere: moment and viewpoint are both constructions, and both are the picture's power."
+    },
+    {
+      "from": "hok-manga",
+      "to": "img-spray",
+      "why": "The Manga's wave studies are the spray's ancestry: decades of sketchbook water stand behind the crest's droplets."
+    },
+    {
+      "from": "hok-west",
+      "to": "wrl-design",
+      "why": "The student of the West became its teacher: perspective went east, grammar came back west, in one career."
+    },
+    {
+      "from": "hok-series",
+      "to": "blu-aizurie",
+      "why": "The series rode the blue fashion it also defined: Thirty-six Views is aizuri-e's flagship and its advertisement."
+    },
+    {
+      "from": "hok-oei",
+      "to": "qst-oei",
+      "why": "The artist ring's daughter is the questions ring's open file: Oei's documented presence, unapportioned hand."
+    },
+    {
+      "from": "hok-deathbed",
+      "to": "wrl-goncourt",
+      "why": "The deathbed wish met Goncourt's monograph across fifty years: the old man's schedule, reviewed by Paris."
+    },
+    {
+      "from": "mak-baren",
+      "to": "imp-early",
+      "why": "Hand pressure makes the states: early and late impressions differ because wrists and wood both aged."
+    },
+    {
+      "from": "mak-publisher",
+      "to": "blu-advert",
+      "why": "The publisher sold the blue: Eijudo's marketing and the pigment's novelty are one decision in the ledger."
+    },
+    {
+      "from": "mak-runs",
+      "to": "imp-census",
+      "why": "Printing to demand is why the census is a range: no edition was ever declared, so no count was ever closed."
+    },
+    {
+      "from": "mak-cost",
+      "to": "imp-auction",
+      "why": "Noodle price to auction record is one object's biography: the impressions ring's prices are the making ring's economics, inverted."
+    },
+    {
+      "from": "mak-blocks",
+      "to": "qst-blocks",
+      "why": "The making ring loses the blocks; the questions ring keeps the file open: same absence, two duties."
+    },
+    {
+      "from": "blu-arrival",
+      "to": "hok-west",
+      "why": "The pigment and the perspective arrived by the same gate: Nagasaki admitted both halves of the wave's modernity."
+    },
+    {
+      "from": "blu-invented",
+      "to": "hok-series",
+      "why": "Berlin's accident reached the Fuji series at its commercial moment: the pigment and the commission met in 1830, on schedule."
+    },
+    {
+      "from": "blu-fade",
+      "to": "imp-condition",
+      "why": "Permanence is condition's first variable: bero's refusal to fade is why some sheets look new at two hundred."
+    },
+    {
+      "from": "blu-rivals",
+      "to": "wrl-japonisme",
+      "why": "Hiroshige's blues travelled the same road west: the rivals share the World ring's sea lane to Paris."
+    },
+    {
+      "from": "imp-met",
+      "to": "imp-digital",
+      "why": "The Met's impression is the digital one's source: the Havemeyer sheet is the file the internet prints."
+    },
+    {
+      "from": "imp-bm",
+      "to": "wrl-goncourt",
+      "why": "London's great sheet descends from Goncourt's century of collecting: the BM impression is Japonisme, accessioned."
+    },
+    {
+      "from": "imp-albums",
+      "to": "wrl-expo",
+      "why": "Albums and expositions were the two vehicles: pasted sheets and pavilion crates carried the wave west together."
+    },
+    {
+      "from": "imp-recut",
+      "to": "mak-keyblock",
+      "why": "Recutting is the key block reborn: new cherry, old lines — the making ring's craft, practised by descendants."
+    },
+    {
+      "from": "wrl-debussy",
+      "to": "img-sea",
+      "why": "Debussy's sea wears Kanagawa's water: La Mer's cover is the sea point, translated into French orchestral weather."
+    },
+    {
+      "from": "wrl-emoji",
+      "to": "img-claw",
+      "why": "The glyph keeps the claw: U+1F30A is the image ring's crest, reduced to sixteen pixels and still recognisable."
+    },
+    {
+      "from": "wrl-banknote",
+      "to": "imp-digital",
+      "why": "The banknote is the newest mass impression: state-printed this time, but the logic is the Met scan's — multiplication."
+    },
+    {
+      "from": "wrl-remix",
+      "to": "qst-tsunami",
+      "why": "The remix age inherits the mislabel: climate-wave posters lean on a tsunami the print never pictured."
+    },
+    {
+      "from": "qst-date",
+      "to": "hok-series",
+      "why": "The date question is the series' question: 1830–32 is the Fuji views' window, and the wave is dated by its family."
+    },
+    {
+      "from": "qst-meaning",
+      "to": "img-fear",
+      "why": "Every reading selects from the doubleness: terror-and-beauty is the image point the meanings ring keeps re-deriving."
+    },
+    {
+      "from": "qst-original",
+      "to": "mak-team",
+      "why": "The dissolved original is the workshop's nature: with four trades and a destroyed drawing, 'the original' was never one thing."
+    },
+    {
+      "from": "img-signature",
+      "to": "hok-life",
+      "why": "The cartouche signs a changed name: Iitsu on the print, thirty names in the life — the signature is the biography in miniature."
+    },
+    {
+      "from": "img-frame",
+      "to": "wrl-design",
+      "why": "The arc-and-void is the grammar's textbook page: Europe learned cropping and emptiness from this exact sheet."
+    },
+    {
+      "from": "hok-fire",
+      "to": "mak-cost",
+      "why": "Fire and poverty are the economics' weather: the studio burned, the prints sold for lunch — the work continued anyway."
+    },
+    {
+      "from": "blu-name",
+      "to": "blu-arrival",
+      "why": "The name is the arrival, pronounced: bero carries Berlin through Nagasaki in three syllables."
+    },
+    {
+      "from": "imp-fakes",
+      "to": "imp-early",
+      "why": "Fakes are caught against the states: the early impressions' documented wear is the standard the forgeries fail."
+    },
+    {
+      "from": "wrl-monet",
+      "to": "imp-bm",
+      "why": "Monet's walls and the BM's gallery are the same dispersal, private and public: Giverny kept what the museums accessioned."
+    },
+    {
+      "from": "qst-census",
+      "to": "imp-census",
+      "why": "The questions ring asks what the impressions ring estimates: the census gap is one fact filed in two places, deliberately."
+    },
+    {
+      "from": "hok-apprentice",
+      "to": "mak-anon",
+      "why": "The carver's apprentice became the named artist: Hokusai escaped the anonymity his own first trade would have kept."
+    },
+    {
+      "from": "img-sea",
+      "to": "qst-viewpoint",
+      "why": "The named coast, the impossible seat: geography in the title, invention in the eye — the sea point and the viewpoint question are one."
+    },
+    {
+      "from": "blu-later",
+      "to": "wrl-banknote",
+      "why": "The blue's industrial afterlife and the wave's monetary one converge: chemistry and image, both become infrastructure."
+    },
+    {
+      "from": "mak-paper",
+      "to": "imp-condition",
+      "why": "Washi is condition's substrate: every biography on the impressions ring is written on the making ring's mulberry sheet."
+    },
+    {
+      "from": "wrl-japonisme",
+      "to": "blu-later",
+      "why": "Japonisme carried the pigment home: Europe received its own Berlin blue back, sanctified by Japanese genius."
+    },
+    {
+      "from": "qst-title",
+      "to": "img-signature",
+      "why": "The true title is in the cartouche: 'Under the Wave' was printed on the sheet all along, under the nickname the world prefers."
+    },
+    {
+      "from": "hok-oldman",
+      "to": "qst-meaning",
+      "why": "The old man's statement is the first reading: at a hundred and ten, every dot alive — the meanings ring begins with the artist's own."
+    },
+    {
+      "from": "imp-digital",
+      "to": "wrl-emoji",
+      "why": "The digital impression and the glyph are the same event at different scales: the wave, copied perfectly, forever, by everyone."
+    },
+    {
+      "from": "hok-redfuji",
+      "to": "hok-series",
+      "why": "One series, two icons: the series point names Red Fuji in passing as the design its own day may have prized above the Wave; this point is that passing mention, landed."
+    },
+    {
+      "from": "hok-redfuji",
+      "to": "img-fuji",
+      "why": "The same mountain at opposite poles: in the Wave, Fuji is small, blue and still beneath the violence; in Red Fuji it fills the sheet, red and calm — the series' two readings of one peak."
+    },
+    {
+      "from": "hok-redfuji",
+      "to": "mak-bokashi",
+      "why": "Red Fuji's sky is bokashi's most famous single exercise: the gradation from deep blue to pale is wiped by hand on the block, and the print's calm is made of it."
+    },
+    {
+      "from": "hok-redfuji",
+      "to": "imp-early",
+      "why": "The impressions lesson at its sharpest: Red Fuji's earliest sheets look faded beside the later, stronger benigara printings — and stand closer to the design as conceived."
+    },
+    {
+      "from": "hok-hyakkei",
+      "to": "hok-series",
+      "why": "The sequel: when the colour views had made the mountain his, Hokusai returned to it in a book of ink — the Thirty-six Views' hundred-view answer."
+    },
+    {
+      "from": "hok-hyakkei",
+      "to": "hok-oldman",
+      "why": "The postface's home: the old man's famous statement of intent was written as the closing words of this book's first volume; the Artist ring quotes it, this point houses it."
+    },
+    {
+      "from": "hok-hyakkei",
+      "to": "hok-manga",
+      "why": "The two great books: sketchbook and sequel are his twin legacies in bound form — with the Manga, the Hyakkei is counted the most influential of his books in the West."
+    },
+    {
+      "from": "hok-hyakkei",
+      "to": "hok-deathbed",
+      "why": "The slow ending: the third volume reached print in the late 1840s, as his life closed — its blocks cut when he was nearing ninety, its issue in another publisher's hands, in the deathbed years this point adjoins."
+    },
+    {
+      "from": "img-science",
+      "to": "img-scale",
+      "why": "The estimate the paper produced."
+    },
+    {
+      "from": "img-science",
+      "to": "qst-tsunami",
+      "why": "The correction the paper documented."
+    },
+    {
+      "from": "img-science",
+      "to": "img-boats",
+      "why": "The boats the paper counted and placed."
+    },
+    {
+      "from": "img-ancestors",
+      "to": "hok-manga",
+      "why": "The sketchbooks where the wave studies live."
+    },
+    {
+      "from": "img-ancestors",
+      "to": "img-claw",
+      "why": "The shape the fifty years arrived at."
+    },
+    {
+      "from": "img-ancestors",
+      "to": "img-boats",
+      "why": "The boat that was there from the beginning."
+    },
+    {
+      "from": "img-second-wave",
+      "to": "img-claw",
+      "why": "The shape the echo repeats."
+    },
+    {
+      "from": "img-second-wave",
+      "to": "img-fuji",
+      "why": "The other rhyme in the frame: foam and snow."
+    },
+    {
+      "from": "img-second-wave",
+      "to": "img-sea",
+      "why": "The real sea the pair of waves reports."
+    },
+    {
+      "from": "img-reading-direction",
+      "to": "img-boats",
+      "why": "What the first audience met first."
+    },
+    {
+      "from": "img-reading-direction",
+      "to": "img-claw",
+      "why": "What the modern eye meets first."
+    },
+    {
+      "from": "img-reading-direction",
+      "to": "img-frame",
+      "why": "The frame both readings share."
+    },
+    {
+      "from": "hok-dates",
+      "to": "qst-date",
+      "why": "The open question this dossier narrows."
+    },
+    {
+      "from": "hok-dates",
+      "to": "hok-series",
+      "why": "The series the announcement launched."
+    },
+    {
+      "from": "hok-dates",
+      "to": "imp-korenberg",
+      "why": "The block states that help date the sheets."
+    },
+    {
+      "from": "hok-fuji-cult",
+      "to": "hok-series",
+      "why": "The series the congregation bought."
+    },
+    {
+      "from": "hok-fuji-cult",
+      "to": "img-fuji",
+      "why": "The mountain as its worshippers saw it."
+    },
+    {
+      "from": "hok-fuji-cult",
+      "to": "mak-publisher",
+      "why": "The publisher who served the market."
+    },
+    {
+      "from": "hok-output",
+      "to": "hok-life",
+      "why": "The life that produced the ocean."
+    },
+    {
+      "from": "hok-output",
+      "to": "hok-manga",
+      "why": "The sketchbooks, a sea of their own."
+    },
+    {
+      "from": "hok-output",
+      "to": "hok-series",
+      "why": "The series the wave surfaced in."
+    },
+    {
+      "from": "hok-seventy",
+      "to": "hok-oldman",
+      "why": "The statement the arithmetic is checked against."
+    },
+    {
+      "from": "hok-seventy",
+      "to": "hok-life",
+      "why": "The life in names, dated."
+    },
+    {
+      "from": "hok-seventy",
+      "to": "hok-series",
+      "why": "The work of his seventy-first year."
+    },
+    {
+      "from": "hok-illness",
+      "to": "hok-life",
+      "why": "The life the stroke interrupted."
+    },
+    {
+      "from": "hok-illness",
+      "to": "hok-series",
+      "why": "The work that followed the recovery."
+    },
+    {
+      "from": "hok-illness",
+      "to": "hok-deathbed",
+      "why": "The end the recovery postponed by twenty years."
+    },
+    {
+      "from": "hok-school",
+      "to": "hok-life",
+      "why": "The name that headed the school."
+    },
+    {
+      "from": "hok-school",
+      "to": "mak-team",
+      "why": "The workshop the brand stood for."
+    },
+    {
+      "from": "hok-school",
+      "to": "hok-oei",
+      "why": "The pupil who was also his daughter."
+    },
+    {
+      "from": "mak-cherry",
+      "to": "mak-keyblock",
+      "why": "The block the cherry carried."
+    },
+    {
+      "from": "mak-cherry",
+      "to": "mak-wear",
+      "why": "How the cherry aged under the baren."
+    },
+    {
+      "from": "mak-cherry",
+      "to": "imp-korenberg",
+      "why": "The census that reads the wood's diary."
+    },
+    {
+      "from": "mak-colour-order",
+      "to": "mak-keyblock",
+      "why": "The first pass: the lines."
+    },
+    {
+      "from": "mak-colour-order",
+      "to": "mak-baren",
+      "why": "The hand that made every pass."
+    },
+    {
+      "from": "mak-colour-order",
+      "to": "mak-bokashi",
+      "why": "The gradation renewed for each sheet."
+    },
+    {
+      "from": "mak-wear",
+      "to": "mak-cherry",
+      "why": "The wood whose wear this is."
+    },
+    {
+      "from": "mak-wear",
+      "to": "imp-early",
+      "why": "The hierarchy the wear creates."
+    },
+    {
+      "from": "mak-wear",
+      "to": "imp-korenberg",
+      "why": "The census built on the wear's order."
+    },
+    {
+      "from": "mak-one-ink",
+      "to": "imp-bm",
+      "why": "The sheet that was examined."
+    },
+    {
+      "from": "mak-one-ink",
+      "to": "mak-keyblock",
+      "why": "The block that laid the ink."
+    },
+    {
+      "from": "mak-one-ink",
+      "to": "blu-palette",
+      "why": "The palette the single ink anchors."
+    },
+    {
+      "from": "blu-two-blues",
+      "to": "blu-invented",
+      "why": "The imported blue's biography."
+    },
+    {
+      "from": "blu-two-blues",
+      "to": "blu-fade",
+      "why": "The ageing the two blues do differently."
+    },
+    {
+      "from": "blu-two-blues",
+      "to": "imp-met",
+      "why": "The sheets that were analysed."
+    },
+    {
+      "from": "imp-korenberg",
+      "to": "imp-census",
+      "why": "The estimate the census disciplines."
+    },
+    {
+      "from": "imp-korenberg",
+      "to": "imp-early",
+      "why": "The states the census fixed."
+    },
+    {
+      "from": "imp-korenberg",
+      "to": "mak-wear",
+      "why": "The damage the census reads."
+    },
+    {
+      "from": "imp-korenberg",
+      "to": "imp-clouds",
+      "why": "The loss the census counted."
+    },
+    {
+      "from": "imp-pink",
+      "to": "imp-early",
+      "why": "The sequence the pink sheets close."
+    },
+    {
+      "from": "imp-pink",
+      "to": "mak-blocks",
+      "why": "The blocks whose death they record."
+    },
+    {
+      "from": "imp-pink",
+      "to": "imp-korenberg",
+      "why": "The census that identified them."
+    },
+    {
+      "from": "imp-survival",
+      "to": "imp-korenberg",
+      "why": "The floor: 111 located."
+    },
+    {
+      "from": "imp-survival",
+      "to": "qst-census",
+      "why": "The question the spread leaves open."
+    },
+    {
+      "from": "imp-survival",
+      "to": "imp-census",
+      "why": "The estimate this point argues with."
+    },
+    {
+      "from": "imp-chicago",
+      "to": "imp-met",
+      "why": "New York's sheets, Chicago's siblings."
+    },
+    {
+      "from": "imp-chicago",
+      "to": "imp-bm",
+      "why": "London's sheet, same collecting century."
+    },
+    {
+      "from": "imp-chicago",
+      "to": "imp-albums",
+      "why": "How the sheets travelled to be collected."
+    },
+    {
+      "from": "imp-clouds",
+      "to": "imp-korenberg",
+      "why": "The census that counted the loss."
+    },
+    {
+      "from": "imp-clouds",
+      "to": "imp-condition",
+      "why": "Condition as biography, clouds included."
+    },
+    {
+      "from": "imp-clouds",
+      "to": "blu-fade",
+      "why": "The fugitive colours' general story."
+    },
+    {
+      "from": "wrl-bing",
+      "to": "wrl-expo",
+      "why": "The fairs that stocked his shop."
+    },
+    {
+      "from": "wrl-bing",
+      "to": "wrl-goncourt",
+      "why": "The collector his circle supplied."
+    },
+    {
+      "from": "wrl-bing",
+      "to": "wrl-design",
+      "why": "The grammar his gallery carried into Art Nouveau."
+    },
+    {
+      "from": "wrl-hayashi",
+      "to": "wrl-goncourt",
+      "why": "The monograph he advised."
+    },
+    {
+      "from": "wrl-hayashi",
+      "to": "wrl-expo",
+      "why": "The fair that brought him to Paris."
+    },
+    {
+      "from": "wrl-hayashi",
+      "to": "wrl-bing",
+      "why": "The other great dealer of the conquest."
+    },
+    {
+      "from": "wrl-riviere",
+      "to": "wrl-design",
+      "why": "The grammar that migrated."
+    },
+    {
+      "from": "wrl-riviere",
+      "to": "hok-series",
+      "why": "The form that was copied."
+    },
+    {
+      "from": "wrl-riviere",
+      "to": "wrl-vangogh",
+      "why": "The other great act of absorption."
+    },
+    {
+      "from": "wrl-araki",
+      "to": "wrl-remix",
+      "why": "The folk remixes the poster stands above."
+    },
+    {
+      "from": "wrl-araki",
+      "to": "wrl-banknote",
+      "why": "The other state adoption, in currency."
+    },
+    {
+      "from": "wrl-araki",
+      "to": "wrl-emoji",
+      "why": "The other universal keyboard of the wave."
+    },
+    {
+      "from": "wrl-obscurity",
+      "to": "wrl-japonisme",
+      "why": "The decades that elevated it abroad."
+    },
+    {
+      "from": "wrl-obscurity",
+      "to": "wrl-banknote",
+      "why": "The homecoming, made legal tender."
+    },
+    {
+      "from": "wrl-obscurity",
+      "to": "mak-cost",
+      "why": "The cheap sheet it began as."
+    },
+    {
+      "from": "wrl-sumida",
+      "to": "hok-life",
+      "why": "The ninety moves the museum answers."
+    },
+    {
+      "from": "wrl-sumida",
+      "to": "hok-fire",
+      "why": "The precarity that made the address unlikely."
+    },
+    {
+      "from": "wrl-sumida",
+      "to": "imp-condition",
+      "why": "Why the sheets rest in the dark."
+    },
+    {
+      "from": "qst-why",
+      "to": "hok-redfuji",
+      "why": "The twin the world did not choose."
+    },
+    {
+      "from": "qst-why",
+      "to": "wrl-japonisme",
+      "why": "The amplifier that started the chain."
+    },
+    {
+      "from": "qst-why",
+      "to": "qst-meaning",
+      "why": "The readings shelf the question feeds."
+    },
+    {
+      "from": "core",
+      "to": "img-science",
+      "why": "The Core measured: the 2009 paper that weighed the wave and found a rogue."
+    },
+    {
+      "from": "core",
+      "to": "imp-korenberg",
+      "why": "The Core counted: the census of 111 sheets that dates the run by its wounds."
+    }
+  ],
+  "patches": [],
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "is1GlYMoe5YXRhG7YxEFl9kCeoJo6xiuDH4N1sFMQxTfJTfesCzSxOpz1ebpfoYxDC+cCrObY9ZMgOBSCSFSDQ=="
+  },
+  "genesis_sha256": "82fbd60d33c37ead42d0bf3f05b9f5dfed7aeb4846986e47a804722a4eecd716"
+}
