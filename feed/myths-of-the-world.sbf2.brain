@@ -1,0 +1,2583 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "bb180f48-c2b5-4a7f-b27f-ced72b0556e8",
+  "title": "Myths of the World",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "Primary texts named point by point throughout: Hesiod and the Homeric Hymns; the Enuma Elish, Atrahasis, the Eridu Genesis, and the Epic of Gilgamesh in the standard translations (Dalley; Foster; George); the Egyptian Pyramid Texts and Book of the Dead; the Rigveda (Jamison and Brereton); the Shatapatha Brahmana; the Huainanzi and Xu Zheng’s fragments; the Kojiki and Nihon Shoki; the Poetic and Prose Eddas; the Popol Vuh (Tedlock; Christenson) and the Leyenda de los Soles; the Ugaritic Baal Cycle; the Gathas and Daniel, Genesis, the Quran, and Revelation in their received texts",
+      "Scholarship named point by point throughout: Frazer (1890), Malinowski (1926), Propp (1928), Eliade (1949), Campbell (1949), Radin (1956), Sandmel (1962), Levi-Strauss (1955–1971), Jonathan Z. Smith (1987), Mettinger (2001), Nunn and Reid (2016), Matchan et al. (2020), and the standard reference literature of each tradition",
+      "Wikipedia used only as corroboration, never as sole authority; load-bearing dates and attestations were checked against primary texts, museum and university sources, and the standard scholarly editions named in each point"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the subject. Each myth is presented as its own tradition tells it, with its earliest attestation and its keepers named; no tradition is ranked, and none is presented as primitive. Comparative claims (a universal flood, dying-and-rising gods, the monomyth, cyclical versus linear time) are filed contested, with their critics named beside their makers. Dates and “oldest” claims were re-grounded against sources during research; where the record is genuinely undecided, the point is filed open and says why. No private or personal material."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "N5PCCEPJJyDdEFcwAuNVKlQJoWs5tiSWe92eCdZe0BETr6h3cc33DUsIUS7BNfZ5wWw2hEUaS0pz8uP8toyCBA=="
+  },
+  "preamble": "Every people on Earth has told itself the same handful of enormous stories — how the world began, why the waters once rose, who stole the fire, where the dead go, and how it will all end — and no two peoples have told them alike. This brain holds those stories side by side: Babylon’s order cut from a goddess’s body and the Rigveda’s hymn that doubts its own creation; the flood that answered human noise and the flood that was drained by thirteen years of labour; Esu at the crossroads, Anansi buying the Sky God’s stories, Raven stealing the sun out of a box; Inanna stripped at the seven gates, the Hero Twins beating Death at his own ballgame, Baldr waiting in Hel for the world to end and begin again. Each story is told as its own tradition tells it, with its oldest text and its keepers named — the baked clay library, the memorised Veda, the single surviving copy of the Popol Vuh. Where scholars have built great patterns from these stories — the dying-and-rising god, the hero’s one journey — the patterns stand here with their critics beside them, because the argument is part of the knowledge. And where nobody knows — how old a story can be, what was shown at Eleusis, why the tales of distant peoples rhyme — the brain leaves the question standing in the open frontier, where it belongs. Open it anywhere; the rings are the great questions, and every story in them is still being told by somebody.",
+  "core": {
+    "id": "core",
+    "title": "The stories every people tells",
+    "text": "Myths are the oldest continuous record our species keeps. Before writing, they were carried in memory; with writing, they became the first literature of every civilisation that left one — the Enuma Elish on clay, the Rigveda in reciters’ mouths, the Kumulipo in a chant of two thousand lines that makes the whole living world one family. This sphere gathers the great story-kinds — beginnings, floods, tricksters, heroes’ roads, descents to the dead, gods who die and return, endings of the world — and tells each one as its own tradition tells it, in its own place, with its texts and dates and keepers attached. It also keeps the second record: the record of what scholars have made of these stories, from Frazer’s Golden Bough to the monomyth to the demolition and partial rebuilding of the dying-and-rising gods — because how the stories have been read is part of what they now are. Three rules govern the whole brain. First, no tradition is a specimen: living faiths are reported, not graded. Second, every comparison carries its critics with it; a parallel is a question, not an answer. Third, what is not known is filed as not known, in the open, where a reader can watch it. The stories are old, and they are not finished."
+  },
+  "rings": [
+    {
+      "id": "beginnings",
+      "name": "IN THE BEGINNING"
+    },
+    {
+      "id": "waters",
+      "name": "THE FLOOD WATERS"
+    },
+    {
+      "id": "tricksters",
+      "name": "TRICKSTERS AND THIEVES"
+    },
+    {
+      "id": "journeys",
+      "name": "THE HERO'S ROAD"
+    },
+    {
+      "id": "below",
+      "name": "DEATH AND THE LAND BELOW"
+    },
+    {
+      "id": "returns",
+      "name": "GODS WHO DIE AND RETURN"
+    },
+    {
+      "id": "endings",
+      "name": "THE END OF THE WORLD"
+    },
+    {
+      "id": "patterns",
+      "name": "PATTERNS AND THEIR CRITICS"
+    },
+    {
+      "id": "keepers",
+      "name": "THE KEEPERS OF THE STORIES"
+    },
+    {
+      "id": "living",
+      "name": "LIVING TRADITIONS"
+    },
+    {
+      "id": "frontier",
+      "name": "THE OPEN FRONTIER"
+    }
+  ],
+  "memories": [
+    {
+      "id": "hesiod-chaos",
+      "ring": "beginnings",
+      "title": "First came Chaos",
+      "text": "Hesiod’s Theogony (about 730–700 BCE) is the oldest surviving Greek account of how everything began: “In truth at first Chaos came to be.” Chaos is a gap or yawning, not a confusion. From it come Gaia (Earth), Tartarus (the pit below), and Eros (desire) — the force that will drive the generations of gods who follow, through the violent succession of Ouranos, Kronos, and Zeus. Hesiod gives Greek myth the family tree it kept: a cosmos that begins as a genealogy.",
+      "status": "settled",
+      "sources": [
+        "Hesiod, Theogony, lines 116–122 and the succession myth",
+        "M. L. West, Theogony: Edited with Prolegomena and Commentary (1966)"
+      ]
+    },
+    {
+      "id": "enuma-elish",
+      "ring": "beginnings",
+      "title": "Order cut from a body",
+      "text": "The Babylonian Enuma Elish (“When on high”) tells how Marduk, champion of the younger gods, defeats Tiamat, the salt-water mother of the first generation, and splits her body “like a shellfish” to make sky and earth. Humankind is then formed from the blood of her executed general Kingu, to do the work the gods no longer wish to do. The epic survives on tablets from Ashurbanipal’s library at Nineveh (seventh century BCE); scholars place its composition in the second millennium BCE, many under Nebuchadnezzar I (twelfth century). It was recited at Babylon’s New Year festival — a creation retold annually, with the king’s rule written into the order of the world.",
+      "status": "settled",
+      "sources": [
+        "Enuma Elish, Tablets IV–VI",
+        "Stephanie Dalley, Myths from Mesopotamia (Oxford, 1989)",
+        "Benjamin R. Foster, Before the Muses (3rd ed., 2005)"
+      ]
+    },
+    {
+      "id": "atum-heliopolis",
+      "ring": "beginnings",
+      "title": "The god who began alone",
+      "text": "Egypt kept several creation stories at once, in different temple cities, without insisting they agree. At Heliopolis, Atum emerges from Nun, the inert primeval waters, standing on the first mound of land, and generates the air god Shu and the moisture goddess Tefnut from himself; from them descend earth, sky, and finally Osiris, Isis, Set, and Nephthys — the Ennead, the Nine. The earliest versions stand in the Pyramid Texts carved inside royal pyramids around 2400–2300 BCE, among the oldest religious writings anywhere on Earth.",
+      "status": "settled",
+      "sources": [
+        "Pyramid Texts, utterances on Atum and the Ennead",
+        "R. O. Faulkner, The Ancient Egyptian Pyramid Texts (1969)",
+        "Jan Assmann, The Mind of Egypt (2002)"
+      ]
+    },
+    {
+      "id": "ptah-word",
+      "ring": "beginnings",
+      "title": "Creation by heart and tongue",
+      "text": "The Memphite theology, preserved on the Shabaka Stone in the British Museum, teaches that Ptah created everything by the heart and the tongue: the heart conceives, the tongue commands, and the world exists. King Shabaka (about 710 BCE) had the text carved in stone, claiming it copied a worm-eaten papyrus original. Whether the original was truly ancient or a later composition dressed in antiquity is still argued — the stone’s claim about itself is one of Egyptology’s standing debates, and this brain carries it as such.",
+      "status": "contested",
+      "sources": [
+        "The Shabaka Stone (British Museum EA 498)",
+        "Miriam Lichtheim, Ancient Egyptian Literature, vol. 1 (1973)"
+      ]
+    },
+    {
+      "id": "purusha-sacrifice",
+      "ring": "beginnings",
+      "title": "The sacrifice that became the world",
+      "text": "The Purusha Sukta (Rigveda 10.90) tells how the gods sacrificed Purusha, the cosmic Man “who has a thousand heads, a thousand eyes, a thousand feet.” From his body comes everything: the moon from his mind, the sun from his eye, the wind from his breath — and the four varnas of human society from his mouth, arms, thighs, and feet. The Rigveda was composed in the Punjab roughly between 1500 and 1200 BCE, and its tenth book, where this hymn stands, is among its latest layers: the hymn is an old text’s young addition, which matters for every “oldest” claim made about it.",
+      "status": "settled",
+      "sources": [
+        "Rigveda 10.90 (Purusha Sukta)",
+        "Stephanie W. Jamison and Joel P. Brereton, The Rigveda (Oxford, 2014)"
+      ]
+    },
+    {
+      "id": "nasadiya-doubt",
+      "ring": "beginnings",
+      "title": "Neither being nor non-being",
+      "text": "The Nasadiya Sukta (Rigveda 10.129) may be the most honest creation text of the ancient world. It begins before being and non-being, before death and deathlessness, with darkness hidden by darkness and “all this was water” — and it ends by withdrawing its own authority: “Who really knows, and who can swear, how creation came, when even gods came after it? Perhaps it formed itself, or perhaps it did not. The one who looks down on it, in the highest heaven, only he knows — or perhaps he does not know.” A scripture that closes its creation account with a question mark.",
+      "status": "settled",
+      "sources": [
+        "Rigveda 10.129 (Nasadiya Sukta)",
+        "Jamison and Brereton, The Rigveda (2014), commentary on 10.129"
+      ]
+    },
+    {
+      "id": "pangu-giant",
+      "ring": "beginnings",
+      "title": "The giant who grew between sky and earth",
+      "text": "Pangu is the first being in the familiar Chinese telling: heaven and earth were mixed like the inside of an egg, and Pangu grew between them for eighteen thousand years, pushing them apart; when he died, his breath became wind, his eyes the sun and moon, his limbs the mountains, his blood the rivers. But the written record is startlingly late. Pangu appears in no early classic; he is first recorded in the third century CE, in Xu Zheng’s Sanwu Liji, a lost book known only from quotations in later encyclopedias. The goddess Nuwa, who follows him in story order, is attested centuries earlier. Why the first figure of the story is nearly the last to be written down — a southern, non-Han origin has been proposed — remains debated.",
+      "status": "settled",
+      "sources": [
+        "Xu Zheng, Sanwu Liji (3rd c. CE), as quoted in the Yiwen Leiju (624 CE)",
+        "Anne Birrell, Chinese Mythology (1993)"
+      ]
+    },
+    {
+      "id": "nuwa-sky-repair",
+      "ring": "beginnings",
+      "title": "The goddess who patched the sky",
+      "text": "When the sky broke — the water god Gonggong, defeated, smashed his head against Mount Buzhou, one of the sky’s pillars, tilting heaven and flooding earth — the goddess Nuwa melted down stones of five colours and set the sky right, cut the legs from a great turtle to prop the four corners, and killed a black dragon to stop the waters. So the Huainanzi tells it, a text presented to the Han court in 139 BCE. Elsewhere Nuwa is also the maker of humankind, shaping figures from yellow earth. She is attested in texts of the Warring States and Han periods — centuries before Pangu’s first written appearance.",
+      "status": "settled",
+      "sources": [
+        "Huainanzi, “Lanming” chapter (presented 139 BCE)",
+        "Anne Birrell, Chinese Mythology (1993)"
+      ]
+    },
+    {
+      "id": "ymir-frost-giant",
+      "ring": "beginnings",
+      "title": "Frost giant, first victim",
+      "text": "In the Norse beginning there is Ginnungagap, the yawning void, with frost on one side and sparks from the fire-world Muspell on the other. Where rime met heat, the frost giant Ymir took shape, and the cow Audumla licked a first god, Buri, out of the ice. Ymir’s grandsons — Odin, Vili, and Ve — killed him, and built the world from the body: flesh for earth, blood for sea, bones for mountains, skull for the sky, brains for the clouds. The account comes from poems of the Poetic Edda and from Snorri Sturluson’s Prose Edda (about 1220 CE); the Poetic Edda survives chiefly in the Codex Regius, copied about 1270.",
+      "status": "settled",
+      "sources": [
+        "Poetic Edda: Vafthrudnismal, Grimnismal",
+        "Snorri Sturluson, Gylfaginning (c. 1220)",
+        "Codex Regius (c. 1270)"
+      ]
+    },
+    {
+      "id": "genesis-two-tellings",
+      "ring": "beginnings",
+      "title": "Two tellings in one book",
+      "text": "Genesis opens twice. In the first account (Genesis 1:1–2:3), God creates by speaking, over a formless deep, in six ordered days, humankind last and “in our image.” In the second (Genesis 2:4 onward), the order and manner differ: the man is formed from dust before plants and animals, the woman from his side, and the scene is a garden, not a cosmos. Biblical scholarship has long read the two as distinct sources woven into one scroll — a textual fact about the book’s composition, stated here without any claim about its theology. The “deep” of Genesis 1:2, tehom, is a Hebrew word often compared with Babylon’s Tiamat; whether the words are kin, and what that would prove, is debated.",
+      "status": "contested",
+      "sources": [
+        "Genesis 1–2",
+        "Richard Elliott Friedman, Who Wrote the Bible? (1987)",
+        "Robert Alter, The Hebrew Bible: A Translation with Commentary (2018)"
+      ]
+    },
+    {
+      "id": "popol-vuh-beginning",
+      "ring": "beginnings",
+      "title": "The sea, the sky, the makers deliberating",
+      "text": "The Popol Vuh, the K’iche’ Maya book of the dawn, opens on stillness: “the face of the earth had not yet appeared; only the sea, pooled under all the sky.” The gods — the Framer and the Shaper, the Sovereign Plumed Serpent — deliberate in the water, and creation happens by speech: “Earth!” they say, and the earth rises. But the makers want beings who will speak back, name them, and keep the days — and their first attempts fail. Animals cannot talk. A man of mud dissolves. A people of wood can speak but not remember, and are destroyed. Only with maize, the food of the country itself, do the makers finally succeed. The book was written down in the K’iche’ language, in Latin letters, between 1554 and 1558.",
+      "status": "settled",
+      "sources": [
+        "Popol Vuh, Part One (trans. Dennis Tedlock, 1985/1996; Allen J. Christenson, 2003)",
+        "Britannica, “Popol Vuh” (composition 1554–1558)"
+      ]
+    },
+    {
+      "id": "oduduwa-chain",
+      "ring": "beginnings",
+      "title": "The chain lowered from the sky",
+      "text": "In the Yoruba telling, the world below the sky was water and marsh. Olorun (Olodumare), owner of the sky, sent down a chain from heaven: in the best-known version, Oduduwa descends carrying earth held in a snail shell, a hen, and a chameleon. The hen scratches and scatters the earth across the waters; the chameleon, walking delicately, tests whether the ground will bear weight; where the earth first takes hold is Ile-Ife, the cradle of the Yoruba. In other tellings the task is first given to Obatala, who fails or is delayed, and Oduduwa completes it — the rivalry of the versions is itself part of the tradition, not a problem in it. These stories were carried orally for centuries and written down mainly in the nineteenth and twentieth centuries.",
+      "status": "settled",
+      "sources": [
+        "Samuel Johnson, The History of the Yorubas (written 1897, published 1921)",
+        "Wande Abimbola, Ifa: An Exposition of Ifa Literary Corpus (1976)"
+      ]
+    },
+    {
+      "id": "nanahuatzin-fire",
+      "ring": "beginnings",
+      "title": "The god who leapt into the fire",
+      "text": "The Aztec (Mexica) record tells that after the fourth world ended, the gods gathered in darkness at Teotihuacan to make a new sun. Two candidates presented themselves: the rich, proud Tecuciztecatl, and the poor, diseased Nanahuatzin. When the great fire was lit, Tecuciztecatl tried four times and could not leap. Nanahuatzin threw himself in at once and became the sun; Tecuciztecatl, shamed, followed and became the moon — dimmed, in the telling, by a rabbit thrown in his face. The sun, born of sacrifice, would not move until the other gods gave their blood: the fifth sun runs on offering, which is why it must be fed. The account stands in the Leyenda de los Soles, a Nahuatl text written in 1558.",
+      "status": "settled",
+      "sources": [
+        "Leyenda de los Soles (1558), in the Codex Chimalpopoca",
+        "Louise Burkhart, trans., in History and Mythology of the Aztecs: The Codex Chimalpopoca (1992)"
+      ]
+    },
+    {
+      "id": "rangi-papa",
+      "ring": "beginnings",
+      "title": "The parents held too close",
+      "text": "In Maori telling, Ranginui the sky father and Papatuanuku the earth mother lay locked together, and their children lived in darkness and cramp between them. The children debated: kill the parents, or force them apart? It was Tane, god of forests, who lay on his back and pushed with his legs — slowly, hugely — until sky rose and light and space entered the world, and the children could stand upright. The parents’ grief continues: Ranginui’s tears are the rain and dew; Papatuanuku’s sighs are the mist. Versions differ between iwi (tribal nations), and some name other sons for the deed. The stories were carried orally and set down in writing in the nineteenth century, notably in George Grey’s Polynesian Mythology (1855), taken from Maori teachers — a written record with Maori sources and a colonial editor, to be read as both.",
+      "status": "settled",
+      "sources": [
+        "George Grey, Polynesian Mythology (1855)",
+        "Te Ara: The Encyclopedia of New Zealand, “Rangi and Papa”"
+      ]
+    },
+    {
+      "id": "kumulipo-chant",
+      "ring": "beginnings",
+      "title": "Born in the night, in order",
+      "text": "The Kumulipo is a Hawaiian creation chant of 2,102 lines, arranged in sixteen wa, or eras. It begins in po, the deep night: “At the time when the earth became hot, at the time when the heavens turned about” — and life unfolds in order, from the coral polyp upward: sea creatures and their partner creatures on land, plant by plant, animal by animal, until humankind, and then through the genealogies of chiefs down to the child for whom the chant was made. Creation here is not an event but a family tree: everything that exists is a relative. Queen Lili’uokalani’s translation (published 1897, made during her imprisonment after the overthrow of the Hawaiian monarchy) attributes the chant to the poet Keaulumoku and dates its composition to 1700; the scholar Martha Beckwith, whose 1951 edition is the standard scholarly one, judged both the date and the composer conjectural. This brain carries the attribution as the tradition’s own title page gives it, flagged as Beckwith flagged it.",
+      "status": "settled",
+      "sources": [
+        "The Kumulipo, trans. Lili’uokalani (1897)",
+        "Martha Warren Beckwith, The Kumulipo: A Hawaiian Creation Chant (1951)"
+      ]
+    },
+    {
+      "id": "tjukurpa-dreaming",
+      "ring": "beginnings",
+      "title": "The Dreaming is not a dream",
+      "text": "Aboriginal Australian peoples — hundreds of nations, hundreds of languages — hold traditions in which ancestral beings travelled the country in the creative era, shaping its rivers, rocks, animals, and law as they went, and remain present in the land itself. The English word most often used, “Dreaming” (or “Dreamtime”), renders concepts such as Tjukurpa in Western Desert languages, but scholars and Aboriginal writers alike warn that the English misleads: it is not about sleep or dreams, and it is not a finished past — it is a continuing order in which past, present, and country are one. There is no single “Aboriginal mythology,” and this brain treats each tradition it touches as belonging to its own people.",
+      "status": "contested",
+      "sources": [
+        "W. E. H. Stanner, “The Dreaming” (1953), in White Man Got No Dreaming (1979)",
+        "Tony Swain, A Place for Strangers (1993)"
+      ]
+    },
+    {
+      "id": "atrahasis-noise",
+      "ring": "waters",
+      "title": "The noise of humankind",
+      "text": "The Old Babylonian epic of Atrahasis (about seventeenth–eighteenth century BCE) gives the flood a reason no later version keeps: humankind was made to relieve the lesser gods of labour, but the people multiplied, and “the land was bellowing like a bull” — their noise kept the high god Enlil awake. Enlil sends plague, drought, and famine; each time Enki, humankind’s maker, quietly teaches Atrahasis (“Exceeding Wise”) how to survive. Finally Enlil demands a flood and binds the gods by oath; Enki speaks not to the man but to his reed wall, and Atrahasis builds the boat. After the flood, the gods — who went hungry without offerings — accept a compromise: human life will be limited not by deluge but by mortality, barrenness, and death in infancy. The flood, in the oldest full telling, is a failed experiment in population control.",
+      "status": "settled",
+      "sources": [
+        "Atrahasis, Tablets I–III",
+        "Stephanie Dalley, Myths from Mesopotamia (1989)"
+      ]
+    },
+    {
+      "id": "utnapishtim-flood",
+      "ring": "waters",
+      "title": "The man who was taken to live forever",
+      "text": "In Tablet XI of the Epic of Gilgamesh, the hero finds Utnapishtim, the one man who survived the flood and was made immortal. His account is the most complete early flood narrative: the god Ea warns him (“tear down your house, build a boat”), the storm rages six days and seven nights, the boat grounds on Mount Nimush, and the survivor sends out a dove, a swallow, and finally a raven, which does not return. His sacrifice afterward draws the hungry gods, who “gathered like flies over the offering.” The Standard Babylonian version of the epic is credited to the scholar Sîn-leqi-unninni (about 1200 BCE), working older material: Sumerian poems about Gilgamesh reach back to about 2100 BCE.",
+      "status": "settled",
+      "sources": [
+        "Epic of Gilgamesh, Tablet XI",
+        "Andrew George, The Epic of Gilgamesh (Penguin, 1999)"
+      ]
+    },
+    {
+      "id": "ziusudra-oldest",
+      "ring": "waters",
+      "title": "The oldest flood tablet we have",
+      "text": "The Sumerian flood story — often called the Eridu Genesis — survives on a single fragmentary tablet from Nippur, copied about 1600 BCE. Its survivor is Ziusudra, a king and priest, warned by a god speaking through a wall; much of the tablet is broken away, including part of the flood itself. Claims about “the oldest flood story” should be stated precisely: this is the oldest surviving written flood narrative. The story it tells is surely older than the copy, and how much older, no one can say.",
+      "status": "settled",
+      "sources": [
+        "The Eridu Genesis (Sumerian flood story), tablet from Nippur, c. 1600 BCE",
+        "Thorkild Jacobsen, The Sumerian King List (1939) and “The Eridu Genesis,” Journal of Biblical Literature 100 (1981)"
+      ]
+    },
+    {
+      "id": "smith-tablet-1872",
+      "ring": "waters",
+      "title": "The tablet that made headlines",
+      "text": "On 3 December 1872, George Smith — a self-taught former banknote engraver working as an assistant at the British Museum — read his translation of the Gilgamesh flood tablet to the Society of Biblical Archaeology in London, with the prime minister, William Gladstone, in the audience. The sensation was precise: here was a flood narrative closely parallel to Genesis, on tablets copied about 660 BCE from far older originals — documentary evidence that the story was ancient, shared, and not unique to one book. The Daily Telegraph funded Smith to dig at Nineveh for the tablet’s missing pieces, and he found a fragment within days of arriving. Smith died in Syria in 1876, aged thirty-six. The episode is a landmark in the modern study of myth: the moment archaeology began handing scholars flood stories older than the Bible’s manuscripts.",
+      "status": "settled",
+      "sources": [
+        "George Smith, “The Chaldaean Account of the Deluge,” Transactions of the Society of Biblical Archaeology 2 (1873)",
+        "Smithsonian Magazine, “Epic Hero” (2013)"
+      ]
+    },
+    {
+      "id": "noah-genesis",
+      "ring": "waters",
+      "title": "The flood in Genesis",
+      "text": "Genesis tells of Noah, warned to build an ark because “the wickedness of man was great in the earth”; the flood covers the mountains; the ark rests on Ararat; a raven and a dove test the waters; and God covenants never to destroy the earth again, setting the rainbow as the sign. Readers have long noticed the text’s doubled details — two of every animal in one passage, seven pairs of the clean animals in another; rain of forty days in one reckoning, waters prevailing a hundred and fifty in another — and scholarship reads two tellings interwoven, as with the two creation accounts. The moral frame differs from the Mesopotamian versions: the flood answers human wickedness, not human noise. How the Genesis telling relates to the older Mesopotamian ones — shared regional tradition, direct literary descent, or both by different channels — is still argued.",
+      "status": "contested",
+      "sources": [
+        "Genesis 6–9",
+        "Richard Elliott Friedman, Who Wrote the Bible? (1987)"
+      ]
+    },
+    {
+      "id": "deucalion-stones",
+      "ring": "waters",
+      "title": "Stones thrown over shoulders",
+      "text": "The Greek flood survivor is Deucalion, son of Prometheus, warned by his father to build a chest; he and his wife Pyrrha ride out the waters and land on Mount Parnassus. To repeople the earth, an oracle tells them to throw “the bones of their mother” behind them: they understand — the mother is Earth, her bones are stones — and the stones thrown by Deucalion become men, those by Pyrrha, women. Deucalion is already named in early Greek tradition (Hesiodic fragments; Pindar’s Olympian 9, 466 BCE), though the fullest tellings are late — Apollodorus’s Library and Ovid’s Metamorphoses. Greek myth also knows other, local floods (of Ogyges, of Dardanus): the Greeks filed more than one deluge, as the Mesopotamians filed more than one survivor.",
+      "status": "settled",
+      "sources": [
+        "Pindar, Olympian 9 (466 BCE)",
+        "Apollodorus, Library 1.7.2",
+        "Ovid, Metamorphoses 1"
+      ]
+    },
+    {
+      "id": "manu-fish",
+      "ring": "waters",
+      "title": "The fish who grew",
+      "text": "In the Shatapatha Brahmana (about eighth–sixth century BCE), Manu, the first man, finds a tiny fish in his washing water. The fish begs for its life — “rear me; a fish is prey to a bigger fish” — and promises a return. Manu raises it through jar, pond, and sea as it grows enormous; the fish then warns him of a coming flood and tells him to build a ship. When the waters rise, Manu ties the ship to the fish’s horn and is towed to a northern mountain. The fish, in later texts, becomes Vishnu’s first avatar, Matsya. Note what the earliest telling lacks: no human wickedness, no divine anger — the flood simply comes, and a kept promise saves the world.",
+      "status": "settled",
+      "sources": [
+        "Shatapatha Brahmana 1.8.1",
+        "Wendy Doniger, The Hindus: An Alternative History (2009), on the Manu tradition"
+      ]
+    },
+    {
+      "id": "yu-the-great",
+      "ring": "waters",
+      "title": "The flood that was drained, not survived",
+      "text": "China’s great flood story has no ark and no chosen survivor. In the time of the sage-king Yao, the waters “rose to heaven” and would not fall. Gun, appointed to stop them, stole the gods’ self-renewing soil to dam them; he failed and was executed. His son Yu took up the work differently: thirteen years of dredging channels, leading the waters river by river to the sea — passing his own home three times, the story insists, without entering. Yu succeeds, orders the land into provinces, and founds, in traditional chronology, the Xia dynasty. The story is told in Zhou-period texts and became China’s charter myth of rule: authority belongs to whoever does the work of ordering the waters. Against the world’s flood stories, this one is the engineer’s answer — the deluge is not endured or escaped but drained.",
+      "status": "settled",
+      "sources": [
+        "Shangshu (Book of Documents), “Tribute of Yu” tradition",
+        "Anne Birrell, Chinese Mythology (1993)",
+        "Mark Edward Lewis, The Flood Myths of Early China (2006)"
+      ]
+    },
+    {
+      "id": "popol-vuh-flood",
+      "ring": "waters",
+      "title": "The wooden people washed away",
+      "text": "The Popol Vuh’s flood is a punishment with a strange second act. The wooden people — made of carved wood, able to speak and multiply, but with no memory, no blood, and no reverence for their makers — are sentenced to destruction. A flood of resin pours from the sky; and then their own world rises against them: the grinding stones, the cooking pots, the dogs and turkeys turn on their owners and speak their grievances aloud — “you ate us; now we eat you.” The few who escape into the forest become the monkeys. It is the only major flood story in which the kitchen utensils get lines, and the grievance is the point: a creation that cannot remember its makers cannot keep its place in the world.",
+      "status": "settled",
+      "sources": [
+        "Popol Vuh, Part One (trans. Tedlock; Christenson)"
+      ]
+    },
+    {
+      "id": "flood-universal",
+      "ring": "waters",
+      "title": "Is the flood universal?",
+      "text": "It is often said that every culture has a flood myth. The record is more interesting than the slogan. Flood narratives cluster thickly in the ancient Near East and appear, in genuinely independent forms, in India, Greece, China, and the Americas — but they are absent or marginal in many regions: much of sub-Saharan Africa has few, Egypt — a civilisation built on a benign, predictable flood — has no great deluge myth of destruction, and China’s is a story of drainage, not survival. Geology finds no single worldwide flood in the human past. Scholars therefore argue case by case: local river floods remembered, stories travelling along trade routes, and independent invention in floodplain civilisations are all documented mechanisms; the blanket claim of one universal memory is not supported. The anthropologist Alan Dundes’s anthology The Flood Myth (1988) remains a standard survey of the evidence and the argument.",
+      "status": "contested",
+      "sources": [
+        "Alan Dundes (ed.), The Flood Myth (University of California Press, 1988)",
+        "Mark Edward Lewis, The Flood Myths of Early China (2006)"
+      ]
+    },
+    {
+      "id": "eshu-crossroads",
+      "ring": "tricksters",
+      "title": "The messenger at the crossroads",
+      "text": "Esu (Eshu, Elegba) is the Yoruba orisha of the crossroads: messenger between humans and the other orishas, keeper of ase — the power that makes things happen — and the one who must be acknowledged first in ritual, because no message travels without him. He is neither good nor evil; he is uncertainty itself, the guarantee that outcomes are not mechanical. In a famous tale, Esu walks between two lifelong friends wearing a hat that is black on one side and white on the other (some tellings say red and black); each friend swears to the colour he saw, and the friendship breaks on the certainty of partial sight. Missionary-era translators rendered Esu as “the devil,” an equation scholars of Yoruba religion firmly reject: Esu tempts no one toward evil; he reports, carries, disrupts, and enforces the terms of sacrifice.",
+      "status": "settled",
+      "sources": [
+        "Wande Abimbola, Ifa: An Exposition of Ifa Literary Corpus (1976)",
+        "Henry Louis Gates Jr., The Signifying Monkey (1988), on Esu-Elegbara"
+      ]
+    },
+    {
+      "id": "anansi-stories",
+      "ring": "tricksters",
+      "title": "Stories that crossed an ocean in chains",
+      "text": "Anansi the spider, trickster of the Akan peoples of Ghana, is small, greedy, clever, and forever outwitting creatures stronger than himself. In the best-known cycle, Anansi buys the Sky God Nyame’s stories — the price: a jar of live hornets, a python, a leopard, creatures no one could capture — and so the stories come down to earth and belong to everyone; to this day Akan folktales are called anansesem, “spider stories.” Enslaved Akan people carried Anansi across the Atlantic in memory, and in Jamaica, Suriname, and the Caribbean he became Anancy: the weak one who survives the strong by wit, a figure enslaved audiences had particular reason to keep. The trickster’s Caribbean career is one of the clearest cases on record of a mythology surviving the Middle Passage and changing its meaning under pressure.",
+      "status": "settled",
+      "sources": [
+        "Peggy Appiah, Kwame Anthony Appiah, and Ivor Agyeman-Duah, Bu Me Be: Proverbs of the Akan (2003), on Anansi tradition",
+        "Robert Pelton, The Trickster in West Africa (1980)"
+      ]
+    },
+    {
+      "id": "coyote-figure",
+      "ring": "tricksters",
+      "title": "Creator, fool, and casualty",
+      "text": "Coyote walks through the traditions of many Native nations of the Plateau, the Great Basin, and the Plains — and he is never only one thing. He rearranges the world: scattering the stars impatiently instead of placing them in patterns, stealing fire or daylight for the people. He is also a fool whose appetites wreck his own schemes, and a casualty who dies of his blunders and is back, unembarrassed, in the next tale. The stories belong to particular nations and differ among them; in many communities Coyote tales are winter stories, told only when the snakes and bears are asleep. This brain names the figure in general terms only, because the specific tellings are the property of the peoples who keep them.",
+      "status": "settled",
+      "sources": [
+        "Barry Holstun Lopez, Giving Birth to Thunder, Sleeping with His Daughter: Coyote Builds North America (1990)",
+        "William Bright, A Coyote Reader (1993)"
+      ]
+    },
+    {
+      "id": "raven-light",
+      "ring": "tricksters",
+      "title": "The thief who stole the light",
+      "text": "In the traditions of the Northwest Coast and Alaska — Tlingit, Haida, Tsimshian, and neighbouring peoples — Raven (Yel, in Tlingit) is both maker and cheat. The world began in darkness because a great chief kept the stars, the moon, and the sun hoarded in boxes. Raven, wanting light, transformed himself into a hemlock needle (in some tellings, a speck), was swallowed in a drink of water by the chief’s daughter, and was reborn as her child. The doting grandfather could deny the child nothing — not even the boxes, which the child, crying, demanded one by one, and let escape through the smoke hole: stars, moon, and at last the sun, as Raven resumed his true shape and flew out after it. Raven also brings fire, water, and the tides, and is perpetually hungry. Creator and thief in one black feathered person: the coast’s traditions do not separate the roles.",
+      "status": "settled",
+      "sources": [
+        "John R. Swanton, Tlingit Myths and Texts (1909)",
+        "Claude Levi-Strauss, The Way of the Masks (1982), on Northwest Coast Raven cycles"
+      ]
+    },
+    {
+      "id": "loki-bound",
+      "ring": "tricksters",
+      "title": "The bound troublemaker",
+      "text": "Loki is the Norse gods’ resident problem: a shapeshifter and the gods’ frequent rescuer and frequent embarrassment, who turns himself into a mare and gives birth to Odin’s eight-legged horse Sleipnir, and who fathers — with the giantess Angrboda — Hel, the wolf Fenrir, and the world-serpent Jormungandr. Snorri’s Prose Edda makes Loki the engineer of Baldr’s death, through the one mistletoe shaft the world’s oaths had missed. For this the gods bind him in a cave with the entrails of his own son, a serpent fastened above to drip venom on his face; his wife Sigyn catches the drops in a bowl, and when she turns to empty it, his writhing is earthquakes. He stays bound until Ragnarok, when he steers the ship of the dead against the gods. Notably, Loki has left no trace of a cult — no place-names, no worship — which has led scholars to debate whether he is an old god at all or largely a literary figure of the late pagan age.",
+      "status": "contested",
+      "sources": [
+        "Snorri Sturluson, Gylfaginning and Skaldskaparmal",
+        "Poetic Edda: Lokasenna; Voluspa"
+      ]
+    },
+    {
+      "id": "hermes-cattle",
+      "ring": "tricksters",
+      "title": "Born at dawn, thief by noon",
+      "text": "The Homeric Hymn to Hermes (about sixth–fifth century BCE) gives the trickster his fastest day on record. Hermes, born at dawn to Zeus and the nymph Maia in a cave on Mount Cyllene, invents the lyre by noon from a tortoise shell, and by evening has stolen the cattle of Apollo, driving them backward so their tracks read the wrong way and inventing sandals to hide his own. Confronted, the infant lies with total charm. The quarrel is settled by exchange — the lyre for the cattle, and Hermes becomes herald of the gods, patron of herds, travellers, merchants, boundaries, and thieves, all of which the hymn treats as one portfolio.",
+      "status": "settled",
+      "sources": [
+        "Homeric Hymn to Hermes",
+        "Norman O. Brown, Hermes the Thief (1947)"
+      ]
+    },
+    {
+      "id": "prometheus-fire",
+      "ring": "tricksters",
+      "title": "Fire, theft, and the eagle",
+      "text": "Prometheus (“Forethought”) is the trickster as benefactor, and Greek myth prices his gifts honestly. At Mekone he butchered an ox and tricked Zeus into choosing the portion of bones wrapped in glistening fat, leaving the meat for humans — Hesiod’s explanation of why Greek sacrifice burned bones and fat for the gods while men ate the meat. When Zeus withheld fire in revenge, Prometheus stole it back, hidden in a fennel stalk. His punishment was to be chained to a crag (in later telling, in the Caucasus) where an eagle ate his liver daily, the liver growing back by night, until Heracles shot the eagle and freed him. In Aeschylus’s Prometheus Bound (fifth century BCE), the thief has become a defiant rebel against tyranny — the version every later revolutionary tradition inherited.",
+      "status": "settled",
+      "sources": [
+        "Hesiod, Theogony and Works and Days",
+        "Aeschylus (attributed), Prometheus Bound"
+      ]
+    },
+    {
+      "id": "sun-wukong",
+      "ring": "tricksters",
+      "title": "Seventy-two transformations",
+      "text": "Sun Wukong, the Monkey King, was born from a stone egg on the Mountain of Flowers and Fruit, learned the seventy-two transformations and the cloud somersault, erased his name from the registers of death, ate the peaches of immortality, and made such war on heaven that the Buddha himself had to pin him under the Mountain of the Five Elements for five hundred years. Released, he serves — under a tightening headband that punishes disobedience — as bodyguard to the monk Xuanzang on the journey to India for the scriptures. The novel Journey to the West was published anonymously in 1592; its attribution to Wu Cheng’en is a twentieth-century scholarly ascription, standard but not certain. Monkey is trickster as a complete character: vandal, thief, clown, and, by the road’s end, a Buddha himself.",
+      "status": "settled",
+      "sources": [
+        "Journey to the West (1592), attributed to Wu Cheng’en",
+        "Anthony C. Yu, trans., The Journey to the West (1977–1983)"
+      ]
+    },
+    {
+      "id": "maui-demigod",
+      "ring": "tricksters",
+      "title": "The demigod who fished up islands",
+      "text": "Maui is Polynesia’s shared trickster-hero, told from Hawaii to New Zealand to Tahiti with local variation. With a magic fishhook he hauls land up from the sea — in Maori telling, the North Island of New Zealand is Te Ika-a-Maui, the Fish of Maui, and the shape is still on the map. He snares the sun with ropes and beats it into moving more slowly, so the days lengthen for work and cooking. He steals fire from his ancestress Mahuika, who gives it from her fingernails one by one until, in anger, she nearly burns the world. And he dies attempting the greatest trick of all: crawling through the sleeping goddess of death, Hine-nui-te-po, to win immortality for humankind — a fantail laughed, the goddess woke, and Maui was crushed. The trickster’s last failure is the reason, in the telling, that humans die.",
+      "status": "settled",
+      "sources": [
+        "George Grey, Polynesian Mythology (1855)",
+        "Katharine Luomala, Maui-of-a-Thousand-Tricks (1949)"
+      ]
+    },
+    {
+      "id": "brer-rabbit",
+      "ring": "tricksters",
+      "title": "The trickster in a new country",
+      "text": "Br’er Rabbit entered print in Joel Chandler Harris’s Uncle Remus collections (from 1881), which presented African-American folktales as told by an elderly formerly enslaved narrator. The rabbit who outwits foxes, wolves, and bears — most famously by begging not to be thrown into the briar patch he was born in — plainly descends from African trickster traditions (the hare and the spider both have American careers), and a Cherokee rabbit-trickster tradition has also been proposed as a source; scholars still argue the proportions. Harris’s books are double documents: genuine Black oral tradition, recorded with real fidelity to the tales, inside a plantation-nostalgia frame that later readers — including many Black critics — have found deeply compromised. The tales and their frame must be read separately, and usually are.",
+      "status": "contested",
+      "sources": [
+        "Joel Chandler Harris, Uncle Remus: His Songs and His Sayings (1881)",
+        "Julius Lester, The Tales of Uncle Remus (1987), a retelling with the frame reconsidered"
+      ]
+    },
+    {
+      "id": "kitsune-shapeshifter",
+      "ring": "tricksters",
+      "title": "The fox who might be a wife",
+      "text": "Japan’s kitsune, the fox, grows in power with age and tails — up to nine — and with power comes shapeshifting: foxes in the tales become monks, servants, and, most poignantly, wives. In the story of Kuzunoha (tenth century in early forms), a fox rescued by a man becomes his devoted wife and mother of his son, until she is seen in her true form and must return to the wild, leaving a poem on the screen: “If you love me, come and see me” — her son, Abe no Seimei, becomes Japan’s most famous diviner. Foxes are also messengers of Inari, god of rice, whose shrines stand across Japan guarded by fox statues. Trickster, in the Japanese telling, is not the opposite of sacred; it is one of the sacred’s moods. The tanuki, the raccoon dog, plays the same register as comedy: plump, sake-loving, and less dangerous.",
+      "status": "settled",
+      "sources": [
+        "Karen A. Smyers, The Fox and the Jewel (1999), on Inari and kitsune",
+        "Michael Dylan Foster, The Book of Yokai (2015)"
+      ]
+    },
+    {
+      "id": "trickster-category",
+      "ring": "tricksters",
+      "title": "Why every tradition keeps a troublemaker",
+      "text": "The modern idea of “the trickster” as a single worldwide figure was built by scholarship: Paul Radin’s The Trickster (1956) published the Winnebago (Ho-Chunk) Wakdjunkaga cycle with commentaries by Karl Kerenyi and C. G. Jung, who read the figure as an archaic stage of the mind itself. Lewis Hyde’s Trickster Makes This World (1998) made the trickster the patron of artists, boundaries, and change. The category is useful and suspect in equal measure: critics — including scholars of Native American literatures — note that Esu, Coyote, Loki, and Wukong belong to utterly different worlds, and that the shared label can flatten exactly what each tradition means by its figure. This brain uses “trickster” as a shelf, not as a claim: the figures sit together so their differences show.",
+      "status": "contested",
+      "sources": [
+        "Paul Radin, The Trickster: A Study in American Indian Mythology (1956)",
+        "Lewis Hyde, Trickster Makes This World (1998)",
+        "Robert Pelton, The Trickster in West Africa (1980)"
+      ]
+    },
+    {
+      "id": "gilgamesh-quest",
+      "ring": "journeys",
+      "title": "The king who went looking for deathlessness",
+      "text": "Gilgamesh, king of Uruk, begins the oldest great hero story we have as a tyrant, is answered by the gods with a wild equal — Enkidu — and, when Enkidu dies, is broken open by the discovery that he too will die. He crosses the world’s edge, passes through the mountain where the sun travels, rides the boat of Urshanabi across the waters of death, and puts his question to the flood survivor. He fails Utnapishtim’s test — he cannot even stay awake seven days — wins a plant of youth from the sea floor, and loses it to a snake, which sloughs its skin and is young again: the poem’s explanation, offered without comment, of why snakes renew themselves and men do not. He comes home empty-handed and shows the boatman the walls of Uruk: the work that outlasts a man. A king Gilgamesh likely existed (about 2700 BCE; he stands in the Sumerian King List) — the man is historical, the deeds are the poem’s.",
+      "status": "settled",
+      "sources": [
+        "Epic of Gilgamesh, Tablets I–XI",
+        "Andrew George, The Epic of Gilgamesh (1999)"
+      ]
+    },
+    {
+      "id": "odysseus-home",
+      "ring": "journeys",
+      "title": "The long way home",
+      "text": "The Odyssey — composed in the late eighth century BCE from older oral tradition — makes the journey itself the subject: ten years of war at Troy, then ten years of sea between Odysseus and home. Its hero wins not by strength but by metis, cunning intelligence: he survives the Cyclops by naming himself Nobody, hears the Sirens by being bound to the mast, and comes home disguised as a beggar to a house full of suitors. The poem’s word for what he wants is nostos, homecoming — and the homecoming, when it comes, is a reckoning: the bow contest, the slaughter of the suitors, and the test of the marriage bed built around a living olive tree, by which Penelope — whose own cunning matches his — knows him at last.",
+      "status": "settled",
+      "sources": [
+        "Homer, Odyssey",
+        "Emily Wilson, trans., The Odyssey (2017), introduction"
+      ]
+    },
+    {
+      "id": "rama-exile",
+      "ring": "journeys",
+      "title": "Exile, abduction, and the bridge of monkeys",
+      "text": "The Ramayana sends Rama — prince of Ayodhya and, in the tradition’s theology, an avatar of Vishnu — into fourteen years of forest exile by a palace intrigue. His wife Sita and his brother Lakshmana go with him. The demon king Ravana abducts Sita to Lanka; Rama allies with the monkey king Sugriva, and the monkey Hanuman leaps the sea, finds Sita, and burns Lanka’s citadel before the armies cross on a bridge of stones (which the tradition locates in the shoals between India and Sri Lanka) and Ravana falls. The epic, attributed to the sage Valmiki, was composed over centuries (roughly fifth century BCE to third century CE in its layers) and retold without pause ever since — in Sanskrit, in Kamban’s Tamil Iramavataram (twelfth century), in Thailand’s Ramakien, in shadow puppetry and village performance across South and Southeast Asia.",
+      "status": "settled",
+      "sources": [
+        "Ramayana of Valmiki",
+        "Kamban, Iramavataram (12th c.)",
+        "Paula Richman (ed.), Many Ramayanas (1991)"
+      ]
+    },
+    {
+      "id": "hero-twins",
+      "ring": "journeys",
+      "title": "Two boys against the lords of death",
+      "text": "The Popol Vuh’s Hero Twins, Hunahpu and Xbalanque, are summoned to Xibalba, the Maya underworld, where their father and uncle had been defeated and killed at the ballgame by the lords of death. The boys survive the houses of torment — the house of darkness, of razors, of cold, of jaguars, of fire, of bats (one twin loses his head to a bat and plays on with a squash in its place) — and then let themselves be burned to death, are ground like maize and thrown in the river, and return disguised as poor performers who can kill and revive. Commanded to perform on the chief lords of death themselves, they sacrifice them — and do not revive them. The Twins rise as the sun and the moon. The story is far older than the book: murals at San Bartolo (about 100 BCE), painted some sixteen centuries before the Popol Vuh was written, already show figures identified by scholars as the Twins and their father, the maize god.",
+      "status": "settled",
+      "sources": [
+        "Popol Vuh, Parts Two–Three (trans. Tedlock; Christenson)",
+        "William Saturno, Karl Taube, and David Stuart, on the San Bartolo murals (c. 100 BCE)"
+      ]
+    },
+    {
+      "id": "aeneas-refugee",
+      "ring": "journeys",
+      "title": "The refugee who carried his father",
+      "text": "Virgil’s Aeneid (29–19 BCE) turns the hero’s journey into a founding: Aeneas flees burning Troy carrying his father Anchises on his shoulders and leading his son by the hand — the poem’s emblem of pietas, duty to family, gods, and future. Storm-driven to Carthage, he loves and abandons Dido, who dies cursing his descendants (the poem’s aetiology for Rome’s wars with Carthage). He descends to the underworld to ask his father’s shade what all the suffering is for, and is shown the unborn pageant of Roman history. The journey’s destination is not home but a home that does not exist yet: Italy, and an empire the hero will never see. Virgil wrote for Augustus’s Rome, and the poem is both a myth and an argument about what Rome was for.",
+      "status": "settled",
+      "sources": [
+        "Virgil, Aeneid",
+        "Robert Fagles, trans., The Aeneid (2006), introduction by Bernard Knox"
+      ]
+    },
+    {
+      "id": "sundiata-griot",
+      "ring": "journeys",
+      "title": "The griot's epic",
+      "text": "The Epic of Sundiata tells how Sundiata Keita — a sickly child who could not walk until he rose, in the telling, by bending an iron bar — overcame the sorcerer-king Sumanguru and founded the Mali Empire in the thirteenth century. Sundiata is historical: he died about 1255, and his empire reshaped West Africa. The epic that carries him is not a document but a performance tradition, held by jeliw (griots), hereditary praise-singers and historians attached to families and courts. Written versions are transcriptions of particular performances — the best known is D. T. Niane’s Sundiata: An Epic of Old Mali (1960), from the telling of the griot Djeli Mamoudou Kouyate, who introduces himself by declaring that griots are “vessels of speech” who know the history of kings. The epic’s authority is the chain of rememberers, and every performance is both the same epic and a new one.",
+      "status": "settled",
+      "sources": [
+        "D. T. Niane, Sundiata: An Epic of Old Mali (1960)",
+        "John William Johnson, The Epic of Askia Mohammed and griot studies"
+      ]
+    },
+    {
+      "id": "beowulf-monsters",
+      "ring": "journeys",
+      "title": "Three monsters, one lifetime",
+      "text": "Beowulf fights three monsters across a whole life: Grendel, who raids the hall Heorot; Grendel’s mother, who comes for vengeance — the poem gives her grief the same standing as any warrior’s; and, fifty years after, when Beowulf is an old king, a dragon whose hoard a thief has disturbed. He kills the dragon and dies of its venom, and the poem ends with his people’s fear of what comes next: a hero’s funeral and a kingdom exposed. The poem survives in a single manuscript (about 1000 CE); when it was composed is one of Old English studies’ permanent debates, with proposals spanning the eighth to the early eleventh century. It is a pagan Scandinavian story preserved — and subtly framed — by Christian English scribes, and both facts are in every line.",
+      "status": "contested",
+      "sources": [
+        "Beowulf (British Library, Cotton Vitellius A XV)",
+        "Seamus Heaney, trans., Beowulf (1999), introduction"
+      ]
+    },
+    {
+      "id": "heracles-labours",
+      "ring": "journeys",
+      "title": "Twelve labours, one pyre",
+      "text": "Heracles, driven mad by Hera, kills his own wife and children, and is sentenced by the Delphic oracle to serve his cousin Eurystheus — who sets the labours: the Nemean lion, the Hydra, the hind, the boar, the Stygian stables, the birds, the Cretan bull, the mares of Diomedes, Hippolyta’s belt, Geryon’s cattle, the apples of the Hesperides, and finally Cerberus, fetched barehanded from the underworld. The count itself was negotiated in antiquity — two labours were disallowed and replaced, making twelve. The hero who cannot be killed by monsters is killed by a love-gift: a shirt soaked in the centaur Nessus’s poisoned blood, sent by his wife Deianira as a supposed charm. On his funeral pyre he is taken up to Olympus — the Greek hero’s one full escape from death, bought at the price of everything else.",
+      "status": "settled",
+      "sources": [
+        "Apollodorus, Library 2.4–2.7",
+        "Euripides, Heracles"
+      ]
+    },
+    {
+      "id": "cu-chulainn",
+      "ring": "journeys",
+      "title": "The hound of Culann",
+      "text": "Cu Chulainn, hero of Ireland’s Ulster Cycle, takes his name as a boy: having killed the smith Culann’s guard dog in self-defence, he offers to serve as the dog’s replacement until a pup is reared — “Culann’s Hound.” In the Tain Bo Cuailnge (The Cattle Raid of Cooley), he defends Ulster alone against the army of Connacht while the Ulster warriors lie under a debility, fighting a winter of single combats at fords — including, at last, his beloved foster-brother Ferdiad, the epic’s tragic centre. In battle his body undergoes the riastarthae, the warp-spasm, a contortion the texts describe with grotesque precision. He dies as the omens said he would: weakened, he ties himself upright to a standing stone so as to die on his feet, and his enemies dare not approach until a raven lands on his shoulder. The Tain survives in manuscripts of the twelfth century (the Book of Leinster and others), preserving material centuries older.",
+      "status": "settled",
+      "sources": [
+        "Tain Bo Cuailnge (Book of Leinster recension)",
+        "Thomas Kinsella, trans., The Tain (1969)"
+      ]
+    },
+    {
+      "id": "heroines-road",
+      "ring": "journeys",
+      "title": "The heroines the road forgot",
+      "text": "The standard hero template was built from men’s stories, and the record is fuller than the template. Psyche, in Apuleius’s Metamorphoses (second century CE) — the only complete ancient telling — performs four impossible tasks (sorting seeds, gathering golden wool, fetching Stygian water, descending to Persephone for a box of beauty) and wins immortality not by combat but by endurance and help accepted. The Ballad of Mulan (Northern dynasties, about fifth–sixth century CE) sends a daughter to war in her father’s place for twelve years; the ballad’s own ending is dry and comic — her comrades’ astonishment, and the paired rabbits: “when two rabbits run side by side, who can tell male from female?” Scheherazade, in the frame of the Thousand and One Nights, is a hero whose weapon is narration itself, telling stories to postpone her own execution until the king is cured of killing. These are not exceptions to the hero’s road; they are evidence the road was drawn too narrowly.",
+      "status": "contested",
+      "sources": [
+        "Apuleius, Metamorphoses, Books 4–6 (Cupid and Psyche)",
+        "The Ballad of Mulan",
+        "Alf Layla wa-Layla (The Thousand and One Nights), frame tale"
+      ]
+    },
+    {
+      "id": "inanna-descent",
+      "ring": "below",
+      "title": "Seven gates, seven garments",
+      "text": "The Sumerian Descent of Inanna — among the oldest written stories of a journey to the dead — sends the queen of heaven down to the kur, the underworld, to attend (she says) the funeral of her brother-in-law, and perhaps to take the realm from her sister Ereshkigal who rules it. At each of the seven gates the gatekeeper removes one of her royal garments and jewels, as the law of the place requires; she arrives naked and is judged, killed, and hung on a hook as a corpse. Enki, god of wisdom, fashions two small sexless creatures from the dirt under his fingernails; they slip in, comfort Ereshkigal in her groaning, and ask for the corpse. Inanna rises — but the underworld demands a substitute, and she gives it her husband Dumuzi, who had not mourned her. The poem survives in Old Babylonian copies of an earlier composition.",
+      "status": "settled",
+      "sources": [
+        "The Descent of Inanna (Sumerian), ETCSL translation, Oxford",
+        "Diane Wolkstein and Samuel Noah Kramer, Inanna, Queen of Heaven and Earth (1983)"
+      ]
+    },
+    {
+      "id": "kur-no-return",
+      "ring": "below",
+      "title": "The land of no return",
+      "text": "The Mesopotamian underworld — kur, irkalla, “the land of no return” — is the ancient world’s bleakest afterlife: a dark house whose residents eat dust and clay, where kings and servants fare alike and the only variables are whether one has descendants to pour water and whether one died in ways that leave the ghost restless. When Enkidu, in the Gilgamesh tradition, reports from below, his catalogue is a scale of desolations: the man with many sons drinks clean water; the stillborn play at a table of gold and silver; the unburied and the uncared-for eat scraps thrown in the street. There is no judgment and no reward — only the memory of the living, which is why the epics treat remembrance as a kind of survival.",
+      "status": "settled",
+      "sources": [
+        "Epic of Gilgamesh, Tablet XII (Enkidu’s report)",
+        "The Descent of Ishtar (Akkadian)"
+      ]
+    },
+    {
+      "id": "osiris-king-of-dead",
+      "ring": "below",
+      "title": "King of the dead, not returned",
+      "text": "Osiris, Egypt’s murdered king, is killed by his brother Set — in the fullest telling, tricked into a coffin made to his measure, later dismembered and scattered. Isis, his wife and sister, gathers the body, and by her magic Osiris revives — but not to earthly life: he descends to become king and judge of the Duat, the realm of the dead, while his son Horus takes the throne of the living. The Egyptian dead hoped to join him and to pass his judgment, the weighing of the heart against the feather of Maat, truth — the scene at the centre of the Book of the Dead (New Kingdom, from about 1550 BCE). Precision matters here: Osiris is restored, enthroned, and worshipped for three thousand years, but he does not resume his earthly life. That distinction is the hinge of a famous scholarly argument in the ring on gods who die and return.",
+      "status": "settled",
+      "sources": [
+        "Plutarch, On Isis and Osiris (for the connected narrative)",
+        "The Book of the Dead (Papyrus of Ani, c. 1250 BCE)"
+      ]
+    },
+    {
+      "id": "sheol-hades",
+      "ring": "below",
+      "title": "Two shadowlands",
+      "text": "The Hebrew Bible’s Sheol and Homer’s Hades begin as near-neighbours: dim, dusty places under the earth where all the dead go, righteous and wicked together, their existence thinned to a shadow of life — “the dead do not praise the Lord,” says the Psalm; Achilles’ shade tells Odysseus he would rather be a living hireling than king of all the dead. Both traditions then differentiate. Greek thought develops Elysium for the favoured and Tartarus for the great offenders, and the mystery cults promise initiates a better portion. In Judaism, by the second century BCE, Daniel can speak of the dead awakening, “some to everlasting life, and some to shame and everlasting contempt” — the Hebrew Bible’s clearest resurrection text, and the seed of a transformed afterlife.",
+      "status": "settled",
+      "sources": [
+        "Psalm 115; Isaiah 14 (Sheol)",
+        "Homer, Odyssey 11 (Achilles’ shade)",
+        "Daniel 12:2"
+      ]
+    },
+    {
+      "id": "orpheus-look-back",
+      "ring": "below",
+      "title": "The singer who looked back",
+      "text": "Orpheus, the Thracian singer whose music moved animals, trees, and stones, descends alive into Hades to fetch his wife Eurydice, dead of a snakebite on their wedding day. His song does what no hero’s weapon could: it charms the powers of the dead — the Furies weep, in Virgil’s telling — and Hades and Persephone grant the impossible, on one condition: he must not look back until both have reached the upper air. At the very edge of the light he turns — from fear, from love, the poets differ — and loses her a second time, forever. The story is old (references reach back to the sixth century BCE), but its fullest early tellings are Roman: Virgil’s Georgics (Book 4) and Ovid’s Metamorphoses. Orpheus himself is later torn apart by Maenads, and his singing head floats to Lesbos — the musician surviving even dismemberment, as song.",
+      "status": "settled",
+      "sources": [
+        "Virgil, Georgics 4",
+        "Ovid, Metamorphoses 10–11"
+      ]
+    },
+    {
+      "id": "izanagi-yomi",
+      "ring": "below",
+      "title": "The first divorce, spoken at the border",
+      "text": "Japan’s Kojiki (712 CE, the oldest surviving Japanese book) tells how Izanagi, unable to bear the death of his wife Izanami in giving birth to the fire god, followed her to Yomi, the land of the dead. She begged him not to look at her; he lit a tooth of his comb and saw her corpse swarming with maggots, thunder gods nesting in her body. He fled; she pursued, shamed and furious; at the pass between the worlds he rolled a boulder into the opening, and across it they spoke their divorce: she vowed to strangle a thousand of his people every day; he answered that fifteen hundred would be born. Izanagi then purified himself in a river — and from his washing came Amaterasu the sun goddess, Tsukuyomi the moon, and Susanoo the storm. Death’s origin, divorce’s origin, and the sun’s origin, all in one story.",
+      "status": "settled",
+      "sources": [
+        "Kojiki (712 CE), Book One",
+        "Donald L. Philippi, trans., Kojiki (1968)"
+      ]
+    },
+    {
+      "id": "mictlan-road",
+      "ring": "below",
+      "title": "Nine levels, four years",
+      "text": "For the Aztec (Mexica) dead who died ordinary deaths — not in battle, sacrifice, childbirth, or water, each of which had its own destination — the afterlife was a journey: four years through the nine levels of Mictlan. The dead crossed a river with the help of a dog (a xoloitzcuintli, buried or burned with them for the purpose), passed between two mountains that clash together, climbed a mountain of obsidian, endured winds that cut like knives, and crossed deserts and rivers before coming to rest before Mictlantecuhtli, lord of the dead. Destination was set by the manner of one’s death, not by the moral record of one’s life — a geography of death, not a judgment. The account survives chiefly in the Florentine Codex, the sixteenth-century compilation of Nahua knowledge assembled under Bernardino de Sahagun with Nahua scholars.",
+      "status": "settled",
+      "sources": [
+        "Florentine Codex (General History of the Things of New Spain), Book 3 appendix",
+        "Louise Burkhart, trans., and scholarship on Nahua afterlife"
+      ]
+    },
+    {
+      "id": "diyu-courts",
+      "ring": "below",
+      "title": "Ten courts and a bowl of forgetfulness",
+      "text": "Chinese Diyu, the underworld of the dead, grew as Buddhism entered China and its Indian judge of the dead, Yama, was naturalised as Yanluo Wang, chief of a vast infernal bureaucracy. In its developed form — elaborated in Tang and Song texts and in the popular scripture of the Ten Kings — the dead pass through ten courts, each with its king, its mirrors and ledgers, and punishments fitted with bureaucratic precision to the deeds of a life. Beyond the courts stands Meng Po, the Lady of Forgetfulness, who serves the soup that wipes memory clean before the soul is sent back through the wheel of rebirth — by a bridge, into one of the six paths, according to its deserts. It is an afterlife imagined as an imperial civil service: files, hearings, sentences, and finally an amnesty of forgetting.",
+      "status": "settled",
+      "sources": [
+        "The Scripture of the Ten Kings (Tang–Song tradition)",
+        "Stephen F. Teiser, The Scripture on the Ten Kings (1994)"
+      ]
+    },
+    {
+      "id": "xibalba-place",
+      "ring": "below",
+      "title": "The place of fright",
+      "text": "Xibalba, the K’iche’ Maya underworld of the Popol Vuh, means roughly “the place of fright,” and it is run as a court: its lords bear the names of afflictions — One Death and Seven Death at their head, then Pus Master, Jaundice Master, Bone Sceptre, Bloody Teeth, and the rest, each a disease with a throne. The road down passes rivers of blood and pus and a crossroads of four coloured roads; below are the houses of torment where visitors are tested — darkness, razors, cold, jaguars, fire, bats. Xibalba’s lords love the ballgame, and play it with the heads of the defeated. It is the most fully described underworld in the Indigenous Americas, and it is beatable: the Hero Twins win not by storming it but by learning its rules better than its rulers.",
+      "status": "settled",
+      "sources": [
+        "Popol Vuh, Part Two (trans. Tedlock; Christenson)"
+      ]
+    },
+    {
+      "id": "hel-and-baldr",
+      "ring": "below",
+      "title": "The goddess who is half a corpse",
+      "text": "Norse Hel is both a place and its queen: Loki’s daughter, described by Snorri as half blue-black and half flesh-coloured, “downcast and rather grim,” who receives those who die of sickness and old age. When Baldr, the beloved god, is killed, Odin’s son Hermod rides the road to Hel — nine nights through dark valleys, across the bridge over the river Gjoll — to beg his brother back. Hel sets the famous condition: if all things in the world, living and dead, will weep for Baldr, he shall return; if anything refuses, he stays. Everything weeps — except one giantess, Thokk, who says she will weep “dry tears,” and whom the poems hint was Loki in disguise. So Baldr remains with Hel until after Ragnarok, when the renewed world receives him back.",
+      "status": "settled",
+      "sources": [
+        "Snorri Sturluson, Gylfaginning",
+        "Poetic Edda: Baldrs draumar"
+      ]
+    },
+    {
+      "id": "valhalla-chosen",
+      "ring": "below",
+      "title": "The hall of the chosen slain",
+      "text": "Valhalla is Odin’s hall, roofed with spears and shields, where the einherjar — warriors who died in battle and were chosen by the valkyries — fight each other all day, are whole again by evening, and feast on a boar that is reborn each morning and mead from a goat on the roof. It is not a reward so much as a muster: Odin is stocking an army for Ragnarok, when he will need every dead hero against the wolf. The poems add a detail often dropped in retelling: only half the battle-slain go to Odin. The other half go to the goddess Freyja, whose field is Folkvangr — the Grimnismal states it plainly, and most modern retellings forget it.",
+      "status": "settled",
+      "sources": [
+        "Poetic Edda: Grimnismal, Vafthrudnismal",
+        "Snorri Sturluson, Gylfaginning"
+      ]
+    },
+    {
+      "id": "persephone-seeds",
+      "ring": "below",
+      "title": "Six seeds, two worlds",
+      "text": "The Homeric Hymn to Demeter (about 650–550 BCE) tells how Hades, with Zeus’s consent, carried off Persephone as she gathered flowers; her mother Demeter, goddess of grain, searched the world with torches and then stopped the seed from sprouting, so that humankind starved and the gods lost their offerings. Zeus capitulated — but Persephone, before leaving the underworld, had eaten pomegranate seeds there (the hymn says Hades gave them to her secretly), and the law of the place bound her: for a third of the year (later tellings make it a half) she returns below, and the earth goes fallow in her mother’s grief. On this story Athens’s neighbour Eleusis built the Mysteries, the most famous secret rites of the Greek world, which promised initiates a happier portion after death. What the initiates saw and learned was kept secret for some two thousand years — and, remarkably, the secret held.",
+      "status": "settled",
+      "sources": [
+        "Homeric Hymn to Demeter",
+        "Walter Burkert, Ancient Mystery Cults (1987)"
+      ]
+    },
+    {
+      "id": "katabasis-descent",
+      "ring": "below",
+      "title": "Going down to ask questions",
+      "text": "The descent of the living into the land of the dead — katabasis, in the Greek term — is one of the oldest set-pieces in literature, and its purpose is usually information. Odysseus sails to the edge of the world to ask the blind prophet Tiresias the way home. Aeneas goes down to ask his father what Rome will be. Inanna goes down on a pretext and nearly does not return; Izanagi goes down for love and starts a feud; the Hero Twins go down for revenge and a ballgame. Rescues mostly fail — Orpheus’s is the type case — but questions mostly succeed: the dead know the past whole and pieces of the future, and the living hero returns with knowledge no oracle above ground could give. The descent is the library visit of the ancient world, with a strict rule about borrowing.",
+      "status": "settled",
+      "sources": [
+        "Homer, Odyssey 11",
+        "Virgil, Aeneid 6",
+        "Fritz Graf, “Katabasis,” in Brill’s New Pauly"
+      ]
+    },
+    {
+      "id": "ancestors-present",
+      "ring": "below",
+      "title": "The ancestors are still involved",
+      "text": "Against the underworlds stands another answer to death, found in many traditions: the dead do not go anywhere very far. In much African thought, the recently dead remain members of the family — the Kenyan philosopher John Mbiti called them the “living-dead” — remembered, named, fed, and consulted, fading into the unnamed mass of spirits only when the last person who knew them dies. In China, ancestors receive offerings at household altars and their tablets anchor the family’s continuity, alongside (not instead of) the courts of Diyu. In Mexico, the dead return on the Days of the Dead (1–2 November) to ofrendas built with their photographs, food, and marigolds — a festival with pre-Hispanic roots, reshaped by the Catholic calendar of All Saints and All Souls, and recognised by UNESCO in 2008 as Intangible Cultural Heritage. Death, in these traditions, is a change of status, not a departure.",
+      "status": "settled",
+      "sources": [
+        "John S. Mbiti, African Religions and Philosophy (1969)",
+        "UNESCO, Indigenous Festivity Dedicated to the Dead (inscribed 2008)"
+      ]
+    },
+    {
+      "id": "baal-cycle",
+      "ring": "returns",
+      "title": "The god whose return the tablets actually tell",
+      "text": "The Baal Cycle, written on clay tablets at Ugarit (modern Ras Shamra, Syria; the tablets date to about 1400–1200 BCE), tells how Baal, the storm god, is challenged by Mot — Death himself — and goes down into Mot’s gullet, the underworld. The gods mourn; El, the high god, dreams that Baal lives, that oil rains and the wadis run with honey. Baal’s sister Anat finds Mot and destroys him with an agricultural thoroughness: she seizes him, splits him with a blade, winnows him, burns him, grinds him, and sows him in the fields. Baal returns to his throne — and seven years later Mot is back, “for Mot is death, and death returns.” Of all the ancient candidates for a god who dies and rises, Baal’s case is among the strongest in the actual texts, which is why he stands at the centre of the modern scholarly argument.",
+      "status": "settled",
+      "sources": [
+        "The Baal Cycle (KTU 1.1–1.6), Ugarit",
+        "Mark S. Smith, The Ugaritic Baal Cycle (1994–2009)",
+        "Tryggve N. D. Mettinger, The Riddle of Resurrection (2001)"
+      ]
+    },
+    {
+      "id": "dumuzi-half-year",
+      "ring": "returns",
+      "title": "Half the year, by exchange",
+      "text": "Dumuzi, the shepherd god and husband of Inanna, is seized by the underworld’s demons as her substitute — dragged away, in the Sumerian poems, weeping and trying to escape. His sister Geshtinanna, who had searched for him and mourned him, offers the exchange that closes the account: she will take his place for half of each year, and he will take hers. So Dumuzi spends half the year below and half above. Whether this is a “rising” is precisely what scholars argue about: Tryggve Mettinger counts Dumuzi among the genuine dying-and-rising gods, with qualifications; Jonathan Z. Smith’s stricter reading treats the alternation as an exchange, not a resurrection. The texts are not in dispute; the category is.",
+      "status": "contested",
+      "sources": [
+        "Dumuzi’s Dream and Inanna’s Descent (Sumerian poems)",
+        "Mettinger, The Riddle of Resurrection (2001)",
+        "Jonathan Z. Smith, “Dying and Rising Gods,” Encyclopedia of Religion (1987)"
+      ]
+    },
+    {
+      "id": "adonis-attis-late",
+      "ring": "returns",
+      "title": "The returns that arrive late",
+      "text": "Adonis and Attis are the cases where the sceptics’ argument bites hardest. Adonis, the beautiful youth loved by Aphrodite and killed by a boar, is mourned in Greek and Near Eastern sources from early on, and his year is divided between the worlds — but an explicit resurrection of Adonis appears only in late sources, some of them written in a Christian era. Attis, the consort of the great mother Cybele, dies in a frenzy under a pine tree in the early tellings; his joyful return belongs to the festival calendar of the later Roman empire, and its clearest statement (in Firmicus Maternus) is fourth century CE. The pattern is the problem: where the death is early, the return is late — late enough that influence may have run from Christianity outward rather than the other way. Any honest account of “dying and rising gods” must file these two under “return attested late,” not under “ancient parallel.”",
+      "status": "contested",
+      "sources": [
+        "Jonathan Z. Smith, “Dying and Rising Gods” (1987)",
+        "Mettinger, The Riddle of Resurrection (2001), on the late evidence"
+      ]
+    },
+    {
+      "id": "baldr-death",
+      "ring": "returns",
+      "title": "The god who returns after the end",
+      "text": "Baldr, the shining god beloved by all, dreamed dreams of his own death; his mother Frigg therefore exacted oaths from everything in the world — fire, water, iron, stones, trees, diseases, beasts, birds, poisons — not to harm him. One thing was overlooked: the mistletoe, too young, in Snorri’s telling, to be asked. The gods made a game of throwing weapons at the invulnerable Baldr; Loki guided the blind god Hodr’s hand to throw the mistletoe shaft, and Baldr fell dead. His return, though, is not seasonal: he stays in Hel through the pleading and the failed weeping, and comes back only after Ragnarok, to the renewed earth, where he and Hodr together inhabit the hall of the new world. Baldr “returns,” but eschatologically — at the end of time, not with the spring. Filing him among vegetation gods who rise with the crops misreads the Norse telling.",
+      "status": "settled",
+      "sources": [
+        "Snorri Sturluson, Gylfaginning",
+        "Poetic Edda: Voluspa; Baldrs draumar"
+      ]
+    },
+    {
+      "id": "frazer-golden-bough",
+      "ring": "returns",
+      "title": "The Golden Bough",
+      "text": "James George Frazer’s The Golden Bough (first edition 1890; third edition 1906–1915, twelve volumes) began from a small, strange custom — the priest of Diana at Nemi, in Italy, who held office until a challenger slew him — and built it into a universal theory: that religion grows out of magic, that sacred kings embody the spirit of vegetation, and that across the ancient world a god or king dies and rises with the year. Osiris, Tammuz, Adonis, Attis, and Dionysus were enrolled as instances of one pattern, and Christianity was placed in that company. The book’s influence on literature was enormous — it stands behind Eliot’s Waste Land and much of modernism — even as professional anthropology walked away from its method: examples torn from their contexts, arranged by resemblance, and read as stages of a single evolution. Frazer is the indispensable starting point of the modern study of myth, and its standing warning.",
+      "status": "settled",
+      "sources": [
+        "James George Frazer, The Golden Bough (1890; 3rd ed. 1906–1915)",
+        "Robert Ackerman, J. G. Frazer: His Life and Work (1987)"
+      ]
+    },
+    {
+      "id": "smith-demolition",
+      "ring": "returns",
+      "title": "The category that was built, not found",
+      "text": "In 1987, the historian of religions Jonathan Z. Smith published “Dying and Rising Gods” in the Encyclopedia of Religion, and the category has never recovered its innocence. His verdict: the class is “largely a misnomer based on imaginative reconstructions and exceedingly late or highly ambiguous texts.” Case by case: Osiris revives as king of the dead but does not return to earthly life; Adonis’s resurrection is attested late; Attis’s likewise; Dumuzi alternates by exchange; the gods who genuinely disappear and return (like Persephone) are not said to have died. Smith proposed sorting the figures honestly — gods who die and do not return, gods who disappear and return, and a very small residue — and he argued that the unified pattern had been substantially derived from the Christian resurrection and then “discovered” in the older material.",
+      "status": "settled",
+      "sources": [
+        "Jonathan Z. Smith, “Dying and Rising Gods,” in The Encyclopedia of Religion (1987)",
+        "Smith, Drudgery Divine (1990)"
+      ]
+    },
+    {
+      "id": "mettinger-answer",
+      "ring": "returns",
+      "title": "A smaller, stronger claim",
+      "text": "Tryggve N. D. Mettinger’s The Riddle of Resurrection (2001) re-examined the Near Eastern evidence with sources unavailable to Frazer — above all the Ugaritic texts — and answered Smith with a disciplined concession and a disciplined claim. The concession: Frazer’s sweeping class does not hold. The claim: a small number of genuine cases do — Baal of Ugarit, who dies at Mot’s hands and returns; Melqart of Tyre; Eshmun of Sidon; and Dumuzi, with qualifications. These are pre-Christian, textually explicit deaths and returns of gods. Mettinger is equally explicit about what his cases do not show: he finds no evidence that these cults supplied the content of the Christian proclamation of Jesus’s resurrection, which he treats as a distinct development within Judaism. The debate’s working settlement — broad category rejected, individual cases assessed one by one — is roughly where the field stands.",
+      "status": "contested",
+      "sources": [
+        "Tryggve N. D. Mettinger, The Riddle of Resurrection (2001)"
+      ]
+    },
+    {
+      "id": "resurrection-comparison",
+      "ring": "returns",
+      "title": "The comparison everyone asks about",
+      "text": "Did the Christian belief in the resurrection of Jesus derive from neighbouring dying-and-rising gods? It is the question this whole ring is usually read for, so the brain states the scholarly position plainly. The specific popular claims (a god born on 25 December of a virgin, crucified, and rising on the third day, replicated across the ancient world) do not survive contact with the sources: Mithras, for instance, is born from a rock and in no ancient text dies at all. On the scholarly question proper, the mainstream finding — including Mettinger’s, from the side most favourable to the parallels — is that no direct borrowing can be shown: the earliest Christian proclamation is framed in the language of Jewish apocalyptic expectation (Daniel’s awakening dead, the general resurrection at the end of days), not in the calendar of vegetation cults. Whether Jesus rose is a question of faith and theology; this brain’s jurisdiction is only the history of the comparison, and there the honest verdict is: parallels of theme exist, derivation is unproven, and the strongest modern scholars on both sides of the dying-and-rising debate agree on that much.",
+      "status": "contested",
+      "sources": [
+        "Mettinger, The Riddle of Resurrection (2001), concluding chapter",
+        "Jonathan Z. Smith, Drudgery Divine (1990)",
+        "N. T. Wright, The Resurrection of the Son of God (2003), Part I, on pagan parallels"
+      ]
+    },
+    {
+      "id": "dying-rising-debate",
+      "ring": "returns",
+      "title": "One pattern, or several?",
+      "text": "The dying-and-rising-gods argument is this brain’s clearest worked example of how comparative mythology succeeds and fails. Frazer found a pattern by gathering resemblances across cultures; Smith dissolved most of it by returning to the sources case by case and asking the rude question — does this god, in this text, actually die and actually return?; Mettinger rebuilt a small version of it from better texts. The lesson generalises beyond this one category: in the study of myth, a parallel is a question, not an answer, and every claim of “the same story” must survive being read in the original telling, in its own place, with its dates attached. The ring keeps all three scholars on the shelf, in order, because the argument itself is the knowledge.",
+      "status": "contested",
+      "sources": [
+        "Frazer, The Golden Bough (1890–1915)",
+        "Smith, “Dying and Rising Gods” (1987)",
+        "Mettinger, The Riddle of Resurrection (2001)"
+      ]
+    },
+    {
+      "id": "ragnarok-twilight",
+      "ring": "endings",
+      "title": "The twilight the gods already know",
+      "text": "Norse myth is the rare mythology that tells its own ending in detail — and its gods know it. The Voluspa, the seeress’s prophecy at the heart of the Poetic Edda, lays out the sequence: the Fimbulwinter, three winters with no summer; bonds break, and Loki and the wolf Fenrir go free; the ship Naglfar, built from dead men’s nails, sails with the armies of the dead; Odin rides out and is swallowed by the wolf, and his son Vidarr avenges him; Thor kills the world-serpent and walks nine steps before its venom kills him; Surtr’s fire burns the world, and the earth sinks into the sea. And then — the poem does not stop — the earth rises green from the water, fields grow unsown, Baldr returns from Hel, and two humans, Lif and Lifthrasir, emerge from the wood where they hid, to repeople the world. The gods ride to their foreknown defeat anyway: foreknowledge, in this tradition, is not a reason to stay home.",
+      "status": "settled",
+      "sources": [
+        "Poetic Edda: Voluspa",
+        "Snorri Sturluson, Gylfaginning"
+      ]
+    },
+    {
+      "id": "five-suns",
+      "ring": "endings",
+      "title": "Four worlds ended before this one",
+      "text": "The Aztec account in the Leyenda de los Soles (1558) counts the world’s ages as suns, each created and destroyed: the first sun, 4-Jaguar, whose people were eaten by jaguars; the second, 4-Wind, ended by hurricane, its people turned to monkeys; the third, 4-Rain, ended by a rain of fire; the fourth, 4-Water, ended by flood, its people turned to fish. The present world is the fifth sun, 4-Movement (Nahui Ollin), and its appointed end is earthquake — the sign stands at the centre of the great carved Sun Stone in Mexico City. Because the sun was set moving by the gods’ self-sacrifice at Teotihuacan, it must be sustained by sacrifice in return: the end is not denied but postponed, daily, by feeding. Eschatology here is not a date but a maintenance schedule.",
+      "status": "settled",
+      "sources": [
+        "Leyenda de los Soles (1558)",
+        "The Sun Stone (Piedra del Sol), Museo Nacional de Antropologia, Mexico City"
+      ]
+    },
+    {
+      "id": "kali-yuga-cycles",
+      "ring": "endings",
+      "title": "The age that gets worse",
+      "text": "Hindu time runs in great cycles. Human history declines through four ages, the yugas: the Krita age, when righteousness stands on four legs; then Treta, Dvapara, each losing a leg; and last the Kali Yuga, the age of quarrel, when righteousness stands on one. Traditional computation dates the start of the present Kali Yuga to 3102 BCE. The cycle does not end the world; it turns it: at the close of the Kali age, Vishnu is prophesied to come as Kalki, the final avatar, to destroy the corrupt and open a new Krita age. Beyond the yugas stand still vaster cycles — kalpas, days of Brahma, after which the universe dissolves (pralaya) and is emitted again. Against the world’s one-way apocalypses, this is an eschatology of recurrence: everything ends, repeatedly, and beginning again is the rule.",
+      "status": "settled",
+      "sources": [
+        "Mahabharata and Puranas, on the yugas and Kalki",
+        "Bhagavata Purana, Book 12"
+      ]
+    },
+    {
+      "id": "frashokereti-renovation",
+      "ring": "endings",
+      "title": "The renovation",
+      "text": "Zoroastrianism, the faith of ancient Iran founded by the prophet Zarathustra (Zoroaster), frames all of history as a struggle between Ohrmazd (Ahura Mazda), the wise lord, and Angra Mainyu, the destructive spirit — a struggle with a scheduled end. At the close of time comes Frashokereti, “the making wonderful”: a saviour, the Saoshyant, raises the dead; all humankind passes through a river of molten metal, which the righteous experience as warm milk and which burns the wickedness out of the world; evil is destroyed, the earth is renovated, and the dead live again in a perfected creation. It is among the earliest fully developed end-of-the-world doctrines anywhere — resurrection, final judgment, the defeat of evil, a renewed earth — and its influence on later traditions has been argued for a century. Zarathustra’s own dates are contested: the language of his hymns, the Gathas, suggests about 1000 BCE, while later tradition placed him far earlier.",
+      "status": "contested",
+      "sources": [
+        "The Gathas (Yasna 30, 43–46)",
+        "The Bundahishn, on Frashokereti",
+        "Mary Boyce, Zoroastrians: Their Religious Beliefs and Practices (1979)"
+      ]
+    },
+    {
+      "id": "daniel-waking",
+      "ring": "endings",
+      "title": "Daniel’s waking dead",
+      "text": "The Hebrew Bible is mostly reticent about resurrection — Sheol receives everyone alike — until its latest book. Daniel, composed in its final form in the second century BCE amid persecution under Antiochus IV, promises what no earlier Hebrew text had: “Many of those who sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.” The context is martyrdom: the faithful were dying for the law precisely because this life offered no redress, and Daniel answers that God’s justice extends past death. From this seed grows the resurrection hope of Second Temple Judaism, the Pharisees’ doctrine, and eventually the Christian proclamation — the actual lineage, traceable in texts, of the idea that the dead will rise.",
+      "status": "settled",
+      "sources": [
+        "Daniel 12",
+        "John J. Collins, Daniel: A Commentary (Hermeneia, 1993)"
+      ]
+    },
+    {
+      "id": "qiyama-hour",
+      "ring": "endings",
+      "title": "The Hour and the Mahdi",
+      "text": "Islamic eschatology centres on the Qiyama, the Day of Standing, when the dead are raised and judged and every soul faces its record. The Quran insists the Hour is certain and sudden — “they ask you about the Hour: when will it arrive? Say: knowledge of it is only with my Lord” — while later tradition elaborates the signs: the coming of the Mahdi, the rightly-guided one who restores justice; the false messiah, the Dajjal; the descent of Isa (Jesus), who in Islamic teaching was not crucified to death and returns at the end; the release of Gog and Magog; and the sun rising in the west. Sunni and Shia traditions weight the elements differently — for Twelver Shi‘a, the Mahdi is the twelfth Imam, in occultation since the ninth century and awaited. The structure — saviour, deceiver, resurrection, judgment — is kin to its Jewish, Christian, and Zoroastrian predecessors, and the tradition presents it as the same story’s final telling.",
+      "status": "settled",
+      "sources": [
+        "Quran, Surah 75 (Al-Qiyamah) and eschatological passages",
+        "Sahih Muslim, Book of Tribulations (on the signs of the Hour)"
+      ]
+    },
+    {
+      "id": "revelation-unveiling",
+      "ring": "endings",
+      "title": "Apocalypse means unveiling",
+      "text": "The Greek word apokalypsis means an unveiling — a disclosure — and the Book of Revelation is one specimen of a whole ancient genre: Daniel, the Enoch literature, and other Jewish and Christian apocalypses that encode present suffering in visions of beasts, angels, and cosmic war. Revelation itself, written most likely about 95 CE under Domitian (a minority of scholars argue for the 60s), addresses seven churches in Roman Asia, figures Rome as Babylon and a beast, promises a thousand-year reign of the saints (the millennium, over which Christian centuries have argued endlessly), and closes with the seer’s vision of a new heaven and a new earth and a city with no temple and no night. Read in its genre, it is resistance literature for a persecuted minority, written in code its first hearers were expected to crack — which has not prevented any later century from cracking it differently.",
+      "status": "settled",
+      "sources": [
+        "Revelation (c. 95 CE, majority dating)",
+        "Elaine Pagels, Revelations: Visions, Prophecy, and Politics in the Book of Revelation (2012)"
+      ]
+    },
+    {
+      "id": "maya-calendar-hoax",
+      "ring": "endings",
+      "title": "The calendar that never predicted the end",
+      "text": "On 21 December 2012, a cycle of the Maya Long Count calendar — the thirteenth baktun, a span of about 5,125 years from the calendar’s mythic start — rolled over, and a global popular phenomenon announced that the Maya had predicted the end of the world. They had not. No Maya text, ancient or modern, prophesies an apocalypse at that date; Maya inscriptions treat later dates as ordinary future (a temple inscription at Palenque projects a royal anniversary forward to 4772 CE), and Maya scholars and Maya daykeepers said so, on the record, throughout the scare. The 2012 phenomenon was a modern construction — assembled from New Age writing, mistranslated archaeology, and film marketing — projected onto a calendar whose owners never made the claim. This brain files it as the clearest modern case of a myth being manufactured about a mythology.",
+      "status": "settled",
+      "sources": [
+        "David Stuart, The Order of Days: The Maya World and the Truth about 2012 (2011)",
+        "Palenque Temple of the Inscriptions, calendrical projections"
+      ]
+    },
+    {
+      "id": "ghost-dance",
+      "ring": "endings",
+      "title": "An ending preached as a beginning",
+      "text": "In 1889 the Paiute prophet Wovoka, during an eclipse and a fever-vision, received a teaching: if the people danced the circle dance, lived peaceably, and did not mourn overmuch, the dead would return, the game would come back, and the world would be renewed — in some tellings, the whites would be gone. The Ghost Dance spread across the devastated peoples of the American West faster than any doctrine of its century. Among the Lakota, some dancers wore ghost shirts believed to turn bullets. The United States government read the movement as a threat; the attempt to suppress it ended, on 29 December 1890, at Wounded Knee, where soldiers of the Seventh Cavalry killed some 250–300 Lakota, most of them unarmed, many of them dancers’ families. The episode is recorded here because it belongs in any honest account of end-of-the-world teaching: apocalypse is not only a literary genre. Preached to the dispossessed, it is hope with a body count, and the record should carry both.",
+      "status": "settled",
+      "sources": [
+        "James Mooney, The Ghost-Dance Religion and the Sioux Outbreak of 1890 (Bureau of American Ethnology, 1896)",
+        "Wovoka’s messiah letter, as recorded by Mooney"
+      ]
+    },
+    {
+      "id": "wheel-or-arrow",
+      "ring": "endings",
+      "title": "Wheel or arrow?",
+      "text": "Textbooks love a contrast: the East thinks in cycles, the West in lines; Hindu and Buddhist time turns like a wheel, while Jewish, Christian, and Islamic time flies like an arrow toward judgment. The contrast survives because it is half true — and fails as a rule. Zoroastrian time, born in Asia, is as linear and final as any in the world. Greek thought, the West’s own root, held great cycles (Plato’s Great Year; the Stoics’ universe periodically consumed by fire and reborn identical). Norse myth has an arrow that ends in renewal — a wheel with one spoke, perhaps. And within the “cyclical” traditions, particular events remain stubbornly unrepeatable. The honest summary is that every large tradition contains both shapes, deployed for different purposes: cycles for the cosmos, arrows for the soul, or the reverse. The wheel-or-arrow slogan is filed here as what it is — a teaching aid that became a claim.",
+      "status": "contested",
+      "sources": [
+        "Mircea Eliade, Cosmos and History: The Myth of the Eternal Return (1949)",
+        "Arvind Sharma and others, critiques of the cyclical/linear dichotomy"
+      ]
+    },
+    {
+      "id": "campbell-monomyth",
+      "ring": "patterns",
+      "title": "The hero with a thousand faces",
+      "text": "Joseph Campbell’s The Hero with a Thousand Faces (1949) proposed that the world’s hero stories are one story — the monomyth (a word Campbell borrowed from Joyce’s Finnegans Wake): a hero ventures from the ordinary world into a region of supernatural wonder, wins a decisive victory, and returns with a boon for his people. Departure, initiation, return. The book’s afterlife is unmatched: Christopher Vogler’s memo-turned-manual The Writer’s Journey (1992) codified it for Hollywood, and George Lucas credited Campbell for Star Wars’ shape. The criticism is equally established. Folklorists note that the pattern fits the tales it was drawn from and strains on the rest — most actual tales match only in pieces, and Campbell’s readings often work from translations at second hand, trimmed to the pattern. Feminist scholars add that the template’s hero is male by default, its women filed as goddess or temptress. The monomyth survives best as what it demonstrably is: a powerful modern myth about myths, and a superb screenwriting tool — not a law of the world’s storytelling.",
+      "status": "contested",
+      "sources": [
+        "Joseph Campbell, The Hero with a Thousand Faces (1949)",
+        "Christopher Vogler, The Writer’s Journey (1992)",
+        "Robert A. Segal (ed.), critiques of Campbell in Hero Myths (2000)"
+      ]
+    },
+    {
+      "id": "propp-functions",
+      "ring": "patterns",
+      "title": "Thirty-one functions",
+      "text": "Vladimir Propp, a Russian formalist, did something more modest and more durable than Campbell. In Morphology of the Folktale (1928; English translation 1958), he took a defined corpus — one hundred Russian wonder tales from Afanasyev’s collection — and asked what, structurally, they all do. His answer: the dramatis personae perform a fixed repertoire of thirty-one functions (interdiction, violation, reconnaissance, delivery, trickery, complicity, villainy…) in an order that never varies, though any tale may skip functions. The claim is narrow, stated against a named corpus, and falsifiable — which is why folklorists still use it, and why its contrast with the monomyth is instructive. Propp never claimed the world; he claimed a hundred tales, and was right about them.",
+      "status": "settled",
+      "sources": [
+        "Vladimir Propp, Morphology of the Folktale (1928; English 1958)"
+      ]
+    },
+    {
+      "id": "levi-strauss-structure",
+      "ring": "patterns",
+      "title": "Myths think themselves",
+      "text": "Claude Levi-Strauss proposed that a myth is not a story but a machine for thinking with. In “The Structural Study of Myth” (1955) and the four volumes of Mythologiques (1964–1971), he argued that myths work in bundles of relations — mythemes — whose point is to mediate oppositions a culture cannot resolve: raw and cooked, nature and culture, life and death. His famous reading of Oedipus aligns the tale’s episodes in columns (overrating blood relations, underrating them, denying man’s earth-born origin, affirming it) and treats every version, including Freud’s, as one more variant. Structuralism permanently changed the field’s tools; its weakness is the mirror of Propp’s strength — the method is hard to falsify, and a determined structuralist can find the pattern in anything, which is why the discipline now uses the tool with a governor on it.",
+      "status": "contested",
+      "sources": [
+        "Claude Levi-Strauss, “The Structural Study of Myth” (1955)",
+        "Levi-Strauss, Mythologiques I–IV (1964–1971)"
+      ]
+    },
+    {
+      "id": "jung-archetypes",
+      "ring": "patterns",
+      "title": "The collective unconscious",
+      "text": "C. G. Jung explained the world’s recurring figures — the hero, the trickster, the great mother, the wise old man — as archetypes: inherited structures of a collective unconscious shared by all humankind, which is why (he argued) the same images erupt in dreams, myths, and the visions of his patients who could not have borrowed them. The archetype theory, carried into popular culture above all by Campbell, is the most influential explanation of mythic recurrence ever offered to the general reader. It is also, as science, unproven: no mechanism of inheritance for specific images has been found, and academic psychology does not accept the collective unconscious as an explanation. The recurrence it was built to explain is a genuine datum; the explanation remains a proposal — filed here as contested, with its influence fully acknowledged.",
+      "status": "contested",
+      "sources": [
+        "C. G. Jung, “The Archetypes and the Collective Unconscious,” Collected Works 9.i",
+        "Anthony Stevens, On Jung (1990), for a sympathetic scholarly account"
+      ]
+    },
+    {
+      "id": "eliade-eternal-return",
+      "ring": "patterns",
+      "title": "The myth of the eternal return",
+      "text": "Mircea Eliade, the Romanian historian of religions, argued (in Cosmos and History, 1949) that archaic humanity lived by re-enacting beginnings: every New Year festival re-created the world, every temple repeated the cosmic centre, and by returning to illo tempore — “that time” of the origins — people abolished profane, historical time and its terrors. Modern humanity, by contrast, must bear history without the anaesthetic. The book shaped two generations of religious studies and still organises how museums label things. Its criticisms are also on the record: Eliade’s archaic man is a composite no single culture matches; and his own biography — involvement with Romania’s far-right Iron Guard milieu in the 1930s, documented and debated ever since — has led scholars to ask how far his longing for a world outside history was itself a politics. The brain files the book as a classic under audit.",
+      "status": "contested",
+      "sources": [
+        "Mircea Eliade, Cosmos and History: The Myth of the Eternal Return (1949)",
+        "Daniel Dubuisson, Twentieth Century Mythologies (2006), critical of Eliade"
+      ]
+    },
+    {
+      "id": "malinowski-charter",
+      "ring": "patterns",
+      "title": "Myth as charter",
+      "text": "Bronislaw Malinowski, working in the Trobriand Islands during the First World War, came back with the fieldworker’s answer to the armchair theories. In Myth in Primitive Psychology (1926) — the title’s second word is the era’s term, quoted here as a title only — he argued that for the people who live it, a myth is neither an explanation of nature nor a piece of entertainment: it is a charter, a warrant in story form for present institutions — land rights, rank, custom, magic — produced and cited when those institutions are challenged. The point permanently changed method: a myth’s meaning includes what it does, in whose hands, on which occasions. Later anthropology qualified functionalism’s tidiness, but no serious account of a living mythology now skips Malinowski’s question: who tells this, when, and what does the telling settle?",
+      "status": "settled",
+      "sources": [
+        "Bronislaw Malinowski, Myth in Primitive Psychology (1926)",
+        "Malinowski, Argonauts of the Western Pacific (1922)"
+      ]
+    },
+    {
+      "id": "motif-index",
+      "ring": "patterns",
+      "title": "The card catalogue of stories",
+      "text": "Behind the grand theories stands an unglamorous infrastructure: the catalogues. Stith Thompson’s Motif-Index of Folk-Literature (1932–1936; revised 1955–1958) assigned every recurring narrative element — “magic object,” “flood,” “grateful dead,” “look not back” — a number and a list of where it occurs; the Aarne–Thompson–Uther index does the same for whole tale-types. With these, comparison stops being impressionistic: a scholar can ask, of any claimed parallel, exactly where else the motif is attested, in what period, in what company. Much of the quiet correction of Frazer and Campbell was done with these volumes open on the desk. They are the least read and most load-bearing books in the field.",
+      "status": "settled",
+      "sources": [
+        "Stith Thompson, Motif-Index of Folk-Literature (1932–36; rev. 1955–58)",
+        "Hans-Jorg Uther, The Types of International Folktales (ATU, 2004)"
+      ]
+    },
+    {
+      "id": "parallelomania-warning",
+      "ring": "patterns",
+      "title": "Parallelomania",
+      "text": "In 1962, the biblical scholar Samuel Sandmel used his presidential address to the Society of Biblical Literature to name a professional disease: parallelomania, “that extravagance among scholars which first overdoes the supposed similarity in passages and then proceeds to describe source and derivation as if implying literary connection flowing in an inevitable or predetermined direction.” The address — published in the Journal of Biblical Literature the same year — remains the field’s warning label, quoted wherever resemblances are gathered faster than evidence. It does not deny real parallels or real borrowings, which are documented throughout this brain (the Gilgamesh flood and Genesis among them). It denies that resemblance alone is an argument. Every comparative claim in this brain was written under Sandmel’s rule: a parallel is a question, not an answer.",
+      "status": "settled",
+      "sources": [
+        "Samuel Sandmel, “Parallelomania,” Journal of Biblical Literature 81 (1962)"
+      ]
+    },
+    {
+      "id": "body-becomes-world",
+      "ring": "patterns",
+      "title": "One image, three continents",
+      "text": "The world made from a single being’s dismembered body appears in the Rigveda (Purusha), in Norse myth (Ymir), and in China (Pangu) — three traditions, one striking image. Three explanations compete. Diffusion: the three are all Eurasian, strung along plausible contact routes, and the Indian and Norse versions descend from a shared Indo-European inheritance — a serious hypothesis, since the languages are demonstrably kin. For Pangu, whose written debut is late (third century CE), borrowing from India along Buddhist routes has been proposed — and disputed, with a southern Chinese origin argued in reply. Independent invention: bodies are the one cosmos every human knows from inside, and butchery was a universal technology; the image may have been coined many times. No explanation commands the field. The case is filed contested, as a model of how a true parallel can still lack a proven history.",
+      "status": "contested",
+      "sources": [
+        "Bruce Lincoln, Myth, Cosmos, and Society (1986), on Indo-European cosmogony",
+        "Anne Birrell, Chinese Mythology (1993), on Pangu’s origins debate"
+      ]
+    },
+    {
+      "id": "patterns-why-rhyme",
+      "ring": "patterns",
+      "title": "Why do the stories rhyme?",
+      "text": "Stand back from all the patterns and a single question remains, still without a settled answer: why do the myths of unconnected peoples resemble each other at all? The candidate mechanisms are known, and each demonstrably explains some cases. Common descent: related peoples carry related stories (the Indo-European and Polynesian families prove it). Diffusion: stories travel trade routes, marriage networks, and empires, and are re-rooted (the flood’s Near Eastern career). Shared environment: floodplain peoples fear floods; farming peoples watch things die and sprout; everyone buries parents and fears the dark. Shared mind: human cognition has grooves — agency detection, kinship thinking, a taste for minimally counterintuitive beings — that channel invention toward similar shapes. The field’s working position is that the question has no single answer because “myth” is not a single thing: each resemblance must earn its own explanation. The question stays open because the honest answer is a method, not a theory.",
+      "status": "open",
+      "sources": [
+        "Pascal Boyer, Religion Explained (2001), for the cognitive account",
+        "Dundes (ed.), The Flood Myth (1988), for case-by-case method"
+      ]
+    },
+    {
+      "id": "keepers-clay",
+      "ring": "keepers",
+      "title": "Written in clay, baked by fire",
+      "text": "Mesopotamian myth survives because it was written on the most durable cheap medium of the ancient world: wet clay, inscribed with a reed stylus, and stored in libraries. The greatest was Ashurbanipal’s at Nineveh (seventh century BCE), a deliberate royal collection of tens of thousands of tablets and fragments — epics, omens, hymns, dictionaries — gathered by scribes sent across the empire. When Nineveh fell in 612 BCE, the fires that destroyed the palace baked the clay hard, and the library survived its own civilisation’s end better than it would have survived peace. The Gilgamesh tablets George Smith read in 1872 came out of that baked archive. Preservation, in the record of myth, is often an accident of catastrophe.",
+      "status": "settled",
+      "sources": [
+        "British Museum, the Library of Ashurbanipal collection",
+        "Eleanor Robson, “Reading the Libraries of Assyria and Babylonia” (2013)"
+      ]
+    },
+    {
+      "id": "keepers-vedic-oral",
+      "ring": "keepers",
+      "title": "Memorised for a thousand years",
+      "text": "The Rigveda — 1,028 hymns, over ten thousand verses — was composed in an oral culture and transmitted orally for well over a thousand years before it was commonly written down, with an accuracy that textual critics can verify across recensions separated by millennia and by the width of India. The technology was human: multiple interlocking modes of recitation (word by word, in pairs, in woven patterns forward and backward) that function as error-correction codes, maintained by hereditary schools of reciters. UNESCO has recognised the tradition of Vedic chanting as a masterpiece of the intangible heritage of humanity. The Vedic case refutes the easy assumption that oral transmission is writing’s careless cousin: at its most disciplined, memory is a rival technology, and for this corpus it outperformed every manuscript tradition of its age.",
+      "status": "settled",
+      "sources": [
+        "UNESCO, Tradition of Vedic Chanting (inscribed 2008)",
+        "Frits Staal, “The Fidelity of Oral Tradition” studies of Vedic recitation"
+      ]
+    },
+    {
+      "id": "keepers-eddas",
+      "ring": "keepers",
+      "title": "Written down by Christians, about pagans",
+      "text": "Norse mythology reaches the modern world through a narrow, late, and Christian gate. Iceland converted to Christianity about the year 1000; two centuries later, the antiquarian and politician Snorri Sturluson (about 1179–1241) composed the Prose Edda (about 1220) as a handbook to keep the old mythic kennings of skaldic poetry intelligible — a Christian author preserving pagan myth as a literary technology. The poems of the Poetic Edda are anonymous, of widely debated ages, and survive chiefly in the Codex Regius, copied about 1270. What Snorri selected, systematised, or softened cannot now be measured; his version of Baldr’s death, with its single overlooked plant, may itself be his tidying. Every reader of Norse myth reads it through one Icelander’s project, and honest accounts say so.",
+      "status": "settled",
+      "sources": [
+        "Snorri Sturluson, Prose Edda (c. 1220)",
+        "Codex Regius of the Poetic Edda (c. 1270)",
+        "Anthony Faulkes, trans., Edda (Everyman, 1987)"
+      ]
+    },
+    {
+      "id": "keepers-kojiki",
+      "ring": "keepers",
+      "title": "A recitation, memorised and written to order",
+      "text": "Japan’s Kojiki (712 CE) exists because an emperor wanted a memory rescued. Its preface tells the story: the reciter Hieda no Are had memorised the imperial genealogies and the “old words” of the traditions, and the Emperor Tenmu, finding the court’s records corrupted by error, ordered the material preserved; a generation later the Empress Genmei had the courtier O no Yasumaro write down Are’s recitation. The result — the oldest surviving Japanese book — mixes Chinese characters used for sound and for sense in a notation so difficult that its full reading was a scholarly project of the eighteenth century (Motoori Norinaga’s Kojiki-den, 44 volumes). The Nihon Shoki (720 CE), its official sibling, is a chronicle in classical Chinese that often prints variant versions side by side — “one book says” — an honesty about variants that modern editors could envy.",
+      "status": "settled",
+      "sources": [
+        "Kojiki (712 CE), preface of O no Yasumaro",
+        "Nihon Shoki (720 CE)",
+        "Donald L. Philippi, trans., Kojiki (1968)"
+      ]
+    },
+    {
+      "id": "keepers-popol-vuh",
+      "ring": "keepers",
+      "title": "One copy of a lost book",
+      "text": "Every word of the Popol Vuh that exists descends from a single manuscript. The original — written in the K’iche’ language in Latin letters by anonymous K’iche’ authors between 1554 and 1558, within a generation of the Spanish conquest — is lost. Around 1701–1703, the Dominican friar Francisco Ximenez, parish priest at Chichicastenango, obtained access to it and copied it, setting the K’iche’ text and his own Spanish translation in parallel columns. Ximenez’s manuscript travelled eventually to the Newberry Library in Chicago, where it remains (Ayer MS 1515); the scholar Adrian Recinos recognised its importance there in 1941. Modern translations (Tedlock, Christenson) work from Ximenez’s columns. That the fullest Indigenous American mythology survives by one copy of a lost book, made by a priest of the conquering religion, is the sharpest lesson in this ring: the record of myth is a record of survivals, and survival is not merit.",
+      "status": "settled",
+      "sources": [
+        "Newberry Library, Ayer MS 1515 (Ximenez manuscript)",
+        "Dennis Tedlock, Popol Vuh (rev. ed. 1996), introduction",
+        "Britannica, “Popol Vuh”"
+      ]
+    },
+    {
+      "id": "keepers-codices-burned",
+      "ring": "keepers",
+      "title": "The books that were burned",
+      "text": "Before the alphabet, the Maya wrote in painted folding-screen books of bark paper, and central Mexico kept libraries of painted histories and calendars. In July 1562, at Mani in Yucatan, the Franciscan Diego de Landa presided over an auto-da-fe at which Maya books and images were burned as “superstitions and lies of the devil” — Landa’s own Relacion de las cosas de Yucatan reports the burning and the Maya’s grief, in his words, “which they regretted to an amazing degree.” Of the thousands of Maya codices, four survive: the Dresden, Madrid, and Paris codices, and the Maya Codex of Mexico, authenticated in 2018 as the oldest surviving book of the Americas (about 1115 CE). The losses are part of this brain’s record on purpose: a library of world myth is also a catalogue of what conquest, zeal, and time removed, and the gaps have shapes.",
+      "status": "settled",
+      "sources": [
+        "Diego de Landa, Relacion de las cosas de Yucatan (c. 1566)",
+        "Instituto Nacional de Antropologia e Historia, authentication of the Maya Codex of Mexico (2018)"
+      ]
+    },
+    {
+      "id": "keepers-griots",
+      "ring": "keepers",
+      "title": "The library that walks",
+      "text": "In the Mande world of West Africa, memory is a profession. The jeli (griot) is born to the office: praise-singer, genealogist, diplomat, and historian, attached to families and courts, trained for years in the epics, genealogies, and precedents that constitute the public record. A griot’s performance is not a recitation of a fixed text but the exercise of an archive — the Epic of Sundiata exists in as many versions as there are masters of it, each performance shaped to its audience and occasion, each claiming the authority of the chain of teachers behind it. When the Malian historian Amadou Hampate Ba addressed UNESCO in 1960, he gave the institution its most quoted sentence on the subject: “In Africa, when an old man dies, a library burns.” The written transcriptions in this brain’s sources are snapshots of that walking library — invaluable, and not the thing itself.",
+      "status": "settled",
+      "sources": [
+        "Amadou Hampate Ba, address to UNESCO (1960)",
+        "Thomas A. Hale, Griots and Griottes (1998)"
+      ]
+    },
+    {
+      "id": "keepers-african-record",
+      "ring": "keepers",
+      "title": "Written down in the age of missions",
+      "text": "Much of what the world reads of African mythology was first written in the nineteenth and early twentieth centuries, and the hands that held the pens matter. Some were African scholars writing their own peoples’ histories: Samuel Johnson, a Yoruba Anglican pastor, completed his History of the Yorubas in 1897 (the manuscript was lost once, rewritten, and published in 1921); J. B. Danquah set out Akan doctrine in The Akan Doctrine of God (1944). Others were missionaries and colonial officers, whose records preserve much and filter much — Esu rendered as the devil is a missionary artefact, not a Yoruba one. The scholarly rule for this material is double: gratitude for the record, vigilance about the recorder. Where this brain relies on the early written record, it names the writer.",
+      "status": "settled",
+      "sources": [
+        "Samuel Johnson, The History of the Yorubas (1921)",
+        "J. B. Danquah, The Akan Doctrine of God (1944)",
+        "J. Lorand Matory, Black Atlantic Religion (2005)"
+      ]
+    },
+    {
+      "id": "keepers-kalevala",
+      "ring": "keepers",
+      "title": "The epic assembled by its editor",
+      "text": "Finland’s Kalevala is the honest middle case between “found” and “invented.” Elias Lonnrot, a district doctor in eastern Finland, made eleven collecting trips between 1828 and 1844, writing down thousands of lines of sung poetry from Karelian and Finnish rune-singers — genuine traditional material, in metres and formulas centuries deep. He then composed the songs into a single epic architecture: first edition 1835, expanded edition 1849 (some 22,800 lines). The singers’ songs are authentic; the epic as one book is Lonnrot’s design, and he said so. The Kalevala became the foundation document of Finnish national identity and a model — and a caution — for every national epic assembled since: a tradition can be truly old in its materials and truly new in its form, and honest keeping says which is which.",
+      "status": "settled",
+      "sources": [
+        "Elias Lonnrot, Kalevala (1835; expanded 1849)",
+        "Anna-Leena Siikala, Mythic Images and Shamanism (2002)"
+      ]
+    },
+    {
+      "id": "keepers-rosetta",
+      "ring": "keepers",
+      "title": "The gate of decipherment",
+      "text": "Everything in this brain from Egypt passed through a single gate: the decipherment of hieroglyphs. The Rosetta Stone — a priestly decree of 196 BCE inscribed in hieroglyphic, demotic, and Greek — was found by French soldiers in 1799 and surrendered to Britain under the Treaty of Alexandria; it sits in the British Museum, and Egypt’s claim to it is a standing argument about where such objects belong. Jean-Francois Champollion announced the decipherment in 1822, building on Thomas Young’s work, and three thousand years of Egyptian text became readable again — including the Pyramid Texts, the oldest creation accounts in this brain. Cuneiform was cracked in the same decades (Rawlinson at Behistun), and Maya glyphs only in the later twentieth century (Knorozov’s phonetic key). Myth studies run on decipherments; each one reopens a library that had been shelved as decoration.",
+      "status": "settled",
+      "sources": [
+        "The Rosetta Stone (British Museum EA 24)",
+        "John Ray, The Rosetta Stone and the Rebirth of Ancient Egypt (2007)"
+      ]
+    },
+    {
+      "id": "living-yoruba",
+      "ring": "living",
+      "title": "Practised today, on three continents",
+      "text": "Yoruba religion is not a survival but a living faith, practised by tens of millions: in Nigeria, Benin, and Togo, and across the Atlantic world where the enslaved carried it — as Candomble in Brazil, as Lucumi (Santeria) in Cuba and its diasporas, as Orisha traditions in Trinidad and the United States. The orishas are honoured, Esu is greeted first, and Ifa divination — a vast oral corpus consulted through a trained babalawo — was inscribed by UNESCO in 2008 on the Representative List of the Intangible Cultural Heritage of Humanity. The tradition’s Atlantic forms were shaped by survival: orishas were honoured behind the names and images of Catholic saints, both as camouflage and, over generations, as genuine fusion — scholars debate the proportions, and practitioners have their own accounts, which outrank the scholars’. The myths in this brain’s beginnings and tricksters rings are, for millions of people, not stories about the past but the present company of the world.",
+      "status": "settled",
+      "sources": [
+        "UNESCO, Ifa Divination System (inscribed 2008)",
+        "Wande Abimbola, Ifa: An Exposition of Ifa Literary Corpus (1976)",
+        "J. Lorand Matory, Black Atlantic Religion (2005)"
+      ]
+    },
+    {
+      "id": "living-hindu",
+      "ring": "living",
+      "title": "The myths are a present tense",
+      "text": "For the world’s roughly 1.2 billion Hindus, the epics are not literature about the past but a continuing present. The Ramayana is retold at every scale: in the Ramlila festivals that stage Rama’s life across northern India each autumn (inscribed by UNESCO in 2008), in village readings, in comics and animation, and — most famously — in the 1987–1988 television serial Ramayan, whose broadcasts famously emptied streets and drew viewers to bathe and garland their television sets. Retelling is the tradition’s native mode: each version, from Kamban’s Tamil epic to a school play, is the Ramayana again, not a copy of it. A brain that files these stories as “mythology” in the past tense misdescribes them; for their largest audience they are itihasa — “thus it happened” — and current events of the spirit.",
+      "status": "settled",
+      "sources": [
+        "UNESCO, Ramlila (inscribed 2008)",
+        "Philip Lutgendorf, “The Life of a Text” (1991), on the Ramcharitmanas tradition"
+      ]
+    },
+    {
+      "id": "living-shinto",
+      "ring": "living",
+      "title": "Kami at the neighbourhood shrine",
+      "text": "Shinto, Japan’s indigenous practice, has no creed and no scripture-centred worship; it has kami — the sacred presences of places, ancestors, natural features, and the great figures of the Kojiki — honoured at tens of thousands of shrines, from Ise, the shrine of Amaterasu, to the small shrine at a street corner. The myths of the Kojiki and Nihon Shoki underlie festivals (matsuri) still celebrated through the year. The tradition also carries a political history that honesty requires naming: between 1868 and 1945 the imperial state made Shinto an instrument of national ideology, teaching the imperial descent from Amaterasu as history; after 1945 the emperor publicly renounced the claim of living divinity and shrine practice was separated from the state. Living traditions have histories, including chapters their keepers argue about among themselves.",
+      "status": "settled",
+      "sources": [
+        "Kojiki (712 CE) and Nihon Shoki (720 CE)",
+        "Helen Hardacre, Shinto: A History (2017)"
+      ]
+    },
+    {
+      "id": "living-maori",
+      "ring": "living",
+      "title": "Told by their owners",
+      "text": "Maori narratives — of Rangi and Papa, of Maui, of the ancestors who voyaged to Aotearoa — are taonga, treasures, held by iwi and hapu (tribal and sub-tribal nations) as theirs: not folklore in the public domain but inheritances with owners, protocols, and in some cases restrictions on who may hear or retell them. Modern scholarship in New Zealand increasingly works under Maori authority — through iwi partnership, Maori scholars, and the frameworks of Te Tiriti o Waitangi — and the question “whose story is it?” has practical, legal answers there that it lacks elsewhere. This brain carries only versions long published with Maori sources named, and flags the standing rule: a story’s ownership is part of its content.",
+      "status": "settled",
+      "sources": [
+        "Te Ara: The Encyclopedia of New Zealand, “First peoples in Maori tradition”",
+        "Margaret Orbell, The Illustrated Encyclopedia of Maori Myth and Legend (1995)"
+      ]
+    },
+    {
+      "id": "living-dreaming-law",
+      "ring": "living",
+      "title": "Country is the text",
+      "text": "For Aboriginal Australian peoples, the ancestral narratives are not separable from law and land: the ancestors’ journeys are the title deeds of country, the source of law (the Law), and the map of obligations to care for specific places. The Australian legal system was forced to engage this directly in Mabo v Queensland (1992), when the High Court rejected the doctrine of terra nullius — the legal fiction of an empty land — and native title law has since required courts to hear traditional evidence of connection. Some knowledge in these traditions is restricted — by gender, by initiation, by place — and is not published at any price; a public brain can carry only what is public, and the boundary is set by the traditions’ owners, not by scholarship. Budj Bim, the Gunditjmara cultural landscape, was inscribed on the World Heritage List in 2019 — the first Australian site listed solely for Indigenous cultural values.",
+      "status": "settled",
+      "sources": [
+        "Mabo v Queensland (No 2) (1992), High Court of Australia",
+        "UNESCO, Budj Bim Cultural Landscape (inscribed 2019)"
+      ]
+    },
+    {
+      "id": "diaspora-keeping",
+      "ring": "living",
+      "title": "Carried under pressure",
+      "text": "The Atlantic slave trade was designed, among its other violences, to erase: languages, names, kinship, gods. The record of myth is partly a record of what refused erasure. Akan Anansi became Jamaican Anancy and Surinamese Anansi, the weak outwitting the strong for audiences who needed exactly that figure. Yoruba orishas were honoured in Cuba behind Catholic saints’ names and feast days — camouflage that became, over generations, a fused religious world of its own (Lucumi/Santeria), carried again to New York, Miami, and beyond. Scholars argue about how much was survival, how much invention, how much fusion; what is not argued is the fact itself: traditions crossed an ocean in memory, under guard, and are practised today. Myth, in this register, is evidence of resilience — a data type the comparative handbooks rarely list.",
+      "status": "settled",
+      "sources": [
+        "J. Lorand Matory, Black Atlantic Religion (2005)",
+        "Robert Farris Thompson, Flash of the Spirit (1983)"
+      ]
+    },
+    {
+      "id": "living-method",
+      "ring": "living",
+      "title": "How this brain handles living faiths",
+      "text": "A note on method, placed where a reader of these rings will meet it. The word “myth” has two senses: in scholarship, a sacred narrative that a tradition holds true and foundational; in the street, a falsehood. This brain uses only the first sense. Where a tradition is living — Yoruba practice, Hindu devotion, Shinto, Judaism, Christianity, Islam, the Indigenous traditions of Australia, the Americas, and the Pacific — the brain reports what the tradition teaches and what the historical record shows about its texts, and it does not grade the tradition’s truth-claims, which are not its jurisdiction. Points about living traditions were written to be accurate enough to be read aloud to a practitioner without embarrassment. That, and not politeness, is the standard.",
+      "status": "settled",
+      "sources": []
+    },
+    {
+      "id": "budj-bim-antiquity",
+      "ring": "frontier",
+      "title": "The oldest story still told?",
+      "text": "In the country of the Gunditjmara people, in what is now Victoria, Australia, tradition tells of four giant creator beings who came to the land; one of them crouched and became the volcano Budj Bim, his teeth and blood becoming the lava that spilled across the plain and made the wetlands. In 2020, Erin Matchan and colleagues dated the Budj Bim eruption by argon-argon methods to 36,900 years ago, give or take some 3,100 years — and a stone axe had long ago been found beneath the ash of neighbouring Tower Hill, proving people were there to see such an eruption. If the Gunditjmara tradition preserves a memory of that eruption, it is the oldest story on Earth by an order of magnitude. But the inference cannot be tested directly: a story can attach itself to a striking landscape at any later date, and landscapes like Budj Bim announce their volcanic origin to any observer. The claim is carried here as its owners’ heritage first and as a scientific hypothesis second — plausible, unproven, and not ours to settle.",
+      "status": "open",
+      "sources": [
+        "Erin L. Matchan et al., “Early human occupation of southeastern Australia,” Geology 48 (2020)",
+        "UNESCO, Budj Bim Cultural Landscape (2019)"
+      ]
+    },
+    {
+      "id": "sea-level-memories",
+      "ring": "frontier",
+      "title": "Memories of drowning coasts?",
+      "text": "In 2016, the geographers Patrick Nunn and Nicholas Reid catalogued more than twenty Aboriginal Australian traditions, from all around the continent’s coast, that describe land where the sea now is — islands that were hills, bays that were hunting grounds — and argued that these preserve genuine memories of post-glacial sea-level rise, which would make them at least 7,000 years old. The proposal drew wide attention and serious criticism: that the stories might instead be younger explanations of visibly drowned landscapes, that translation and collection in the colonial period bent the record, and that dating a story by matching its content to a dated event risks circularity — the same move, critics note, that sank earlier enthusiasms. The exchange is unresolved and is one of the liveliest in the study of oral tradition: how long can memory, institutionally maintained, actually hold? The Vedic and griot cases prove millennia are possible. Tens of millennia is the open question.",
+      "status": "contested",
+      "sources": [
+        "Patrick D. Nunn and Nicholas J. Reid, “Aboriginal Memories of Inundation of the Australian Coast,” Australian Geographer 47 (2016)",
+        "Published critiques and replies in Australian Geographer and The Conversation (2016–2019)"
+      ]
+    },
+    {
+      "id": "seven-sisters",
+      "ring": "frontier",
+      "title": "A star cluster, a pursuer, worldwide",
+      "text": "The Pleiades — the little cluster of stars every northern culture knows — carry an oddly specific story in places that should not be able to agree. In Greek myth they are seven sisters, pursued across the sky by the hunter Orion. In many Aboriginal Australian traditions they are likewise a group of sisters (or young women) fleeing a pursuer, sometimes identified with the figure in Orion. Versions with the same skeleton are told in between. And there is a second shared oddity: the stories say seven, though most eyes count six bright stars — Greek myth explains a “lost Pleiad” who faded or hid, and some Australian traditions likewise say one sister is dim or missing. In 2020 the astronomer Ray Norris published a striking hypothesis: that the story is old enough to predate the dispersal of humankind out of Africa, more than 100,000 years — from a time when the seventh star, since drifted, was plainly visible. The hypothesis is published, specific, and doubted by most specialists; it is not refuted, because no one has found the test that would refute it. Filed open, as the extreme case of the rhyme problem.",
+      "status": "open",
+      "sources": [
+        "Ray P. Norris, “The Astronomy of Aboriginal Australia” and Norris & Norris, Emu Dreaming (2009); the 100,000-year hypothesis as published 2020",
+        "Greek tradition: the Pleiades and Orion in Hesiod, Works and Days"
+      ]
+    },
+    {
+      "id": "eleusis-mysteries",
+      "ring": "frontier",
+      "title": "The best-kept secret of antiquity",
+      "text": "For some two thousand years, the Mysteries at Eleusis admitted thousands of initiates — slaves and emperors alike — under a vow of secrecy enforced by Athenian law with the death penalty. Initiates came out, by all ancient testimony, unafraid of death: “happy is he among men on earth who has seen these things,” says the Homeric Hymn to Demeter; Cicero wrote that Athens gave humanity nothing better than the Mysteries, “by which we are civilised.” And the secret held. No initiate’s full account survives; we know the procession, the fasting, the drink of kykeon, the things said, done, and shown in categories — but not what was shown. Modern proposals (a vision, a drama, an ear of grain displayed in silence, even a psychoactive drink — the ergot hypothesis of Wasson, Hofmann, and Ruck, 1978) are conjectures of very different weights, none provable from the surviving evidence. It is the ancient world’s largest open file: a secret kept by hundreds of thousands of people, successfully, forever.",
+      "status": "open",
+      "sources": [
+        "Homeric Hymn to Demeter",
+        "Walter Burkert, Ancient Mystery Cults (1987)",
+        "R. Gordon Wasson, Albert Hofmann, and Carl A. P. Ruck, The Road to Eleusis (1978), for the ergot hypothesis"
+      ]
+    },
+    {
+      "id": "frontier-historicity",
+      "ring": "frontier",
+      "title": "Did any of it happen?",
+      "text": "The oldest theory of myth is that it is history in costume: Euhemerus, about 300 BCE, proposed that the gods were great men of the past, magnified by memory — and got a genre (euhemerism) and a charge of impiety for his trouble. The modern form of the question is case-by-case. Gilgamesh was very likely a real king of Uruk (about 2700 BCE) whose deeds are nonetheless the poem’s, not history’s. Sundiata founded a real empire and did not, so far as evidence runs, bend iron bars as a child. Flood stories may remember real local floods; no single deluge lies behind them all. Troy existed, and a war of some kind was fought there late in the Bronze Age; whether any duel in the Iliad happened is beyond recovery. The frontier is not the question itself but its method: for each figure, the evidence differs, and the honest answers are a spectrum — historical, plausible, unverifiable, impossible — not a verdict on “myth” as a whole.",
+      "status": "open",
+      "sources": [
+        "Euhemerus, Sacred History (fragments, c. 300 BCE)",
+        "Sumerian King List (Gilgamesh’s entry)",
+        "Barry B. Powell, Homer and the Origin of the Greek Alphabet and Troy scholarship summaries"
+      ]
+    },
+    {
+      "id": "frontier-whose-story",
+      "ring": "frontier",
+      "title": "Whose story is it?",
+      "text": "Much of this brain’s material was written down by people outside the traditions — missionaries, colonial officers, conquering priests, curious travellers — and some of it was knowledge its owners did not intend for the world: restricted ceremonies described by ethnographers, sacred objects photographed against prohibition, texts copied from people who could not have consented in any modern sense. The libraries hold it all, and scholarship is now arguing, in earnest, about what follows: Indigenous data sovereignty movements assert that such material is subject to its peoples’ authority; museums face repatriation claims for objects and for recordings; some communities have asked for specific published material to be withdrawn from circulation, and publishers have sometimes agreed. There is no settled rule, and this brain does not pretend one. Its own practice is stated in the living ring: public, published, attributed material only, owners named, restricted knowledge left where it belongs. The argument about the rest continues, and should.",
+      "status": "open",
+      "sources": [
+        "Linda Tuhiwai Smith, Decolonizing Methodologies (1999)",
+        "Global Indigenous Data Alliance, CARE Principles for Indigenous Data Governance (2019)"
+      ]
+    },
+    {
+      "id": "frontier-questions-remain",
+      "ring": "frontier",
+      "title": "The questions remain",
+      "text": "This brain’s last point is its method, stated once more at the frontier where it belongs. The myths of the world are the longest-running record our species keeps — older than writing, in the keeping of every culture on Earth — and the record is not finished: new sacred narratives form, old ones are retold into new media, and the scholarly argument about what any of it means is itself now centuries deep. What this sphere has tried to hold at once: the stories as their traditions tell them, with the tellers named; the texts with their dates and their keepers; the great patterns with their critics standing beside them; and the open questions left open, because the frontier of this subject is not a defect to be patched in a later edition. A reader who finishes knowing which stories are solid, which comparisons are argued, and which questions no one has answered has been given what the study of myth, at its best, gives.",
+      "status": "open",
+      "sources": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "hesiod-chaos",
+      "to": "genesis-two-tellings",
+      "why": "Another tradition put its two beginnings side by side in a single book."
+    },
+    {
+      "from": "hesiod-chaos",
+      "to": "ymir-frost-giant",
+      "why": "The Norse beginning also starts with a gap — an emptiness where fire meets ice."
+    },
+    {
+      "from": "enuma-elish",
+      "to": "purusha-sacrifice",
+      "why": "India’s oldest hymn book also makes the world from a single divided body."
+    },
+    {
+      "from": "enuma-elish",
+      "to": "genesis-two-tellings",
+      "why": "Tiamat’s name and the Hebrew tehom, “the deep,” are often compared — the link is argued, not proven."
+    },
+    {
+      "from": "atum-heliopolis",
+      "to": "ptah-word",
+      "why": "At Memphis, a few miles away, creation was not a birth but an act of speech."
+    },
+    {
+      "from": "atum-heliopolis",
+      "to": "osiris-king-of-dead",
+      "why": "The last generation of the Ennead — Osiris and his family — carries Egypt’s story of death."
+    },
+    {
+      "from": "ptah-word",
+      "to": "atum-heliopolis",
+      "why": "The rival creation of Heliopolis, which the Memphite text quietly demotes to Ptah’s workmanship."
+    },
+    {
+      "from": "ptah-word",
+      "to": "popol-vuh-beginning",
+      "why": "In the Popol Vuh, too, the world is spoken before it is made."
+    },
+    {
+      "from": "purusha-sacrifice",
+      "to": "ymir-frost-giant",
+      "why": "Norse myth makes the same move with a frost giant — the resemblance is a famous open question."
+    },
+    {
+      "from": "purusha-sacrifice",
+      "to": "pangu-giant",
+      "why": "China’s cosmic giant arrives in writing far later, and the comparison has been argued for a century."
+    },
+    {
+      "from": "purusha-sacrifice",
+      "to": "body-becomes-world",
+      "why": "The pattern itself, and what scholars do and do not claim about it."
+    },
+    {
+      "from": "nasadiya-doubt",
+      "to": "purusha-sacrifice",
+      "why": "The same book answers creation with total confidence — and files the two hymns a few pages apart."
+    },
+    {
+      "from": "nasadiya-doubt",
+      "to": "frontier-questions-remain",
+      "why": "The hymn’s open ending is this brain’s method, three thousand years early."
+    },
+    {
+      "from": "pangu-giant",
+      "to": "nuwa-sky-repair",
+      "why": "Nuwa is older in the record than the giant who precedes her in the story."
+    },
+    {
+      "from": "pangu-giant",
+      "to": "body-becomes-world",
+      "why": "Pangu’s body becomes the world, like Purusha’s and Ymir’s — contact, inheritance, or coincidence?"
+    },
+    {
+      "from": "nuwa-sky-repair",
+      "to": "pangu-giant",
+      "why": "Story order puts Pangu first; the written record reverses them."
+    },
+    {
+      "from": "nuwa-sky-repair",
+      "to": "yu-the-great",
+      "why": "Nuwa stops the flood by repair; Yu will master a later one by labour."
+    },
+    {
+      "from": "ymir-frost-giant",
+      "to": "purusha-sacrifice",
+      "why": "The same body-to-world pattern, at the other end of Eurasia."
+    },
+    {
+      "from": "ymir-frost-giant",
+      "to": "keepers-eddas",
+      "why": "Norse myth reaches us through one Christian Icelander’s handbook — the keeping is part of the story."
+    },
+    {
+      "from": "genesis-two-tellings",
+      "to": "enuma-elish",
+      "why": "The Babylonian creation against which Genesis is so often — and so cautiously — compared."
+    },
+    {
+      "from": "genesis-two-tellings",
+      "to": "popol-vuh-beginning",
+      "why": "Another book that lets its makers deliberate before they create."
+    },
+    {
+      "from": "popol-vuh-beginning",
+      "to": "popol-vuh-flood",
+      "why": "The wooden people’s end — a flood, and a revolt of their own kitchens."
+    },
+    {
+      "from": "popol-vuh-beginning",
+      "to": "keepers-popol-vuh",
+      "why": "The book survives through a single copy of a lost original — its keeping is a near thing."
+    },
+    {
+      "from": "popol-vuh-beginning",
+      "to": "hero-twins",
+      "why": "The book’s second great movement: two boys against the lords of death."
+    },
+    {
+      "from": "oduduwa-chain",
+      "to": "keepers-african-record",
+      "why": "How African traditions reached paper — often through African scholars writing in the colonial age."
+    },
+    {
+      "from": "oduduwa-chain",
+      "to": "living-yoruba",
+      "why": "The tradition is not a relic: it is practised today on three continents."
+    },
+    {
+      "from": "nanahuatzin-fire",
+      "to": "five-suns",
+      "why": "The four worlds that ended before this one, and how the fifth will end."
+    },
+    {
+      "from": "nanahuatzin-fire",
+      "to": "mictlan-road",
+      "why": "Where the ordinary Aztec dead went — a journey, not a judgment."
+    },
+    {
+      "from": "rangi-papa",
+      "to": "maui-demigod",
+      "why": "Generations later comes Maui, who treats the whole created order as negotiable."
+    },
+    {
+      "from": "rangi-papa",
+      "to": "living-maori",
+      "why": "These narratives are taonga — treasures held by iwi — and who may tell them is part of their law."
+    },
+    {
+      "from": "kumulipo-chant",
+      "to": "rangi-papa",
+      "why": "Across Polynesia, creation is genealogy — the Maori parents and the Hawaiian night tell one family of ideas."
+    },
+    {
+      "from": "kumulipo-chant",
+      "to": "frontier-questions-remain",
+      "why": "The chant’s certainty about order, against the Rigveda’s doubt — both are in this brain, unreconciled."
+    },
+    {
+      "from": "tjukurpa-dreaming",
+      "to": "budj-bim-antiquity",
+      "why": "One Gunditjmara tradition may be the oldest story still told anywhere — the claim and its limits."
+    },
+    {
+      "from": "tjukurpa-dreaming",
+      "to": "living-dreaming-law",
+      "why": "For its owners, this is law and title to land, not literature."
+    },
+    {
+      "from": "atrahasis-noise",
+      "to": "utnapishtim-flood",
+      "why": "The Gilgamesh epic takes this story up and makes its survivor immortal."
+    },
+    {
+      "from": "atrahasis-noise",
+      "to": "ziusudra-oldest",
+      "why": "Behind Atrahasis stands an older, broken Sumerian tablet."
+    },
+    {
+      "from": "utnapishtim-flood",
+      "to": "gilgamesh-quest",
+      "why": "Why Gilgamesh came: the survivor is the answer to his question about death."
+    },
+    {
+      "from": "utnapishtim-flood",
+      "to": "smith-tablet-1872",
+      "why": "How this tablet, lost for two thousand years, made headlines in a London lecture hall."
+    },
+    {
+      "from": "ziusudra-oldest",
+      "to": "atrahasis-noise",
+      "why": "The Akkadian epic that expands the Sumerian survivor’s story."
+    },
+    {
+      "from": "ziusudra-oldest",
+      "to": "flood-universal",
+      "why": "What the Mesopotamian cluster does — and does not — prove about floods everywhere."
+    },
+    {
+      "from": "smith-tablet-1872",
+      "to": "utnapishtim-flood",
+      "why": "The tablet Smith read — Utnapishtim’s own account."
+    },
+    {
+      "from": "smith-tablet-1872",
+      "to": "keepers-clay",
+      "why": "The library the tablet came from, and the fire that preserved it."
+    },
+    {
+      "from": "noah-genesis",
+      "to": "atrahasis-noise",
+      "why": "The older telling, where the flood answers noise rather than wickedness."
+    },
+    {
+      "from": "noah-genesis",
+      "to": "deucalion-stones",
+      "why": "The Greek flood, with its own way of remaking humankind."
+    },
+    {
+      "from": "deucalion-stones",
+      "to": "noah-genesis",
+      "why": "Two traditions, two repopulations: by covenant in one, by stones in the other."
+    },
+    {
+      "from": "deucalion-stones",
+      "to": "prometheus-fire",
+      "why": "The father who warned Deucalion is the same thief who stole fire."
+    },
+    {
+      "from": "manu-fish",
+      "to": "flood-universal",
+      "why": "An independent flood — or a travelling one? The Manu story is a key exhibit in the argument."
+    },
+    {
+      "from": "manu-fish",
+      "to": "kali-yuga-cycles",
+      "why": "In the Indian frame, floods are also punctuation marks in the turning of ages."
+    },
+    {
+      "from": "yu-the-great",
+      "to": "nuwa-sky-repair",
+      "why": "The earlier flood, answered by a goddess’s repair of the sky itself."
+    },
+    {
+      "from": "yu-the-great",
+      "to": "flood-universal",
+      "why": "China’s drainage story is a standard counterexample to the “universal ark” claim."
+    },
+    {
+      "from": "popol-vuh-flood",
+      "to": "popol-vuh-beginning",
+      "why": "The wooden people were the makers’ third attempt."
+    },
+    {
+      "from": "popol-vuh-flood",
+      "to": "flood-universal",
+      "why": "A flood with no ark and no survivor-family — the pattern stretched to its limit."
+    },
+    {
+      "from": "flood-universal",
+      "to": "ziusudra-oldest",
+      "why": "The oldest written flood — a fact about writing as much as about water."
+    },
+    {
+      "from": "flood-universal",
+      "to": "parallelomania-warning",
+      "why": "The discipline’s own warning against over-reading parallels applies here first."
+    },
+    {
+      "from": "eshu-crossroads",
+      "to": "anansi-stories",
+      "why": "Another West African figure carried across the Atlantic — smaller, spidery, and always hungry."
+    },
+    {
+      "from": "eshu-crossroads",
+      "to": "living-yoruba",
+      "why": "Esu is honoured in living practice today, in Nigeria and across the diaspora."
+    },
+    {
+      "from": "anansi-stories",
+      "to": "brer-rabbit",
+      "why": "Anansi’s American cousin — with an argument about parentage attached."
+    },
+    {
+      "from": "anansi-stories",
+      "to": "diaspora-keeping",
+      "why": "How enslaved peoples kept their story-figures alive under new names."
+    },
+    {
+      "from": "coyote-figure",
+      "to": "raven-light",
+      "why": "On the Northwest Coast, the trickster’s great theft is the light itself."
+    },
+    {
+      "from": "coyote-figure",
+      "to": "trickster-category",
+      "why": "Whether “trickster” is even one thing — the scholars argue about the label itself."
+    },
+    {
+      "from": "raven-light",
+      "to": "coyote-figure",
+      "why": "The interior’s trickster — same continent, different country, different character."
+    },
+    {
+      "from": "raven-light",
+      "to": "prometheus-fire",
+      "why": "Fire, like light, is something the trickster steals for a world that lacks it."
+    },
+    {
+      "from": "loki-bound",
+      "to": "baldr-death",
+      "why": "The death Loki arranged — and the god who does not come back, until the world does."
+    },
+    {
+      "from": "loki-bound",
+      "to": "ragnarok-twilight",
+      "why": "The binding holds only until the end of the world."
+    },
+    {
+      "from": "hermes-cattle",
+      "to": "eshu-crossroads",
+      "why": "Another messenger-god who must be dealt with first — and cannot be trusted to behave."
+    },
+    {
+      "from": "hermes-cattle",
+      "to": "trickster-category",
+      "why": "Hermes is one of the exhibits in the long argument over the trickster type."
+    },
+    {
+      "from": "prometheus-fire",
+      "to": "deucalion-stones",
+      "why": "Prometheus’s other gift to humankind was a warning — to his son, before the flood."
+    },
+    {
+      "from": "prometheus-fire",
+      "to": "raven-light",
+      "why": "Light stolen from a hoarding chief; fire stolen from a withholding god — the pattern and its local meanings."
+    },
+    {
+      "from": "sun-wukong",
+      "to": "hermes-cattle",
+      "why": "Two tricksters who steal from heaven’s management and end up on its staff."
+    },
+    {
+      "from": "sun-wukong",
+      "to": "trickster-category",
+      "why": "Radin, Jung, and Hyde all claim the trickster; Wukong is a test case."
+    },
+    {
+      "from": "maui-demigod",
+      "to": "rangi-papa",
+      "why": "Maui works in the world Tane opened — and treats all of it as negotiable."
+    },
+    {
+      "from": "maui-demigod",
+      "to": "budj-bim-antiquity",
+      "why": "Another tradition carried in memory across deep time — with the same questions about how memory is dated."
+    },
+    {
+      "from": "brer-rabbit",
+      "to": "anansi-stories",
+      "why": "The Atlantic crossing’s other survivor — the spider became a rabbit, or the hare crossed too."
+    },
+    {
+      "from": "brer-rabbit",
+      "to": "keepers-african-record",
+      "why": "Who held the pen matters: Harris’s case is the American version of a worldwide question."
+    },
+    {
+      "from": "kitsune-shapeshifter",
+      "to": "loki-bound",
+      "why": "Shapeshifting as the trickster’s grammar — Loki’s mare and the fox’s wife are sentences in it."
+    },
+    {
+      "from": "kitsune-shapeshifter",
+      "to": "living-shinto",
+      "why": "Inari’s foxes still stand at shrines where people pray today."
+    },
+    {
+      "from": "trickster-category",
+      "to": "coyote-figure",
+      "why": "The figure at the centre of Radin’s book — and of the argument about his book."
+    },
+    {
+      "from": "trickster-category",
+      "to": "patterns-why-rhyme",
+      "why": "The trickster debate is one front in the larger war over why stories resemble each other."
+    },
+    {
+      "from": "gilgamesh-quest",
+      "to": "utnapishtim-flood",
+      "why": "The destination of the quest: the one man who never died."
+    },
+    {
+      "from": "gilgamesh-quest",
+      "to": "frontier-historicity",
+      "why": "How much of a hero is a person? The question starts here."
+    },
+    {
+      "from": "odysseus-home",
+      "to": "katabasis-descent",
+      "why": "Book 11 is the great descent: Odysseus sails to the edge of the world to interview the dead."
+    },
+    {
+      "from": "odysseus-home",
+      "to": "campbell-monomyth",
+      "why": "The Odyssey is one of the monomyth’s favourite exhibits — and one of its problems."
+    },
+    {
+      "from": "rama-exile",
+      "to": "sundiata-griot",
+      "why": "Another epic that lives by being retold — carried by a hereditary guild of rememberers."
+    },
+    {
+      "from": "rama-exile",
+      "to": "living-hindu",
+      "why": "The Ramayana is not a finished book but a continuing event."
+    },
+    {
+      "from": "hero-twins",
+      "to": "xibalba-place",
+      "why": "The underworld the Twins beat at its own game."
+    },
+    {
+      "from": "hero-twins",
+      "to": "keepers-popol-vuh",
+      "why": "A story attested in paint by 100 BCE, surviving in writing by a single colonial-era copy."
+    },
+    {
+      "from": "aeneas-refugee",
+      "to": "katabasis-descent",
+      "why": "Aeneas’s descent, Book 6, is the ancient world’s most influential tour of the dead."
+    },
+    {
+      "from": "aeneas-refugee",
+      "to": "odysseus-home",
+      "why": "Virgil’s hero is Odysseus inverted: sailing away from home toward a destiny, not back toward a wife."
+    },
+    {
+      "from": "sundiata-griot",
+      "to": "keepers-griots",
+      "why": "The institution behind the epic: memory as a hereditary profession."
+    },
+    {
+      "from": "sundiata-griot",
+      "to": "frontier-historicity",
+      "why": "A historical founder inside a miraculous childhood — the standard case for case-by-case judgment."
+    },
+    {
+      "from": "beowulf-monsters",
+      "to": "keepers-eddas",
+      "why": "Beowulf and the Eddas share a transmission pattern: pagan material kept by Christian hands."
+    },
+    {
+      "from": "beowulf-monsters",
+      "to": "heracles-labours",
+      "why": "Another hero whose last fight is the price of the first ones."
+    },
+    {
+      "from": "heracles-labours",
+      "to": "katabasis-descent",
+      "why": "The last labour is a descent: the hero goes down and comes back with the hound."
+    },
+    {
+      "from": "heracles-labours",
+      "to": "cu-chulainn",
+      "why": "Ireland’s hero is Heracles’ northern cousin in strength — and in the cost of it."
+    },
+    {
+      "from": "cu-chulainn",
+      "to": "beowulf-monsters",
+      "why": "Two northern heroes, preserved in monastic scriptoria, defined by the fights that use them up."
+    },
+    {
+      "from": "cu-chulainn",
+      "to": "heroines-road",
+      "why": "The Tain’s war is launched by a woman — Medb — whose role the hero-template rarely knows how to file."
+    },
+    {
+      "from": "heroines-road",
+      "to": "campbell-monomyth",
+      "why": "The template these stories strain against — and what its critics say about the strain."
+    },
+    {
+      "from": "heroines-road",
+      "to": "odysseus-home",
+      "why": "Penelope’s weaving and unweaving is a heroism of delay the Odyssey itself honours."
+    },
+    {
+      "from": "inanna-descent",
+      "to": "dumuzi-half-year",
+      "why": "The substitute, and the sister who halves his sentence."
+    },
+    {
+      "from": "inanna-descent",
+      "to": "kur-no-return",
+      "why": "The realm Inanna visits — and what the Mesopotamian dead could expect there."
+    },
+    {
+      "from": "kur-no-return",
+      "to": "sheol-hades",
+      "why": "Two neighbouring shadowlands with the same grey weather — and different futures."
+    },
+    {
+      "from": "kur-no-return",
+      "to": "ancestors-present",
+      "why": "The answer other traditions give to the dust: the dead stay involved."
+    },
+    {
+      "from": "osiris-king-of-dead",
+      "to": "dying-rising-debate",
+      "why": "Osiris is exhibit one in the dying-and-rising-gods dispute — and both sides cite him."
+    },
+    {
+      "from": "osiris-king-of-dead",
+      "to": "atum-heliopolis",
+      "why": "Osiris is the fourth generation of the Heliopolitan family — creation and death in one genealogy."
+    },
+    {
+      "from": "sheol-hades",
+      "to": "kur-no-return",
+      "why": "The older neighbour whose gloom Sheol and Hades both resemble."
+    },
+    {
+      "from": "sheol-hades",
+      "to": "eleusis-mysteries",
+      "why": "The Greek promise that initiation could change one’s portion below."
+    },
+    {
+      "from": "orpheus-look-back",
+      "to": "katabasis-descent",
+      "why": "Orpheus is the type case of the descent that almost works."
+    },
+    {
+      "from": "orpheus-look-back",
+      "to": "izanagi-yomi",
+      "why": "Japan’s descent for a dead wife — the husband who looks, and what he sees."
+    },
+    {
+      "from": "izanagi-yomi",
+      "to": "orpheus-look-back",
+      "why": "Two husbands, two prohibitions, two looks — the difference is what each man does next."
+    },
+    {
+      "from": "izanagi-yomi",
+      "to": "keepers-kojiki",
+      "why": "The Kojiki itself is a keeping: a memorised recitation written down to save it."
+    },
+    {
+      "from": "mictlan-road",
+      "to": "nanahuatzin-fire",
+      "why": "The sun those dead do not join — unless their death was of the kinds that go to it."
+    },
+    {
+      "from": "mictlan-road",
+      "to": "xibalba-place",
+      "why": "The other great Mesoamerican underworld — a court of diseases, two countries away."
+    },
+    {
+      "from": "diyu-courts",
+      "to": "sheol-hades",
+      "why": "The opposite trajectory: gloom differentiating into judgment, here by paperwork."
+    },
+    {
+      "from": "diyu-courts",
+      "to": "ancestors-present",
+      "why": "And yet the Chinese dead are also at the family table — the courts and the altar coexist."
+    },
+    {
+      "from": "xibalba-place",
+      "to": "hero-twins",
+      "why": "The boys who beat Xibalba at its own games."
+    },
+    {
+      "from": "xibalba-place",
+      "to": "mictlan-road",
+      "why": "Two Mesoamerican underworlds: one a court of tricks, one a road of endurance."
+    },
+    {
+      "from": "hel-and-baldr",
+      "to": "baldr-death",
+      "why": "How Baldr died, and why the weeping test failed by one."
+    },
+    {
+      "from": "hel-and-baldr",
+      "to": "valhalla-chosen",
+      "why": "The other Norse destination — for the deaths Hel does not get."
+    },
+    {
+      "from": "valhalla-chosen",
+      "to": "hel-and-baldr",
+      "why": "Death by sickness goes to Hel; death by the sword goes to the halls — the manner of death decides."
+    },
+    {
+      "from": "valhalla-chosen",
+      "to": "ragnarok-twilight",
+      "why": "The army in Valhalla exists for one morning: the last one."
+    },
+    {
+      "from": "persephone-seeds",
+      "to": "eleusis-mysteries",
+      "why": "The Mysteries themselves — the best-kept secret of antiquity, still open."
+    },
+    {
+      "from": "persephone-seeds",
+      "to": "dumuzi-half-year",
+      "why": "Another year divided between the worlds — by exchange rather than by seed."
+    },
+    {
+      "from": "katabasis-descent",
+      "to": "orpheus-look-back",
+      "why": "The rescue that failed by a head’s turn."
+    },
+    {
+      "from": "katabasis-descent",
+      "to": "inanna-descent",
+      "why": "The oldest descent on record — and the price of coming back."
+    },
+    {
+      "from": "ancestors-present",
+      "to": "kur-no-return",
+      "why": "The contrast: a tradition where the dead fade to dust-eaters without the living’s care."
+    },
+    {
+      "from": "ancestors-present",
+      "to": "diaspora-keeping",
+      "why": "Ancestors crossed the Atlantic too — under guard, and under other names."
+    },
+    {
+      "from": "baal-cycle",
+      "to": "dying-rising-debate",
+      "why": "Baal is Mettinger’s strongest exhibit against the sceptics."
+    },
+    {
+      "from": "baal-cycle",
+      "to": "inanna-descent",
+      "why": "Anat’s treatment of Death answers Inanna’s fate: the underworld can be raided."
+    },
+    {
+      "from": "dumuzi-half-year",
+      "to": "inanna-descent",
+      "why": "How Dumuzi came to be owed to the underworld in the first place."
+    },
+    {
+      "from": "dumuzi-half-year",
+      "to": "persephone-seeds",
+      "why": "The Greek year is likewise divided — but by a meal, not a bargain."
+    },
+    {
+      "from": "adonis-attis-late",
+      "to": "dying-rising-debate",
+      "why": "These two cases are the load-bearing wall of Smith’s demolition."
+    },
+    {
+      "from": "adonis-attis-late",
+      "to": "frazer-golden-bough",
+      "why": "The book that enrolled Adonis and Attis in the pattern without the late-date warning."
+    },
+    {
+      "from": "baldr-death",
+      "to": "hel-and-baldr",
+      "why": "The failed embassy to Hel, and the one refusal that decided it."
+    },
+    {
+      "from": "baldr-death",
+      "to": "ragnarok-twilight",
+      "why": "The end Baldr outlasts — and the green world he returns to."
+    },
+    {
+      "from": "frazer-golden-bough",
+      "to": "smith-demolition",
+      "why": "The 1987 article that took Frazer’s central category apart, case by case."
+    },
+    {
+      "from": "frazer-golden-bough",
+      "to": "parallelomania-warning",
+      "why": "Frazer’s method is the large-scale version of the vice Sandmel named."
+    },
+    {
+      "from": "smith-demolition",
+      "to": "mettinger-answer",
+      "why": "The measured reply: the class fails, but a few cases survive the audit."
+    },
+    {
+      "from": "smith-demolition",
+      "to": "osiris-king-of-dead",
+      "why": "Smith’s first exhibit — read the Egyptian point and judge his reading."
+    },
+    {
+      "from": "mettinger-answer",
+      "to": "baal-cycle",
+      "why": "The strongest surviving case, in the tablets themselves."
+    },
+    {
+      "from": "mettinger-answer",
+      "to": "resurrection-comparison",
+      "why": "The comparison everyone asks about, and what the scholars actually concluded."
+    },
+    {
+      "from": "resurrection-comparison",
+      "to": "smith-demolition",
+      "why": "Why the category cannot be used as a shortcut in either direction."
+    },
+    {
+      "from": "resurrection-comparison",
+      "to": "daniel-waking",
+      "why": "The actual frame of the earliest resurrection hope: Daniel, not the vegetation gods."
+    },
+    {
+      "from": "dying-rising-debate",
+      "to": "patterns-why-rhyme",
+      "why": "The general form of the question: why do the stories resemble each other at all?"
+    },
+    {
+      "from": "dying-rising-debate",
+      "to": "baal-cycle",
+      "why": "Begin the case-by-case work here, with the strongest text."
+    },
+    {
+      "from": "ragnarok-twilight",
+      "to": "baldr-death",
+      "why": "The god whose return is scheduled for after the end."
+    },
+    {
+      "from": "ragnarok-twilight",
+      "to": "valhalla-chosen",
+      "why": "The army Odin has been mustering for this one morning."
+    },
+    {
+      "from": "five-suns",
+      "to": "nanahuatzin-fire",
+      "why": "How the fifth sun was kindled — by the god no one expected."
+    },
+    {
+      "from": "five-suns",
+      "to": "maya-calendar-hoax",
+      "why": "The other Mesoamerican “end date” — the one the Maya never set."
+    },
+    {
+      "from": "kali-yuga-cycles",
+      "to": "frashokereti-renovation",
+      "why": "The other great ancient eschatology — and this one ends evil for good."
+    },
+    {
+      "from": "kali-yuga-cycles",
+      "to": "wheel-or-arrow",
+      "why": "The textbook contrast between cyclical and linear time, and why it is too simple."
+    },
+    {
+      "from": "frashokereti-renovation",
+      "to": "daniel-waking",
+      "why": "Judaism’s resurrection hope arises in the centuries of Persian rule — the contact is historical fact, its weight debated."
+    },
+    {
+      "from": "frashokereti-renovation",
+      "to": "qiyama-hour",
+      "why": "The third heir of the pattern: Islam’s Hour, with its own signs and sequence."
+    },
+    {
+      "from": "daniel-waking",
+      "to": "sheol-hades",
+      "why": "What Daniel’s promise broke with: the grey equality of Sheol."
+    },
+    {
+      "from": "daniel-waking",
+      "to": "frashokereti-renovation",
+      "why": "The Persian doctrine that shares Daniel’s shape — and the argument about influence."
+    },
+    {
+      "from": "qiyama-hour",
+      "to": "revelation-unveiling",
+      "why": "The Christian apocalypse — Islam’s account names its author a prophet, not the end’s villain."
+    },
+    {
+      "from": "qiyama-hour",
+      "to": "frashokereti-renovation",
+      "why": "The oldest full form of the pattern all three inherit."
+    },
+    {
+      "from": "revelation-unveiling",
+      "to": "daniel-waking",
+      "why": "Revelation’s parent text and the genre’s Jewish root."
+    },
+    {
+      "from": "revelation-unveiling",
+      "to": "ghost-dance",
+      "why": "What happens when an apocalypse is preached to a people being destroyed in the present tense."
+    },
+    {
+      "from": "maya-calendar-hoax",
+      "to": "five-suns",
+      "why": "Mesoamerica’s real eschatology — Aztec, dated, and a maintenance schedule, not a countdown."
+    },
+    {
+      "from": "maya-calendar-hoax",
+      "to": "frontier-questions-remain",
+      "why": "The frontier includes the myths we are making now, about the myths we inherited."
+    },
+    {
+      "from": "ghost-dance",
+      "to": "revelation-unveiling",
+      "why": "Another unveiling preached under empire — the difference is who held the guns."
+    },
+    {
+      "from": "ghost-dance",
+      "to": "living-dreaming-law",
+      "why": "Native traditions persist after Wounded Knee, under their own law — the story does not end there."
+    },
+    {
+      "from": "wheel-or-arrow",
+      "to": "kali-yuga-cycles",
+      "why": "The wheel at its most developed."
+    },
+    {
+      "from": "wheel-or-arrow",
+      "to": "ragnarok-twilight",
+      "why": "The arrow that lands in a garden — Norse time refuses the filing system."
+    },
+    {
+      "from": "campbell-monomyth",
+      "to": "propp-functions",
+      "why": "The other great pattern-book — narrower, checkable, and content to stay that way."
+    },
+    {
+      "from": "campbell-monomyth",
+      "to": "heroines-road",
+      "why": "The stories the template cannot see are the cleanest test of it."
+    },
+    {
+      "from": "propp-functions",
+      "to": "campbell-monomyth",
+      "why": "Two pattern theories, opposite methods: one from a corpus, one from everywhere."
+    },
+    {
+      "from": "propp-functions",
+      "to": "motif-index",
+      "why": "The third instrument of the comparativists: not a theory at all, but a catalogue."
+    },
+    {
+      "from": "levi-strauss-structure",
+      "to": "malinowski-charter",
+      "why": "The rival account from the field: myth as a working charter, not a logic machine."
+    },
+    {
+      "from": "levi-strauss-structure",
+      "to": "body-becomes-world",
+      "why": "A structuralist playground — one image, three continents, and no agreed explanation."
+    },
+    {
+      "from": "jung-archetypes",
+      "to": "campbell-monomyth",
+      "why": "Campbell is Jung’s most effective populariser — the monomyth is archetype theory in narrative dress."
+    },
+    {
+      "from": "jung-archetypes",
+      "to": "patterns-why-rhyme",
+      "why": "The question Jung answered too quickly: why do the stories rhyme?"
+    },
+    {
+      "from": "eliade-eternal-return",
+      "to": "wheel-or-arrow",
+      "why": "Eliade is the scholarly source of the cyclical-versus-linear contrast — read the contrast with him in view."
+    },
+    {
+      "from": "eliade-eternal-return",
+      "to": "keepers-kojiki",
+      "why": "A text Eliade’s frame fits beautifully: a creation re-founded by recitation."
+    },
+    {
+      "from": "malinowski-charter",
+      "to": "levi-strauss-structure",
+      "why": "Charter versus machine: the field’s two great answers to “what is a myth for?”"
+    },
+    {
+      "from": "malinowski-charter",
+      "to": "living-dreaming-law",
+      "why": "Malinowski’s question, answered by law courts: the Dreaming as title deed."
+    },
+    {
+      "from": "motif-index",
+      "to": "parallelomania-warning",
+      "why": "The catalogue is the cure for the disease Sandmel named."
+    },
+    {
+      "from": "motif-index",
+      "to": "propp-functions",
+      "why": "Propp’s hundred tales and Thompson’s world index: the discipline’s ballast."
+    },
+    {
+      "from": "parallelomania-warning",
+      "to": "flood-universal",
+      "why": "Sandmel’s rule applied to the most parallel-hunted subject of all."
+    },
+    {
+      "from": "parallelomania-warning",
+      "to": "smith-demolition",
+      "why": "The rule enforced, at book length, on Frazer’s central category."
+    },
+    {
+      "from": "body-becomes-world",
+      "to": "purusha-sacrifice",
+      "why": "The oldest of the three attestations."
+    },
+    {
+      "from": "body-becomes-world",
+      "to": "pangu-giant",
+      "why": "The latest — and the one whose lateness drives the argument."
+    },
+    {
+      "from": "body-becomes-world",
+      "to": "ymir-frost-giant",
+      "why": "The northern instance, from the Indo-European family’s other edge."
+    },
+    {
+      "from": "patterns-why-rhyme",
+      "to": "trickster-category",
+      "why": "The same argument, fought over one figure."
+    },
+    {
+      "from": "patterns-why-rhyme",
+      "to": "seven-sisters",
+      "why": "The extreme test case: a resemblance some date to before the human dispersal."
+    },
+    {
+      "from": "keepers-clay",
+      "to": "smith-tablet-1872",
+      "why": "The baked library’s most famous reader."
+    },
+    {
+      "from": "keepers-clay",
+      "to": "keepers-codices-burned",
+      "why": "The counter-case: the library that was deliberately burned."
+    },
+    {
+      "from": "keepers-vedic-oral",
+      "to": "keepers-griots",
+      "why": "The other great professional memory: West Africa’s hereditary rememberers."
+    },
+    {
+      "from": "keepers-vedic-oral",
+      "to": "nasadiya-doubt",
+      "why": "One of the hymns memory carried, letter-perfect, for three thousand years."
+    },
+    {
+      "from": "keepers-eddas",
+      "to": "ymir-frost-giant",
+      "why": "The creation Snorri teaches first — through his handbook’s frame."
+    },
+    {
+      "from": "keepers-eddas",
+      "to": "beowulf-monsters",
+      "why": "The same pattern in England: pagan heroes, monastic copyists."
+    },
+    {
+      "from": "keepers-kojiki",
+      "to": "izanagi-yomi",
+      "why": "The Kojiki’s most famous descent — preserved by that imperial act of memory."
+    },
+    {
+      "from": "keepers-kojiki",
+      "to": "keepers-vedic-oral",
+      "why": "Two civilisations, one solution: a trained memory, written down just in time."
+    },
+    {
+      "from": "keepers-popol-vuh",
+      "to": "popol-vuh-beginning",
+      "why": "The book itself — what the single copy preserved."
+    },
+    {
+      "from": "keepers-popol-vuh",
+      "to": "keepers-codices-burned",
+      "why": "What the same colonial century destroyed: the painted books."
+    },
+    {
+      "from": "keepers-codices-burned",
+      "to": "keepers-popol-vuh",
+      "why": "The one highland book that slipped through — by being copied, quietly, in a parish house."
+    },
+    {
+      "from": "keepers-codices-burned",
+      "to": "frontier-whose-story",
+      "why": "Who owns what survived, and who may publish what was taken — the live argument."
+    },
+    {
+      "from": "keepers-griots",
+      "to": "sundiata-griot",
+      "why": "The epic the griots carry — and its printed snapshot."
+    },
+    {
+      "from": "keepers-griots",
+      "to": "keepers-vedic-oral",
+      "why": "Memory as profession on two continents: the comparison honours both."
+    },
+    {
+      "from": "keepers-african-record",
+      "to": "eshu-crossroads",
+      "why": "The mistranslation that vigilance catches: Esu is not the devil."
+    },
+    {
+      "from": "keepers-african-record",
+      "to": "oduduwa-chain",
+      "why": "A story that reached paper through Johnson’s generation of writers."
+    },
+    {
+      "from": "keepers-kalevala",
+      "to": "keepers-eddas",
+      "why": "Snorri’s shaping hand and Lonnrot’s: the two great editor-mediators of the North."
+    },
+    {
+      "from": "keepers-kalevala",
+      "to": "frontier-historicity",
+      "why": "Where “assembled” shades into “invented” — the boundary case that tests the categories."
+    },
+    {
+      "from": "keepers-rosetta",
+      "to": "atum-heliopolis",
+      "why": "The creation the decipherment gave back — carved in pyramids, unread for two millennia."
+    },
+    {
+      "from": "keepers-rosetta",
+      "to": "keepers-clay",
+      "why": "Cuneiform’s parallel story: the other script the nineteenth century reopened."
+    },
+    {
+      "from": "living-yoruba",
+      "to": "eshu-crossroads",
+      "why": "The messenger who must be greeted first — in practice, this week, not in a text."
+    },
+    {
+      "from": "living-yoruba",
+      "to": "diaspora-keeping",
+      "why": "How the tradition crossed: under pressure, under other names, intact."
+    },
+    {
+      "from": "living-hindu",
+      "to": "rama-exile",
+      "why": "The epic that the retellings carry."
+    },
+    {
+      "from": "living-hindu",
+      "to": "kali-yuga-cycles",
+      "why": "The age the tradition says we are living in now."
+    },
+    {
+      "from": "living-shinto",
+      "to": "kitsune-shapeshifter",
+      "why": "The kami’s world includes the fox: messenger, trickster, and shrine guardian at once."
+    },
+    {
+      "from": "living-shinto",
+      "to": "keepers-kojiki",
+      "why": "The book behind the festivals — and the state that later used it."
+    },
+    {
+      "from": "living-maori",
+      "to": "rangi-papa",
+      "why": "The separation of the parents — told here in its long-published form."
+    },
+    {
+      "from": "living-maori",
+      "to": "frontier-whose-story",
+      "why": "The general question, of which the Maori settlement is the working model."
+    },
+    {
+      "from": "living-dreaming-law",
+      "to": "tjukurpa-dreaming",
+      "why": "What “the Dreaming” names, and why the English word strains."
+    },
+    {
+      "from": "living-dreaming-law",
+      "to": "budj-bim-antiquity",
+      "why": "The Gunditjmara tradition and the volcano: heritage first, hypothesis second."
+    },
+    {
+      "from": "diaspora-keeping",
+      "to": "anansi-stories",
+      "why": "The spider’s crossing — the best-documented case."
+    },
+    {
+      "from": "diaspora-keeping",
+      "to": "living-yoruba",
+      "why": "The faith that crossed, and where it is practised now."
+    },
+    {
+      "from": "living-method",
+      "to": "living-yoruba",
+      "why": "The standard applied, first case."
+    },
+    {
+      "from": "living-method",
+      "to": "frontier-whose-story",
+      "why": "The boundary question the method cannot settle by itself."
+    },
+    {
+      "from": "budj-bim-antiquity",
+      "to": "sea-level-memories",
+      "why": "The sister claim — memories of drowned coastlines — and its methodological critics."
+    },
+    {
+      "from": "budj-bim-antiquity",
+      "to": "living-dreaming-law",
+      "why": "Whose heritage this is, and what that means for how it may be used."
+    },
+    {
+      "from": "sea-level-memories",
+      "to": "budj-bim-antiquity",
+      "why": "The volcanic case of the same claim — older, and resting on one landscape."
+    },
+    {
+      "from": "sea-level-memories",
+      "to": "keepers-vedic-oral",
+      "why": "The proven floor of oral memory: three thousand years, letter-perfect."
+    },
+    {
+      "from": "seven-sisters",
+      "to": "patterns-why-rhyme",
+      "why": "The general question this case stretches to breaking point."
+    },
+    {
+      "from": "seven-sisters",
+      "to": "frontier-questions-remain",
+      "why": "What the frontier is for: claims this specific, held this carefully."
+    },
+    {
+      "from": "eleusis-mysteries",
+      "to": "persephone-seeds",
+      "why": "The myth the Mysteries enacted — the public story around the secret core."
+    },
+    {
+      "from": "eleusis-mysteries",
+      "to": "frontier-whose-story",
+      "why": "A secret kept by consent — the opposite pole from knowledge taken without it."
+    },
+    {
+      "from": "frontier-historicity",
+      "to": "gilgamesh-quest",
+      "why": "The strongest historical kernel in the oldest epic."
+    },
+    {
+      "from": "frontier-historicity",
+      "to": "keepers-kalevala",
+      "why": "The boundary case: old materials, new architecture — neither history nor forgery."
+    },
+    {
+      "from": "frontier-whose-story",
+      "to": "keepers-codices-burned",
+      "why": "The extreme historical case: the books were not borrowed but burned."
+    },
+    {
+      "from": "frontier-whose-story",
+      "to": "living-maori",
+      "why": "The working model: ownership and protocol as part of the story’s law."
+    },
+    {
+      "from": "frontier-questions-remain",
+      "to": "nasadiya-doubt",
+      "why": "The oldest voice in the brain ends its creation hymn the same way: perhaps it knows, or perhaps it does not."
+    },
+    {
+      "from": "frontier-questions-remain",
+      "to": "motif-index",
+      "why": "And the catalogue stays open — new variants are being told tonight."
+    },
+    {
+      "from": "core",
+      "to": "enuma-elish",
+      "why": "The Babylonian beginning: order cut from a body, humankind made to work."
+    },
+    {
+      "from": "core",
+      "to": "nasadiya-doubt",
+      "why": "The Rigveda’s creation hymn that ends by doubting itself — the brain’s method in one verse."
+    },
+    {
+      "from": "core",
+      "to": "atrahasis-noise",
+      "why": "The oldest full flood: a deluge sent because humankind was too loud."
+    },
+    {
+      "from": "core",
+      "to": "eshu-crossroads",
+      "why": "The messenger at the crossroads, first of the tricksters and first to be greeted."
+    },
+    {
+      "from": "core",
+      "to": "gilgamesh-quest",
+      "why": "The oldest hero’s road: a king walks to the edge of the world to argue with death."
+    },
+    {
+      "from": "core",
+      "to": "inanna-descent",
+      "why": "The oldest written descent: seven gates, seven garments, a hook in the land of no return."
+    },
+    {
+      "from": "core",
+      "to": "baal-cycle",
+      "why": "The god whose death and return the tablets actually tell — the debate’s strongest text."
+    },
+    {
+      "from": "core",
+      "to": "ragnarok-twilight",
+      "why": "The ending the gods already know, and ride out to meet."
+    },
+    {
+      "from": "core",
+      "to": "frazer-golden-bough",
+      "why": "The book that invented the modern study of myth — and its standing warning."
+    },
+    {
+      "from": "core",
+      "to": "keepers-popol-vuh",
+      "why": "The fullest American mythology, surviving by one copy of a lost book."
+    },
+    {
+      "from": "core",
+      "to": "living-yoruba",
+      "why": "A reminder at the centre: these are living faiths, not exhibits."
+    },
+    {
+      "from": "core",
+      "to": "budj-bim-antiquity",
+      "why": "The frontier’s deepest claim: a story that may be 37,000 years old."
+    }
+  ],
+  "genesis_sha256": "2a6975b7b52470627dfc0143a9bdb3d4b241cc119c6d418e94ee72cd8de1b935",
+  "patches": []
+}
