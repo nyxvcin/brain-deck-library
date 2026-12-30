@@ -1,0 +1,2707 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "162869a6-7719-4224-84b5-5655ec195398",
+  "title": "Dirk Gently",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "parent": "SBF 1.0 parent: “DIRK GENTLY — the holistic detective and his many lives, mapped as one sphere” — the Elsewhere book dirk-gently-brain.html (with its standalone dirk-gently.book.brain) in the live repository VeritasO/mystery-brains, fetched live from GitHub at build time; the local tree is stale and was not used. This 2.0 genesis is minted from it, restructured so the record carries the sphere in the brief’s order — the maker, the two novels whole, the method as the books’ engine, the Shada salvage itemised, the unfinished third book at full documentary strength, the adaptations in their media rings with the two television series side by side — and with Dirk’s place in Adams’ work argued in a closing readings ring, every point there labelled a reading. Refreshed against the record through December 2026.",
+    "sources": [
+      "The SBF 1.0 parent book (above), itself built from the novels and the standard Adams record",
+      "The novels themselves: Dirk Gently’s Holistic Detective Agency (Heinemann, 1987) and The Long Dark Tea-Time of the Soul (Heinemann, 1988), and the fragment in The Salmon of Doubt (2002)",
+      "The Salmon of Doubt: Hitchhiking the Galaxy One Last Time, ed. Peter Guzzardi (Macmillan / Harmony Books, 2002) — the fragment, the editor’s note on its three drafting periods, Adams’ faxed summary, the 1998 Newsome interview, the 1998 “Artificial God” speech, and the memorial order of service",
+      "M. J. Simpson, Hitchhiker: A Biography of Douglas Adams (2003), and Nick Webb, Wish You Were Here: The Official Biography of Douglas Adams (2003)",
+      "The Doctor Who production record, seasons 16–17: The Pirate Planet (1978), City of Death (1979), and Shada (written 1979; completions 1992, 2003, 2017, 2021), with Gareth Roberts’ novelisation (2012)",
+      "The adaptation record: BBC Radio 4 serials and cast lists (2007–2008, via douglasadams.eu); the stage play’s documented history (Goss and David’s account; productions 1991–2006); the IDW comics and solicitations (2015–2017); the BBC Four series (2010–2012); the BBC America series (2016–2017) and its cancellation and campaign record",
+      "The reference record (the Wikipedia articles on Dirk Gently, the two television series, The Salmon of Doubt, and Shada, and the trade record in Publishers Weekly and Locus), retrieved December 2026 — used as corroboration and refresh, never as sole carrier"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the books and their afterlives. The documented record — dates, publications, casts, episode counts, cancellations — is filed settled; claims that rest on reporting are attributed as reported; the fragment’s disputed chapter count is filed contested with both counts and their sources named; interpretation is quarantined in THE READINGS, every point there labelled a reading and filed contested, with the rival readings stated in the same point; the closing points hold the questions the record does not close. Douglas Adams’ text is in copyright: this brain refers, summarises, and quotes briefly and exactly where quotation is the evidence, and reproduces nothing wholesale. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "bNF2iVgBIblibiaGqy1YQwmouhLf+KDKrOf0Igrswn/ISX41BfLBMOFY7MVjczinBn6tmQVRp8EaKgmZ6o+PAA=="
+  },
+  "preamble": "A sphere brain on Dirk Gently — Douglas Adams’ holistic detective, who solves cases by the fundamental interconnectedness of all things, and whose own history obeys the doctrine so exactly that it might be the doctrine’s best evidence. Here are the two novels of 1987 and 1988, whole: Dirk himself, born Svlad Cjelli; Richard MacDuff and the sofa that could not have got where it was; Professor Chronotis and the horse in his bathroom; the Electric Monk, built to believe things so you don’t have to; Gordon Way’s ghost; Michael Wenton-Weakes, the willing host; Odin, selling the gods’ powers for clean linen and room service. Here is the method — holism, coincidence, zen navigation, and the fraud-or-seer question the books refuse to close. Here is the salvage, itemised: how an unfinished Doctor Who serial called Shada and a broadcast one called City of Death were dismantled into the first novel, and exactly what changed in the crossing. Here is the unfinished third novel, The Salmon of Doubt — the rear half of a cat, the client who never appears, the rhinoceros — and the 2002 volume that published the fragment inside a farewell, and Adams’ own stated thought that the material might have belonged to a sixth Hitchhiker book instead. And here are the afterlives: Harry Enfield on the radio, a schoolboy’s stage play that grew into a career, the comics, Stephen Mangan’s four episodes, Samuel Barnett’s two American seasons — each beloved, each cut short, each connected. The readings are quarantined in their own ring and labelled. The record is the record; the doors Adams left open are left open.",
+  "core": {
+    "id": "core",
+    "title": "THE INTERCONNECTEDNESS — everything connects",
+    "text": "Dirk Gently’s whole method rests on one claim, stated by Douglas Adams as the creed of his holistic detective agency: the fundamental interconnectedness of all things. To solve a crime, Dirk holds, you do not narrow the world down to the evidence — you widen it until the pattern shows, because in a connected universe nothing is irrelevant and the smallest detail may be the load-bearing one. This brain takes that claim as its floor, because the franchise itself obeys it. The novels were salvaged from Adams’ own Doctor Who scripts; a professor walks out of an unmade television serial into the first novel and stays for forty years. A school play staged by two sixteen-year-olds becomes, twenty-five years later, an executive producer’s credit on American television. An unfinished novel keeps generating adaptations of its own unfinishedness, including a finished comic that wears its name. Every version of Dirk — page, radio, stage, panels, two televisions — is connected to every other, usually by a named person carrying the idea across in person. That is what the nine rings unpack: a maker and his method, two novels and a borrowed Time Lord’s DNA, a book its author did not live to finish, a life in sound and on stages and in panels, two television series on two continents at two temperatures, and the argument — quarantined in the last ring, where arguments belong — about what the detective’s strange, interrupted, still-continuing life adds up to."
+  },
+  "rings": [
+    {
+      "id": "maker",
+      "name": "THE MAKER"
+    },
+    {
+      "id": "novels",
+      "name": "THE NOVELS"
+    },
+    {
+      "id": "method",
+      "name": "THE METHOD"
+    },
+    {
+      "id": "doctorwho",
+      "name": "THE DOCTOR WHO DNA"
+    },
+    {
+      "id": "unfinished",
+      "name": "THE UNFINISHED"
+    },
+    {
+      "id": "radiostage",
+      "name": "RADIO & STAGE"
+    },
+    {
+      "id": "ukseries",
+      "name": "THE UK SERIES"
+    },
+    {
+      "id": "usseries",
+      "name": "THE US SERIES"
+    },
+    {
+      "id": "readings",
+      "name": "THE READINGS"
+    }
+  ],
+  "memories": [
+    {
+      "id": "mak-cambridge",
+      "ring": "maker",
+      "title": "Cambridge, twice — the boy, the college, the ground",
+      "text": "Douglas Noël Adams was born on 11 March 1952 in Cambridge, and the city bookends his education and his fiction alike. He was schooled at Brentwood School in Essex, where he was already writing for the school magazine and for the boys’ weekly Eagle — a letter of his appeared in Eagle in 1965, when he was twelve — and he went up to St John’s College, Cambridge, to read English literature, graduating in 1974. Cambridge gave him the Footlights, the first professional doors (he worked briefly with Monty Python’s Graham Chapman), and the geography he would use for the rest of his life: colleges, bicycles, punts, and dons with impossible secrets. When, five years after graduating, he needed a home for a retired Time Lord, and eight years after that for a holistic detective, he reached for the same few streets both times. The Doctor Who ring and the novels ring are both, at bottom, Cambridge stories.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record (M. J. Simpson, Hitchhiker: A Biography of Douglas Adams, 2003; Nick Webb, Wish You Were Here, 2003); the Eagle letter as reprinted in The Salmon of Doubt (2002)"
+      ]
+    },
+    {
+      "id": "mak-hitchhiker",
+      "ring": "maker",
+      "title": "Hitchhiker — the phenomenon Dirk lived in the shadow of",
+      "text": "On 8 March 1978, BBC Radio 4 broadcast the first episode of The Hitchhiker’s Guide to the Galaxy, and Adams’ life divided into before and after. The novelisation followed in 1979 and became a phenomenon that has never really stopped: five novels by Adams across thirteen years, a television series, a film, and a permanent place in the culture’s furniture — towels, the number forty-two, the phrase “Don’t Panic.” Dirk Gently was created inside that success, and the relation between the two creations is the maker ring’s central fact. Hitchhiker was the famous sibling — louder, larger, endlessly demanded by publishers — while Dirk was the quieter, denser work Adams wrote when he broke away from the demand. Every account of Dirk’s place in the oeuvre, argued in the readings ring, starts from this asymmetry: the detective was the second creation, and has been catching up ever since.",
+      "status": "settled",
+      "sources": [
+        "The broadcast and publication record; Simpson’s biography; the reference record retrieved December 2026"
+      ]
+    },
+    {
+      "id": "mak-deadlines",
+      "ring": "maker",
+      "title": "Deadlines — the whooshing noise",
+      "text": "Adams’ working method is part of the record because he made it part of the act. He wrote slowly, in bursts, under extreme deadline pressure, often in hotel rooms his publishers had locked him into, with editors camped nearby; his biographers document missed dates across his whole career, from the Doctor Who scripts to the last Hitchhiker novel. His own summary is the famous sentence, carried here at the brevity quotation allows: “I love deadlines. I love the whooshing noise they make as they go by.” The joke is exact about the cost. A writer who produced work by salvage and last-minute assembly — radio scripts becoming novels, unmade serials becoming detective stories — left, at his death, a third Dirk novel in several drafts and no ending. The unfinished ring is unintelligible without this point: The Salmon of Doubt was not an aberration in Adams’ method. It was the method, interrupted at the one deadline that could not be negotiated.",
+      "status": "settled",
+      "sources": [
+        "Simpson’s and Webb’s biographies; Adams’ sentence as widely reprinted from his interviews and the 2002 volume"
+      ]
+    },
+    {
+      "id": "mak-voice",
+      "ring": "maker",
+      "title": "The voice — footnotes, digressions, perfect timing",
+      "text": "What readers mean by “Adams” is a narrating voice: erudite, exasperated, digressive, forever pausing the story to footnote the universe, and timed like stand-up. It was formed early — school magazines, Footlights sketches, radio scripts written to be heard — and it never left the radio studio behind: even his novels are built from dialogue, narration, and the spoken aside. The voice matters to this brain structurally, not just critically. It is the one element of the Dirk books that no adaptation can simply carry across, because it lives in prose sentences rather than in plot or character; the radio ring states the conservation law this creates for every adapter. It is also why the unfinished fragment hurts in the specific way it does: the voice is fully present in the draft chapters, mid-sentence in its stride, which makes the stopping place feel less like an absence than an interruption.",
+      "status": "settled",
+      "sources": [
+        "The works themselves; the biographical record; the adaptation record as surveyed in this brain"
+      ]
+    },
+    {
+      "id": "mak-wider",
+      "ring": "maker",
+      "title": "The wider shelf — Liff, rhinos, and Last Chance to See",
+      "text": "Dirk was not Adams’ only escape from Hitchhiker. With John Lloyd he wrote The Meaning of Liff (1983) and The Deeper Meaning of Liff (1990), comic dictionaries assigning place-names to experiences that had no words; with zoologist Mark Carwardine he made Last Chance to See (1990), a radio series and book about travelling to see endangered species — the book Adams said he was proudest of, and the one where his comedy ran closest to elegy. He climbed Kilimanjaro in a rhinoceros suit for the Save the Rhino charity, an expedition the 2002 volume reprints his account of. The wider shelf matters to a Dirk brain for two reasons: it shows the range the detective shared a desk with, and it supplies the rhinoceros that wanders, transformed, through the Salmon draft — Adams’ non-fiction and his fiction were never in separate rooms.",
+      "status": "settled",
+      "sources": [
+        "The publication record; Last Chance to See (1990); The Salmon of Doubt (2002) for the rhino expedition account"
+      ]
+    },
+    {
+      "id": "mak-digital",
+      "ring": "maker",
+      "title": "The Digital Village — the writer turns to machines",
+      "text": "In the 1990s Adams’ output of books slowed while his attention moved to the machines he had always loved. He co-founded the digital media company The Digital Village in 1996; it produced the computer game Starship Titanic (1997; the novelisation, by Terry Jones, is a separate book) and launched h2g2 in 1999, a collaborative guide to life, the universe and everything written by its users — the Earth edition of the Hitchhiker’s Guide, built a decade before the crowd-written encyclopaedia became the web’s default. He lectured constantly on technology and the internet, and his essays of the period — several reprinted in the 2002 volume — argue that interactivity would change what stories are. The Dirk books sat in a drawer through much of this, worked on in bursts. The pivot explains the fragment’s long gestation better than any theory of block: the author was not idle. He was elsewhere, building the guide.",
+      "status": "settled",
+      "sources": [
+        "The record of The Digital Village, Starship Titanic (1997) and h2g2 (1999); Simpson’s biography; the essays reprinted in The Salmon of Doubt"
+      ]
+    },
+    {
+      "id": "mak-atheist",
+      "ring": "maker",
+      "title": "The radical atheist — the worldview under the comedy",
+      "text": "Adams stated his philosophy plainly and on the record. In an interview reprinted in The Salmon of Doubt he called himself a “radical atheist” — the adjective chosen, he explained, so that nobody would mistake him for an agnostic or soften the position on his behalf. His 1998 Cambridge speech “Is There an Artificial God?”, also reprinted in the volume, argues that the universe is explicable as the emergent product of simple rules, and that this is more interesting than any designer. The point belongs in a Dirk brain because the novels run on exactly this fuel: their ghosts turn out to be aliens with machinery, their gods are tired pensioners with contracts, and their detective’s mysticism is a method, not a metaphysics — everything connects because everything is, in principle, explicable. Whether that makes the interconnectedness Adams’ worldview in fancy dress is argued, as a reading, in the readings ring.",
+      "status": "settled",
+      "sources": [
+        "The interview and the 1998 speech as reprinted in The Salmon of Doubt (2002); Richard Dawkins’ epilogue to the same volume"
+      ]
+    },
+    {
+      "id": "mak-archive",
+      "ring": "maker",
+      "title": "The archive — St John’s, and 42 (2023)",
+      "text": "Adams’ papers are held by his old college, St John’s, Cambridge, and the archive has begun to publish him back. In 2023 Unbound issued 42: The Wildly Improbable Ideas of Douglas Adams, edited by Kevin Jon Davies from the notebooks, letters, drafts and jottings in the archive — unpublished fragments, abandoned projects, and marginalia from across the career, presented as a portrait of the working mind. The book is the record’s most recent major addition and the proof that the archive is not exhausted: a writer who salvaged everything left an estate that can go on salvaging him. For this brain’s purposes the point is bookkeeping. The Dirk record through December 2026 contains no new novel, no completed fragment, and no announced screen adaptation — but it is not a closed archive, and the difference matters to every open point that follows.",
+      "status": "settled",
+      "sources": [
+        "42: The Wildly Improbable Ideas of Douglas Adams, ed. Kevin Jon Davies (Unbound, 2023); the St John’s College archive record"
+      ]
+    },
+    {
+      "id": "nov-dirks",
+      "ring": "novels",
+      "title": "Dirk Gently — born Svlad Cjelli",
+      "text": "The doorway point of the novels ring, because everything here hangs on one man. Dirk Gently is a private detective who was born Svlad Cjelli and changed his name, for reasons he gives differently whenever he is asked. He runs the Holistic Detective Agency from a threadbare office he can barely afford, wears a hat that seems to have its own weather, and claims — while half-denying — a gift for seeing how things connect. He is rude, evasive, chronically broke, and almost always right in the end, which is the combination Adams builds two novels on: a detective whose method looks like a con trick, played by a man who might actually be running one.",
+      "status": "settled",
+      "sources": [
+        "The two novels (1987, 1988)"
+      ]
+    },
+    {
+      "id": "nov-agency",
+      "ring": "novels",
+      "title": "Dirk Gently’s Holistic Detective Agency (1987) — a genre of one",
+      "text": "The first novel was published in 1987 by William Heinemann in London, with an American edition from Simon & Schuster the same year. Its plot braids a murdered software magnate, a time machine hidden in a Cambridge college, a seventeenth-century poem and a poem by Coleridge, a vanished cat, and an alien ghost trying to undo the origin of life on Earth — and insists, by the last page, that every strand was one rope. Adams supplied his own genre label for it, a joke that doubles as an accurate contents list: a ghost-horror-detective-whodunit-time-travel-romance-musical-comedy epic. No shelf has ever quite held it, which is part of why the adaptations keep coming: everyone who picks it up sees a different show inside it.",
+      "status": "settled",
+      "sources": [
+        "The publication record (Heinemann, 1987; Simon & Schuster, 1987); Adams’ genre label as carried in the book’s own publicity and interviews"
+      ]
+    },
+    {
+      "id": "nov-richard",
+      "ring": "novels",
+      "title": "Richard MacDuff — the client who stays",
+      "text": "Richard MacDuff is the first novel’s other centre of gravity: a software engineer at WayForward Technologies, an old Cambridge contemporary of Dirk’s, and the man through whose ordinary life the impossible keeps walking. Richard is building Anthem, software that turns company accounts into music — numbers you can hear — and his flat contains the book’s most famous piece of furniture, the sofa examined at its own point next door. Richard matters because he is the reader’s surrogate before the term was fashionable: a competent, sceptical modern professional who keeps agreeing, against his judgment, to follow Dirk one more step into the impossible, and whose agreement the plot keeps vindicating at exactly the moments his scepticism was most reasonable.",
+      "status": "settled",
+      "sources": [
+        "Dirk Gently’s Holistic Detective Agency (1987)"
+      ]
+    },
+    {
+      "id": "nov-sofa",
+      "ring": "novels",
+      "title": "The sofa — a joke that turns out to be evidence",
+      "text": "A sofa is stuck on the staircase of Richard MacDuff’s flat, wedged at an angle the delivery men, the laws of geometry, and eventually Richard himself all agree it cannot have reached by ordinary means — and, once stuck, it cannot be moved either, so that the flat’s life is conducted around an impossible object. Dirk treats it from the first as what it is: not set dressing but a datum, the visible sign that the ordinary account of the world is too small for the facts. The novel eventually pays the sofa off through the same machinery as everything else — time, moved furniture, and a past that has been edited — and the payoff is the book’s method in miniature. The sofa is the first thing most readers remember and the purest statement of the doctrine: in Dirk’s world, the joke is a clue, the absurdity is evidence, and nothing, not even the furniture, is only furniture.",
+      "status": "settled",
+      "sources": [
+        "Dirk Gently’s Holistic Detective Agency (1987)"
+      ]
+    },
+    {
+      "id": "nov-chronotis",
+      "ring": "novels",
+      "title": "Professor Chronotis — the Regius Professor of Chronology",
+      "text": "Reg — Professor Urban “Reg” Chronotis, Regius Professor of Chronology at the fictional St Cedd’s College, Cambridge — is the first novel’s kindly engine. He is impossibly old, endlessly absent-minded, devoted to conjuring tricks and tea, and possessed of rooms that are, in fact, a time machine. A horse is found standing in his bathroom, and Reg cannot quite account for it. Chronotis is also the brain’s clearest bridge: he walked into this novel out of Adams’ unfinished Doctor Who serial Shada, carrying his college, his chair and his secret with him. The Doctor Who ring tells that story in full; this point simply registers that the professor was already old, in every sense, when Dirk met him.",
+      "status": "settled",
+      "sources": [
+        "Dirk Gently’s Holistic Detective Agency (1987); Shada (written 1979)"
+      ]
+    },
+    {
+      "id": "nov-monk",
+      "ring": "novels",
+      "title": "The Electric Monk — belief as a labour-saving device",
+      "text": "The Electric Monk is Adams’ purest comic invention in the novels: a humanoid appliance from another world, built to believe things so its owner doesn’t have to — the way a dishwasher washes dishes so you needn’t. This particular Monk’s belief circuitry is faulty. It believes too much, too hard, and at cross purposes: it can hold contradictory convictions before breakfast and act on all of them. Stranded on Earth, its runaway faith becomes a plot engine — a machine whose certainties keep colliding with a world that hasn’t agreed to them, until one of its beliefs puts it in the boot of Gordon Way’s car with a gun. The Monk is the method’s dark twin: Dirk wagers that everything connects; the Monk demonstrates what happens when a mind connects everything, uncritically, at full power.",
+      "status": "settled",
+      "sources": [
+        "Dirk Gently’s Holistic Detective Agency (1987)"
+      ]
+    },
+    {
+      "id": "nov-gordon",
+      "ring": "novels",
+      "title": "Gordon Way — the ghost at the centre",
+      "text": "Gordon Way is the first novel’s absent centre: the murder victim whose death starts everything, who then refuses to leave. Founder of WayForward Technologies — a hardware company that made him rich, failed, and was refounded by him as the software firm WayForward Technologies II — he is Susan’s brother, Richard’s employer, and the man who bought the magazine Fathom and sacked its editor, Michael Wenton-Weakes. Driving home, dictating a message to Susan’s answering machine from his car phone, he stops to close the boot of his car and is shot by the Electric Monk hiding inside it, obeying the last instruction it believed it had. Death does not retire him. Gordon’s ghost spends the following weeks trying to warn Susan about the other ghost — the Salaxalan engineer whose design on the past would erase the world Gordon’s life was part of — and finally gets the warning through with Janice Pearce’s aid, after which he can pass on. Adams’ bleakest joke completes the point: in the amended timeline the heroes create, Gordon dies anyway, in an unrelated car accident. The interconnectedness giveth, and it taketh away.",
+      "status": "settled",
+      "sources": [
+        "Dirk Gently’s Holistic Detective Agency (1987)"
+      ]
+    },
+    {
+      "id": "nov-wenton",
+      "ring": "novels",
+      "title": "Michael Wenton-Weakes — the willing host",
+      "text": "Michael Wenton-Weakes is the possession plot’s human door, and Adams is careful to make the door open from the inside. Younger son of Lord Magna, he edited the arts magazine Fathom as a personal toy, ran it at a loss, and was discarded when his mother sold it to Gordon Way and the new owner installed A. K. Ross in his chair. The Salaxalan engineer’s ghost — four billion years dead and looking for a way back — can only possess a person who fundamentally wants the same thing it wants: to undo the event that ruined it. Michael’s resentment qualifies him. The ghost tutors him through Coleridge’s poems, the record of its own earlier attempt at being understood, and the bond is sealed when Michael murders Ross — the act that lets the ghost take full possession. (The radio adaptation sharpens the same act: there, the murder Michael commits is of his mother, Lady Magna.) What follows is the novel’s strangest courtesy: the possessed man arrives at Reg’s rooms to beg, not threaten, and Dirk insists on hearing Michael himself consent before anyone travels. In the amended timeline the sale of Fathom never happens, the resentment never forms, and the door stays shut — Adams’ verdict that the apocalypse was, at root, an employment dispute.",
+      "status": "settled",
+      "sources": [
+        "Dirk Gently’s Holistic Detective Agency (1987); the BBC Radio 4 adaptation (2007) for the varied murder"
+      ]
+    },
+    {
+      "id": "nov-kubla",
+      "ring": "novels",
+      "title": "Kubla Khan — the interrupted message",
+      "text": "Coleridge’s Kubla Khan is literature’s most famous unfinished poem: published in 1816 with the poet’s own account of its composition in a reverie and its interruption by a person on business from Porlock, after which the rest could not be recovered. Adams builds the first novel’s deepest mechanism out of that gap. In the novel’s account, the Salaxalan engineer’s ghost had tried once before to make itself understood — through Coleridge — and the poem’s visionary fragment is what got through before the channel broke; the missing remainder is, in effect, a message that failed to arrive in 1797 and is still trying to arrive in the novel’s present. It is the book’s boldest act of salvage inside its own plot: a real literary mystery, two centuries old, conscripted as evidence. Michael Wenton-Weakes, tutored by the ghost, studies the poems; Dirk, characteristically, treats a Romantic fragment as a witness statement.",
+      "status": "settled",
+      "sources": [
+        "Coleridge’s preface to Kubla Khan (1816); Dirk Gently’s Holistic Detective Agency (1987)"
+      ]
+    },
+    {
+      "id": "nov-susan",
+      "ring": "novels",
+      "title": "Susan Way — the cellist at the edge of the plot",
+      "text": "Susan Way, a professional cellist, is Richard MacDuff’s girlfriend and the sister of Gordon Way, the murdered founder of WayForward Technologies — which puts her at the exact crossing point of the first novel’s human plot and its cosmic one. Susan is the books’ ground wire: a working musician with a life, a schedule, and an entirely reasonable impatience with Richard’s drift toward Dirk’s world. Adams gives the novels’ strangest events a domestic cost by routing them past people like Susan, who did not sign up for the interconnectedness of all things and would like her boyfriend back from it, please. She is also the ghost plot’s destination: it is Susan her dead brother spends the novel trying to reach.",
+      "status": "settled",
+      "sources": [
+        "Dirk Gently’s Holistic Detective Agency (1987)"
+      ]
+    },
+    {
+      "id": "nov-teatime",
+      "ring": "novels",
+      "title": "The Long Dark Tea-Time of the Soul (1988) — the darker second",
+      "text": "The second novel was published in 1988, again by Heinemann, and it is darker, stranger, and more Dirk’s own. A client who hired Dirk to protect him is found beheaded in circumstances involving a contract no living person admits to drafting; a wrathful Norse god is stranded in modern London; and Dirk acquires, among other burdens, an eagle problem, a Coca-Cola vending machine that used to be a person, an I Ching calculator whose answers run disturbingly beyond its programming, and a refrigerator he must never, ever open. Where the first novel braided time travel, the second braids mythology: Odin has grown tired of godhood and sold what a god can sell. It remains, at this brain’s authoring in December 2026, the last completed Dirk novel — a fact the unfinished ring exists to explain.",
+      "status": "settled",
+      "sources": [
+        "The publication record (Heinemann, 1988); the novel itself"
+      ]
+    },
+    {
+      "id": "nov-kate",
+      "ring": "novels",
+      "title": "Kate Schechter — the witness the gods keep hitting",
+      "text": "Kate Schechter, an American journalist living in London, is the second novel’s co-protagonist and its clearest pair of eyes. She meets Thor at a Heathrow check-in desk — a meeting that ends with the check-in clerk transformed into a vending machine — and is thereafter marked by the gods’ attention in ways she neither wants nor can invoice for. Kate matters to the map because she is the template the adaptations keep reusing: the grounded, funny, sceptical witness through whom an audience enters Dirk’s weather. The US series’ Todd Brotzman inherits her job, thirty years on, in another country, in another genre — the rings keep rhyming because the underlying design is sound. The Salmon draft remembers her too: Dirk visits Kate in its early chapters, which makes her the fragment’s link back to the completed books.",
+      "status": "settled",
+      "sources": [
+        "The Long Dark Tea-Time of the Soul (1988); the Salmon draft as published in 2002"
+      ]
+    },
+    {
+      "id": "nov-odin",
+      "ring": "novels",
+      "title": "Odin — the god who sold his powers",
+      "text": "Odin, father of the gods, is the second novel’s tiredest character: a one-eyed old man who has looked at eternity, watched his worshippers dwindle to nothing, and chosen retirement. Unable to support himself in the modern world, he sold the gods’ powers — his own and, by the contract’s reach, the pantheon’s — to Clive and Cynthia Draycott, a lawyer and an advertising executive, who resold portions of that power onward to the magnates of the record and advertising industries. The proceeds buy Odin the one heaven he still believes in: a bed at the Woodshead Hospital, a private clinic for wealthy patients with bizarre afflictions, where he is wheeled about in clean linen, attended by his goblin servant Toe Rag, and left alone. The sale is the plot’s buried engine: the document Dirk’s dead client feared is not a contract at all but Toe Rag’s bill for his services, passed from hand to hand until it reached a man who didn’t pay it. When the Draycotts die in a freak accident, the contract dies with them. The novel’s joke is complete: divinity, in a disenchanted century, is an asset class — and even the All-Father would rather have room service.",
+      "status": "settled",
+      "sources": [
+        "The Long Dark Tea-Time of the Soul (1988)"
+      ]
+    },
+    {
+      "id": "nov-thor",
+      "ring": "novels",
+      "title": "Thor — thunder, stranded",
+      "text": "Thor enters the second novel as a problem in a queue: a huge blond man at a Heathrow check-in desk with no passport, no money and no birth certificate, trying to get to Oslo. His temper does the rest — the check-in desk explodes, and the clerk behind it becomes a Coca-Cola vending machine. Thor’s tragedy is that he is a god of the old world marooned in the new. His father Odin punishes his rages as he did when the world was young; Thor is found glued to a wooden floor, nursing wounds from an attack by an eagle that was once a fighter jet, transformed in an earlier fit of temper and never changed back. He has issued a formal challenge to Odin over the sale of the gods’ powers — the act of a son who still believes the old forms bind — and then, characteristically, fails to appear at his own challenge, because Kate Schechter’s floorboards are embedded in his back. It is Thor who closes the book’s account: temper finally governed, he restores the clerk, turns the eagle back into a jet — which promptly destroys the Draycotts — and carries Kate through the sky on his hammer. The thunder god as the novel’s loose weather: dangerous, ridiculous, and the only god still trying.",
+      "status": "settled",
+      "sources": [
+        "The Long Dark Tea-Time of the Soul (1988)"
+      ]
+    },
+    {
+      "id": "nov-gilks",
+      "ring": "novels",
+      "title": "Sergeant Gilks — the law’s long memory",
+      "text": "Every holistic detective needs a control group, and Adams gives Dirk one in a uniform. Gilks — a Sergeant in the first novel’s world, later an Inspector, and the one police officer who recurs across both novels — is the official mind Dirk keeps colliding with: the Way murder worked by the book in the first novel; the Anstey inquiry in the second, where a headless client strains every form the police possess. Where Dirk widens, Gilks narrows; where Dirk follows hunches, Gilks follows fingerprints and pocket-fluff, in the radio production’s deathless phrase. The adaptations keep enlarging the rivalry because it is structural: radio made him Jim Carter’s dry nemesis across both series, rising by the second to Detective Superintendent, and BBC Four billed Jason Watkins’ version outright as Dirk’s nemesis, DI Gilks. Adams never lets him be a fool, which is what makes him matter: Gilks is what detection looks like when it refuses the interconnectedness — competent, sceptical, and always exactly one impossible fact behind.",
+      "status": "settled",
+      "sources": [
+        "The two novels; the BBC Radio 4 adaptations (2007–2008); the BBC Four series (2010–2012)"
+      ]
+    },
+    {
+      "id": "nov-janice",
+      "ring": "novels",
+      "title": "Janice Pearce — the secretary who resigned",
+      "text": "Janice Pearce is the agency’s fixed point and the franchise’s longest-suffering employee: Dirk’s secretary, and one of only three characters — with Dirk and Gilks — who recur across the novels. She types, she files, she fields the impossible, and she absorbs the agency’s economics in person, which is why the second novel finds her gone: she preferred, as Dirk reports it, the monotony of being paid. Adams then runs her through the interconnectedness anyway. Janice marries an airline steward named Smith and takes a check-in job at Heathrow’s Terminal Two — which puts her behind the desk when Thor loses his temper there, and turns Dirk’s ex-secretary into a Coca-Cola vending machine for most of the second novel, until Thor, tidying up his tempers, restores her. Even in the first novel she is load-bearing in disguise: it is with Janice’s aid that Gordon Way’s ghost finally gets his warning through to Susan. The adaptations treasure her accordingly — Olivia Colman’s eternally disgruntled Janice on radio, Lisa Jackson’s receptionist on BBC Four.",
+      "status": "settled",
+      "sources": [
+        "The two novels; the BBC Radio 4 and BBC Four cast records"
+      ]
+    },
+    {
+      "id": "nov-craft",
+      "ring": "novels",
+      "title": "The craft — every detail is load-bearing",
+      "text": "A point about how the novels are built, because it explains everything the other rings inherit. Adams plots the Dirk books like fair-play whodunits run in reverse: the jokes are clues, the throwaway lines are mechanisms, and the sofa, the cat and the poem all turn out to be structural. Readers who come from The Hitchhiker’s Guide to the Galaxy expecting sketches are often startled by the density — these are engineered books, closer to clockwork than to revue. That engineering is why the interconnectedness is more than Dirk’s sales pitch: Adams builds novels in which it is literally true, and then lets his detective take the credit for noticing. The craft point is also the fragment’s context: a writer whose finished books resolve this completely leaves, in an unfinished one, a field of planted mechanisms whose payoffs exist nowhere — which is why the Salmon draft reads the way it does.",
+      "status": "settled",
+      "sources": [
+        "The two novels, read against the Hitchhiker books; the Salmon draft (2002)"
+      ]
+    },
+    {
+      "id": "nov-open",
+      "ring": "novels",
+      "title": "Open: the exam papers — luck, gift, or the pattern working",
+      "text": "The novels ring closes on the backstory Adams leaves deliberately unsealed. At Cambridge, the young Svlad Cjelli ran what he insisted was a joke: for money, he would supply fellow students with the questions from that year’s examination papers, which he claimed to have derived by studying past papers. The questions he supplied matched the real papers exactly. He was arrested, disgraced and expelled, still protesting it had been a prank. The books never adjudicate it. Was it luck, fraud of a subtler kind, or the interconnectedness reaching through a young man who didn’t yet know what he was? Every adaptation inherits the question, because it is really the only question Dirk Gently ever asks: is he a seer, or is he a con man the universe keeps covering for?",
+      "status": "open",
+      "sources": [
+        "The two novels — the backstory as Adams leaves it"
+      ]
+    },
+    {
+      "id": "met-creed",
+      "ring": "method",
+      "title": "The creed — the fundamental interconnectedness of all things",
+      "text": "The doorway of the method ring is the phrase itself, the one Adams puts at the head of Dirk’s agency and the head of this brain. The fundamental interconnectedness of all things is Dirk’s answer to every question about how he works: he does not believe a case has edges. A murder connects to a poem connects to a cat connects to the origin of life, and the detective’s job is not to find the one relevant thread but to hold the whole web until it vibrates. Adams took the phrase seriously enough to build plots that prove it, and lightly enough to let Dirk bill for it. Both registers are the method.",
+      "status": "settled",
+      "sources": [
+        "The two novels"
+      ]
+    },
+    {
+      "id": "met-holistic",
+      "ring": "method",
+      "title": "Holistic detection — solve the whole crime",
+      "text": "Holistic, in Dirk’s usage, means the opposite of the classical method. Where a conventional detective isolates the crime — the room, the hour, the suspects — Dirk dissolves it into everything around it: the weather in another century, a colleague’s dream, a piece of furniture. His agency’s name is the whole manifesto. In practice it looks like drift: Dirk follows hunches, accepts irrelevant errands, and lets the case come to him sideways. The novels’ wager, restated on the craft point of the novels ring, is that Adams’ plots are built so this drift is actually navigation — the shortest path through a connected universe rarely looks like a straight line.",
+      "status": "settled",
+      "sources": [
+        "The two novels"
+      ]
+    },
+    {
+      "id": "met-notlooking",
+      "ring": "method",
+      "title": "Solving by not looking",
+      "text": "Dirk’s most characteristic working habit, in spirit if not in a single line: he solves cases by conspicuously not investigating them — taking the holiday, following the cat, sitting in the bath of the problem until the pattern surfaces on its own. It is a deliberate inversion of Sherlock Holmes, the detective Adams’ readers would measure him against: Holmes eliminates the impossible and corners the truth; Dirk immerses himself in the possible until the truth, embarrassed, introduces itself. The adaptations inherit the problem this creates — television wants its detective to do things — and each solves it differently, which is why the method has its own open point at the end of this ring.",
+      "status": "settled",
+      "sources": [
+        "The two novels"
+      ]
+    },
+    {
+      "id": "met-quantum",
+      "ring": "method",
+      "title": "Quantum mechanics — the method’s favourite metaphor",
+      "text": "Adams threads quantum mechanics through the novels as both garnish and warrant. The Schrödinger’s-cat thought experiment gets a full airing in the first novel — Adams puts the paradox of the cat that is neither alive nor dead until observed into his detective’s mouth, in a book that also contains a literally vanished cat. The point of the metaphor, as Dirk wields it, is that observation and connection are not separable: to look at one part of the web is already to pull on the rest. It is physics used the way poets use it — loosely, cheerfully, and in service of a true structural claim about how Adams’ plots behave. The Salmon draft, characteristically, literalises the joke: its missing animal is exactly half a cat.",
+      "status": "settled",
+      "sources": [
+        "The two novels; the Salmon draft (2002)"
+      ]
+    },
+    {
+      "id": "met-coincidence",
+      "ring": "method",
+      "title": "Coincidence — noise to everyone else, signal to Dirk",
+      "text": "In most detective fiction, coincidence is cheating. In Dirk’s world it is the primary instrument. If everything is connected, then an apparent coincidence is simply a connection you haven’t traced yet — the universe pointing, in the only way it can, at the thread to pull. Adams builds the novels so that the reader experiences this from inside: events that read as random colour in chapter three return as mechanism in chapter twenty. Dirk’s genius, such as it is, is mostly a refusal to file anything under “just a coincidence.” The method ring keeps the point separate from the creed because it is the creed’s working part: the daily practice of treating accidents as arrows.",
+      "status": "settled",
+      "sources": [
+        "The two novels"
+      ]
+    },
+    {
+      "id": "met-impossible",
+      "ring": "method",
+      "title": "The impossible as a clue",
+      "text": "When the facts are impossible — a sofa that cannot have reached its position, a horse in a professor’s bathroom, a client dead by a contract nobody signed — Dirk’s response is the reverse of a rationalist’s. He does not discard the facts; he enlarges the world until they fit. This is the method’s sharpest edge and the novels’ engine of wonder: impossibility is information, the sign that your model of the situation is too small. Adams, who came to Dirk from a show about a man with a time-travelling police box, had been writing that principle for years. The impossible is never the end of a Dirk Gently plot. It is the door the plot was always heading for.",
+      "status": "settled",
+      "sources": [
+        "The two novels"
+      ]
+    },
+    {
+      "id": "met-expenses",
+      "ring": "method",
+      "title": "The economics of holism — Dirk’s invoices",
+      "text": "The joke that keeps the method honest: Dirk bills for it. His expense accounts are legendary within the books — clients find themselves funding travel, meals and diversions whose connection to their case is, to put it gently, holistic. Adams plays this for comedy, but it is also the method’s built-in cross-examination. If a man charges you to follow his hunches around the world, the difference between a visionary and a fraud is not visible from the invoice. The novels let the reader hold that suspicion for hundreds of pages at a time, and the suspicion is load-bearing: it is what makes the endings land, when the expenses turn out to have been the investigation all along. The second novel turns the screw once more by making its buried engine an unpaid bill — Toe Rag’s invoice for services to a god, feared as a contract with the devil.",
+      "status": "settled",
+      "sources": [
+        "The two novels"
+      ]
+    },
+    {
+      "id": "met-fraud",
+      "ring": "method",
+      "title": "Fraud or seer — the question the books won’t close",
+      "text": "The method ring’s central tension, stated plainly: Adams never fully acquits his detective. Dirk changed his name. Dirk was expelled from Cambridge in a scandal involving examination papers he predicted too well. Dirk evades, exaggerates, and performs psychic insight he then disowns. Against all that stand the results — case after case in which the drift resolves into design and the charlatan’s patter turns out to have been a description of reality. This brain files the ambiguity as the character’s core rather than a flaw in him: Dirk is what the interconnectedness looks like when it has to pay rent. Every actor who has played him has had to choose where on that line to stand, and the choice is the performance.",
+      "status": "contested",
+      "sources": [
+        "The two novels — the evidence as Adams arranges it; the performance record across the adaptation rings"
+      ]
+    },
+    {
+      "id": "met-holmes",
+      "ring": "method",
+      "title": "Dirk contra Holmes — two poles of detection",
+      "text": "Adams wrote Dirk in the long shadow of the classical detective story, and the novels read — this is a reading, and the point is filed as one — as a deliberate answer to it. Holmes deduces: from a drop of water, an empire of inference, the world narrowed to a point. Dirk moves in the other direction entirely: from a point, the whole world, admitted as evidence. One method trusts reason to filter reality; the other trusts reality to out-argue reason. That British television would eventually build a hit around each pole within the same few years — Sherlock in 2010, Dirk on BBC Four the same winter — is the kind of coincidence the man himself would have invoiced for.",
+      "status": "contested",
+      "sources": [
+        "The novels read against the Holmes canon; the broadcast record (Sherlock, 2010; Dirk Gently pilot, December 2010)"
+      ]
+    },
+    {
+      "id": "met-zennav",
+      "ring": "method",
+      "title": "Zen navigation — follow the car that knows",
+      "text": "The method’s most portable sacrament, and the one Adams states as a recipe. Dirk, who has a tremendous propensity for getting lost when driving, practises what The Long Dark Tea-Time of the Soul calls his method of “Zen” navigation: simply to find any car that looked as if it knew where it was going and follow it. The results, the novel concedes, were more often surprising than successful — but worth it for the occasions when they were both. In Dirk’s own summary, quoted at the brevity the law of this brain allows: “I rarely end up where I was intending to go, but often end up somewhere that I needed to be.” It is the creed with a steering wheel — the interconnectedness trusted at the level of traffic, the destination surrendered in advance. The novel demonstrates it at once: lost, Dirk follows Kate Schechter’s car and rear-ends his way into the second novel’s plot. Of all the method’s elements it is the one the adaptations keep by name — the BBC Four series carries zen navigation into its first episode — because it is the doctrine a viewer can test on the drive home.",
+      "status": "settled",
+      "sources": [
+        "The Long Dark Tea-Time of the Soul (1988); the BBC Four pilot (2010)"
+      ]
+    },
+    {
+      "id": "met-open",
+      "ring": "method",
+      "title": "Open: philosophy, or plot engine?",
+      "text": "The method ring leaves its question open because the franchise does. Is the interconnectedness a philosophy Adams believed — a comic mysticism he genuinely held about how the world works — or a plot engine, a licence for a novelist to make anything connect to anything and call the joinery meaning? The evidence supports both, and the books decline to separate them. The question matters downstream: a radio serial can let the method stay mysterious, but a television series must show it working every week, on schedule, which slowly turns a philosophy into a superpower. Both television rings inherit that transformation, and neither escapes it. The readings ring takes up the worldview half of the question; this ring records it at the centre of the method, where Dirk would want it: unanswered, and connected to everything.",
+      "status": "open",
+      "sources": [
+        "The record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "who-adams",
+      "ring": "doctorwho",
+      "title": "Adams at the BBC — writer and script editor",
+      "text": "The doorway of this ring is a job. Before the Dirk novels, Douglas Adams spent the late 1970s inside Doctor Who: he wrote The Pirate Planet (1978) and co-wrote City of Death (1979), and he served as the programme’s script editor across its seventeenth season (1979–80) — the season that also carried his unfinished serial Shada. He was in his late twenties, writing for the BBC’s strangest institution while The Hitchhiker’s Guide to the Galaxy made him famous in parallel. Dirk Gently is unthinkable without those years: the novels are, in part, what happened when a Doctor Who writer kept the machinery — time travel, Cambridge, amiable ancient professors — and changed the man at the centre from a hero to a hustler.",
+      "status": "settled",
+      "sources": [
+        "The Doctor Who production record, seasons 16–17 (1978–80); the standard biographies"
+      ]
+    },
+    {
+      "id": "who-pirate",
+      "ring": "doctorwho",
+      "title": "The Pirate Planet (1978) — the first script",
+      "text": "Adams’ first Doctor Who script opened the programme’s sixteenth season, the Key to Time arc, in 1978: a planet that hollows out other planets and wears them, a pirate captain half-converted into a machine, and ideas arriving at a rate the production could barely afford. It is juvenilia only in date. The voice is already the voice — cosmic stakes handled as farce, farce that keeps turning out to be load-bearing — and the season placed the young writer inside the institution he would spend the next two years reshaping. The Pirate Planet matters to this brain as the control experiment: Adams with a hero, a budget, and someone else’s format. Dirk is what happened when the same imagination took the format away and kept the machinery.",
+      "status": "settled",
+      "sources": [
+        "The Pirate Planet (BBC, 1978); the production record of season 16"
+      ]
+    },
+    {
+      "id": "who-shada",
+      "ring": "doctorwho",
+      "title": "Shada — the serial that was never finished",
+      "text": "Shada was to be the finale of Doctor Who’s seventeenth season: a six-part serial written by Adams, set in Cambridge, in which the Fourth Doctor answers a call from Professor Chronotis, a retired Time Lord living quietly at St Cedd’s College — in reality Salyavin, a legendary figure of Gallifreyan myth, whose mind the scientist Skagra means to steal in order to build a single Universal Mind out of all life. Location filming in Cambridge and the first studio session were completed in the autumn of 1979; the second studio block fell to a technicians’ strike at the BBC, and the serial was abandoned, never completed and never broadcast in its intended form. For years it was the programme’s most famous missing piece — a finished script and a half-shot story, shelved by circumstance. Adams, who disliked waste the way Dirk dislikes coincidence, did not abandon it. He took the professor, the college and the machinery home with him, and eight years later they surfaced in a detective novel.",
+      "status": "settled",
+      "sources": [
+        "The Shada production record (1979–80); the completed versions of 1992, 2003 and 2017, which preserve the script"
+      ]
+    },
+    {
+      "id": "who-chronotis",
+      "ring": "doctorwho",
+      "title": "Chronotis crosses over — from Time Lord to professor",
+      "text": "The clearest single bridge in the whole brain. In Shada, Professor Chronotis is a retired Time Lord — Salyavin, a figure of Gallifreyan legend, played by Denis Carey — living at St Cedd’s College, Cambridge, in rooms that conceal his TARDIS; he has also, absent-mindedly, carried off one of the ancient artefacts of Gallifrey, the book called The Worshipful and Ancient Law of Gallifrey, which is the key to the prison planet the story is named for. In Dirk Gently’s Holistic Detective Agency, Professor Chronotis is an apparently human Regius Professor of Chronology at the same fictional college, in rooms that are themselves a time machine. Adams changed the cosmology and kept the man: the absent-mindedness, the conjuring, the impossible age, the tea. It is not a cameo but a transplant — a character carried bodily from an unmade television serial into a novel, where he has now lived far longer than he ever did on screen. Interconnectedness, practised on his own bibliography.",
+      "status": "settled",
+      "sources": [
+        "Shada (1979 script; completions of 1992–2017); Dirk Gently’s Holistic Detective Agency (1987)"
+      ]
+    },
+    {
+      "id": "who-changed",
+      "ring": "doctorwho",
+      "title": "What changed in the crossing — the salvage, itemised",
+      "text": "The brief for this brain asks for the recycling carried exactly, so here is the ledger. Kept whole: Professor Chronotis — name, college, absent-mindedness, conjuring tricks, tea, impossible age; St Cedd’s College, Cambridge; a time machine concealed in a professor’s rooms; a young Cambridge man (the physics student Chris Parsons in Shada; the software engineer Richard MacDuff in the novel) drawn into the professor’s affairs. Changed: the retired Time Lord becomes an apparently human professor whose true age and nature the novel never explains — the secret identity as Salyavin, escaped prisoner of Shada, is dropped entirely, and with it Skagra, his mind-draining sphere, and the prison planet. The TARDIS hidden inside the rooms becomes the rooms themselves as the time machine. And the villain’s scheme — one mind reaching across existence to remake everything — is not carried from Shada at all: it arrives from the other parent, City of Death, reworked at the next point. The pattern of the ledger is the salvage law in miniature: Adams kept the people and the furniture, replaced the cosmology with machinery of his own, and left the professor’s deepest secret behind in the unmade serial, where it waited thirty-eight years for the animators.",
+      "status": "settled",
+      "sources": [
+        "Shada and Dirk Gently’s Holistic Detective Agency, compared text to text; City of Death (1979)"
+      ]
+    },
+    {
+      "id": "who-city",
+      "ring": "doctorwho",
+      "title": "City of Death — the other parent",
+      "text": "If Shada is the first novel’s skeleton, City of Death is its other parent. Broadcast in 1979 under the pseudonym “David Agnew” — Adams and producer Graham Williams rewriting, at speed, a storyline by David Fisher — it tells of Scaroth, last of the Jagaroth, whose exploding ship splintered him into twelve copies scattered through Earth’s history, all working to build a machine that will take him back to the explosion and undo it — an explosion that, unknown to him, is the spark of life on Earth itself. Its fourth episode drew the largest audience of the programme’s original run, in a week when the rival ITV network was off the air. Adams reworked the machinery wholesale into the first Dirk novel: Scaroth becomes the Salaxalan engineer, the splintered copies become a single ghost persisting through deep time, and the voyage back to life’s origin becomes a possession plot conducted through Coleridge. Critics and fans have traced the correspondences for decades; the brain states the documented core of it plainly: Dirk Gently’s Holistic Detective Agency is substantially built from the salvage of two Doctor Who stories, one broadcast and beloved, one never finished at all.",
+      "status": "settled",
+      "sources": [
+        "City of Death (BBC, 1979) and its production record; Dirk Gently’s Holistic Detective Agency (1987)"
+      ]
+    },
+    {
+      "id": "who-salvage",
+      "ring": "doctorwho",
+      "title": "Salvage — Adams’ first creative law",
+      "text": "Stand back from the details and a pattern shows, which this point names: Adams recycled. An unfinished serial became a novel; a rejected film idea became another novel (see the Krikkit point on this ring); a radio series became books became a television series became a film. Nothing in his working life was wasted, because nothing was ever really finished — it was only waiting for its next form. The brain treats salvage as the franchise’s first creative law, upstream of the interconnectedness itself: Dirk’s universe is one where everything connects partly because its author’s desk was one where everything did. The unfinished ring, next, is where the law finally meets the one thing it cannot recycle.",
+      "status": "settled",
+      "sources": [
+        "The bibliography as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "who-krikkit",
+      "ring": "doctorwho",
+      "title": "The Krikkitmen — the pattern repeats",
+      "text": "A supporting exhibit for the salvage law. Adams’ proposed Doctor Who film, Doctor Who and the Krikkitmen, was never made; its ideas — a race of apparently charming beings bent on exterminating all other life, a cosmic game as the key to the universe — resurfaced years later as the heart of his third Hitchhiker novel, Life, the Universe and Everything (1982). The point earns its place on this ring because it shows Dirk’s parentage was not an accident but a habit: Adams’ unmade Doctor Who is a seam of ore running under his whole bibliography, and the Dirk novels are simply the richest working of it. The man mined his own drawer for thirty years.",
+      "status": "settled",
+      "sources": [
+        "The Krikkitmen proposal and Life, the Universe and Everything (1982); the biographical record"
+      ]
+    },
+    {
+      "id": "who-editor",
+      "ring": "doctorwho",
+      "title": "The script editor’s season — where the voice was mixed",
+      "text": "Adams’ year as Doctor Who’s script editor (1979–80) put his fingerprints across a whole season of other people’s scripts as well as his own: the wit got faster, the ideas got bigger, the programme’s centre of gravity shifted toward comedy with a cosmic streak. It was also, by most accounts including his own later tellings, an education in frustration — budgets, strikes, and the gap between the story in his head and the one the BBC could afford to shoot. Dirk’s voice — the erudite, exasperated, footnoting narrator of the novels — was mixed in that editorship: a writer learning to make wonder survive contact with production. Every adaptation since has had to learn the same lesson in its own medium.",
+      "status": "settled",
+      "sources": [
+        "The season 17 production record; Adams’ later interviews; the biographies"
+      ]
+    },
+    {
+      "id": "who-afterlives",
+      "ring": "doctorwho",
+      "title": "Shada’s afterlives — the unfinished thing that wouldn’t stay unfinished",
+      "text": "Shada itself refused to stay dead, and its resurrections are a matter of record. In 1983, clips from its filmed material were folded into The Five Doctors, standing in for a Fourth Doctor whose actor was unavailable. In July 1992 the BBC released the filmed material on video with Tom Baker narrating the missing scenes. In 2003, Big Finish remade it as a webcast and audio drama with Paul McGann’s Doctor. In 2012, Gareth Roberts’ novelisation gave the story the prose afterlife Adams had given its professor. In 2017 the BBC completed the original production itself — the missing scenes animated, the surviving cast re-recording their lines, Baker filming a new closing scene — and in 2021 an enhanced version, restored to six episodes with cliffhangers, joined the season’s collected edition. Five completions across four decades: the franchise’s standing proof that an unfinished Adams story is not a closed one. The unfinished ring will ask whether the same can ever be said of the third Dirk novel.",
+      "status": "settled",
+      "sources": [
+        "The release record: The Five Doctors (1983); BBC Video (1992); Big Finish (2003); BBC Books (2012); BBC completion (2017); The Collection, season 17 (2021)"
+      ]
+    },
+    {
+      "id": "who-cambridge",
+      "ring": "doctorwho",
+      "title": "Cambridge — the shared ground",
+      "text": "Both of Adams’ fictional worlds are anchored in the same few streets. He read English at St John’s College, Cambridge; Shada and the first Dirk novel are both set in a Cambridge of colleges, bicycles, punts and dons, around the fictional St Cedd’s — a college Adams invented and then used twice. The geography is part of the DNA: Dirk’s Cambridge is the Doctor’s Cambridge with the wonder gone slightly seedy, a place where a professor can be centuries old and the most remarkable thing about it is the quality of the tea. When the UK television series later put Dirk back in those streets — filming them, in the event, in Bristol — it was returning him to ground the franchise had held since 1979.",
+      "status": "settled",
+      "sources": [
+        "Shada; Dirk Gently’s Holistic Detective Agency; the BBC Four production record (Bristol filming)"
+      ]
+    },
+    {
+      "id": "who-open",
+      "ring": "doctorwho",
+      "title": "Open: how much of Dirk is the Doctor?",
+      "text": "This ring’s open question is a reading, and the brain carries it as one. Set the two figures side by side: an eccentric, brilliant exile from ordinary life who arrives uninvited, knows more than he says, treats the impossible as a scheduling detail, collects a baffled companion, and leaves before the explanations are finished. The resemblance between Dirk and the Doctor has been noted by readers for decades; the differences are just as real — Dirk is mercenary, frightened, fallible and frequently wrong about people in ways the Doctor rarely is. Whether Dirk is a Doctor-figure unmoored from heroism, or merely a detective built by a man who had spent years writing one, is left open here, because every adaptation answers it differently — and the two television rings are, among other things, two more answers. The readings ring argues its own version of the case, labelled as argument.",
+      "status": "open",
+      "sources": [
+        "The record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "unf-salmon",
+      "ring": "unfinished",
+      "title": "The Salmon of Doubt — the third novel, interrupted",
+      "text": "The doorway of the unfinished ring is a title and a stop. Through the 1990s, Adams worked — slowly, among many other projects, in bursts separated by years — on a third Dirk Gently novel, The Salmon of Doubt; the surviving drafts reach back to about 1993. He spoke about it in interviews as a book in progress, one he was enjoying and not finishing, in the rhythm his whole career had made familiar. This time the delay was final. What exists is a draft: a sequence of chapters, drawn from three distinct periods of work on the book, that set a new Dirk story in motion — an anonymous client, a mystery Dirk cannot get his expenses paid on because the money simply arrives, the machinery starting to turn — and then, at the end of a chapter, the author’s hand stops. The ring that follows is about that fragment: what it holds, what was said about where it was going, and what its unfinishedness has come to mean.",
+      "status": "settled",
+      "sources": [
+        "The Salmon of Doubt (2002), editor’s note and text; the interview record"
+      ]
+    },
+    {
+      "id": "unf-draft",
+      "ring": "unfinished",
+      "title": "What the draft actually shows — Dave, the half cat, the rhinoceros",
+      "text": "Stated at the strength the evidence allows, from the published text. The fragment opens away from Dirk entirely, with Dave, who has built a far-future idyll called DaveLand and named nearly everything in it after himself, and who launches himself off a ledge in a hang-glider of his own design. Then the Dirk chapters: set a few weeks after The Long Dark Tea-Time of the Soul, they find the agency nearly dead, until a client, Melinda, asks Dirk to find the missing rear half of her cat Gusty — the front half being in perfect health and behaving as if the rest were still attached. Dirk refuses the case. He discovers instead that someone is paying five thousand dollars a week into his account, from no named source, for no stated job; and, in Adams’ own faxed summary of the book to his editor, reprinted in the 2002 volume, Dirk — “hired by someone he never meets, to do a job that is never specified” — “starts following people at random,” a trail leading “to Los Angeles, through the nasal membranes of a rhinoceros, to a distant future dominated by estate agents and heavily armed kangaroos.” The later chapters deliver the rhinoceros: a stolen animal, Desmond, whose rampage is told partly from inside the rhinoceros, and a Los Angeles carjacking, and Thor bellowing into telephones from a safe distance. A ginger-haired man Dirk follows onto the plane has been identified by some readers as Ford Prefect; that identification is fan speculation, and this brain files it as exactly that. Beyond the chapters, honesty requires the map to stop: Adams left no complete outline that has been published, and anyone who tells you how The Salmon of Doubt finishes is inventing it.",
+      "status": "settled",
+      "sources": [
+        "The Salmon of Doubt (2002) — the fragment’s text and the fax summary reprinted in the volume; the editor’s note on the three periods of drafting"
+      ]
+    },
+    {
+      "id": "unf-count",
+      "ring": "unfinished",
+      "title": "Ten chapters or eleven — the fragment’s disputed arithmetic",
+      "text": "A small point, kept because this brain’s discipline is to file the record at its true strength. The trade record at publication — Publishers Weekly’s review and Locus’s contents listing — describes the 2002 volume as containing ten chapters of the unfinished novel, assembled from the several drafts on Adams’ computers. Other careful readers, and Pan Macmillan’s own description of its 2021 edition, count eleven chapters. The discrepancy is not an error to be resolved by confidence: the fragment was bodged together, in one reviewer’s phrase, from three different drafts, and what counts as a chapter boundary in a composite draft is genuinely arguable — a short transitional piece is a chapter or it is not, depending on the edition’s furniture. The brain therefore carries the count as contested, and carries the underlying fact as settled: roughly eighty pages of novel, in three strata of work, early, middle and late, ending mid-book. The argument about the number is itself a small lesson in the ring’s housekeeping point: about this fragment, even the arithmetic comes in piles.",
+      "status": "contested",
+      "sources": [
+        "Publishers Weekly, review of The Salmon of Doubt (April 2002); Locus contents listing (2002); Pan Macmillan’s description of the 2021 edition; the volume itself"
+      ]
+    },
+    {
+      "id": "unf-2002",
+      "ring": "unfinished",
+      "title": "Published 2002 — a farewell volume, not just a fragment",
+      "text": "The Salmon of Doubt: Hitchhiking the Galaxy One Last Time was published on 11 May 2002 — exactly one year after Adams’ death — by Macmillan in Britain and Harmony Books in America, assembled by editor Peter Guzzardi from the contents of Adams’ beloved Macintosh computers, with an introduction by Stephen Fry and an epilogue by Richard Dawkins. The title itself is a joke with a pedigree: the Salmon of Knowledge is the fish of Irish myth that contains all the world’s knowledge; Adams’ fish is the one that got away. The volume is arranged in three sections named, in Adams’ own fashion, Life, The Universe, and Everything, and the fragment is only its longest item. Around it stand the man’s miscellaneous remains: the letter he wrote to Eagle at twelve; the introduction he wrote to P. G. Wodehouse’s own unfinished last novel, Sunset at Blandings — Adams introducing another writer’s fragment, years before his own needed introducing; the sketch The Private Life of Genghis Khan, written with Graham Chapman in his youth; the Hitchhiker short story Young Zaphod Plays It Safe; essays on the Beatles, on whisky, on his nose; the account of climbing Kilimanjaro in a rhinoceros suit; the 1998 speech on the artificial god; interviews, including the one in which he calls himself a radical atheist; and, at the very end, the order of service from his memorial at St Martin-in-the-Fields. Reviewers received it in that spirit — less as a third Dirk novel than as a last evening with the man. The brain keeps the distinction sharp because the ring’s open question depends on it: what was published is a torso with a memorial around it, and the two should not be confused.",
+      "status": "settled",
+      "sources": [
+        "The Salmon of Doubt (2002) — the volume itself; Publishers Weekly and Locus (2002); the contemporary reviews"
+      ]
+    },
+    {
+      "id": "unf-sixth",
+      "ring": "unfinished",
+      "title": "The sixth-book question — Adams’ own second thoughts",
+      "text": "A complication the record does support, because Adams stated it himself, in his own words, in interviews near the end of his life. In a 1998 interview with Matt Newsome — reprinted in the 2002 volume itself — he said that he had lost contact with Dirk as a character and could not make the book viable; that looking at the Salmon material again he had realised the ideas were, in his words, “essentially much more like Hitch-Hiker ideas and not like Dirk Gently ideas”; and that he planned on “salvaging some of the ideas that I couldn’t make work in a Dirk Gently framework and putting them in a Hitchhiker framework… and for old time’s sake I may call it The Salmon of Doubt.” Behind the plan stood a regret he also stated plainly: Mostly Harmless, the fifth Hitchhiker novel, was in his own judgment “a very bleak book,” and “I would love to finish Hitchhiker on a slightly more upbeat note, so five seems to be a wrong kind of number; six is a better kind of number.” So the fragment is doubly unfinished: incomplete, and possibly mis-shelved by its own author. The brain carries this as Adams’ stated intention, not as a plan — nothing was moved, rewritten or decided, and when the sixth Hitchhiker novel eventually came, written by Eoin Colfer in 2009, it used Adams’ notion of starting with all the characters in one place and none of the Salmon plot at all.",
+      "status": "settled",
+      "sources": [
+        "Matt Newsome’s 1998 interview with Douglas Adams, reprinted in The Salmon of Doubt (2002); And Another Thing… (2009) and its record"
+      ]
+    },
+    {
+      "id": "unf-death",
+      "ring": "unfinished",
+      "title": "11 May 2001 — the author dies at forty-nine",
+      "text": "The fact the whole ring stands on. Douglas Adams died suddenly on 11 May 2001, of a heart attack, in Santa Barbara, California, where he was living and working. He was forty-nine, born on 11 March 1952. The obituaries measured a career that had already bent British comedy around itself — Hitchhiker above all — but for Dirk the timing was surgical: the detective lost his author between novels, mid-draft, with the series’ every question (the exam papers, the method, the man) still deliberately unanswered. Franchises survive authors routinely. Dirk’s peculiar fate is that his unfinishedness is not an accident of the archive; Adams had been writing open doors for twenty years, and death simply left the last one the way he left all the others. His ashes are at Highgate Cemetery in London.",
+      "status": "settled",
+      "sources": [
+        "The obituary and biographical record, May 2001"
+      ]
+    },
+    {
+      "id": "unf-towel",
+      "ring": "unfinished",
+      "title": "Towel Day — the fans take custody",
+      "text": "Two weeks after Adams’ death, on 25 May 2001, his readers observed the first Towel Day — fans carrying a towel, Hitchhiker’s most famous piece of travelling advice made portable, in his memory. The observance was proposed by a fan, D Clyde Williamson, in a short online posting, and it has been kept annually ever since, worldwide, by people most of whom never met him. The point belongs on this ring because it marks the transfer the rest of the brain documents: custody of Adams’ worlds passed, in part, to the audience. The radio producers, stage adaptors, comic writers and television makers of the later rings were nearly all fans first. The interconnectedness of the franchise is not only a doctrine inside the stories; it is a description of how the stories survived — hand to hand, fan to fan, professional to professional.",
+      "status": "settled",
+      "sources": [
+        "The Towel Day record from 25 May 2001 forward"
+      ]
+    },
+    {
+      "id": "unf-fragment",
+      "ring": "unfinished",
+      "title": "The fragment as a form — reading a torso",
+      "text": "What is it like to read The Salmon of Doubt? The brain offers a description, labelled as a reading. A finished novel makes promises and keeps them; the fragment makes promises and stops, and the reader is left holding threads the author fully intended to tie — the anonymous client, the gathering oddity — with the peculiar grief of knowing the tying was planned, begun, and interrupted by the one event no interconnectedness absorbs. The craft point in the novels ring sharpens it: Adams’ finished books plant mechanisms whose payoffs arrive with clockwork reliability, so his unfinished one is a field of loaded devices, every one of them live. Readers have generally treated the fragment with unusual tenderness, and the map suggests why: Dirk’s whole method says the pattern completes itself eventually. The fragment is the one text in the franchise where it visibly doesn’t, and the tension between the doctrine and the fact is the book’s real subject.",
+      "status": "contested",
+      "sources": [
+        "The Salmon of Doubt (2002), read as a fragment; the contemporary reviews, which divide on its satisfactions"
+      ]
+    },
+    {
+      "id": "unf-estate",
+      "ring": "unfinished",
+      "title": "Continuations — Hitchhiker got one; Dirk has not",
+      "text": "Adams’ estate has not left his work entirely untouched: in 2009, Eoin Colfer’s And Another Thing… continued the Hitchhiker series with the estate’s blessing, commissioned by Adams’ widow Jane Belson — proof that continuation by another hand is a door this particular house is willing to open. For Dirk, at this brain’s authoring in December 2026, no continuation novel has been published or announced: the detective’s prose life remains exactly the two novels and the fragment Adams left. The distinction is worth mapping precisely, because it is not neglect — Dirk has been adapted constantly in other media across the same years, and the archive at St John’s has yielded a whole further volume of Adams’ notes in 2023. It is specifically the book that stays unfinished, as if the franchise had collectively decided the fragment is the ending the novels get.",
+      "status": "settled",
+      "sources": [
+        "And Another Thing… (2009) and its commissioning record; the publication record through December 2026"
+      ]
+    },
+    {
+      "id": "unf-known",
+      "ring": "unfinished",
+      "title": "Known, reported, guessed — the three piles",
+      "text": "A housekeeping point, because this ring needs it most. About The Salmon of Doubt, three piles of claims circulate. Known: the draft exists, its chapters say what they say, Adams discussed the book and his doubts about its shelving in interviews, in words that survive. Reported: secondhand accounts of his intentions, from friends, editors and collaborators, valuable and unverifiable in roughly equal measure. Guessed: the endings, resolutions and secret plans that decades of fandom have supplied to fill the silence — affectionate, unfalsifiable, and not evidence; the ginger-haired traveller’s identity lives in this pile. The brain has tried to keep the piles separate throughout this ring, and flags the point explicitly because the franchise’s whole afterlife — every “Adams would have wanted” argument about every adaptation — runs on keeping them separate, and mostly doesn’t.",
+      "status": "settled",
+      "sources": [
+        "The record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "unf-open",
+      "ring": "unfinished",
+      "title": "Open: should it be finished?",
+      "text": "The ring’s question, left open as the franchise leaves it. The precedents pull in opposite directions, and both are inside this brain: Shada, Adams’ own unfinished script, was completed by other hands five times over, to general gratitude — proof that completion can be an act of love. Against that stands the fragment’s peculiar integrity: The Salmon of Doubt as it stands is the last thing Adams wrote in Dirk’s voice, and any completion would overwrite the exact spot where his hand stopped. The estate has authorized a continuation elsewhere in his work and not here. Whether that restraint is wisdom or merely an unfinished decision is, fittingly, undecided — the brain records the question and declines, as Adams so often did, to close the door.",
+      "status": "open",
+      "sources": [
+        "The record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "rad-radio",
+      "ring": "radiostage",
+      "title": "BBC Radio 4 — Dirk in sound (2007–2008)",
+      "text": "The doorway of the between-media ring is a radio studio. BBC Radio 4 broadcast Above the Title’s adaptations of both novels — Dirk Gently’s Holistic Detective Agency from October 2007 and The Long Dark Tea-Time of the Soul from October 2008 — each as a six-part serial, dramatised by Dirk Maggs and John Langdon. The first series’ cast is a document in itself: Harry Enfield as Dirk, Billy Boyd as Richard MacDuff, Olivia Colman as Janice Pearce, Jim Carter as Sergeant Gilks, Andrew Sachs as Professor Chronotis, and Felicity Montagu as Susan Way; the second brought Stephen Moore’s Odin, Rupert Degas’ Thor, and Laurel Lefkow’s Kate Schechter. Radio was not a fallback medium for Adams: his career began there, with Hitchhiker, and his prose has always been half sound already — dialogue-driven, rhythm-first, narrated in a voice you can hear. The adaptations were received as homecomings, and they remain, for many readers, the franchise’s most natural second form.",
+      "status": "settled",
+      "sources": [
+        "The BBC Radio 4 broadcast record (3 October–7 November 2007; 2 October–6 November 2008); the production cast lists at douglasadams.eu"
+      ]
+    },
+    {
+      "id": "rad-maggs",
+      "ring": "radiostage",
+      "title": "Dirk Maggs — the producer who speaks fluent Adams",
+      "text": "The radio Dirk exists because of one producer’s long fluency. Dirk Maggs — no relation to the detective, a coincidence this brain declines to file under “just a coincidence” — had produced the later radio phases of The Hitchhiker’s Guide to the Galaxy, working from Adams’ own books, a role Adams himself had marked him for. His Dirk adaptations bring the same discipline: Adams’ text treated as a score, the jokes’ timing protected, the plot’s clockwork translated into sound design rather than explained away. Maggs is one of the franchise’s great carriers — a named individual in whose hands the interconnectedness literally travelled from one medium to another, which is how this brain prefers its abstractions: with a person’s name on them.",
+      "status": "settled",
+      "sources": [
+        "The Above the Title production record; Maggs’ Hitchhiker phases (2004–2005)"
+      ]
+    },
+    {
+      "id": "rad-enfield",
+      "ring": "radiostage",
+      "title": "Harry Enfield’s Dirk — the con man brought forward",
+      "text": "Casting is interpretation, and Harry Enfield’s Dirk is the interpretation that leans hardest on the method ring’s open wound. Enfield, a comedian famous for characters who are all surface and appetite, plays Dirk seedier and more hangdog than the page quite requires — a man whose holistic patter sounds, in his mouth, very plausibly like a pitch. It works because the novels keep that reading permanently available: this is the fraud-or-seer question answered toward fraud, by an actor who trusts the scripts to supply the seer. Later Dirks on television would make the opposite choice, or split the difference; Enfield’s remains the version most willing to let the audience dislike him, which is a kind of fidelity too.",
+      "status": "contested",
+      "sources": [
+        "The BBC Radio 4 serials (2007–2008), heard against the novels"
+      ]
+    },
+    {
+      "id": "rad-southbank",
+      "ring": "radiostage",
+      "title": "The first screen Dirk — The South Bank Show (1992)",
+      "text": "Before any series, Dirk appeared on television once, in passing, and the record should hold it. In January 1992, ITV’s The South Bank Show devoted an edition to Douglas Adams, and its dramatised extracts cast Michael Bywater — journalist, and Adams’ friend — as Dirk Gently: the detective’s first screen incarnation, eighteen years before BBC Four. The appearance is a footnote with a doctrine inside it. Dirk reached the screen first not through a network’s commissioning process but through a portrait of his author, played by a man who knew him — the franchise’s pattern of custody-by-friendship operating from the very beginning. When the estate’s agent announced the BBC Four series at a Hitchhiker convention nearly two decades later, the record noted the 1992 programme as the precedent. This brain does the same.",
+      "status": "settled",
+      "sources": [
+        "The South Bank Show, Douglas Adams edition (ITV, January 1992); the Dirk Gently (TV series) record"
+      ]
+    },
+    {
+      "id": "rad-stage",
+      "ring": "radiostage",
+      "title": "The stage play — schoolboys first, Oxford after (1991–1995)",
+      "text": "The first adaptation of Dirk was not broadcast or published; it was staged, and its true chronology is better than the usual summary. In 1991 two schoolboys — James Goss and Arvind Ethan David, sixteen years old and in the sixth form — adapted Dirk Gently’s Holistic Detective Agency as a school play, without rights clearance, on a budget the record gives as forty pounds; by the makers’ own account it was amusing but utterly incomprehensible, and a great success. Three years later, as Oxford undergraduates, they rewrote it properly, with permission this time, and staged it at the Old Fire Station Theatre in Oxford in the summer of 1995, with computer animation then new to Oxford stages; Adams himself attended during the run, praised what they had done to his plot — “No, you fixed it,” he told David — and the play went on to a long life: an Oxford Playhouse revival in 1997, productions in Australia, and a first American staging at the Road Theatre Company in North Hollywood in 2006, where David’s adaptation won a 2007 LA Weekly Theater Award. The play gets the next point’s thread to itself, because it is the single best proof in the whole brain that the franchise obeys its hero’s doctrine.",
+      "status": "settled",
+      "sources": [
+        "The play’s documented history (Goss and David’s own account, 2002, at douglasadams.eu; the Dirk (play) record; the Road Theatre production record, 2006)"
+      ]
+    },
+    {
+      "id": "rad-david",
+      "ring": "radiostage",
+      "title": "Arvind Ethan David — the thread that runs through everything",
+      "text": "Follow one person across the whole map. Arvind Ethan David co-wrote the stage adaptation of the first Dirk novel as a schoolboy of sixteen. Twenty-five years later, he was an executive producer of the BBC America television series — the man who had staged Dirk in a school hall and an Oxford theatre now helping to make Dirk in Los Angeles, through Ideate Media, the company that held the rights and brought the project to its creator. In between and alongside, he wrote two of the three IDW Dirk Gently comic series, including the one that took the unfinished novel’s title for a story of its own. No other figure touches so many rings of this brain: novels to stage to comics to American television, one career as a single bright line. If the interconnectedness of all things needed a patron saint inside its own franchise, it has one, and he started, as Dirk would insist any good investigation should, by following an apparently irrelevant thread — a school play — for twenty-five years.",
+      "status": "settled",
+      "sources": [
+        "The stage, comics and television production records, 1991–2017"
+      ]
+    },
+    {
+      "id": "rad-comics",
+      "ring": "radiostage",
+      "title": "The comics — Dirk in four colours (2015–2016)",
+      "text": "Between radio and American television, Dirk lived in panels. IDW Publishing’s Dirk Gently comics opened with The Interconnectedness of All Kings (five issues, 2015), written by Chris Ryall with art by Tony Akins, followed by A Spoon Too Short (five issues, 2016), written by Arvind Ethan David with art by Ilias Kyriazis. The comics pick the novels’ Dirk up and set him down in San Diego, California — a relocation the television series would echo in spirit — and tell new cases in a continuity that honours the books’ tone: the method intact, the expenses presumably itemised. A Spoon Too Short even returns to the Salmon draft’s territory, sending Dirk after poachers and into the inner membranes of a rhinoceros’ nose. Comics suit Dirk better than most prose heroes; a medium built of juxtaposed panels, where any image can connect to any other, is the interconnectedness with pictures. The run was short, like everything in this franchise, and is remembered kindly.",
+      "status": "settled",
+      "sources": [
+        "The IDW publication record (2015–2016); the collected editions"
+      ]
+    },
+    {
+      "id": "rad-salmoncomic",
+      "ring": "radiostage",
+      "title": "The Salmon of Doubt, completed sideways — the comic (2016–2017)",
+      "text": "The third IDW series did something no other adapter has dared or managed: it took the unfinished novel’s title. Dirk Gently: The Salmon of Doubt (nine issues, October 2016 to July 2017), written by Arvind Ethan David with art by Ilias Kyriazis, is not an adaptation of Adams’ fragment — it is a new story wearing the fragment’s name, in which Dirk, plagued by nightmares about a childhood he never had, returns to Cambridge and to Professor Chronotis, and discovers that a holistic detective can have more than one past. The series folds the books’ cast and the new television series’ cast into one continuity and serves as a prequel to the BBC America show’s first season. The brain files it as the fragment’s strangest afterlife: The Salmon of Doubt remains unfinished as a novel, was declined as a radio serial, and yet exists, complete, as a comic — a different book with the same name, which is either a solution to the unfinished ring’s open question or a very elegant way of not answering it.",
+      "status": "settled",
+      "sources": [
+        "The IDW solicitations and publication record (October 2016–July 2017); the collected editions"
+      ]
+    },
+    {
+      "id": "rad-cult",
+      "ring": "radiostage",
+      "title": "The cult years — the connoisseur’s Adams",
+      "text": "Between the second novel and the screen era, Dirk lived a quieter life than his author’s other creation. Hitchhiker was a phenomenon; Dirk was a taste — the Adams books for people who had finished the famous ones and discovered, often with evangelical surprise, that the detective novels were denser, stranger and in some readers’ judgement better. This brain records the cult years without condescension, because they explain the franchise’s survival mechanics: every adaptation in this ring and the next two was initiated by someone from the cult — a producer, a schoolboy, a showrunner — who had carried Dirk personally for years and finally held a pen, a budget or a commissioning slot. Cults are just distribution networks that love things.",
+      "status": "settled",
+      "sources": [
+        "The adaptation record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "rad-voice",
+      "ring": "radiostage",
+      "title": "The adaptation problem — Adams’ voice is the special effect",
+      "text": "Every Dirk adaptation faces the same technical problem, which this point states for all three media rings. In the novels, the irreplaceable element is not the plot or even Dirk — it is Adams’ narrating voice: the footnoting, digressing, perfectly timed prose that makes the interconnectedness felt rather than merely asserted. Radio keeps the most of it, because radio can simply speak. Stage keeps the wit and loses the cosmos. Television keeps the cosmos and must rebuild the wit in pictures, performances and structure. None of this is a ranking; it is a conservation law. Each medium in this brain can be described by what it did about the voice, and the two television rings that follow are best read as two more answers to this point’s problem.",
+      "status": "settled",
+      "sources": [
+        "The adaptation record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "rad-third",
+      "ring": "radiostage",
+      "title": "The third series that never came — radio’s Salmon",
+      "text": "Radio had one more Dirk in it, on paper — the most poignant item in this ring. When BBC Radio 4 commissioned the adaptations in January 2007, the commission was for eighteen episodes in three series of six, the third to adapt The Salmon of Doubt itself, with Dirk Maggs intending to build his script from Adams’ chapters and early notes; it was at one stage scheduled for the autumn of 2009. It was never made. Maggs parted company with Above the Title Productions, and the project died with the partnership; a 2009 report that Kim Fuller — whom Adams himself had hired in 1998 to write a Dirk television pilot that was likewise shelved — would take the adaptation over came to nothing either. The brain records it at reported strength, because its non-existence is itself franchise-shaped: the adaptation that would have finished the unfinished book joined the unfinished book. Radio’s silence here is the exact counterpart of the Shada story — there, an unfinished script kept being completed; here, an unfinished novel kept not being. Both facts are true, and the difference between them is one of this brain’s genuine open questions, filed under the unfinished ring.",
+      "status": "settled",
+      "sources": [
+        "The BBC Radio 4 commission record (January 2007); the Salmon of Doubt reference record for the 2009 Fuller report"
+      ]
+    },
+    {
+      "id": "rad-open",
+      "ring": "radiostage",
+      "title": "Open: the medium that fits him best",
+      "text": "This ring closes on an argument the fandom has never settled, and the brain leaves it open with pleasure. Radio’s advocates say Dirk was always a voice with a hat on, and that Enfield’s serials are the definitive adaptations because they lose least. Television’s advocates answer that a doctrine of universal connection deserves pictures, scale and other people’s faces. The stage’s few witnesses tend to say you had to be there, which is either a weakness or the purest fidelity of all. This brain’s own lean, labelled as its own: the novels are the only complete Dirk, and every adaptation is a translation of a voice that was itself translating — Doctor Who scripts into prose. The chain of translations is not a fall from an original. It is the franchise’s actual form, and this sphere, which is one more translation, declines to exempt itself.",
+      "status": "open",
+      "sources": [
+        "The adaptation record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "uk-pilot",
+      "ring": "ukseries",
+      "title": "The pilot — BBC Four, December 2010",
+      "text": "Dirk reached television in earnest in a single hour. On 16 December 2010, BBC Four broadcast a Dirk Gently pilot, written by Howard Overman and directed by Damon Thomas, produced by ITV Studios with the Welded Tandem Picture Company for BBC Cymru Wales and shot in Bristol. Stephen Mangan starred, with Darren Boyd as Richard MacDuff and Helen Baxendale as Susan. The case was original — an elderly client’s missing cat opening, in the approved manner, onto something much stranger — but the furniture was the novels’: Cambridge streets in spirit, a shabby agency, a Dirk in debt to everyone including his own secretary, and zen navigation carried in by name. Around 1.1 million viewers watched, more than three times the channel’s slot average, and the pilot did what pilots are for: it proved the tone could survive translation, and it earned three more episodes. It also fixed the pattern this brain keeps finding — Dirk on television would always be a short run, however warm the welcome.",
+      "status": "settled",
+      "sources": [
+        "The BBC Four broadcast and production record (16 December 2010)"
+      ]
+    },
+    {
+      "id": "uk-mangan",
+      "ring": "ukseries",
+      "title": "Stephen Mangan’s Dirk — the fan in the role",
+      "text": "Stephen Mangan was not merely cast as Dirk; he was a known Adams devotee who had written and spoken about his fandom, and his performance carries that double knowledge — a fan playing the man who made him one. His Dirk is urbane, chaotic and Cambridge-flavoured: charming enough to run his agency on credit and nerve, shabby enough to be believable doing it. On the method ring’s scale, Mangan stands nearer the rogue than Enfield did, but softens him with melancholy — a Dirk who suspects his own act. Opposite him, Darren Boyd’s Richard MacDuff was promoted from client to something like a partner, and Helen Baxendale played Susan; the triangle of the first novel, rearranged for television’s need of regulars.",
+      "status": "settled",
+      "sources": [
+        "The BBC Four series (2010–2012); Mangan’s published interviews on his Adams fandom"
+      ]
+    },
+    {
+      "id": "uk-2012",
+      "ring": "ukseries",
+      "title": "The series — three more episodes (2012)",
+      "text": "The pilot’s success bought a short series: three further episodes on BBC Four, on 5, 12 and 19 March 2012, directed by Tom Shankland. The writing credits carry the franchise’s signature in miniature — the opener by Overman, then episodes by Matt Jones and Jamie Mathieson, both of them Doctor Who writers: Adams’ old programme supplying his detective’s adapters, forty years on, without anyone needing to force the rhyme. The cases were original constructions, with the novels’ DNA showing in the details rather than the plots — artificial intelligence, university secrets, a client whose horoscopes keep coming true, clients whose small problems unfold into large ones. Four episodes in total is barely enough to learn a format, and the series has the particular poignancy of a thing cancelled while still introducing itself. But brevity is also why it is remembered cleanly: there is no weak season, no decline, only a door opened four times and then closed by other people’s arithmetic.",
+      "status": "settled",
+      "sources": [
+        "The BBC Four broadcast record (March 2012); the episodes’ credits"
+      ]
+    },
+    {
+      "id": "uk-tone",
+      "ring": "ukseries",
+      "title": "The tone — England, shabby and dry",
+      "text": "What the UK series understood best was temperature. Its Dirk inhabits a recognisable, rain-adjacent England of dingy offices, university corridors and clients with ordinary sorrows; the interconnectedness is played as dry, melancholy comedy rather than spectacle, and the supernatural is kept at arm’s length, allowed to be suspected more often than shown. Of all the adaptations, this is the one that smells most like the novels’ England — the Cambridge of the Doctor Who ring, gone slightly to seed. The US series, made four years later for another country’s network, would make the opposite choice on nearly every one of these dials, which is precisely why this brain insists on holding both: they are the same doctrine at two temperatures.",
+      "status": "settled",
+      "sources": [
+        "The BBC Four series (2010–2012), watched against the BBC America series (2016–2017)"
+      ]
+    },
+    {
+      "id": "uk-overman",
+      "ring": "ukseries",
+      "title": "Howard Overman — the adapter’s compression",
+      "text": "Howard Overman came to Dirk from creating Misfits, Channel 4’s hit about superpowered teenagers — which made him, on paper, an unlikely keeper of Adams’ donnish flame, and in practice a shrewd one. His adaptation solves the method ring’s format problem by compression: the interconnectedness is expressed structurally, in cases where the cold open’s irrelevance is the finale’s mechanism, rather than in Dirk’s speeches. It is the novels’ own trick — the joke that turns out to be a clue — rebuilt for an hour of television. Overman’s Dirk is also the most novel-shaped in one respect the map wants noted: it trusts the audience to hold loose ends without anxiety, a trust American network notes would not always extend.",
+      "status": "settled",
+      "sources": [
+        "The BBC Four series and its credits; Overman’s Misfits record"
+      ]
+    },
+    {
+      "id": "uk-end",
+      "ring": "ukseries",
+      "title": "The end — BBC Four’s arithmetic",
+      "text": "No second series followed. In May 2012 the BBC confirmed there would be no more, and the reported reason, attributed here as reported, is arithmetic: BBC Four was cutting its spending on original drama in that period, and Dirk — well reviewed, modestly rated, and expensive relative to the channel’s shrinking budget — was among the casualties of the channel’s economics rather than of any failure of its own. Mangan made his disappointment public at the time, and the small, loyal audience agreed loudly and in vain. The brain states the mechanics plainly because they matter to the pattern: Dirk’s first television life ended the way his author’s novel had — interrupted by forces entirely outside the work, leaving the work itself mid-gesture, pointing at more.",
+      "status": "settled",
+      "sources": [
+        "The BBC announcement (May 2012); the contemporary reporting of BBC Four’s drama cuts"
+      ]
+    },
+    {
+      "id": "uk-reception",
+      "ring": "ukseries",
+      "title": "Reception — four episodes, long shadow",
+      "text": "The UK series was warmly reviewed in its time — critics praised Mangan’s Dirk and the adaptation’s nerve in trusting Adams’ oddness — and it has had the afterlife its brevity earned: a complete, unblemished set of four episodes that circulates on disc and streaming as a kind of perfect miniature. In the franchise’s economy it functions as the connoisseur’s television Dirk, the counterpart of the novels’ cult years: fewer viewers than the American version would find, and a reputation that has only consolidated since. The map notes the symmetry without forcing it: Dirk began as the cult Adams, and his first screen incarnation became the cult Dirk.",
+      "status": "settled",
+      "sources": [
+        "The contemporary reviews; the series’ continuing circulation"
+      ]
+    },
+    {
+      "id": "uk-changes",
+      "ring": "ukseries",
+      "title": "What it kept, what it changed",
+      "text": "An inventory point, because adaptations are best judged by their ledgers. Kept: Dirk himself — name, method and hat; MacDuff and Susan, repositioned; Gilks, promoted to Detective Inspector and billed as the nemesis; Janice Pearce at her desk, played by Lisa Jackson; the shabby agency; the doctrine, spoken aloud and meant; zen navigation, by name. Changed: MacDuff promoted from one novel’s client to permanent partner; Susan’s surname, Way in the novels, becoming Harmison on screen; the cosmic scale of the novels’ plots traded for human-scale cases with strange edges; the time machines and gods left, mostly, offstage. The pattern of the ledger is instructive — everything kept is a person or a principle, everything changed is a scale. The US series would run the same audit with the columns reversed, keeping the scale and rebuilding the people, and the comparison between the two ledgers is the fastest way to understand both shows.",
+      "status": "settled",
+      "sources": [
+        "The BBC Four series (2010–2012), audited against the novels"
+      ]
+    },
+    {
+      "id": "uk-bridge",
+      "ring": "ukseries",
+      "title": "The bridge to America",
+      "text": "The UK series did not fail its way to America; it introduced Dirk to the medium and left the bigger swing untaken. It proved a holistic detective could anchor television, that the method could be formatted, and that audiences would follow a case built from apparent irrelevances. What it could not do, on BBC Four’s budget and remit, was Adams’ cosmic register — the gods, the machines, the universe actively interfering. Within four years, BBC America — the BBC’s own American channel — commissioned a Dirk built to swing at exactly that register, developed by the company holding the rights, with an American creator, an international star, and a co-production deal that put it on Netflix worldwide. The baton pass was not a rejection. It was the interconnectedness, operating at the level of television economics.",
+      "status": "settled",
+      "sources": [
+        "The commissioning record of the BBC America series (announced January 2016)"
+      ]
+    },
+    {
+      "id": "uk-open",
+      "ring": "ukseries",
+      "title": "Open: the one that got away",
+      "text": "The UK ring closes on its counterfactual, labelled as one. Four episodes is an introduction, not a life: the Mangan Dirk never got the second series in which formats usually find their stride, never grew toward the novels’ stranger territory, never had to decide what its Dirk would become. It is possible the show was exactly as long as it should have been — a miniature, sealed by its brevity against decline. It is also possible British television let slip the definitive Dirk, the one being made in the right streets by a fan, for want of a channel’s drama budget in a bad year. The map declines to choose. It simply notes that of all the franchise’s unfinished things, this is the only one that was finished people doing finished work, stopped by arithmetic — and that Dirk, who believed arithmetic was connected to everything, would have appreciated the irony and invoiced it.",
+      "status": "open",
+      "sources": [
+        "The record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "us-bbca",
+      "ring": "usseries",
+      "title": "BBC America’s Dirk — October 2016",
+      "text": "The doorway of the final series ring is a premiere date: 22 October 2016, when BBC America launched Dirk Gently’s Holistic Detective Agency, created by Max Landis, with Samuel Barnett as Dirk and Elijah Wood as Todd Brotzman. It was a co-production built for two windows — BBC America at home, Netflix carrying it outside the United States from December 2016 — made by AMC Studios, IDW Entertainment, Ideate Media and Circle of Confusion, filmed in Vancouver, and executive-produced among others by Arvind Ethan David, the schoolboy of the stage ring. It was not an adaptation of the novels’ plots so much as a new machine built from their parts: the method, the name, the doctrine, set loose in an American genre engine of cults, machines, government projects and parallel worlds. Adams purists were startled; audiences who had never read a word were hooked. Both reactions are data, and this ring keeps both.",
+      "status": "settled",
+      "sources": [
+        "The BBC America and Netflix broadcast record (2016–2017); the production credits"
+      ]
+    },
+    {
+      "id": "us-barnett",
+      "ring": "usseries",
+      "title": "Samuel Barnett’s Dirk — the wounded optimist",
+      "text": "Samuel Barnett’s Dirk is the interpretation that splits the method ring’s question in a new place. Where Enfield leaned toward the con man and Mangan toward the rogue, Barnett plays Dirk as a bright, frantic optimist with damage underneath: a man who believes the universe is friendly because the alternative — what was done to him as a child by the people who studied him — is unbearable. Critics singled the performance out from the start, and the map records why it matters structurally: this Dirk’s faith in interconnectedness is not a philosophy he chose but a coping mechanism he needs, which makes the doctrine, for the first time on screen, a matter of the hero’s survival rather than his sales pitch.",
+      "status": "contested",
+      "sources": [
+        "The BBC America series (2016–2017); the contemporary reviews"
+      ]
+    },
+    {
+      "id": "us-todd",
+      "ring": "usseries",
+      "title": "Todd Brotzman — the assistant who isn’t",
+      "text": "Elijah Wood’s Todd Brotzman is the US series’ boldest structural decision: the audience’s anchor is not Dirk but his reluctant accomplice, a failed musician and hotel bellhop whose life is collapsing on every axis — money, family, a lie he told his sister about a disease he doesn’t have — when Dirk falls through it. Todd insists, for most of two seasons, that he is not Dirk’s assistant; Dirk insists, with the serenity of the converted, that the word Todd is looking for is “friend.” The argument is the show’s spine. Kate Schechter’s job in the second novel — the grounded witness through whom we enter the weather — is here promoted to co-lead, and the series is as much Todd’s story as Dirk’s, a fact its title politely conceals.",
+      "status": "settled",
+      "sources": [
+        "The BBC America series (2016–2017)"
+      ]
+    },
+    {
+      "id": "us-rowdy",
+      "ring": "usseries",
+      "title": "The Rowdy 3 — who are four",
+      "text": "The Rowdy 3 are a gang of anarchic, leather-clad men who feed on emotional energy — holistic vampires, in the show’s cosmology, escaped from the same government programme that made Dirk — and who travel in a van, live on chaos, and protect Dirk with the loyalty of weather. There are four of them: Martin, their leader, Gripps, Vogel and Cross. The joke in the name is never explained and never needs to be; it is pure Adams arithmetic, a label the universe applied carelessly and the gang kept proudly. Fan favourites from their first appearance, the Rowdy 3 are the US series’ purest invention — nothing like them exists in the novels — and proof that the adaptation understood something essential: in Dirk’s world, even the monsters are strays the pattern has collected.",
+      "status": "settled",
+      "sources": [
+        "The BBC America series (2016–2017)"
+      ]
+    },
+    {
+      "id": "us-bart",
+      "ring": "usseries",
+      "title": "Bart Curlish — the holistic assassin",
+      "text": "Bart Curlish, played by Fiona Dourif, is the US series’ masterstroke: the universe’s other instrument. Bart is a holistic assassin — she does not choose targets; the universe points, she kills, and everything always works out, because the same interconnectedness that guides Dirk’s detecting guides her hand and bends bullets, traffic and luck around her survival. She is Dirk’s dark mirror held up by the doctrine itself: identical faith, opposite office. Her storyline — wandering America with a bewildered hostage-turned-companion, the hapless Ken, cheerfully certain the universe will provide corpses and hamburgers in the right order — is the show’s most Adams-like invention, a thought experiment about the method conducted at full moral tilt. If everything connects and the universe has intentions, Bart is the question Dirk never asks about what it intends.",
+      "status": "settled",
+      "sources": [
+        "The BBC America series (2016–2017)"
+      ]
+    },
+    {
+      "id": "us-blackwing",
+      "ring": "usseries",
+      "title": "Project Blackwing — the state collects the strays",
+      "text": "Under both American storylines runs Project Blackwing: a clandestine government programme that, decades ago, identified and collected people with holistic properties — children the universe seemed to move through — and studied them as assets. Dirk was one of its child subjects; Bart and the Rowdy 3 are among its other graduates and escapees. Blackwing gives the US series something the novels never needed: an institution, a backstory with filing cabinets, an explanation for why the universe’s instruments keep meeting each other. It also reframes the doctrine for American television — interconnectedness as a phenomenon the state has already noticed, weaponised and lost control of, which is a very 2016 anxiety wearing a 1987 idea as a coat.",
+      "status": "settled",
+      "sources": [
+        "The BBC America series (2016–2017)"
+      ]
+    },
+    {
+      "id": "us-farah",
+      "ring": "usseries",
+      "title": "Farah Black — the professional",
+      "text": "Farah Black is the US series’ answer to a structural problem: somebody in Dirk’s orbit has to be able to actually do things. Jade Eshete plays the Spring family’s head of security — a post she follows her own father in holding — and it is Farah whom the millionaire Patrick Spring tasked with tracking down Dirk Gently in the first place: the case begins because its most competent person went looking for its least predictable one. When Spring is murdered and his daughter Lydia kidnapped, Farah’s job description explodes into the plot, and she spends two seasons as the group’s tactical core — hyper-competent, by-the-book, ferociously anxious, and, in Eshete’s own summary of the role, the person who makes sure Dirk and Todd don’t die. The show uses her as the doctrine’s auditor. Todd resists Dirk’s faith; Barnett’s Dirk simply has it; Farah tests it like a professional, case by case, and keeps the receipts. In a franchise built on a detective who cannot explain himself, she is the first regular whose competence needs no explaining at all.",
+      "status": "settled",
+      "sources": [
+        "The BBC America series (2016–2017); Eshete’s interviews on the role"
+      ]
+    },
+    {
+      "id": "us-amanda",
+      "ring": "usseries",
+      "title": "Amanda Brotzman — pararibulitis, and the road out",
+      "text": "Amanda Brotzman, played by Hannah Marks, is the US series’ second witness and its most original invention. Todd’s younger sister, a drummer sidelined from her own life, she suffers from pararibulitis — a hereditary disease invented for the show, whose attacks make her hallucinate dangers her body experiences as physically real: hands that freeze, surfaces that burn. The Brotzman family’s whole economy runs on it. Their parents bankrupted themselves on Todd’s supposed case of it; Todd claimed to have had the disease and been cured — the lie at the centre of his point — and bankrupts himself in turn paying for Amanda’s medication. What the pattern provides, characteristically, is the Rowdy 3: feeding on the energy of her attacks is the one thing that stops them, and at the end of the first season Amanda joins the gang outright, making the Rowdy 3 five and the show possessed of its strangest household. The second season sends her running from Blackwing and onward into Wendimoor — the witness become a traveller. Kate Schechter’s structural job, the grounded person the impossible keeps hitting, descends in this version through a family, and lands on the sister.",
+      "status": "settled",
+      "sources": [
+        "The BBC America series (2016–2017)"
+      ]
+    },
+    {
+      "id": "us-seasons",
+      "ring": "usseries",
+      "title": "Two seasons — the Spring case and Wendimoor",
+      "text": "The series ran two seasons, eighteen episodes in all — eight in 2016, ten in 2017 — with Robert C. Cooper as showrunner under Landis’ creation. The first season braids the murder of a millionaire, a soul-swapping machine, a cult called the Men of the Machine, a missing girl and a corgi into a single case that resolves, in the approved holistic manner, as one rope. The second, premiered on 14 October 2017, opens the throttle: a broken Dirk, a Todd paying the physical price of the first season’s events, and Wendimoor — a fantasy world of warring families and a boy whose imagination is load-bearing — colliding with the real one. Reported ratings were modest for BBC America; the craft was not. The second season is the franchise’s strangest sustained object: Adams’ doctrine running a full fantasy engine, at a pace the novels never attempted.",
+      "status": "settled",
+      "sources": [
+        "The BBC America broadcast record (22 October 2016 – 16 December 2017)"
+      ]
+    },
+    {
+      "id": "us-fans",
+      "ring": "usseries",
+      "title": "The cancellation and the campaign (2017–2018)",
+      "text": "On 18 December 2017, two days after the second season’s finale aired, BBC America announced the series would not return, citing the business of television; the network’s stated grounds were the show’s economics, and no other reason was given at the time. The response is part of the record: fans organised under the banner of saving the show, a petition gathered signatures reported in the six figures, the hashtag campaigns trended, and members of the cast lent their voices to the effort. Hopes fixed on Netflix, already the show’s international home, picking it up whole; Netflix did not. In March 2018, executive producer Arvind Ethan David published a letter to the fans conceding that the campaign had not reversed the decision and that there would be no third season — the schoolboy of 1991 closing, with grace, the door he had done more than anyone to open. The brain files the campaign beside Towel Day on the unfinished ring, deliberately: twice now, the franchise’s survival has been attempted by its audience acting as a body. The first time it was a memorial. The second time it was a rescue. Both times, the interconnectedness turned out to be a description of the fandom as much as of the fiction.",
+      "status": "settled",
+      "sources": [
+        "The BBC America announcement (18 December 2017); the campaign record; David’s letter to fans (March 2018)"
+      ]
+    },
+    {
+      "id": "us-landis",
+      "ring": "usseries",
+      "title": "The Landis shadow — reported, and kept in its pile",
+      "text": "A point this brain files carefully, in the unfinished ring’s third pile discipline: reported, not adjudicated here. The series’ creator, Max Landis, became the subject of published allegations of sexual and emotional abuse — first in accounts circulating at the time of the cancellation, and most fully in a Daily Beast investigation published in June 2019, in which eight women described misconduct; Landis did not publicly answer the 2019 account in detail. The cancellation preceded the fullest reporting and was announced by the network on business grounds; any claim that the allegations caused the ending outruns the documented sequence, and any claim that they are irrelevant to the show’s afterlife outruns it the other way — revival talk after 2019 cannot be separated from them. The brain records the facts of publication and the order of events, notes that the work of the cast and crew stands in the record independently, and leaves the judgment where the record leaves it.",
+      "status": "contested",
+      "sources": [
+        "The Daily Beast investigation (June 2019); the BBC America cancellation announcement (December 2017); the reporting record"
+      ]
+    },
+    {
+      "id": "us-legacy",
+      "ring": "usseries",
+      "title": "The afterlife — the most-watched Dirk",
+      "text": "Cancelled at two seasons, the US series did what cancelled things do now: it went to streaming and kept arriving. For a large share of its audience — plausibly the majority of people alive who know the name Dirk Gently — Barnett’s Dirk and Wood’s Todd are not an adaptation but the original, and the novels are the tie-in. The brain states this without rancour, because it is the franchise’s oldest pattern at a new scale: the Doctor Who scripts begat the novels, the novels begat everything else, and each generation of the thing outsails its parent into the culture. The US series also fixed Dirk’s popular image — younger, brighter, more frightened, more kind — in a way no future adaptation will be able to ignore, whichever way it reacts. A decade on from its premiere, it remains the Dirk most of the world has met.",
+      "status": "settled",
+      "sources": [
+        "The streaming and reference record through December 2026"
+      ]
+    },
+    {
+      "id": "us-open",
+      "ring": "usseries",
+      "title": "Open: the door the franchise always leaves open",
+      "text": "The brain’s series rings close where the franchise always closes: mid-gesture, with the door open. Count the pattern. Two novels and a fragment. An unfinished serial, completed five times by other hands. A radio serial whose third series never came. Four British episodes. Two American seasons and a petition. Every Dirk is beloved, and every Dirk is cut short, and every few years the idea surfaces again in new hands — new versions are periodically reported to be in development, though none has aired at this brain’s authoring in December 2026 — because the premise is a machine for generating returns: a detective whose method is that everything connects can be connected to anything. Adams’ idea has now outlived its author by a quarter-century and outlived every single one of its adaptations. The readings ring, next, argues what that survival means.",
+      "status": "open",
+      "sources": [
+        "The record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "rd-second",
+      "ring": "readings",
+      "title": "READING — the second masterpiece: Dirk as Adams’ finest work",
+      "text": "This ring is quarantined argument: every point in it is a reading, filed contested, with its rivals in the same breath. The first is the cult’s founding claim, now heard well beyond the cult: that the two Dirk Gently novels are Adams’ finest sustained prose — denser than Hitchhiker, more completely plotted, the books where the jokes are load-bearing and the machinery resolves to the last gear. The claim’s evidence is real: the novels’ engineering, the craft point’s clockwork, the absence of a weak movement in either book. Its rivals are also real: Hitchhiker’s defenders answer that invention at that scale, sustained across five books and every medium, is the larger achievement, and that Dirk’s density is partly the luxury of a smaller canvas. The brain does not settle it. It records that the argument exists, that it has been gaining ground for thirty years, and that its existence — a second Adams canon, argued over like a second Shakespeare authorship in miniature — is itself a fact about the work’s standing that no sales figure captures.",
+      "status": "contested",
+      "sources": [
+        "The critical and fan record, 1988–2026, as surveyed in this brain"
+      ]
+    },
+    {
+      "id": "rd-self",
+      "ring": "readings",
+      "title": "READING — Dirk as self-portrait",
+      "text": "A reading with unusually good materials. Set the detective beside the author: a brilliant, evasive Cambridge man who performs certainty he does not feel, charms creditors, misses every deadline-shaped obligation in his life, converts chaos into copy at the last possible moment, and is periodically rescued by a pattern nobody else can see — and who was expelled, in disgrace, over a scheme involving knowing things he should not have known. Adams’ biographies document the charm, the evasion, the debts of time, the last-minute salvages; the novels document the rest. The reading does not require Dirk to be a confession — Adams also put himself into Hitchhiker’s bewildered everyman and its two-headed showman — but it explains the detective’s peculiar tenderness in the writing: Dirk is never merely mocked, even at his most fraudulent, the way a self-portrait is never merely mocked. Filed as a reading; the rival — that Dirk is simply the anti-Doctor, built from the other job — stands at the next point, and the two are not exclusive.",
+      "status": "contested",
+      "sources": [
+        "The novels read against Simpson’s and Webb’s biographies"
+      ]
+    },
+    {
+      "id": "rd-doctor",
+      "ring": "readings",
+      "title": "READING — Dirk as the Doctor’s shadow",
+      "text": "The Doctor Who ring left its question open; this point argues one side of it, labelled. The reading: Dirk is what the Doctor becomes when you remove the heroism, the resources, and the moral certainty, and leave the method — arrive uninvited, treat the impossible as a scheduling detail, collect a baffled companion, widen the problem until it explains itself, leave before the explanations finish. On this reading the first novel is not merely salvaged from Doctor Who scripts but haunted by their hero: Chronotis is not the only exile from Shada in the book, merely the only one who kept his name. The rival reading is filed with it: the resemblance is generic — eccentric detectives with companions predate both characters (Holmes is the obvious ancestor, and the method ring holds that thread) — and the differences of money, fear and fallibility are not a shadow’s shading but a different man. The brain’s own lean, labelled: the salvage ledger is documentary and the resemblance is not coincidence, but Dirk is a shadow the way a parody is a shadow — the shape is the source’s, the substance deliberately, satirically his own.",
+      "status": "contested",
+      "sources": [
+        "Shada and City of Death read against the first novel; the salvage ledger in the Doctor Who ring"
+      ]
+    },
+    {
+      "id": "rd-worldview",
+      "ring": "readings",
+      "title": "READING — the method as Adams’ epistemology",
+      "text": "The maker ring filed the facts: Adams called himself a radical atheist and argued, in a set-piece speech, that the universe is what simple rules produce when they are allowed to run. This point argues the reading those facts invite: that the fundamental interconnectedness of all things is that philosophy wearing a detective’s hat. In the novels, every apparently supernatural thing is machinery at one remove — the ghost is an alien engineer, the gods are pensioners with paperwork, the haunted poem is a failed transmission — and the detective’s mysticism dissolves, on inspection, into a refusal to stop asking how things connect. Dirk’s creed, on this reading, is materialism that has learned showmanship: nothing is miraculous, everything is connected, and the universe is under no obligation to make the connections obvious. The rival reading stands beside it: that Adams, a comedian, would have filed his own detective’s doctrine under jokes, and that building a philosophy out of a sales pitch repeats Dirk’s clients’ mistake of taking the patter literally. The brain finds the first reading stronger — the speech and the novels make the same argument in different costumes — and files the finding as a reading all the same.",
+      "status": "contested",
+      "sources": [
+        "“Is There an Artificial God?” (1998) and the interview record, read against the two novels"
+      ]
+    },
+    {
+      "id": "rd-place",
+      "ring": "readings",
+      "title": "READING — Dirk’s place: the detective who dissolved detection",
+      "text": "Where does Dirk stand in the long line of detectives? The reading argued here: at the end of it, as its affectionate undertaker. The classical form runs on narrowing — the closed circle, the eliminated suspect, the single chain — and Adams, who loved the form enough to plot fair-play clockwork, built a hero whose method is the form’s exact negation: widen everything, suspect the furniture, let the solution arrive sideways. On this reading the Dirk novels are detective fiction’s self-critique from inside, the genre’s two poles — Holmes’ deduction and Dirk’s holism — marking the limits between which all later fictional detection oscillates. The rival readings are filed with it: that Dirk is a science-fiction character in detective dress and belongs on that shelf instead; and that the books’ true line is not detection at all but the English comic novel, Wodehouse with time machines — a genealogy the 2002 volume quietly endorses by giving Adams’ introduction to Wodehouse’s fragment a place of honour. The brain holds all three shelves in view and notes that the argument’s longevity is itself the standing it asks about.",
+      "status": "contested",
+      "sources": [
+        "The novels read against the detective tradition; the 2002 volume’s table of contents as evidence of Adams’ own allegiances"
+      ]
+    },
+    {
+      "id": "rd-definitive",
+      "ring": "readings",
+      "title": "READING — which Dirk is definitive?",
+      "text": "The adaptations have made the question unavoidable, and this point argues it rather than settles it. The candidates: Enfield’s radio Dirk, the most faithful to the text and the least seen; Mangan’s, the most faithful to the place and the briefest-lived; Barnett’s, the least faithful to the letter and by far the most met. The reading offered here is that “definitive” splits on inspection into two questions wearing one coat — which Dirk is closest to Adams’ (radio’s, by the conservation law: it loses least of the voice) and which Dirk is the culture’s (the American one, by audience, and not close). The franchise has been here before: for a generation raised on the Hitchhiker television series, its Arthur Dent was the original, and the radio cast were the revival. The brain’s lean, labelled: the question will be answered the way it was for Hitchhiker — by whichever version the next generation meets first — and the novels, the only complete Dirk, will go on quietly out-arguing all of them.",
+      "status": "contested",
+      "sources": [
+        "The adaptation record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "rd-fragment",
+      "ring": "readings",
+      "title": "READING — the fragment as the truest ending",
+      "text": "The last reading is the strangest, and the brain files it with its rivals in plain view. The claim: The Salmon of Doubt, unfinished, is the most Dirk Gently ending imaginable — a case that stops mid-gesture, a pattern that refuses to resolve, a detective last seen following a stranger onto an aeroplane for reasons the universe had not yet disclosed. On this reading the fragment is not a broken third novel but the doctrine’s final proof by counterexample: the one story in which the interconnectedness visibly fails to arrive, written by the only author who could have made that failure feel like a punchline and a wound at once. The rivals are strong and are filed standing: that this is sentimentality dressing an accident — Adams intended a finished book, said so, and would have traded any amount of thematic neatness for the years to write it; and that the estate’s restraint, not the fragment’s form, is the real ending, chosen by the living rather than left by the dead. The brain does not choose. It notes only that the argument is conducted, every year, by readers who finish the fragment and sit for a moment in the silence where the rest of the book should be — and that Adams, who built a career on the eloquence of unfinished things, might have recognised the sound.",
+      "status": "contested",
+      "sources": [
+        "The Salmon of Doubt (2002), read against the finished novels; the reception record"
+      ]
+    },
+    {
+      "id": "rd-open",
+      "ring": "readings",
+      "title": "Open: what comes next — the door left open",
+      "text": "The brain closes where the franchise always closes: mid-gesture, with the door open. The known facts are few and are filed as known: no continuation novel published or announced; no screen adaptation aired or firmly announced through December 2026; the archive at St John’s still yielding Adams in print; the play still travelling from school hall to school hall; the two television series streaming to audiences who keep finding them; the fragment still in print in its memorial. Everything beyond that is the third pile, and this brain declines to stock it. What can be said is what the record shows: the idea has outlived its author by twenty-five years and every one of its adaptations, because a detective whose method is that everything connects can be connected to anything — including, in time, whatever comes next. The interconnectedness was never only Dirk’s method. It reads, at this distance, like Adams’ promise about his own work: that nothing made with care is ever really disconnected from what comes next. The map ends. The pattern, characteristically, does not.",
+      "status": "open",
+      "sources": [
+        "The record as a whole, as carried in this brain, through December 2026"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "mak-cambridge",
+      "to": "who-cambridge",
+      "why": "The man and the map: the shared Cambridge ground of Shada and the first novel is the Doctor Who ring’s point."
+    },
+    {
+      "from": "mak-cambridge",
+      "to": "mak-hitchhiker",
+      "why": "The boy and the phenomenon: what Cambridge led to, five years on, was Hitchhiker."
+    },
+    {
+      "from": "mak-cambridge",
+      "to": "unf-2002",
+      "why": "The boy and the farewell: the Eagle letter of 1965 opens the miscellaneous record the 2002 volume gathers."
+    },
+    {
+      "from": "mak-hitchhiker",
+      "to": "mak-deadlines",
+      "why": "The phenomenon and the pressure: fame made Adams the most deadline-haunted writer of his generation."
+    },
+    {
+      "from": "mak-hitchhiker",
+      "to": "rad-cult",
+      "why": "The phenomenon and the cult: Dirk’s quieter life between the novels and the screens is the radio ring’s point."
+    },
+    {
+      "from": "mak-hitchhiker",
+      "to": "rd-second",
+      "why": "The phenomenon and the argument: whether the second creation is the finer one is a reading, filed as one."
+    },
+    {
+      "from": "mak-deadlines",
+      "to": "who-salvage",
+      "why": "The method and the salvage: deadline-driven recycling is the Doctor Who ring’s first creative law."
+    },
+    {
+      "from": "mak-deadlines",
+      "to": "unf-salmon",
+      "why": "The method and the fragment: what the interrupted deadline left is the unfinished ring’s doorway."
+    },
+    {
+      "from": "mak-deadlines",
+      "to": "mak-voice",
+      "why": "The method and the voice: the prose that pressure produced is the next point."
+    },
+    {
+      "from": "mak-voice",
+      "to": "rad-voice",
+      "why": "The voice and its translators: what each medium did about the voice is the radio ring’s conservation law."
+    },
+    {
+      "from": "mak-voice",
+      "to": "unf-fragment",
+      "why": "The voice and the torso: reading the fragment is the unfinished ring’s point."
+    },
+    {
+      "from": "mak-voice",
+      "to": "nov-craft",
+      "why": "The voice and the clockwork: the novels’ engineering is the novels ring’s craft point."
+    },
+    {
+      "from": "mak-wider",
+      "to": "unf-draft",
+      "why": "The shelf and the draft: the rhinoceros in the fragment is the unfinished ring’s point."
+    },
+    {
+      "from": "mak-wider",
+      "to": "mak-digital",
+      "why": "The shelf and the pivot: the 1990s turn from books to machines is the next point."
+    },
+    {
+      "from": "mak-wider",
+      "to": "mak-hitchhiker",
+      "why": "The shelf and the shadow: everything here lived beside the phenomenon."
+    },
+    {
+      "from": "mak-digital",
+      "to": "unf-salmon",
+      "why": "The pivot and the fragment: the third novel’s ten-year gestation is the unfinished ring’s doorway."
+    },
+    {
+      "from": "mak-digital",
+      "to": "mak-atheist",
+      "why": "The pivot and the philosophy: the lectures of the same years carried his stated worldview."
+    },
+    {
+      "from": "mak-digital",
+      "to": "us-open",
+      "why": "The pivot and the afterlife: the guide written by its users prefigures the fandom custody the US ring records."
+    },
+    {
+      "from": "mak-atheist",
+      "to": "rd-worldview",
+      "why": "The worldview and the reading: the argument from this point is quarantined in the readings ring."
+    },
+    {
+      "from": "mak-atheist",
+      "to": "met-creed",
+      "why": "The worldview and the creed: the doctrine it fuels is the method ring’s doorway."
+    },
+    {
+      "from": "mak-atheist",
+      "to": "unf-2002",
+      "why": "The worldview and the volume: both texts stand in the 2002 farewell."
+    },
+    {
+      "from": "mak-archive",
+      "to": "unf-open",
+      "why": "The archive and the question: whether the fragment should be finished is the unfinished ring’s open point."
+    },
+    {
+      "from": "mak-archive",
+      "to": "rd-open",
+      "why": "The archive and the door: the readings ring closes on what comes next."
+    },
+    {
+      "from": "mak-archive",
+      "to": "mak-cambridge",
+      "why": "The archive and the ground: the papers rest where the education began."
+    },
+    {
+      "from": "nov-dirks",
+      "to": "met-fraud",
+      "why": "The man and the question: fraud or seer is the method ring’s central tension."
+    },
+    {
+      "from": "nov-dirks",
+      "to": "nov-open",
+      "why": "The man and the backstory: the exam papers are this ring’s open point."
+    },
+    {
+      "from": "nov-dirks",
+      "to": "nov-agency",
+      "why": "The man and the first book: the novel that introduces him is the next point."
+    },
+    {
+      "from": "nov-agency",
+      "to": "nov-richard",
+      "why": "The book and its client: Richard MacDuff is the novel’s other centre."
+    },
+    {
+      "from": "nov-agency",
+      "to": "who-city",
+      "why": "The book and its parents: the salvage from two Doctor Who stories is the Who ring’s account."
+    },
+    {
+      "from": "nov-agency",
+      "to": "nov-teatime",
+      "why": "The book and its successor: the second novel followed a year later."
+    },
+    {
+      "from": "nov-richard",
+      "to": "nov-sofa",
+      "why": "The client and the furniture: the sofa gets its own point."
+    },
+    {
+      "from": "nov-richard",
+      "to": "nov-susan",
+      "why": "The client and the cellist: Susan Way is Richard’s girlfriend and the plot’s ground wire."
+    },
+    {
+      "from": "nov-richard",
+      "to": "uk-mangan",
+      "why": "The client and his promotion: television made MacDuff a partner, as the UK ring records."
+    },
+    {
+      "from": "nov-sofa",
+      "to": "met-impossible",
+      "why": "The sofa and the principle: the impossible as a clue is the method ring’s point."
+    },
+    {
+      "from": "nov-sofa",
+      "to": "nov-craft",
+      "why": "The sofa and the engineering: every detail load-bearing is the craft point."
+    },
+    {
+      "from": "nov-sofa",
+      "to": "nov-richard",
+      "why": "The sofa and its owner: Richard’s flat, Richard’s point."
+    },
+    {
+      "from": "nov-chronotis",
+      "to": "who-chronotis",
+      "why": "The professor and his first life: the crossing from Time Lord to don is the Who ring’s point."
+    },
+    {
+      "from": "nov-chronotis",
+      "to": "who-changed",
+      "why": "The professor and the alterations: exactly what changed in the crossing is itemised in the Who ring."
+    },
+    {
+      "from": "nov-chronotis",
+      "to": "nov-agency",
+      "why": "The professor and the book: he is the first novel’s engine."
+    },
+    {
+      "from": "nov-monk",
+      "to": "met-coincidence",
+      "why": "The Monk and the signal: belief without discrimination is the creed’s working part gone wrong."
+    },
+    {
+      "from": "nov-monk",
+      "to": "nov-gordon",
+      "why": "The Monk and the murder: its victim is the ghost at the centre."
+    },
+    {
+      "from": "nov-monk",
+      "to": "nov-wenton",
+      "why": "The Monk and its owner: Michael Wenton-Weakes bought the machine."
+    },
+    {
+      "from": "nov-gordon",
+      "to": "nov-wenton",
+      "why": "The ghost and the sacked editor: the resentment that opens the door is the next point."
+    },
+    {
+      "from": "nov-gordon",
+      "to": "nov-janice",
+      "why": "The ghost and the secretary: Janice carries his warning."
+    },
+    {
+      "from": "nov-gordon",
+      "to": "who-city",
+      "why": "The ghost and his ancestor: the Salaxalan plot descends from City of Death’s Scaroth."
+    },
+    {
+      "from": "nov-wenton",
+      "to": "nov-kubla",
+      "why": "The host and the poem: Coleridge is the ghost’s first channel, at the next point."
+    },
+    {
+      "from": "nov-wenton",
+      "to": "nov-gordon",
+      "why": "The host and the ghost he serves against: Gordon Way is the other ghost’s opposite number."
+    },
+    {
+      "from": "nov-wenton",
+      "to": "met-impossible",
+      "why": "The host and the enlarged world: possession is an impossibility the facts require."
+    },
+    {
+      "from": "nov-kubla",
+      "to": "nov-wenton",
+      "why": "The poem and its student: Michael is the ghost’s second attempt at a channel."
+    },
+    {
+      "from": "nov-kubla",
+      "to": "who-salvage",
+      "why": "The poem and the pattern: salvage inside the fiction mirrors salvage in the bibliography."
+    },
+    {
+      "from": "nov-kubla",
+      "to": "nov-craft",
+      "why": "The poem and the clockwork: the fragment is load-bearing, as the craft point argues."
+    },
+    {
+      "from": "nov-susan",
+      "to": "nov-gordon",
+      "why": "The cellist and the ghost: her brother’s warning is aimed at her."
+    },
+    {
+      "from": "nov-susan",
+      "to": "nov-richard",
+      "why": "The cellist and the client: Richard is her boyfriend and the novel’s surrogate."
+    },
+    {
+      "from": "nov-susan",
+      "to": "uk-changes",
+      "why": "The cellist and her television form: renamed Harmison on BBC Four, as the UK ring’s ledger records."
+    },
+    {
+      "from": "nov-teatime",
+      "to": "nov-kate",
+      "why": "The book and its witness: Kate Schechter is the second novel’s clear eyes."
+    },
+    {
+      "from": "nov-teatime",
+      "to": "nov-odin",
+      "why": "The book and its buried engine: Odin’s sale drives the plot."
+    },
+    {
+      "from": "nov-teatime",
+      "to": "unf-salmon",
+      "why": "The book and its interrupted successor: the third novel is the unfinished ring’s doorway."
+    },
+    {
+      "from": "nov-kate",
+      "to": "us-todd",
+      "why": "The witness and her heir: Todd Brotzman holds her job in the US series."
+    },
+    {
+      "from": "nov-kate",
+      "to": "nov-janice",
+      "why": "The witness and the clerk: the woman at the check-in desk is Dirk’s ex-secretary."
+    },
+    {
+      "from": "nov-kate",
+      "to": "unf-draft",
+      "why": "The witness and the fragment: her appearance in the draft is the unfinished ring’s point."
+    },
+    {
+      "from": "nov-odin",
+      "to": "nov-thor",
+      "why": "The seller and the son: Thor’s challenge to the sale is the next point."
+    },
+    {
+      "from": "nov-odin",
+      "to": "met-expenses",
+      "why": "The seller and the invoice: Toe Rag’s bill is the method ring’s economics made mythic."
+    },
+    {
+      "from": "nov-odin",
+      "to": "mak-atheist",
+      "why": "The seller and the worldview: a god as pensioner is the maker ring’s philosophy in costume."
+    },
+    {
+      "from": "nov-thor",
+      "to": "nov-odin",
+      "why": "The son and the seller: the challenge is aimed at his father’s contract."
+    },
+    {
+      "from": "nov-thor",
+      "to": "nov-kate",
+      "why": "The god and the witness: Kate meets him at the desk."
+    },
+    {
+      "from": "nov-thor",
+      "to": "unf-draft",
+      "why": "The god and the fragment: Thor bellows down telephones in the Salmon draft."
+    },
+    {
+      "from": "nov-gilks",
+      "to": "met-holistic",
+      "why": "The law and the method: Gilks is holism’s control group."
+    },
+    {
+      "from": "nov-gilks",
+      "to": "uk-changes",
+      "why": "The law and his television rank: the UK ring’s ledger carries DI Gilks."
+    },
+    {
+      "from": "nov-gilks",
+      "to": "nov-janice",
+      "why": "The law and the secretary: the other recurring figure is the next point."
+    },
+    {
+      "from": "nov-janice",
+      "to": "nov-thor",
+      "why": "The secretary and the god: Thor made the machine and unmade it."
+    },
+    {
+      "from": "nov-janice",
+      "to": "nov-gordon",
+      "why": "The secretary and the ghost: she carries Gordon’s warning in the first novel."
+    },
+    {
+      "from": "nov-janice",
+      "to": "rad-radio",
+      "why": "The secretary and her voice: Colman’s Janice is the radio ring’s point."
+    },
+    {
+      "from": "nov-craft",
+      "to": "met-creed",
+      "why": "The craft and the creed: the doctrine the engineering proves is the method ring’s doorway."
+    },
+    {
+      "from": "nov-craft",
+      "to": "nov-sofa",
+      "why": "The craft and the furniture: the sofa is the doctrine’s smallest proof."
+    },
+    {
+      "from": "nov-craft",
+      "to": "unf-fragment",
+      "why": "The craft and the torso: planted mechanisms without payoffs are the fragment’s condition."
+    },
+    {
+      "from": "nov-open",
+      "to": "met-fraud",
+      "why": "The question and its general form: fraud or seer is the method ring’s tension."
+    },
+    {
+      "from": "nov-open",
+      "to": "nov-dirks",
+      "why": "The question and the man: the doorway point carries the same ambiguity."
+    },
+    {
+      "from": "nov-open",
+      "to": "rd-self",
+      "why": "The question and the mirror: the readings ring argues Dirk is partly a self-portrait."
+    },
+    {
+      "from": "met-creed",
+      "to": "met-holistic",
+      "why": "The creed and its practice: holistic detection is the creed at work."
+    },
+    {
+      "from": "met-creed",
+      "to": "met-coincidence",
+      "why": "The creed and its instrument: coincidence is the daily form."
+    },
+    {
+      "from": "met-creed",
+      "to": "core",
+      "why": "The creed and this brain: the sphere itself is built on it."
+    },
+    {
+      "from": "met-holistic",
+      "to": "nov-craft",
+      "why": "The practice and the engineering: the plots are built so the drift resolves."
+    },
+    {
+      "from": "met-holistic",
+      "to": "met-notlooking",
+      "why": "The practice and its extreme form: solving by not looking is the next point."
+    },
+    {
+      "from": "met-holistic",
+      "to": "nov-gilks",
+      "why": "The practice and its control group: Gilks narrows where Dirk widens."
+    },
+    {
+      "from": "met-notlooking",
+      "to": "met-holmes",
+      "why": "The habit and its shadow: Dirk contra Holmes is argued further on."
+    },
+    {
+      "from": "met-notlooking",
+      "to": "met-open",
+      "why": "The habit and the format problem: television’s difficulty is the ring’s open point."
+    },
+    {
+      "from": "met-notlooking",
+      "to": "met-zennav",
+      "why": "The habit and its recipe: zen navigation is not-looking with a steering wheel."
+    },
+    {
+      "from": "met-quantum",
+      "to": "unf-draft",
+      "why": "The metaphor and the fragment: the half cat is the draft’s doorway."
+    },
+    {
+      "from": "met-quantum",
+      "to": "met-coincidence",
+      "why": "The metaphor and the instrument: observation pulling threads is coincidence’s theory."
+    },
+    {
+      "from": "met-quantum",
+      "to": "nov-agency",
+      "why": "The metaphor and the book: the vanished cat is in the first novel."
+    },
+    {
+      "from": "met-coincidence",
+      "to": "met-creed",
+      "why": "The instrument and the doctrine: coincidence is the creed’s working part."
+    },
+    {
+      "from": "met-coincidence",
+      "to": "nov-monk",
+      "why": "The instrument and its abuse: the Monk treats every signal as instruction."
+    },
+    {
+      "from": "met-coincidence",
+      "to": "rad-maggs",
+      "why": "The instrument and the producer: the franchise’s own coincidences are the radio ring’s delight."
+    },
+    {
+      "from": "met-impossible",
+      "to": "nov-sofa",
+      "why": "The clue and its smallest form: the sofa is the principle in furniture."
+    },
+    {
+      "from": "met-impossible",
+      "to": "who-adams",
+      "why": "The clue and its training ground: Doctor Who taught the principle first."
+    },
+    {
+      "from": "met-impossible",
+      "to": "met-holistic",
+      "why": "The clue and the practice: enlarging the world is holism’s move."
+    },
+    {
+      "from": "met-expenses",
+      "to": "met-fraud",
+      "why": "The invoices and the question: the suspicion they feed is the next point."
+    },
+    {
+      "from": "met-expenses",
+      "to": "nov-odin",
+      "why": "The invoices and the mythic form: Toe Rag’s bill is the novels ring’s point."
+    },
+    {
+      "from": "met-expenses",
+      "to": "unf-draft",
+      "why": "The invoices and the fragment: the Salmon draft pays Dirk without a client at all."
+    },
+    {
+      "from": "met-fraud",
+      "to": "nov-open",
+      "why": "The tension and its origin: the exam papers are the novels ring’s open point."
+    },
+    {
+      "from": "met-fraud",
+      "to": "rad-enfield",
+      "why": "The tension answered toward fraud: Enfield’s Dirk leans on the con."
+    },
+    {
+      "from": "met-fraud",
+      "to": "us-barnett",
+      "why": "The tension answered toward faith: Barnett’s Dirk needs the universe to be friendly."
+    },
+    {
+      "from": "met-holmes",
+      "to": "met-notlooking",
+      "why": "The poles and the practice: not-looking is the anti-Holmes habit."
+    },
+    {
+      "from": "met-holmes",
+      "to": "uk-pilot",
+      "why": "The poles and the scheduling: the BBC Four pilot is the UK ring’s doorway."
+    },
+    {
+      "from": "met-holmes",
+      "to": "rd-place",
+      "why": "The poles and the verdict: Dirk’s standing among detectives is argued in the readings ring."
+    },
+    {
+      "from": "met-zennav",
+      "to": "met-holistic",
+      "why": "The recipe and the doctrine: zen navigation is holism at traffic level."
+    },
+    {
+      "from": "met-zennav",
+      "to": "nov-kate",
+      "why": "The recipe and its demonstration: Kate’s car is the one followed."
+    },
+    {
+      "from": "met-zennav",
+      "to": "uk-pilot",
+      "why": "The recipe and its survival: the pilot keeps it by name."
+    },
+    {
+      "from": "met-open",
+      "to": "mak-atheist",
+      "why": "The question and the stated philosophy: Adams’ own worldview is the maker ring’s point."
+    },
+    {
+      "from": "met-open",
+      "to": "rd-worldview",
+      "why": "The question argued: the readings ring takes its side, labelled."
+    },
+    {
+      "from": "met-open",
+      "to": "us-blackwing",
+      "why": "The question industrialised: Blackwing is the doctrine as a government programme."
+    },
+    {
+      "from": "who-adams",
+      "to": "who-pirate",
+      "why": "The job and the first script: The Pirate Planet is the next point."
+    },
+    {
+      "from": "who-adams",
+      "to": "who-shada",
+      "why": "The job and the unfinished serial: Shada is this ring’s centre."
+    },
+    {
+      "from": "who-adams",
+      "to": "met-impossible",
+      "why": "The job and the principle: the impossible as a clue was learned here."
+    },
+    {
+      "from": "who-pirate",
+      "to": "who-adams",
+      "why": "The script and the job: it began Adams’ three years in the programme."
+    },
+    {
+      "from": "who-pirate",
+      "to": "who-krikkit",
+      "why": "The script and the seam: the Krikkitmen proposal belongs to the same drawer."
+    },
+    {
+      "from": "who-pirate",
+      "to": "nov-craft",
+      "why": "The script and the clockwork: the density was there from the start."
+    },
+    {
+      "from": "who-shada",
+      "to": "who-chronotis",
+      "why": "The serial and its survivor: Chronotis crosses over at the next point."
+    },
+    {
+      "from": "who-shada",
+      "to": "who-afterlives",
+      "why": "The serial and its resurrections: four completions are catalogued further on."
+    },
+    {
+      "from": "who-shada",
+      "to": "unf-salmon",
+      "why": "The serial and its rhyme: the other great unfinished Adams text is the unfinished ring’s subject."
+    },
+    {
+      "from": "who-chronotis",
+      "to": "nov-chronotis",
+      "why": "The professor in his second life: the novels ring carries Reg in situ."
+    },
+    {
+      "from": "who-chronotis",
+      "to": "who-changed",
+      "why": "The professor and the itemised changes: what the crossing altered is the next point."
+    },
+    {
+      "from": "who-chronotis",
+      "to": "who-shada",
+      "why": "The professor and his first story: Shada itself is this ring’s centre."
+    },
+    {
+      "from": "who-changed",
+      "to": "who-chronotis",
+      "why": "The ledger and its largest entry: Chronotis himself is the previous point."
+    },
+    {
+      "from": "who-changed",
+      "to": "who-city",
+      "why": "The ledger and the other parent: Scaroth’s scheme is the next point."
+    },
+    {
+      "from": "who-changed",
+      "to": "nov-chronotis",
+      "why": "The ledger and the receiving text: Reg in the novel is the novels ring’s point."
+    },
+    {
+      "from": "who-city",
+      "to": "who-changed",
+      "why": "The parent and the ledger: the itemised salvage is the previous point."
+    },
+    {
+      "from": "who-city",
+      "to": "nov-gordon",
+      "why": "The parent and its descendant: the Salaxalan ghost drives the novel’s plot."
+    },
+    {
+      "from": "who-city",
+      "to": "nov-kubla",
+      "why": "The parent and the poem: Coleridge is the novel’s addition to the machinery."
+    },
+    {
+      "from": "who-salvage",
+      "to": "mak-deadlines",
+      "why": "The law and its cause: deadline pressure made salvage a survival skill."
+    },
+    {
+      "from": "who-salvage",
+      "to": "who-krikkit",
+      "why": "The law and its second exhibit: the Krikkitmen are the next point."
+    },
+    {
+      "from": "who-salvage",
+      "to": "unf-sixth",
+      "why": "The law and its last application: Adams proposed to salvage Salmon into Hitchhiker."
+    },
+    {
+      "from": "who-krikkit",
+      "to": "who-salvage",
+      "why": "The exhibit and the law: salvage is the previous point."
+    },
+    {
+      "from": "who-krikkit",
+      "to": "who-pirate",
+      "why": "The exhibit and the era: the proposal belongs to the same years as the first script."
+    },
+    {
+      "from": "who-krikkit",
+      "to": "mak-hitchhiker",
+      "why": "The exhibit and the destination: the ore surfaced in Hitchhiker."
+    },
+    {
+      "from": "who-editor",
+      "to": "mak-voice",
+      "why": "The season and the voice: the maker ring carries the voice itself."
+    },
+    {
+      "from": "who-editor",
+      "to": "who-adams",
+      "why": "The season and the job: the doorway point holds the chronology."
+    },
+    {
+      "from": "who-editor",
+      "to": "rad-voice",
+      "why": "The season and the lesson: making wonder survive production is every adapter’s problem."
+    },
+    {
+      "from": "who-afterlives",
+      "to": "who-shada",
+      "why": "The resurrections and their object: the serial itself is this ring’s centre."
+    },
+    {
+      "from": "who-afterlives",
+      "to": "unf-open",
+      "why": "The resurrections and the question: whether Salmon deserves the same is the unfinished ring’s open point."
+    },
+    {
+      "from": "who-afterlives",
+      "to": "rad-salmoncomic",
+      "why": "The resurrections and the echo: the fragment’s title was completed another way, in comics."
+    },
+    {
+      "from": "who-cambridge",
+      "to": "mak-cambridge",
+      "why": "The ground and the man: Adams’ own Cambridge is the maker ring’s doorway."
+    },
+    {
+      "from": "who-cambridge",
+      "to": "uk-tone",
+      "why": "The ground and its temperature: the UK series’ shabby England descends from it."
+    },
+    {
+      "from": "who-cambridge",
+      "to": "who-chronotis",
+      "why": "The ground and its professor: St Cedd’s is Chronotis’ college in both lives."
+    },
+    {
+      "from": "who-open",
+      "to": "rd-doctor",
+      "why": "The question argued: the readings ring makes the shadow case."
+    },
+    {
+      "from": "who-open",
+      "to": "who-changed",
+      "why": "The question and the ledger: what actually crossed over is itemised in this ring."
+    },
+    {
+      "from": "who-open",
+      "to": "met-holmes",
+      "why": "The question and the other shadow: Holmes stands behind Dirk from the other direction."
+    },
+    {
+      "from": "unf-salmon",
+      "to": "unf-draft",
+      "why": "The fragment and its contents: what the chapters actually hold is the next point."
+    },
+    {
+      "from": "unf-salmon",
+      "to": "unf-death",
+      "why": "The fragment and its cause: the author’s death is this ring’s foundation fact."
+    },
+    {
+      "from": "unf-salmon",
+      "to": "mak-deadlines",
+      "why": "The fragment and the method: the gestation was the maker ring’s deadline story at full length."
+    },
+    {
+      "from": "unf-draft",
+      "to": "unf-count",
+      "why": "The draft and its arithmetic: how many chapters it has is disputed at the next point."
+    },
+    {
+      "from": "unf-draft",
+      "to": "nov-kate",
+      "why": "The draft and its link back: Kate Schechter is visited in the early chapters."
+    },
+    {
+      "from": "unf-draft",
+      "to": "met-quantum",
+      "why": "The draft and the metaphor: the half cat is Schrödinger’s, literalised."
+    },
+    {
+      "from": "unf-count",
+      "to": "unf-draft",
+      "why": "The arithmetic and its object: the chapters themselves are the previous point."
+    },
+    {
+      "from": "unf-count",
+      "to": "unf-known",
+      "why": "The arithmetic and the discipline: the three piles are this ring’s housekeeping point."
+    },
+    {
+      "from": "unf-count",
+      "to": "unf-2002",
+      "why": "The arithmetic and the container: the volume that holds the fragment is the next point."
+    },
+    {
+      "from": "unf-2002",
+      "to": "unf-draft",
+      "why": "The volume and its longest item: the fragment is the previous points."
+    },
+    {
+      "from": "unf-2002",
+      "to": "mak-atheist",
+      "why": "The volume and the philosophy: the speech and the interview stand inside it."
+    },
+    {
+      "from": "unf-2002",
+      "to": "mak-wider",
+      "why": "The volume and the rhino suit: the Kilimanjaro account is the maker ring’s point."
+    },
+    {
+      "from": "unf-sixth",
+      "to": "who-salvage",
+      "why": "The intention and the law: salvage, proposed one last time, is the Who ring’s point."
+    },
+    {
+      "from": "unf-sixth",
+      "to": "unf-estate",
+      "why": "The intention and its sequel: the continuation that did happen is the estate point."
+    },
+    {
+      "from": "unf-sixth",
+      "to": "mak-hitchhiker",
+      "why": "The intention and the series: the sixth book belonged to the phenomenon."
+    },
+    {
+      "from": "unf-death",
+      "to": "unf-towel",
+      "why": "The death and the response: Towel Day follows a fortnight later."
+    },
+    {
+      "from": "unf-death",
+      "to": "unf-salmon",
+      "why": "The death and the fragment: the doorway point holds what was left."
+    },
+    {
+      "from": "unf-death",
+      "to": "mak-cambridge",
+      "why": "The death and the life: the maker ring opens where he began."
+    },
+    {
+      "from": "unf-towel",
+      "to": "us-fans",
+      "why": "The custody and its second exercise: the campaign to save the US series rhymes with this point."
+    },
+    {
+      "from": "unf-towel",
+      "to": "rad-david",
+      "why": "The custody and its exemplar: the schoolboy adaptor who became an executive producer."
+    },
+    {
+      "from": "unf-towel",
+      "to": "unf-death",
+      "why": "The custody and its occasion: the death is this ring’s foundation."
+    },
+    {
+      "from": "unf-fragment",
+      "to": "nov-craft",
+      "why": "The reading and the clockwork: planted mechanisms are the craft point’s subject."
+    },
+    {
+      "from": "unf-fragment",
+      "to": "met-creed",
+      "why": "The reading and the doctrine: the pattern that fails to complete itself is the creed’s one counterexample."
+    },
+    {
+      "from": "unf-fragment",
+      "to": "unf-open",
+      "why": "The reading and the question: whether anyone should complete it is the ring’s open point."
+    },
+    {
+      "from": "unf-estate",
+      "to": "unf-sixth",
+      "why": "The continuation and the road not taken: Colfer used none of the Salmon plot."
+    },
+    {
+      "from": "unf-estate",
+      "to": "mak-archive",
+      "why": "The continuation and the archive: 42 (2023) shows the estate still publishing Adams."
+    },
+    {
+      "from": "unf-estate",
+      "to": "unf-open",
+      "why": "The continuation and the question: the restraint’s wisdom is the open point."
+    },
+    {
+      "from": "unf-known",
+      "to": "unf-count",
+      "why": "The piles and their smallest exhibit: even the chapter count comes in piles."
+    },
+    {
+      "from": "unf-known",
+      "to": "unf-draft",
+      "why": "The piles and their discipline: the draft point files its speculation as speculation."
+    },
+    {
+      "from": "unf-known",
+      "to": "rd-open",
+      "why": "The piles and the future: the readings ring’s closing question inherits the discipline."
+    },
+    {
+      "from": "unf-open",
+      "to": "who-afterlives",
+      "why": "The question and the precedent: Shada’s completions are the Who ring’s point."
+    },
+    {
+      "from": "unf-open",
+      "to": "unf-estate",
+      "why": "The question and the restraint: the estate’s position is this ring’s point."
+    },
+    {
+      "from": "unf-open",
+      "to": "unf-fragment",
+      "why": "The question and the torso: what completion would overwrite is the reading point."
+    },
+    {
+      "from": "rad-radio",
+      "to": "rad-maggs",
+      "why": "The studio and its producer: Dirk Maggs is the next point."
+    },
+    {
+      "from": "rad-radio",
+      "to": "rad-enfield",
+      "why": "The studio and its Dirk: Enfield’s interpretation follows."
+    },
+    {
+      "from": "rad-radio",
+      "to": "nov-janice",
+      "why": "The studio and the secretary: Colman’s Janice corrects a common mis-credit — she is not Susan."
+    },
+    {
+      "from": "rad-maggs",
+      "to": "rad-radio",
+      "why": "The producer and his serials: the broadcast record is the previous point."
+    },
+    {
+      "from": "rad-maggs",
+      "to": "rad-third",
+      "why": "The producer and the parting: the third series died of his departure."
+    },
+    {
+      "from": "rad-maggs",
+      "to": "met-coincidence",
+      "why": "The producer and the doctrine: his name is the method ring’s favourite accident."
+    },
+    {
+      "from": "rad-enfield",
+      "to": "met-fraud",
+      "why": "The performance and the question: fraud or seer is the method ring’s tension."
+    },
+    {
+      "from": "rad-enfield",
+      "to": "uk-mangan",
+      "why": "The performance and its successor: Mangan softens the rogue."
+    },
+    {
+      "from": "rad-enfield",
+      "to": "us-barnett",
+      "why": "The performance and its opposite: Barnett answers toward faith."
+    },
+    {
+      "from": "rad-southbank",
+      "to": "uk-pilot",
+      "why": "The footnote and its sequel: the BBC Four pilot is the UK ring’s doorway."
+    },
+    {
+      "from": "rad-southbank",
+      "to": "rad-stage",
+      "why": "The footnote and its decade: the stage play belongs to the same years."
+    },
+    {
+      "from": "rad-southbank",
+      "to": "unf-towel",
+      "why": "The footnote and the custody: friendship as distribution is the unfinished ring’s theme too."
+    },
+    {
+      "from": "rad-stage",
+      "to": "rad-david",
+      "why": "The play and its thread: David’s career is the next point."
+    },
+    {
+      "from": "rad-stage",
+      "to": "rad-comics",
+      "why": "The play and its panels: David’s comics continue the thread."
+    },
+    {
+      "from": "rad-stage",
+      "to": "who-salvage",
+      "why": "The play and the pattern: two schoolboys salvaged a novel into a play."
+    },
+    {
+      "from": "rad-david",
+      "to": "rad-stage",
+      "why": "The thread and its start: the play is the previous point."
+    },
+    {
+      "from": "rad-david",
+      "to": "us-bbca",
+      "why": "The thread and its summit: the BBC America series is the US ring’s doorway."
+    },
+    {
+      "from": "rad-david",
+      "to": "us-fans",
+      "why": "The thread and its farewell: David’s 2018 letter closed the rescue campaign."
+    },
+    {
+      "from": "rad-comics",
+      "to": "rad-salmoncomic",
+      "why": "The panels and the title: the third comics series took the fragment’s name, at the next point."
+    },
+    {
+      "from": "rad-comics",
+      "to": "rad-david",
+      "why": "The panels and their writer: David wrote two of the three series."
+    },
+    {
+      "from": "rad-comics",
+      "to": "unf-draft",
+      "why": "The panels and the rhinoceros: Spoon’s rhino descends from the draft’s."
+    },
+    {
+      "from": "rad-salmoncomic",
+      "to": "unf-open",
+      "why": "The comic and the question: completion by replacement is the open point’s hardest case."
+    },
+    {
+      "from": "rad-salmoncomic",
+      "to": "rad-comics",
+      "why": "The comic and its shelf: the earlier IDW series are the previous point."
+    },
+    {
+      "from": "rad-salmoncomic",
+      "to": "us-bbca",
+      "why": "The comic and its sibling: it prequels the BBC America series."
+    },
+    {
+      "from": "rad-cult",
+      "to": "mak-hitchhiker",
+      "why": "The cult and the phenomenon: the asymmetry is the maker ring’s point."
+    },
+    {
+      "from": "rad-cult",
+      "to": "rd-second",
+      "why": "The cult and its claim: “better than Hitchhiker” is argued in the readings ring."
+    },
+    {
+      "from": "rad-cult",
+      "to": "rad-voice",
+      "why": "The cult and the problem: what the cult was carrying is the next point."
+    },
+    {
+      "from": "rad-voice",
+      "to": "mak-voice",
+      "why": "The problem and its source: the voice itself is the maker ring’s point."
+    },
+    {
+      "from": "rad-voice",
+      "to": "uk-overman",
+      "why": "The problem and one answer: Overman’s compression is the UK ring’s point."
+    },
+    {
+      "from": "rad-voice",
+      "to": "us-legacy",
+      "why": "The problem and the other answer: the US series rebuilt the wit as structure and cast."
+    },
+    {
+      "from": "rad-third",
+      "to": "rad-maggs",
+      "why": "The series and its producer: the parting is Maggs’ point’s shadow."
+    },
+    {
+      "from": "rad-third",
+      "to": "unf-open",
+      "why": "The series and the question: completion’s ethics are the unfinished ring’s open point."
+    },
+    {
+      "from": "rad-third",
+      "to": "who-afterlives",
+      "why": "The series and the contrast: Shada’s completions are the Who ring’s point."
+    },
+    {
+      "from": "rad-open",
+      "to": "rad-voice",
+      "why": "The argument and its law: the conservation of voice frames every claim."
+    },
+    {
+      "from": "rad-open",
+      "to": "rd-definitive",
+      "why": "The argument and its television form: which Dirk is definitive is argued in the readings ring."
+    },
+    {
+      "from": "rad-open",
+      "to": "nov-craft",
+      "why": "The argument and the original: the novels’ completeness is the craft point’s claim."
+    },
+    {
+      "from": "uk-pilot",
+      "to": "uk-mangan",
+      "why": "The pilot and its Dirk: Mangan’s fandom is the next point."
+    },
+    {
+      "from": "uk-pilot",
+      "to": "uk-2012",
+      "why": "The pilot and its harvest: the three episodes followed in 2012."
+    },
+    {
+      "from": "uk-pilot",
+      "to": "rad-southbank",
+      "why": "The pilot and its precedent: the first screen Dirk was in 1992."
+    },
+    {
+      "from": "uk-mangan",
+      "to": "rad-enfield",
+      "why": "The fan and his predecessor: Enfield leaned harder on the con."
+    },
+    {
+      "from": "uk-mangan",
+      "to": "met-fraud",
+      "why": "The fan and the scale: fraud-or-seer is the method ring’s tension."
+    },
+    {
+      "from": "uk-mangan",
+      "to": "uk-changes",
+      "why": "The fan and the furniture: what the series kept and changed is the ledger point."
+    },
+    {
+      "from": "uk-2012",
+      "to": "uk-overman",
+      "why": "The series and its maker: Overman’s compression is the next point."
+    },
+    {
+      "from": "uk-2012",
+      "to": "uk-end",
+      "why": "The series and its arithmetic: the cancellation follows."
+    },
+    {
+      "from": "uk-2012",
+      "to": "who-adams",
+      "why": "The series and its rhyme: Doctor Who writers adapting Adams is the old programme’s long echo."
+    },
+    {
+      "from": "uk-tone",
+      "to": "us-bbca",
+      "why": "The temperature and its opposite: the American series is the US ring’s doorway."
+    },
+    {
+      "from": "uk-tone",
+      "to": "who-cambridge",
+      "why": "The temperature and its ground: the novels’ Cambridge is the Who ring’s point."
+    },
+    {
+      "from": "uk-tone",
+      "to": "uk-reception",
+      "why": "The temperature and its reward: the afterlife is this ring’s point."
+    },
+    {
+      "from": "uk-overman",
+      "to": "rad-voice",
+      "why": "The compression and the problem it solves: the voice is the radio ring’s conservation law."
+    },
+    {
+      "from": "uk-overman",
+      "to": "met-holmes",
+      "why": "The compression and the adapter’s other credit: the superpowered teenagers stand behind the Holmes point’s scheduling rhyme."
+    },
+    {
+      "from": "uk-overman",
+      "to": "uk-pilot",
+      "why": "The compression and its first hour: the pilot is this ring’s doorway."
+    },
+    {
+      "from": "uk-end",
+      "to": "uk-reception",
+      "why": "The end and the afterlife: the reputation outgrew the run."
+    },
+    {
+      "from": "uk-end",
+      "to": "unf-salmon",
+      "why": "The end and its rhyme: interruption from outside is the unfinished ring’s theme."
+    },
+    {
+      "from": "uk-end",
+      "to": "uk-bridge",
+      "why": "The end and the baton: America follows at the next point."
+    },
+    {
+      "from": "uk-reception",
+      "to": "rad-cult",
+      "why": "The shadow and its pattern: the cult years are the radio ring’s point."
+    },
+    {
+      "from": "uk-reception",
+      "to": "uk-tone",
+      "why": "The shadow and its cause: temperature is this ring’s point."
+    },
+    {
+      "from": "uk-reception",
+      "to": "rd-definitive",
+      "why": "The shadow and the argument: the definitive-Dirk contest is in the readings ring."
+    },
+    {
+      "from": "uk-changes",
+      "to": "nov-susan",
+      "why": "The ledger and its renaming: Susan Way is the novels ring’s point."
+    },
+    {
+      "from": "uk-changes",
+      "to": "nov-gilks",
+      "why": "The ledger and its promotion: Gilks’ ranks are the novels ring’s point."
+    },
+    {
+      "from": "uk-changes",
+      "to": "us-seasons",
+      "why": "The ledger and its mirror: the American audit is the US ring’s point."
+    },
+    {
+      "from": "uk-bridge",
+      "to": "us-bbca",
+      "why": "The bridge and its far end: the American premiere is the US ring’s doorway."
+    },
+    {
+      "from": "uk-bridge",
+      "to": "uk-end",
+      "why": "The bridge and its near end: the cancellation is this ring’s point."
+    },
+    {
+      "from": "uk-bridge",
+      "to": "rad-david",
+      "why": "The bridge and its engineer: the rights sat with the schoolboy adaptor’s company."
+    },
+    {
+      "from": "uk-open",
+      "to": "uk-end",
+      "why": "The counterfactual and its cause: the arithmetic is this ring’s point."
+    },
+    {
+      "from": "uk-open",
+      "to": "rd-definitive",
+      "why": "The counterfactual and its stakes: the definitive-Dirk argument is in the readings ring."
+    },
+    {
+      "from": "uk-open",
+      "to": "unf-open",
+      "why": "The counterfactual and its family: the franchise’s unfinished things gather in the unfinished ring."
+    },
+    {
+      "from": "us-bbca",
+      "to": "us-barnett",
+      "why": "The premiere and its Dirk: Barnett’s interpretation is the next point."
+    },
+    {
+      "from": "us-bbca",
+      "to": "us-seasons",
+      "why": "The premiere and the run: two seasons, eighteen episodes."
+    },
+    {
+      "from": "us-bbca",
+      "to": "rad-david",
+      "why": "The premiere and its thread: the executive producer began with a school play."
+    },
+    {
+      "from": "us-barnett",
+      "to": "met-fraud",
+      "why": "The performance and the question: fraud or seer, answered toward need."
+    },
+    {
+      "from": "us-barnett",
+      "to": "us-blackwing",
+      "why": "The performance and its backstory: Blackwing is the institution that damaged him."
+    },
+    {
+      "from": "us-barnett",
+      "to": "rad-enfield",
+      "why": "The performance and its opposite pole: Enfield’s con man is the radio ring’s point."
+    },
+    {
+      "from": "us-todd",
+      "to": "nov-kate",
+      "why": "The accomplice and his ancestor: Kate’s structural job is the novels ring’s point."
+    },
+    {
+      "from": "us-todd",
+      "to": "us-amanda",
+      "why": "The accomplice and his lie: his sister’s illness is the family point."
+    },
+    {
+      "from": "us-todd",
+      "to": "us-barnett",
+      "why": "The accomplice and his detective: the insistence runs both ways."
+    },
+    {
+      "from": "us-rowdy",
+      "to": "us-blackwing",
+      "why": "The gang and their origin: Blackwing collected them too."
+    },
+    {
+      "from": "us-rowdy",
+      "to": "us-amanda",
+      "why": "The gang and their fifth: Amanda joins them, as her point records."
+    },
+    {
+      "from": "us-rowdy",
+      "to": "us-bart",
+      "why": "The gang and their mirror: Bart is the doctrine’s other instrument."
+    },
+    {
+      "from": "us-bart",
+      "to": "met-creed",
+      "why": "The assassin and the doctrine: identical faith, opposite office."
+    },
+    {
+      "from": "us-bart",
+      "to": "us-rowdy",
+      "why": "The assassin and her counterparts: the Rowdy 3 feed; Bart is fed upon by nothing."
+    },
+    {
+      "from": "us-bart",
+      "to": "us-blackwing",
+      "why": "The assassin and her makers: she is a Blackwing graduate."
+    },
+    {
+      "from": "us-blackwing",
+      "to": "met-open",
+      "why": "The programme and the question: the doctrine industrialised is the method ring’s open problem."
+    },
+    {
+      "from": "us-blackwing",
+      "to": "us-barnett",
+      "why": "The programme and its subject: Dirk’s optimism is its scar tissue."
+    },
+    {
+      "from": "us-blackwing",
+      "to": "us-seasons",
+      "why": "The programme and the plot: both seasons run underneath it."
+    },
+    {
+      "from": "us-farah",
+      "to": "us-bbca",
+      "why": "The professional and the case: she starts the plot by hunting Dirk."
+    },
+    {
+      "from": "us-farah",
+      "to": "nov-gilks",
+      "why": "The professional and her ancestor: Gilks is the novels’ version of competence."
+    },
+    {
+      "from": "us-farah",
+      "to": "us-todd",
+      "why": "The professional and the amateur: Todd is her opposite number."
+    },
+    {
+      "from": "us-amanda",
+      "to": "us-rowdy",
+      "why": "The sister and the gang: the Rowdy 3 are her medicine and her household."
+    },
+    {
+      "from": "us-amanda",
+      "to": "us-todd",
+      "why": "The sister and the lie: Todd’s false cure is his point’s centre."
+    },
+    {
+      "from": "us-amanda",
+      "to": "nov-kate",
+      "why": "The sister and her ancestor: Kate is the first holder of the witness job."
+    },
+    {
+      "from": "us-seasons",
+      "to": "us-bbca",
+      "why": "The seasons and their launch: the premiere is this ring’s doorway."
+    },
+    {
+      "from": "us-seasons",
+      "to": "us-fans",
+      "why": "The seasons and their end: the cancellation and campaign follow."
+    },
+    {
+      "from": "us-seasons",
+      "to": "uk-changes",
+      "why": "The seasons and the mirror audit: the UK ledger is the comparison."
+    },
+    {
+      "from": "us-fans",
+      "to": "unf-towel",
+      "why": "The campaign and its precedent: Towel Day is the unfinished ring’s point."
+    },
+    {
+      "from": "us-fans",
+      "to": "us-landis",
+      "why": "The campaign and the shadow: the creator’s later disgrace is the next point, filed at reported strength."
+    },
+    {
+      "from": "us-fans",
+      "to": "rad-david",
+      "why": "The campaign and its letter-writer: David’s thread runs through the whole brain."
+    },
+    {
+      "from": "us-landis",
+      "to": "us-fans",
+      "why": "The shadow and the sequence: the cancellation’s stated grounds are the previous point."
+    },
+    {
+      "from": "us-landis",
+      "to": "us-legacy",
+      "why": "The shadow and the afterlife: what survives it is the next point."
+    },
+    {
+      "from": "us-landis",
+      "to": "unf-known",
+      "why": "The shadow and the discipline: reported is a pile, not a verdict."
+    },
+    {
+      "from": "us-legacy",
+      "to": "rad-voice",
+      "why": "The afterlife and the law: what this version did about the voice is the conservation question."
+    },
+    {
+      "from": "us-legacy",
+      "to": "rd-definitive",
+      "why": "The afterlife and the argument: most-watched versus definitive is the readings ring’s contest."
+    },
+    {
+      "from": "us-legacy",
+      "to": "who-salvage",
+      "why": "The afterlife and the pattern: each generation outsailing its parent is the salvage law at scale."
+    },
+    {
+      "from": "us-open",
+      "to": "unf-open",
+      "why": "The door and its oldest form: should the fragment be finished is the unfinished ring’s question."
+    },
+    {
+      "from": "us-open",
+      "to": "rd-open",
+      "why": "The door and the argument: the readings ring closes the brain on it."
+    },
+    {
+      "from": "us-open",
+      "to": "mak-digital",
+      "why": "The door and the guide: Adams foresaw the crowd-written afterlife himself."
+    },
+    {
+      "from": "rd-second",
+      "to": "mak-hitchhiker",
+      "why": "The reading and its rival: the phenomenon is the maker ring’s point."
+    },
+    {
+      "from": "rd-second",
+      "to": "nov-craft",
+      "why": "The reading and its evidence: the clockwork is the novels ring’s craft point."
+    },
+    {
+      "from": "rd-second",
+      "to": "rad-cult",
+      "why": "The reading and its first holders: the cult years are the radio ring’s point."
+    },
+    {
+      "from": "rd-self",
+      "to": "mak-deadlines",
+      "why": "The reading and its materials: the deadline record is the maker ring’s point."
+    },
+    {
+      "from": "rd-self",
+      "to": "nov-open",
+      "why": "The reading and the expulsion: the exam papers rhyme with the school record’s disgrace in reverse."
+    },
+    {
+      "from": "rd-self",
+      "to": "rd-doctor",
+      "why": "The reading and its rival: the Doctor-shadow case is the next point."
+    },
+    {
+      "from": "rd-doctor",
+      "to": "who-open",
+      "why": "The reading and its open form: the Who ring leaves the question standing."
+    },
+    {
+      "from": "rd-doctor",
+      "to": "who-changed",
+      "why": "The reading and its evidence base: the itemised crossing is the Who ring’s point."
+    },
+    {
+      "from": "rd-doctor",
+      "to": "met-holmes",
+      "why": "The reading and its other ancestor: Holmes is the method ring’s shadow."
+    },
+    {
+      "from": "rd-worldview",
+      "to": "mak-atheist",
+      "why": "The reading and its facts: the stated worldview is the maker ring’s point."
+    },
+    {
+      "from": "rd-worldview",
+      "to": "met-open",
+      "why": "The reading and its open form: philosophy or plot engine is the method ring’s question."
+    },
+    {
+      "from": "rd-worldview",
+      "to": "nov-odin",
+      "why": "The reading and its exhibit: the gods as pensioners are the novels ring’s point."
+    },
+    {
+      "from": "rd-place",
+      "to": "met-holmes",
+      "why": "The reading and its poles: Dirk contra Holmes is the method ring’s point."
+    },
+    {
+      "from": "rd-place",
+      "to": "nov-craft",
+      "why": "The reading and its fairness: the clockwork obeys the classical rules it negates."
+    },
+    {
+      "from": "rd-place",
+      "to": "unf-2002",
+      "why": "The reading and the Wodehouse exhibit: the introduction stands in the farewell volume."
+    },
+    {
+      "from": "rd-definitive",
+      "to": "rad-voice",
+      "why": "The argument and its law: conservation of voice is the radio ring’s frame."
+    },
+    {
+      "from": "rd-definitive",
+      "to": "us-legacy",
+      "why": "The argument and its numbers: the most-watched Dirk is the US ring’s point."
+    },
+    {
+      "from": "rd-definitive",
+      "to": "uk-open",
+      "why": "The argument and its miniature: the one that got away is the UK ring’s open point."
+    },
+    {
+      "from": "rd-fragment",
+      "to": "unf-fragment",
+      "why": "The reading and its gentler form: reading a torso is the unfinished ring’s point."
+    },
+    {
+      "from": "rd-fragment",
+      "to": "unf-open",
+      "why": "The reading and its restraint: should it be finished is the open question."
+    },
+    {
+      "from": "rd-fragment",
+      "to": "met-creed",
+      "why": "The reading and the doctrine: the counterexample is the creed’s one failure."
+    },
+    {
+      "from": "rd-open",
+      "to": "mak-archive",
+      "why": "The question and the archive: the papers are still publishing him."
+    },
+    {
+      "from": "rd-open",
+      "to": "us-open",
+      "why": "The question and the pattern: the US ring closes on the same door."
+    },
+    {
+      "from": "rd-open",
+      "to": "unf-known",
+      "why": "The question and the discipline: the three piles govern everything after this point."
+    },
+    {
+      "from": "core",
+      "to": "mak-hitchhiker",
+      "why": "The centre: the phenomenon Dirk lived in the shadow of, and has been catching up since."
+    },
+    {
+      "from": "core",
+      "to": "nov-dirks",
+      "why": "The centre: everything hangs on one man, born Svlad Cjelli."
+    },
+    {
+      "from": "core",
+      "to": "nov-sofa",
+      "why": "The centre: a sofa that cannot have got where it was is the doctrine in furniture."
+    },
+    {
+      "from": "core",
+      "to": "met-creed",
+      "why": "The centre: the fundamental interconnectedness of all things is the creed the whole sphere is built on."
+    },
+    {
+      "from": "core",
+      "to": "who-chronotis",
+      "why": "The centre: a professor walked out of an unmade serial into a novel and stayed forty years."
+    },
+    {
+      "from": "core",
+      "to": "unf-salmon",
+      "why": "The centre: the third novel stops mid-gesture, and the stopping is part of the record."
+    },
+    {
+      "from": "core",
+      "to": "unf-death",
+      "why": "The centre: 11 May 2001 is the fact the unfinished ring stands on."
+    },
+    {
+      "from": "core",
+      "to": "rad-david",
+      "why": "The centre: one schoolboy adaptor’s career is the franchise’s brightest single thread."
+    },
+    {
+      "from": "core",
+      "to": "uk-pilot",
+      "why": "The centre: one hour on BBC Four proved the tone could survive translation."
+    },
+    {
+      "from": "core",
+      "to": "us-barnett",
+      "why": "The centre: the wounded optimist is the Dirk most of the world has met."
+    },
+    {
+      "from": "core",
+      "to": "rd-second",
+      "why": "The centre: the argument that the second creation is the finer one opens the readings."
+    }
+  ],
+  "genesis_sha256": "601905816db2503c656a693f2e74649f0bf37625ce8381d20900b275ae596967",
+  "patches": []
+}
