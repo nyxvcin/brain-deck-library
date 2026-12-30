@@ -1,0 +1,2957 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "17cdae3e-6c89-4186-bbaa-b3502448258d",
+  "title": "Dracula",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "parent": "SBF 1.0 parent: “DRACULA BOOK BRAIN — Bram Stoker’s novel as one map: the letters, the Count, the hunters, and the long afterlife” — the Elsewhere book dracula-brain.html (with its standalone dracula.book.brain) in the live repository VeritasO/mystery-brains, fetched live from GitHub at build time; the local tree is stale and was not used. This 2.0 genesis is minted from it, restructured so the book’s making and documentary life carry their full weight — the maker and the surviving workshop given rings of their own at the front, the novel’s letters, people and places carried from the parent, the sources weighed at evidence weight with the Vlad question filed contested and answered in the same point, the stage-and-screen road gathered into the afterlife, interpretation quarantined in THE READINGS with every point labelled a reading, and the unclosed questions held at the rim — and refreshed against the record through December 2026.",
+    "sources": [
+      "The SBF 1.0 parent book (above), itself built from the novel and the standard Stoker record",
+      "The novel itself: Bram Stoker, Dracula (Archibald Constable and Company, 1897) — the documents, dates and speeches cited throughout",
+      "Bram Stoker’s Notes for Dracula: A Facsimile Edition, ed. Robert Eighteen-Bisang and Elizabeth Miller (McFarland, 2008) — the Rosenbach papers, the Wilkinson extracts, the Wampyr draft, the 1892 outline",
+      "Elizabeth Miller, Dracula: Sense & Nonsense (2000; 2nd ed. 2006) — the standing audit of the Vlad, Vámbéry and Báthory claims",
+      "The biographical record — Harry Ludlam (1962), Barbara Belford (1996), Paul Murray (2004); Stoker, Personal Reminiscences of Henry Irving (1906); Charlotte Stoker’s letters of 1897 (Bram Stoker Estate transcriptions)",
+      "The source texts — Wilkinson, An Account of the Principalities of Wallachia and Moldavia (1820); Gerard, “Transylvanian Superstitions,” The Nineteenth Century (1885) and The Land Beyond the Forest (1888); Le Fanu, Carmilla (1872); Baring-Gould, The Book of Were-Wolves (1865)",
+      "The afterlife record — the Deane–Balderston stage chronology (Derby 1924; London 1927; Broadway 1927); the Nosferatu case record (the Society of Authors; the Berlin order of July 1925; David J. Skal, Hollywood Gothic); the Universal, Hammer, Gorey, Herzog, Coppola and Eggers production records; the Christie’s catalogue of the typescript (2002); de Roos, Powers of Darkness (2017)",
+      "The readings as cited in their points — Arata (1990), Brantlinger (1988), Craft (1984), Moretti (1982), Halberstam (1995), Valente (2002), Belford (1996) against Murray (2004)",
+      "The reference record (the Wikipedia articles on Dracula, the Nosferatu word, the Scholomance, Emily Gerard, and the Deane play, and the Bram Stoker Estate’s chronologies), retrieved December 2026 — used as corroboration and refresh, never as sole carrier"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the book, its maker, and its afterlife. The documented record — dates, editions, print runs, prices, letters, manuscripts, court orders — is filed settled; claims that rest on a single late account are labelled as that account; the Vlad, Vámbéry, Báthory, nosferatu and Dracula’s Guest questions are filed contested with the record’s answer in the same point; interpretation is quarantined in THE READINGS, every point there labelled a reading and filed contested, with the rival readings stated in the same point; the closing ring holds the questions the record does not close. The novel is in the public domain; quotation is brief regardless, and nothing is reproduced wholesale. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "uLfakH8R3TMPxEGDn3+cN03qtu0GAJMp/GUjLojb/EfFJ/n4hunL/+Pw3J5wNs9FNBo3/1OftCJXJMJKNpOjDw=="
+  },
+  "preamble": "A sphere brain on Dracula — Bram Stoker’s 1897 novel, the book that taught horror to file paperwork. Here is the maker: the bedridden Clontarf boy who heard his mother’s cholera tales, the Dublin Castle clerk, the theatre manager who gave Irving twenty-seven years and wrote his masterpiece in the holidays. Here is the workshop, which survives: the Rosenbach notes, the Styrian Count Wampyr struck through for a name found in a Whitby library footnote, the twenty-seven chapters standing by 1892, the typescript that spent eighty years in a Pennsylvania barn. Here is the novel whole — the dossier of letters, journals, phonograph cylinders and one ship’s log; the Count who never narrates; the Crew of Light with their wafers, transfusions and Bradshaw; the prey, the places, the fifty boxes of earth. Here are the sources weighed at evidence weight — Wilkinson’s footnote, Gerard’s folklore, the word nosferatu’s forged passport, and the Vlad question filed contested with Elizabeth Miller’s audit as the record’s answer. Here is the afterlife: Deane’s cape and Lugosi’s accent, the film a court ordered burned and the widow who sued, Lee, Langella, Herzog, Coppola, an Icelandic rewrite, and a 2024 remake of the theft itself. The readings — reverse colonisation, the New Woman, disease, capital — are quarantined in their own ring and labelled. The record is the record; the doors Stoker left open are left open.",
+  "core": {
+    "id": "core",
+    "title": "A vampire hunted by his victims’ paperwork",
+    "text": "Dracula is a novel with no narrator. A young solicitor rides into the Carpathians to complete a house sale and finds his client is a monster; a ship sails into Whitby with its captain dead at the wheel; a girl wastes away in a London season while her doctors write everything down; and a small band of hunters — armed with typewriters, phonograph diaries, telegrams, train timetables, garlic, and consecrated wafers — collates the paperwork until the paperwork points, like a compass needle, at the truth. Then they follow it home to Transylvania and kill the Count at his own castle gate, at sunset, on 6 November. Bram Stoker published the book in 1897; it has never been out of print since. This sphere holds the whole of it: the maker and his surviving notes, the letters that tell it, the Count who never writes, the hunters who write everything, the prey, the places, the folklore Stoker built from — weighed, not merely repeated — the afterlife that made his Count immortal, the readings quarantined and labelled, and the questions left standing. Everything here radiates from a single fact: the monster left no documents. The documents destroyed the monster."
+  },
+  "rings": [
+    {
+      "id": "maker",
+      "name": "THE MAKER"
+    },
+    {
+      "id": "notes",
+      "name": "THE NOTES"
+    },
+    {
+      "id": "letters",
+      "name": "THE LETTERS"
+    },
+    {
+      "id": "count",
+      "name": "THE COUNT"
+    },
+    {
+      "id": "hunters",
+      "name": "THE HUNTERS"
+    },
+    {
+      "id": "prey",
+      "name": "THE PREY"
+    },
+    {
+      "id": "places",
+      "name": "THE PLACES"
+    },
+    {
+      "id": "sources",
+      "name": "THE SOURCES"
+    },
+    {
+      "id": "afterlife",
+      "name": "THE AFTERLIFE"
+    },
+    {
+      "id": "readings",
+      "name": "THE READINGS"
+    },
+    {
+      "id": "open",
+      "name": "THE OPEN QUESTIONS"
+    }
+  ],
+  "memories": [
+    {
+      "id": "mak-clontarf",
+      "ring": "maker",
+      "title": "Clontarf, 1847 — the boy who could not walk",
+      "text": "Abraham Stoker was born on 8 November 1847 at 15 Marino Crescent, Clontarf, Dublin, the third of seven children of a civil-service clerk at Dublin Castle and his wife Charlotte. The first fact of his life is a sickroom: until he was about seven the boy could not walk, and spent his childhood in bed, listening. What he listened to was his mother — a Sligo woman who had lived through the cholera epidemic of 1832 and told its horrors as family history, corpse-carts and plague pits included. Biographers have long connected the bedridden boy and the tales to the man who would one day write the century’s great book of the un-dead; the connection is plausible, it is argued from the record of his childhood, and it is filed here as exactly that — the documented ground of a writer, not a key that opens the book by itself.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record (Harry Ludlam, A Biography of Dracula, 1962; Barbara Belford, Bram Stoker, 1996; Paul Murray, From the Shadow of Dracula, 2004); Charlotte Stoker’s own account of the 1832 Sligo cholera"
+      ]
+    },
+    {
+      "id": "mak-charlotte",
+      "ring": "maker",
+      "title": "Charlotte — the mother who told the tales, and judged the book",
+      "text": "Charlotte Matilda Blake Thornley Stoker (1818–1901) was a feminist campaigner and writer in her own right — she petitioned for women’s education and wrote on the condition of women — and, by the family’s own account, a formidable storyteller whose Sligo childhood supplied her son’s first stock of dread. She bookends his masterpiece. At its beginning stand her cholera tales, told to a boy who could not walk. At its end stands her verdict, and it is the best review Dracula ever got: writing from 72 Rathgar Road on 1 June 1897, days after publication, she called the book “splendid, a thousand miles beyond anything you have written before,” and on 20 July she added the sentence posterity has kept: “No book since Mrs Shelley’s Frankenstein or indeed any other at all has come near yours in originality, or terror — Poe is nowhere.” The press was respectful. His mother was prophetic, and the reception point in the afterlife ring files her letters beside the notices.",
+      "status": "settled",
+      "sources": [
+        "Charlotte Stoker’s letters of 1 June and 20 July 1897, transcribed from the family papers (Bram Stoker Estate archive transcriptions); the biographical record"
+      ]
+    },
+    {
+      "id": "mak-trinity",
+      "ring": "maker",
+      "title": "Trinity and Dublin Castle — the clerk who kept two lives",
+      "text": "The invalid recovered completely — so completely that at Trinity College Dublin (1864–1870) Stoker became the university’s athletics champion and president of its Philosophical Society, graduating with honours in pure mathematics and taking his MA in 1870. Then he did what his father had done: he became a clerk at Dublin Castle, the seat of the British administration in Ireland, and spent eight years in its Petty Sessions department — the office that processed the paperwork of minor crime across the country. The double life that made Dracula is already visible in the 1870s: a Castle clerk by day, filing the state’s documents; by night, an unpaid theatre critic writing reviews for the Dublin Evening Mail. The novel he eventually wrote — an empire’s evil undone by an office’s paperwork — was authored by a man who had worked, for years, on both sides of a desk.",
+      "status": "settled",
+      "sources": [
+        "The biographical record (Belford; Murray); Trinity College Dublin records"
+      ]
+    },
+    {
+      "id": "mak-review",
+      "ring": "maker",
+      "title": "The critic and the actor — a review that changed two lives",
+      "text": "In 1876 Stoker reviewed Henry Irving’s Hamlet at Dublin’s Theatre Royal for the Dublin Evening Mail — the paper once owned by Joseph Sheridan Le Fanu, author of Carmilla, a connection the sources ring keeps in view. The review was so favourable that Irving sent for its author; the two men dined, and Irving, by Stoker’s own account in his Reminiscences, recited Thomas Hood’s “The Dream of Eugene Aram” until his guest wept. It was the start of one of the great professional devotions of the Victorian theatre. In December 1878 Stoker married Florence Balcombe — who had earlier been courted by Oscar Wilde — and within weeks left the Castle for London to become Irving’s acting manager at the Lyceum Theatre. He would hold the post, in its successive forms, for twenty-seven years. The manager ring’s central fact is this: Dracula was written in the margins of somebody else’s career, by a man whose day job was making a theatre run.",
+      "status": "settled",
+      "sources": [
+        "Stoker, Personal Reminiscences of Henry Irving (1906); the biographical record; the Dublin Evening Mail file"
+      ]
+    },
+    {
+      "id": "mak-manager",
+      "ring": "maker",
+      "title": "Twenty-seven years at the Lyceum — the manager’s machine",
+      "text": "From 1878 to Irving’s death in 1905, Stoker ran the Lyceum: its finances, its tours, its press, its correspondence — secretary, business manager and right hand to the most famous actor in the English-speaking world. The company made eight American tours between 1883 and 1904; Stoker met Walt Whitman (whose work he had championed as a student, in a famous fan letter of 1872) and Mark Twain on those crossings. The job explains the novel’s texture better than any Gothic influence: Dracula is built like a touring production is built — timetables, advance men, properties shipped ahead, local arrangements made by letter, everything checked against the calendar. It also explains the novel’s delay. The notes begin in 1890; the book took seven years, fitted around a theatre’s seasons, written largely in holidays. When Irving died in 1905 the income died with him, and Stoker’s last seven years were lived by the pen alone.",
+      "status": "settled",
+      "sources": [
+        "Personal Reminiscences of Henry Irving (1906); the biographical record; the Lyceum tour record"
+      ]
+    },
+    {
+      "id": "mak-shelf",
+      "ring": "maker",
+      "title": "The other books — a working novelist’s shelf",
+      "text": "Dracula was Stoker’s seventh published book, of eighteen in all, and the shelf around it is the record of a professional, not a one-book amateur: The Snake’s Pass (1890), his Irish novel, published the year the Dracula notes begin; The Watter’s Mou’ (1895); The Mystery of the Sea (1902); The Jewel of Seven Stars (1903), his Egyptian curse novel, whose original ending was so bleak that the 1912 reissue replaced it with a happier one; The Lady of the Shroud (1909); and The Lair of the White Worm (1911), his last and strangest. None of them approached Dracula’s afterlife, and in his lifetime none of them freed him from the theatre’s wage. The shelf matters to this brain because it corrects the myth both ways: he was not a clerk who dreamed one dream, nor a genius the age ignored — he was a working writer whose seventh book happened to be the one the centuries kept.",
+      "status": "settled",
+      "sources": [
+        "The publication record of Stoker’s eighteen books; the biographical record"
+      ]
+    },
+    {
+      "id": "mak-cruden",
+      "ring": "maker",
+      "title": "Cruden Bay and the crab — where the book was written, and his own account of its seed",
+      "text": "Stoker spent the summers of the middle eighteen-nineties at Cruden Bay in Aberdeenshire — the Kilmarnock Arms, the great sweep of the bay, and New Slains Castle on the cliffs nearby, whose octagonal hall local tradition matches to the castle in the book. There, in the holidays the Lyceum allowed, much of Dracula was drafted. As for the seed: Stoker himself, in later telling, traced the book’s germ to a nightmare after a supper of dressed crab — a dream of a vampire king rising from a tomb, which he woke from and wrote down. The account is his own and is filed as his own: a good story told by a theatre man about his most famous property, years afterward, with no contemporary document behind it. The notes ring shows what the paper record actually holds; this point holds the legend of the crab at the weight an author’s after-dinner origin story can bear.",
+      "status": "contested",
+      "sources": [
+        "The biographical record of the Cruden Bay summers (Belford; Murray); the nightmare account as retailed from Stoker’s own telling in interviews and family tradition"
+      ]
+    },
+    {
+      "id": "mak-death",
+      "ring": "maker",
+      "title": "1912 — the manager’s end",
+      "text": "Irving died in October 1905, on tour at Bradford, and the Lyceum world ended with him. Stoker wrote on — the Reminiscences of Irving in 1906, more novels, journalism — but the security was gone, and his health failed through his last years. He died on 20 April 1912 at 15 St George’s Square, London, aged sixty-four, and was cremated at Golders Green, where his ashes remain. His death certificate gives the cause as “locomotor ataxia” — the medical term of the day for the spinal degeneration of tertiary syphilis — and biographers have argued ever since over whether the certificate convicts him of the disease: some read it as plain evidence, others note how loosely the term was used and how little else supports it. This brain files the document and the dispute separately, as it files them everywhere: the certificate says what it says; what it proves is contested, and no point here spends it as fact.",
+      "status": "settled",
+      "sources": [
+        "The death certificate and the Golders Green record; the biographical dispute as surveyed in Belford and Murray"
+      ]
+    },
+    {
+      "id": "nts-archive",
+      "ring": "notes",
+      "title": "The Rosenbach papers — the workshop survives",
+      "text": "Uniquely among the great Gothic novels, Dracula’s workshop is on public record: some one hundred twenty-four pages of Stoker’s working notes — handwritten outlines, character lists, historical extracts, chapter schemes, calendars — kept from 1890 across the seven years of composition. Their own afterlife is a document story of the kind the novel would approve. Florence sold them in 1913, at Sotheby’s in London, for two pounds two shillings; they passed to the New York publishers Charles Scribner’s Sons and then vanished from scholarly view for half a century, until the Rosenbach Museum and Library in Philadelphia acquired them in 1970. In 2008 Robert Eighteen-Bisang and Elizabeth Miller published them entire, in facsimile and transcription, as Bram Stoker’s Notes for Dracula. Every argument in this brain about what Stoker knew, planned, or changed is answerable to those pages — and the arguments that cannot be answered from them are labelled accordingly.",
+      "status": "settled",
+      "sources": [
+        "Bram Stoker’s Notes for Dracula: A Facsimile Edition, ed. Robert Eighteen-Bisang and Elizabeth Miller (McFarland, 2008); the Rosenbach Museum and Library record"
+      ]
+    },
+    {
+      "id": "nts-first",
+      "ring": "notes",
+      "title": "8 March 1890 — the first page",
+      "text": "The earliest dated note is 8 March 1890, and the novel is already in it: a young man at a count’s castle, and — in the scene the notes sketch — a woman who wants to kiss him not on the lips but on the throat. Before the name, before the country, before the folklore, the book’s central transaction exists: the guest, the castle, the mouth at the throat. The notes then accumulate for seven years — the longest gestation of any of Stoker’s books — while the Lyceum’s seasons consumed his days. This brain opens the notes ring with the date because everything else in it is commentary on that page: the Styrian draft, the Whitby name, the outlines, the typescript, are all the record of one image being engineered, over seven years, into a machine that has now run for well over a century.",
+      "status": "settled",
+      "sources": [
+        "The notes, first dated memorandum, 8 March 1890 (Eighteen-Bisang and Miller, 2008)"
+      ]
+    },
+    {
+      "id": "nts-wampyr",
+      "ring": "notes",
+      "title": "Count Wampyr — the Styrian draft",
+      "text": "The book Stoker first planned is not the book he wrote, and the notes preserve the stranger. The setting was Styria, in Austria — Carmilla’s country — and the villain was a Count Wampyr. Against him stood a German professor named Max Windshoeffel, ancestor of Van Helsing; the cast lists include a detective called Cotford and a psychical investigator called Singleton, survivors of an early plan, noted by the biographer Barbara Belford, to build the tale as a detective story; and one of the vampire hunters was to have been killed by a werewolf. Names, professions and deaths were all still liquid. What the draft already had was the form — Stoker always intended an epistolary novel, as the scholar Joseph S. Bierman established from the notes — and the castle opening. The Whitby summer of 1890 would change the name and the map; it did not change the machine.",
+      "status": "settled",
+      "sources": [
+        "The notes (Eighteen-Bisang and Miller, 2008); Joseph S. Bierman on the epistolary intention; Belford on Cotford and Singleton"
+      ]
+    },
+    {
+      "id": "nts-whitby",
+      "ring": "notes",
+      "title": "The Whitby turn — a name found in a library",
+      "text": "In the summer of 1890 Stoker holidayed with his family at Whitby, on the Yorkshire coast — the fishing port under its ruined abbey that the novel would make immortal. In the town’s subscription library he borrowed William Wilkinson’s An Account of the Principalities of Wallachia and Moldavia (1820), a former consul’s dry survey, and copied from it the passage that changed his book: its mention of a voivode called Dracula who had fought the Turks across the Danube, and its footnote — Dracula, in the Wallachian language, means Devil; the Wallachians gave the name to men noted for courage, cruelty, or cunning. In the notes the change is visible: Count Wampyr is struck through and Dracula written in, and the setting moves east from Styria to Transylvania. The most famous surname in horror was found in a seaside library, in a footnote, by a theatre manager on holiday. What exactly he took from that page — and what he did not — is the sources ring’s contested ground.",
+      "status": "settled",
+      "sources": [
+        "The notes’ Wilkinson extracts (Eighteen-Bisang and Miller, 2008); Wilkinson, An Account of the Principalities of Wallachia and Moldavia (1820)"
+      ]
+    },
+    {
+      "id": "nts-outline",
+      "ring": "notes",
+      "title": "February 1892 — the twenty-seven chapters stand up",
+      "text": "By February 1892, Stoker’s outline ran to the novel’s full twenty-seven chapters, and Elizabeth Miller’s judgement on it is the notes ring’s anchor: all the essential pieces of the puzzle were already in place. The castle, the voyage, the wasting girl, the hunt, the race home — the architecture did not change again. What the remaining five years added was density: the research collated, the chronology machined, the documents multiplied. The point matters because it disciplines the legend of the book’s birth. Dracula was not improvised in a fever, nor assembled by accident from its sources; it was planned like a production, early, and then executed slowly around a day job. The five years between outline and publication are the biography of a theatre manager’s calendar, not of a novel’s uncertainty.",
+      "status": "settled",
+      "sources": [
+        "The notes’ 1892 outline (Eighteen-Bisang and Miller, 2008); Miller’s assessment of it"
+      ]
+    },
+    {
+      "id": "nts-engineering",
+      "ring": "notes",
+      "title": "The engineer’s novel — moons, trains, and Bradshaw",
+      "text": "The notes are full of a production manager’s arithmetic: calendars drawn up day by day from May to November, the phases of the moon checked and kept consistent, train times consulted, the geography of a country the author never visited assembled from maps and travel books and made to agree with itself. Stoker built the novel the way the dossier inside it is built — by collation and cross-checking — and the consistency is load-bearing: because every document is dated and the dates agree, the reader trusts the dossier, and the horror rides on the trust. Scholars walking his Transylvanian route have found it half real, half theatre; the machining is why the theatre convinces. This brain keeps the engineering in view because it is the strongest evidence about how the book works: the first great found-document novel was itself found, document by document, in its author’s files.",
+      "status": "settled",
+      "sources": [
+        "The notes (Eighteen-Bisang and Miller, 2008); the geographical scholarship on Stoker’s Transylvania"
+      ]
+    },
+    {
+      "id": "nts-typescript",
+      "ring": "notes",
+      "title": "The typescript in the barn — the book’s own Gothic provenance",
+      "text": "The printer’s typescript survives, and its provenance reads like a chapter Stoker cut. The setting copy — five hundred forty-one numbered pages, largely carbon typescript with Stoker’s corrections in ink and his hand-lettered title page reading The Un-Dead — was given by Stoker to his friend Colonel Thomas Corwin Donaldson of Philadelphia, Whitman’s biographer. Donaldson died in 1898; the typescript vanished into his family’s possessions and was found, nearly a century later, in a Pennsylvania barn. The dealer John McLaughlin catalogued it in 1984; in 2002 Christie’s of New York offered it, it failed to reach its reserve, and it was sold privately through Christie’s to Paul G. Allen, the Microsoft co-founder, in whose collection it remained at his death in 2018. Among its differences from the printed book: a deleted closing scene in which Castle Dracula itself is destroyed. The novel’s master document spent eighty years in a barn. The dossier method could not have invented a better provenance for it.",
+      "status": "settled",
+      "sources": [
+        "The Christie’s New York catalogue description of the typescript (2002) and the Donaldson provenance as documented in the trade and reference record"
+      ]
+    },
+    {
+      "id": "nts-reading",
+      "ring": "notes",
+      "title": "18 May 1897 — the Lyceum reading, and one word of review",
+      "text": "Eight days before publication, on 18 May 1897, Stoker staged his own dramatisation at the Lyceum — Dracula; or, The Un-Dead, read aloud by company members in a morning performance mounted for one legal purpose: to secure the stage copyright before the book appeared. The Count’s part was small; the audience was mostly theatre staff; and the production’s immortality rests on a single anecdote, carried by the biographical record and filed here as an anecdote: the role was offered to Irving, who listened, and whose entire review, when asked what he thought of it, was one word — “Dreadful!” Whether or not the word was ever spoken exactly so, the fact beneath it is documented: Irving never played the Count, never staged the book, and the greatest actor-manager of the age let the century’s most durable stage property walk out of his theatre unclaimed. The stage ring of the afterlife begins in that refusal.",
+      "status": "settled",
+      "sources": [
+        "The Lyceum reading record (18 May 1897); the “Dreadful!” anecdote as carried in the biographical tradition (Ludlam; Belford)"
+      ]
+    },
+    {
+      "id": "nts-publication",
+      "ring": "notes",
+      "title": "26 May 1897 — yellow cloth, six shillings, a name changed at the door",
+      "text": "Dracula was published by Archibald Constable and Company, probably on 26 May 1897 — Stoker himself wrote to Gladstone that the book would appear on the twenty-sixth — in an edition of three thousand copies bound in yellow cloth lettered in red, priced at six shillings, and dedicated “To my dear friend Hommy-Beg,” the novelist Hall Caine. The contract, signed only days before publication, still named the book The Un-Dead; the typescript sent to the printer bore the same title, hand-lettered. Somewhere between January and May 1897 — the bibliographer Paul McAlduff’s dating — the title became the name of its monster, and horror’s most famous book went into the shops under a word its author had found in a footnote seven years before. It was Stoker’s seventh book. The reception it met is the afterlife ring’s opening point; the name it carried is the notes ring’s whole argument, closed.",
+      "status": "settled",
+      "sources": [
+        "The Constable edition record (3,000 copies, yellow cloth, six shillings); Stoker’s letter to Gladstone; McAlduff on the title change; the contract’s wording"
+      ]
+    },
+    {
+      "id": "let-dossier",
+      "ring": "letters",
+      "title": "A novel made of documents",
+      "text": "Dracula has no narrator and no chapter of plain storytelling. From first page to last it is a dossier: shorthand journals, typewritten letters, a diary kept on phonograph cylinders, telegrams, memoranda, newspaper reports, and one ship’s log — arranged in the order the events befell, as the prefatory note insists, by the people who lived them. The form is the meaning. Nobody in the novel knows the whole story; the reader assembles it from paper exactly as the hunters do, and the book’s great subject — an ancient evil met by modern information — is enacted by its own structure. Stoker, a theatre manager who lived among prompt-books and press cuttings, built the first great found-document novel.",
+      "status": "settled",
+      "sources": [
+        "The novel (Constable, 1897); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "let-jonathan",
+      "ring": "letters",
+      "title": "Jonathan Harker’s journal — the door in",
+      "text": "The novel opens inside Jonathan Harker’s shorthand journal, 3 May, Bistritz: a solicitor’s clerk riding east with a deed of sale, noting recipes, trains, and courtesies, while the entries darken by degrees — the Count’s castle, the women in the moonlight, the master scaling the wall face-down like a lizard. Harker’s journal is the dossier’s foundation stone and its most fragile: written by a man the experience breaks, hidden, doubted even by its writer, and believed at last only because other documents begin to rhyme with it. Stoker’s choice is exact: the most incredible testimony in the book is also its first, and everything after is corroboration.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "let-mina",
+      "ring": "letters",
+      "title": "Mina’s journal — the editor of them all",
+      "text": "Wilhelmina Murray, then Mina Harker, is the dossier’s editor-in-chief. She practises shorthand and the typewriter to be useful to her husband; she keeps a journal, copies letters, collates Seward’s phonograph diary onto paper, and in the novel’s decisive act of detection simply puts every document in chronological order — whereupon the pattern stands up and points. Van Helsing calls her “one of God’s women” with a “man’s brain”; the text shows something plainer and better: the hunt is won by filing. When the Count later curses her, he is attacking the enemy’s headquarters, and he knows it. The novel’s hero is its archivist.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "let-lucy",
+      "ring": "letters",
+      "title": "Lucy’s letters — the bright surface",
+      "text": "Lucy Westenra enters the novel in letters to Mina: breathless, funny, nineteen, reporting three proposals received in a single day — from the asylum doctor Seward, the Texan Quincey Morris, and Arthur Holmwood, whom she accepts. The letters are the book’s sunlight, and they are doing structural work: they establish the whole web of the hunters before any of them knows there is a hunt, and they make Lucy a person before she is a patient, a corpse, and a thing in a tomb. When the letters stop and the medical memoranda begin, the reader feels the temperature drop by design. Stoker kills his most charming correspondent first, and makes us read the paperwork of it.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "let-seward",
+      "ring": "letters",
+      "title": "Seward’s diary — spoken into wax",
+      "text": "Dr John Seward keeps his diary on a phonograph, speaking his days into wax cylinders in the asylum he directs beside the Carfax estate. It is the novel’s most modern instrument and its most intimate: we hear a rejected suitor become a clinician of the impossible, recording Lucy’s decline, his patient Renfield’s manias, and his own reasoning with a scientist’s discipline that keeps failing to save anyone. The diary must be transcribed by Mina before it can join the dossier — a lovely literal touch: even the voices in this book reach us as paperwork. Seward’s cylinders are the sound of rational England talking to itself while the thing from the Carpathians walks through its garden.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "let-demeter",
+      "ring": "letters",
+      "title": "The log of the Demeter — a novel inside the novel",
+      "text": "Midway through, the dossier admits a document from outside the circle: the log of the Demeter, the Russian schooner that carried the Count and his boxes from Varna to Whitby, printed in the Whitby Gazette from the harbour inquiry. In a few pages of flat nautical prose, the captain records his crew vanishing one by one on an empty ocean, a strange passenger, a ship steering herself into port with his own corpse lashed to the wheel and a crucifix in its hands. It is the book’s purest horror — terror in the grammar of a logbook — and its hinge: after the Demeter, the English documents and the Transylvanian ones are a single case, and everyone still alive in the novel is in danger.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "let-news",
+      "ring": "letters",
+      "title": "The newspapers — the public record inside the fiction",
+      "text": "Stoker threads cuttings through the dossier: the Whitby Gazette on the great storm and the Demeter’s landfall, London papers on the escaped wolf and on the “bloofer lady” — the beautiful lady whose kiss leaves toddlers’ throats marked on Hampstead Heath. The newspapers are the novel’s chorus: the public world registering the monster as weather, as zoo news, as a crime paragraph, never seeing the shape the private documents reveal. They also certify the book’s method. Everything the hunters learn, the reader could in principle have learned from the papers; only collation turns paragraphs into a pattern. It is a detective story where the clues were published daily and nobody read them together — until Mina.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "let-telegrams",
+      "ring": "letters",
+      "title": "Telegrams and timetables — the hunters’ nervous system",
+      "text": "The second half of Dracula runs on infrastructure: telegrams that arrive too late or just in time, trains consulted in Bradshaw’s guide, shorthand, typewriters, phonographs, Winchester rifles shipped from America, blood transfusions performed with the newest apparatus. Critics have long noted — and this brain records it as the text’s plain furniture, before any reading — that the Count is opposed not by peasants with pitchforks but by the most connected people in the world of 1897. The chase to Galatz is plotted like a railway problem and won like one. Against a creature who travels by mist and wolf, the hunters deploy the timetable — and the timetable, in the end, is faster.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "let-dates",
+      "ring": "letters",
+      "title": "The calendar — May to November",
+      "text": "Because every document is dated, the novel runs on a visible clock: Harker’s May journey; the summer courtships; the Demeter’s July sailing and August landfall; Lucy’s September decline and death; the October hunt through London’s earth-boxes; the November race for the castle, ending at sunset on 6 November with the Count’s death — and a note dated seven years later, closing the file. The dates are not decoration. Suspense in Dracula is calendrical: letters cross in transit, help is summoned a day too late, a telegram is delayed and a woman dies. The dossier form lets Stoker weaponise the post — the reader watches the dates the way the hunters learn to, with dread.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "let-unreliable",
+      "ring": "letters",
+      "title": "What the dossier cannot prove — the ending’s confession",
+      "text": "The novel’s final note, written by Jonathan seven years after, contains an extraordinary admission: of all the mass of material in the dossier, there is hardly one authentic document — nothing but typewritten copies, the originals nowhere producible, so that the Harkers could not expect any stranger to believe a word of it. Stoker builds his masterpiece and then, in its last paragraph, files the objection to it himself. The point stands in this brain as the dossier’s honest limit: the form that makes the story feel proven is confessed, by its own compiler, to be unprovable. Every found-footage haunting and mockumentary since walks through the door that paragraph leaves open.",
+      "status": "settled",
+      "sources": [
+        "The novel’s final note; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cnt-arrival",
+      "ring": "count",
+      "title": "The Count as written — an old boyar in black",
+      "text": "The text’s Dracula is not the evening-dress aristocrat of the films. Harker meets a tall old man in black, clean-shaven but for a long white moustache, with a strong, aquiline face, cold hands colder than the room, and breath that stinks of the charnel. He is learned, courteous, and formidably proud — of his house, his warrior ancestors, his Szekely blood — and his courtesy is the courtesy of a predator perfectly at home. As the novel proceeds on English blood he grows visibly younger, the white hair darkening: the book’s quiet way of showing the feeding. Everything later culture added — the cape, the accent, the dinner jacket — is costume laid over this older, stranger figure: a feudal lord out of his century, buying property in the capital of the future.",
+      "status": "settled",
+      "sources": [
+        "The novel, chapters 1–3; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cnt-scholar",
+      "ring": "count",
+      "title": "The scholar-count — a library for a weapon",
+      "text": "Before Dracula is a monster in the novel he is a student. His castle holds a library of English books — law, directories, maps, Bradshaw’s guide itself — assembled over years so that he might learn England as a subject: its language practised on his clerk until the accent nearly passes, its conveyancing understood well enough to buy through solicitors, its streets studied from maps. In the book’s great set-piece speech he boasts of his race — the Szekely, blood of Attila, wardens of the frontier against the Turk for a thousand years — and the pride is historical, specific, and entirely his own construction of himself. The point is filed plainly because so much later argument depends on it: the Count of the text is a self-made immigrant of formidable preparation and a feudal memory he curates like an archive. Whose history that memory is — and is not — is the sources ring’s contested ground.",
+      "status": "settled",
+      "sources": [
+        "The novel, chapters 2–3; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cnt-powers",
+      "ring": "count",
+      "title": "His powers — Van Helsing’s catalogue",
+      "text": "Van Helsing, the novel’s professor of the impossible, catalogues the Count’s powers from lore and observation: strength of twenty men; command over wolves, rats, owls, bats, moths, and the weather of mist and storm; the power to grow or become small, to pass as mist or dust through cracks, to climb sheer walls face-down; to summon the dead of his household; to direct the un-dead he has made. He is not a ghost but a body — he can be wounded, tracked, and, at his earth-boxes, cornered. Stoker’s discipline is to give the monster rules, because rules make a hunt possible: every power on this point has, somewhere in the novel, a price on the next.",
+      "status": "settled",
+      "sources": [
+        "The novel, chapter 18 and passim; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cnt-limits",
+      "ring": "count",
+      "title": "His limits — the rules that kill him",
+      "text": "Against the powers stand the limits, and the hunters win by them. The Count cannot enter a house first uninvited; running water stops him, and at the tide’s turn he is fixed; by daylight his powers sleep — he can move, but diminished, a man among men; garlic, the crucifix, and above all the consecrated Host repel him and can seal his earth; a wild rose laid on his coffin holds him; he must rest in his native earth or in hallowed ground’s opposite, the unconsecrated soil of suicides and the unshriven. He is bound to the boxes of his home earth as a snail to its shell. The novel’s theology and folklore interlock into a rulebook — and the Crew of Light, once they learn it, hunt by the book. One limit belongs to the films, not the text: sunlight does not destroy him here. That executioner was invented in 1922, in the afterlife ring.",
+      "status": "settled",
+      "sources": [
+        "The novel, chapters 18–19 and passim; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cnt-plan",
+      "ring": "count",
+      "title": "The plan — an emigration, executed by conveyancer",
+      "text": "The Count’s design is stated by himself, proudly, to Harker: he has studied England from his library — its law, language, railways, directories, the very look of its streets — because he means to live there, in London, “in the midst of the whirl and rush of humanity,” unknown and unremarkable, a new seat for an old house. He buys Carfax through solicitors, ships fifty boxes of his earth to England, and distributes them like garrisons. It is a settlement plan, executed with a conveyancer’s patience, and its facts are the text’s. What the plan means — the academy’s most famous name for it is reverse colonisation — is a reading, and it is quarantined in the readings ring under that label, with its author and date attached.",
+      "status": "settled",
+      "sources": [
+        "The novel, chapters 2–3; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cnt-household",
+      "ring": "count",
+      "title": "The household — three brides and the wolves",
+      "text": "Castle Dracula is not empty. Three women — two dark, one fair, all beautiful and all dead — wait in its moonlit rooms, and Harker’s journal gives the novel its first true horror in their approach and the Count’s interruption: “This man belongs to me.” Below the castle the wolves answer the Count’s hand; the Szgany who serve him carry his boxes and guard his road. A mother comes to the gate crying for the child the brides were given, and the wolves are sent to her — the household’s economy stated in one scene: the castle feeds. The brides survive the novel; the hunters never reach them. Even in a book of closures, Stoker leaves three doors shut.",
+      "status": "settled",
+      "sources": [
+        "The novel, chapters 3–4; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cnt-blood",
+      "ring": "count",
+      "title": "The blood curse — “flesh of my flesh”",
+      "text": "The Count’s answer to the hunt is Mina. Found in the Harkers’ bedroom at the asylum — Jonathan drugged asleep beside her — he forces the exchange the novel renders in the language of a black sacrament: his blood for hers, “flesh of my flesh, blood of my blood,” a kinship and a curse. Thereafter she is linked to him: she hears the sea and the wolves in her trances, and the hunters, at terrible risk, use the link as a compass — while Mina, scarred on the forehead by the Host that burned her, calls herself unclean and begs to be killed if she turns. It is the novel’s darkest transaction: the villain’s communion, weaponised by its victim, at the price of her terror.",
+      "status": "settled",
+      "sources": [
+        "The novel, chapter 21; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cnt-death",
+      "ring": "count",
+      "title": "His death — at sunset, at his own gate",
+      "text": "The end is swift and almost quiet. On 6 November, as the sun touches the Carpathian snow, the hunters intercept the Szgany wagon at the castle’s approach: Harker’s kukri shears through the Count’s throat as Quincey Morris’s bowie knife drives into his heart — in the same instant the body crumbles to dust, and Mina sees, on the face that dissolves, a look of peace. No stake, no beheading, none of the ritual the book itself prescribed for Lucy: two knives at sunset do it, because the rules said the hour and the earth were everything. Quincey dies of his wounds in the snow, having seen Mina’s scar vanish. The Count’s tenancy ends in a paragraph — and the dossier closes over him like water. The typescript’s ending went further and destroyed the castle itself; Stoker cut it, and the notes ring keeps the deletion.",
+      "status": "settled",
+      "sources": [
+        "The novel, chapter 27; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cnt-voice",
+      "ring": "count",
+      "title": "The Count’s voice — reported, never narrating",
+      "text": "For all his presence, Dracula never narrates. We have his courtesy and his rages only as others record them — Harker’s journal, Mina’s, the Demeter’s log noting a passenger who is never described from inside. His own hand appears in business: letters to solicitors and agents, instructions, the three false letters he forces Harker to date ahead. The absence is structural and it is the book’s deepest choice: the monster is the one consciousness the dossier cannot file. Everything the hunters know of him is inference from documents — which is why this ring is built the same way, from testimony, with the man’s own silence preserved at its centre like the empty chair at the table.",
+      "status": "settled",
+      "sources": [
+        "The novel, passim; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hnt-vanhelsing",
+      "ring": "hunters",
+      "title": "Abraham Van Helsing — the professor of the impossible",
+      "text": "Van Helsing of Amsterdam — doctor of medicine, doctor of philosophy, doctor of letters, lawyer, and, as Seward says, an absolute lightning rod of a man — is summoned for a medical mystery and recognises a theological one. He is the novel’s bridge figure: a scientist who kneels, a sceptic who carries consecrated wafers in his bag beside the surgical knives. His broken, endearing English carries the book’s doctrine — that the modern world has not disproved the old evils but merely stopped filing them. He directs the hunt as a campaign of research: hypothesise, verify, act. He also weeps, rages, and blesses. Without Van Helsing the dossier is a tragedy; with him it becomes a war. In the notes he descends from a German professor named Max Windshoeffel, and the notes ring keeps the ancestor’s name.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book; the notes on Windshoeffel (Eighteen-Bisang and Miller, 2008)"
+      ]
+    },
+    {
+      "id": "hnt-seward",
+      "ring": "hunters",
+      "title": "John Seward — the doctor who records",
+      "text": "Seward begins the novel as a rejected suitor with a phonograph and an asylum, and ends it as the hunt’s staff officer. His diary is where Lucy’s illness is charted, where Renfield’s zoophagy is studied as a key to the Count’s household economy, and where the reader watches a good rationalist surrender his categories one by one — “I sometimes think we must be all mad” — without surrendering his method. He transfuses his own blood into Lucy, keeps the watch, drives the hunt’s logistics, and rides to Galatz. Stoker gives the phonograph man the book’s conscience of evidence: Seward is what it looks like when the record-keeper refuses to stop recording, even when the record indicts the world.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hnt-arthur",
+      "ring": "hunters",
+      "title": "Arthur Holmwood — the stake in his own hand",
+      "text": "Arthur Holmwood, who becomes Lord Godalming in the course of the book, supplies the hunt’s money, its title, and its most terrible duty. Engaged to Lucy in May, he gives her his blood in September, loses his father to death the same week as his fiancée, and then — in the Hampstead tomb, by Van Helsing’s law that the lover’s hand must free her — drives the stake through the un-dead thing wearing Lucy’s face, and watches the true Lucy’s peace return. The scene is the novel’s emotional summit and its ethical thesis: mercy, in this book, is work, and it is assigned to the one who loves most. Arthur’s grief thereafter is quiet and total; he rides, pays, and obeys like a soldier.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hnt-quincey",
+      "ring": "hunters",
+      "title": "Quincey Morris — the American",
+      "text": "Quincey P. Morris of Texas is the novel’s open air: the rejected suitor who stays everyone’s brother, who jokes in dialect, gives Lucy blood like the rest, and whose Winchester and bowie knife are the hunt’s frontier instruments. Stoker makes the American the fellowship’s heart — generous, unembarrassed, brave without doctrine. It is Quincey who spots the bat, Quincey who insists the party arm itself, and Quincey who lands the killing blow beside Harker’s kukri and dies of the Szgany’s knives in the snow, asking only to see that Mina’s scar is gone. The Harkers name their son for him. In a book of paper, Quincey is the reminder that somebody still has to ride out and bleed.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hnt-jonathan",
+      "ring": "hunters",
+      "title": "Jonathan Harker — the first witness, the last knife",
+      "text": "Jonathan’s arc is the dossier’s spine: the clerk who opens the case as its only witness, is shattered by the castle — hair gone white, mind a whirlpool — and is doubted precisely because he alone saw clearly. His recovery is the book’s act of justice: the others collate his journal into fact, and the clerk becomes a hunter. He reads his shorthand aloud to the company like scripture; he follows the Count’s London houses with a solicitor’s thoroughness; and at the end it is his kukri that opens the Count’s throat at sunset. Stoker rewards his most injured character with the decisive stroke — and with the final note, seven years on, in a hand the reader by then trusts entirely.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hnt-mina",
+      "ring": "hunters",
+      "title": "Mina Harker — the compass they dare not lose",
+      "text": "Mina is hunter, archive, and — after the Count’s curse — instrument. Her collation creates the case; her shorthand and typewriter are its machinery; her hypnotised trances, at dawn and dusk, become the hunt’s radar, reporting the Count’s journey home from inside his own blood-link: lapping water, creaking masts, wolves. The fellowship’s great debate — whether to exclude her for her safety and theirs — is resolved by her own demand for honesty and a place in the work. She rides to Transylvania knowing she may be turning, keeps the journal to the last day, and watches the scar burn away at the Count’s death. The novel’s final image of her is as a mother; its abiding fact is that she was its general staff.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hnt-oath",
+      "ring": "hunters",
+      "title": "The Crew of Light — the fellowship forms",
+      "text": "After Lucy’s burial and un-burial, the five men and Mina constitute themselves — Van Helsing names them, in effect, a crew of light against the dark: they swear to pursue the Count to his death, accepting damnation’s risk in Van Helsing’s terrible phrase, as ministers of God’s own wish set against the devil’s. The fellowship is deliberately drawn from the dossier’s correspondents: fiancé, rejected suitors, doctor, teacher, clerk, and the clerk’s wife who keeps their records. Stoker’s structure is a chivalry of the office age — a round table of people whose weapons are documents, whose quest is a filing system, and whose grail is a box of earth in Purfleet.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hnt-methods",
+      "ring": "hunters",
+      "title": "Their methods — wafers, transfusions, and Bradshaw",
+      "text": "The hunt’s toolkit is the novel in miniature: garlic flowers and crucifixes from the old world; blood transfusions — Arthur’s, Seward’s, Van Helsing’s, Quincey’s, into Lucy’s veins — from the newest medicine; the Host crumbled into the Count’s earth-boxes to sterilise them, fifty reduced one by one until the Count is a tenant evicted from his own strategy; hypnosis turned to reconnaissance; shorthand, typewriter, and telegraph turned to intelligence; and Bradshaw’s railway guide turned to pursuit. Nothing is wasted and nothing is purely symbolic: every weapon is a practice. The Crew of Light wins by being, simultaneously, a prayer circle and a research department — the book’s whole argument about its century, enacted with stakes.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hnt-cost",
+      "ring": "hunters",
+      "title": "What the hunt costs them",
+      "text": "Victory in Dracula is invoiced. Lucy is lost despite four men’s blood; her mother dies of the shock in the same night’s work; Jonathan’s mind and hair bear the castle permanently; Mina carries the scar and the memory of the Count’s mouth at her throat; Quincey pays the balance in the Carpathian snow. Even Van Helsing’s faith is taxed — he has staked his soul, by his own account, on the lawfulness of killing the un-dead. Stoker refuses the cheap triumph: the fellowship at the end is a family because it is a bereavement shared. The son born seven years later is named for the dead man, and the note that closes the dossier is a memorial as much as a report.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "hnt-victory",
+      "ring": "hunters",
+      "title": "The final chase — won against the sun",
+      "text": "The pursuit home is plotted like a staff exercise: Mina’s trances fix the Count’s route; the hunters divide — steam launch up the Danube, horses overland, the train to Galatz — and converge on the castle road as the November day fails. The Count, earth-boxed in a wagon among his Szgany guard, is racing the same clock from the other side: reach the castle before dark and he is safe in his seat of power; be caught in the open at sunset and he is a body that can die. He loses by minutes. The victory belongs to logistics as much as courage — timetables, hypnotism, and horse-flesh against mist and wolves — and the book’s modern machinery carries its medieval monster down at last, in the snow, at the gate of his own house.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-lucy",
+      "ring": "prey",
+      "title": "Lucy Westenra — the wasting",
+      "text": "Lucy’s destruction is the novel’s long central sorrow, told in medical paperwork. Engaged in May, she sleepwalks at Whitby in August — Mina finds her on the East Cliff seat, a dark figure bending over her, two pinpricks at her throat — and in London she declines through September in a rhythm her doctors cannot read: blood draining from a girl behind locked doors, garlic at her throat, transfusions restoring her by day and something emptying her by night. Van Helsing knows and cannot yet say; her own mother, ignorant, removes the garlic and opens the window. She dies on 20 September, beautiful and, as the death certificate must say, of natural causes. The dossier’s lesson is written across her case: information withheld is a weapon for the other side.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-vampirelucy",
+      "ring": "prey",
+      "title": "Lucy un-dead — the “bloofer lady”",
+      "text": "What rises from the Westenra tomb is the novel’s cruellest exhibit: children on Hampstead Heath are found with tiny throat wounds, telling of a “bloofer lady” — beautiful lady — who takes them walking. The hunters watch the tomb and see her come home at dawn, a child in her arms, the face Lucy’s and the voice a stranger’s sweet cruelty. The staking that follows is staged by Van Helsing as an act of rescue, with Arthur’s hand on the stake and the others at prayer; the thing in the coffin writhes, and then — the book insists on the word — the true Lucy lies there, with a peace her friends had not seen since May. It is horror and liturgy in one scene, and the fellowship’s real initiation.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-mina",
+      "ring": "prey",
+      "title": "Mina’s peril — “Unclean!”",
+      "text": "Mina’s victimhood is the inverse of Lucy’s: where Lucy was emptied in ignorance, Mina is marked in full knowledge and fights with her eyes open. Burned on the forehead by the Host she cannot touch, she cries “Unclean, unclean!” — and then, characteristically, goes back to work: insisting on being told everything, demanding the hypnotic sessions that make her the hunters’ compass, travelling into the Carpathians under the curse’s growing weight. The text gives her the book’s most modern heroism: a woman who treats her own contamination as intelligence to be used, and whose terror is real precisely because her competence never falters. The scar’s vanishing at the Count’s death is the novel’s certificate that she was ransomed whole.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-renfield",
+      "ring": "prey",
+      "title": "Renfield — the zoophagous acolyte",
+      "text": "R. M. Renfield, fifty-nine, Seward’s patient, eats lives in ascending order — flies to spiders to birds — hoarding vitality for a master he worships and expects to reward him. He is the Count’s English familiar and the asylum’s oracle: his manias rise and fall with the Count’s nearness, legible to Seward before Seward knows what he is reading. Then the acolyte turns. Having invited the Count in — the invitation rule working through a madman’s courtesy — he tries to warn Mina, and the Count breaks him on the floor of his cell; dying, he tells enough to arm the hunters. Renfield is the novel’s saddest instrument: a soul eaten by inches, who spends his last strength betraying his god.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-demeter",
+      "ring": "prey",
+      "title": "The Demeter’s crew — taken one by one",
+      "text": "The Russian schooner Demeter sails from Varna on 6 July with a cargo of silver sand and boxes of earth, and her log becomes a census of disappearance: a hand missing, then another; the crew searching the ship for a stowaway who is never found; the mate driven to madness and overboard; until the captain, alone, lashes himself to the wheel with a crucifix between his hands and steers his dead ship into Whitby harbour in a storm, a great dog leaping ashore from her as she grounds. The crew have no names in the world’s memory — the log gives ranks, not biographies — and this brain keeps their point as the Count’s plainest victims: working sailors consumed on schedule, whose captain’s seamanship outlasted his life by exactly one landfall.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-jonathan-castle",
+      "ring": "prey",
+      "title": "Jonathan in the castle — the prisoner-clerk",
+      "text": "Before Jonathan is a hunter he is the Count’s prey in its most civilised form: a guest who is a prisoner, fed, flattered, and required to write home letters dated into a future he is not meant to see. He finds the Count asleep in his earth-box by day and cannot strike; he watches him crawl head-down the castle wall; he offers his throat, nearly, to the three women, and is saved by his master’s property claim. His escape — down that same wall, into madness and a Budapest hospital — is the novel’s first victory and it is only survival. The journal he kept through it, in shorthand, becomes the case against his gaoler: the prey’s paperwork, again, is the weapon.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-brides",
+      "ring": "prey",
+      "title": "The three brides — the household’s appetite",
+      "text": "The women of the castle are the first horror and the least explained. Two dark, one fair — the fair one, Harker feels, somehow known to him — they drift through the moonlit room “with a deliberate voluptuousness” that has fixed them in the culture’s imagination ever since. The Count gives them a living child in a bag for their patience, and sends the wolves to its mother at the gate. Who they were — wives, victims, centuries of the castle’s tax — the text never says; Van Helsing, who knows most, speaks of them as the Count’s kindred in damnation. The hunters never destroy them. They remain in the castle at the novel’s end, unrescued and unpunished: Stoker’s reminder that his map of evil has unclosed rooms.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-children",
+      "ring": "prey",
+      "title": "The children — “bloofer lady” victims",
+      "text": "The smallest victims in the novel never get documents of their own; they arrive as newspaper paragraphs and a mother’s evidence at an inquest of public worry. Toddlers straying on Hampstead Heath are found at dusk with tiny wounds at the throat, lisping of the bloofer lady who is so kind. The horror is precise: Lucy’s un-death preys on the children she, alive, would have taught — she had been a governess-hearted girl who loved them. Van Helsing’s party reads the paragraphs as a patrol reads sign. In this brain the children hold their own point because the novel’s moral bookkeeping demands it: the Count’s war is waged, through his creatures, on the defenceless first.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-mrswestenra",
+      "ring": "prey",
+      "title": "Mrs Westenra — killed by kindness and secrecy",
+      "text": "Lucy’s mother has a weak heart, a doctor’s warning against shock, and a house full of people protecting her from the truth. Protecting her, they disarm her: not knowing why garlic guards her daughter’s room, she removes the “horrid” flowers and opens the window to the night air — the night the Count sends the escaped zoo wolf crashing through the glass, and terror stops her heart as Lucy is taken for the last time. She dies in the same night’s entry, a casualty of the fellowship’s merciful lie. Stoker’s point is structural and this brain underlines it: in a book where collation saves, concealment kills. Mrs Westenra is the prey of a decision, not of a vampire — the hunters’ own dossier has her name in its debit column.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pry-animals",
+      "ring": "prey",
+      "title": "The animals — the Count’s other kingdom",
+      "text": "Wolves answer the Count’s hand in the Borgo; a wolf named Bersicker escapes from Regent’s Park Zoo and is found, mild as a dog, having served as the Count’s battering ram; rats boil out of Carfax chapel in a tide the hunters’ terriers cannot stem; horses shy from the earth-boxes on the road. The animal kingdom in Dracula is a second front — creatures as the Count’s senses, soldiers, and weather. Renfield’s flies and spiders belong to the same economy at its mad bottom rung. This brain gathers them because the text does: Stoker’s Count is a feudal lord of beasts, and his England campaign is fought by fang and claw long before it is fought by men.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-castle",
+      "ring": "places",
+      "title": "Castle Dracula — the house on the precipice",
+      "text": "The castle stands “on the very edge of a terrible precipice” in the Borgo Pass country: a great ruined fortress of the boyars, its windows lit by no servant’s hand, its doors locked from inside a household of one master, three dead women, and the wolves below. Harker’s journal maps it as a prison that is also a library — thousands of English books, maps, and directories, the arsenal of the Count’s emigration — and a tomb: the ruined chapel where the master sleeps in his earth. Every Gothic castle since lives in its shadow, but the text’s is specific: not a romantic ruin but a working fortress-household, the feudal past with its teeth in, waiting out the centuries at the crossroads of empires. No castle in Transylvania is this castle; the tourism point in the afterlife ring files the claims made for the real ones.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-transylvania",
+      "ring": "places",
+      "title": "Transylvania — an armchair geography",
+      "text": "Stoker never went to Transylvania. His Carpathians were built from books — Emily Gerard’s essays, Major Johnson’s On the Track of the Crescent, guidebooks and maps — and assembled in the British Museum and the Whitby library into one of literature’s most persuasive landscapes: Bistritz and its Golden Krone hotel, the Borgo Pass climbing through fir forest, blue flames on St George’s Eve, the golden river and the castle rock. Scholars have walked his route and found it half real, half theatre. The brain records the method without embarrassment: the novel’s Transylvania is a reading-room country, and its persuasiveness is a tribute to the dossier method applied to geography — enough documents, collated, make a place.",
+      "status": "settled",
+      "sources": [
+        "The biographical and geographical record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-whitby",
+      "ring": "places",
+      "title": "Whitby — where the ship came in",
+      "text": "Whitby is the novel’s English hinge: a fishing port under its ruined abbey, where Stoker holidayed in 1890, found the name Dracula in the library, and set his storm. Here the Demeter drives ashore with her dead captain; here Lucy sleepwalks along the East Cliff to the churchyard seat and meets the dark figure; here Mina keeps the journal that watches it happen. The town’s geography is the plot’s: the one hundred ninety-nine steps, the cliff graveyard, the harbour piers the storm made famous. Whitby has since adopted the book entire — it is the rare literary place that can show the visitor both the real seat on the cliff and the library where the monster got his name.",
+      "status": "settled",
+      "sources": [
+        "The novel; the Whitby record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-carfax",
+      "ring": "places",
+      "title": "Carfax — the Count’s English seat",
+      "text": "The estate Jonathan sells the Count is Carfax, at Purfleet: a great old house, heavy with ivy, standing in its own grounds — and adjoining, by Stoker’s most surgical piece of plotting, Dr Seward’s lunatic asylum. Twenty of the fifty earth-boxes are stored in its ruined chapel; rats pour from its walls; the Count comes and goes through his neighbour’s madhouse, using Renfield as a door. Carfax is the invasion’s beachhead drawn as a property transaction: a solicitor’s sale, a set of keys, a chapel full of Transylvanian soil. The horror of the address is its legality. England is not stormed; it is conveyed.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-london",
+      "ring": "places",
+      "title": "London — the scattered earth",
+      "text": "The Count distributes his remaining boxes like a general quartering troops: a house in Piccadilly, houses at Mile End and Bermondsey, each with its cache of native earth, each discovered by the hunters’ conveyancing research and sterilised with the crumbled Host in a campaign of sacred housekeeping across the capital. London in the novel is thus two cities at once — the imperial metropolis of the directories the Count studied, and a chessboard of soil-boxes the hunters work square by square. The Piccadilly confrontation, where the Count bursts in on the whole fellowship and escapes through the window into the crowd, is the city’s point of maximum danger: the monster, for one scene, is a Londoner among Londoners.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-searoad",
+      "ring": "places",
+      "title": "The sea road — Varna to Whitby",
+      "text": "The Demeter’s track is the novel’s second map: from Varna on the Black Sea, through the Bosphorus and the Dardanelles, across the Mediterranean, out at Gibraltar, and up the Channel to Whitby — a voyage the captain’s log dates day by day as his crew thins. The Count travels as cargo, in his box, in the hold: the feudal lord reduced to freight, trusting his earth and the sea’s indifference. The return journey in November mirrors it — the Czarina Catherine carrying the last box back toward the Black Sea while the hunters race the rivers and railways to cut him off. Stoker’s geography is logistical to the end: evil, in this book, has a shipping route.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-exeter",
+      "ring": "places",
+      "title": "Exeter — the domestic pole",
+      "text": "Exeter, where Peter Hawkins’s firm employs Jonathan and where the Harkers make their home, is the novel’s pole of ordinary England: cathedral green, solicitors’ offices, wedding plans, the life the Count’s arrival interrupts by post. The book’s geography is often read as a frontier — Carpathians against London — but Exeter is its quiet third term: the provinces, where the documents are written up fair and the heroes are clerks. That the final note is Jonathan’s, from this domestic England, seven years on, with a son on his knee, is the map’s resolution: the frontier held, and the centre it defended was not an empire but a household.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-galatz",
+      "ring": "places",
+      "title": "Galatz and the road home — the last map",
+      "text": "The chase’s final chart is drawn in Mina’s trance-reports and the hunters’ staff work: the Count’s box, landed from the Czarina Catherine at Galatz, is carried by river launch and then by wagon, with a Szgany guard, up the long road toward the Borgo Pass. The hunters split their forces across this map — boat, horses, and road — converging where the road meets the castle’s shadow, in snow, at sunset. Galatz is barely described; it is pure function, a name on a timetable. That is the point: by the last movement the novel’s geography has become entirely operational, places reduced to junctions in a pursuit — the dossier’s final form is a staff map, and it is accurate to the minute.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-szgany",
+      "ring": "places",
+      "title": "The Szgany and the Slovaks — the road’s people",
+      "text": "The Count’s logistics are human: Slovak boatmen who ship his box down the rivers, Szgany — Roma — servants and guards who have served the castle “for generations” and who fight the hunters at the wagon with knives, dying at their posts within sight of home. The novel treats them as the feudal world’s muscle, loyal past reason, and the final battle’s cost is mostly theirs. A modern brain records their point with care: they are the road itself, the people whose labour moves the monster through his own country, and the only defenders he has left when the sun goes down. Their master crumbles to dust; they bury their dead in the snow and the book rides on.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "plc-earth",
+      "ring": "places",
+      "title": "The boxes of earth — a portable homeland",
+      "text": "Fifty boxes of Transylvanian earth are the novel’s central prop and its Count’s life-support: he must sleep in the soil of his own grave-country, so his emigration ships his homeland ahead of him like furniture. The hunters’ counter-campaign — finding each box, crumbling the Host into it to make it unusable, driving him from cache to cache — reduces the great lord, box by box, to a single remaining coffin on a wagon in the snow. The earth is the feudal principle made literal: the Count is his land, and can no more leave it than a tree can leave its root-ball. England’s soil never accepts him; his own, sanctified against him, expels him. He dies, fittingly, in transit between the two.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "src-wilkinson",
+      "ring": "sources",
+      "title": "Wilkinson’s Account — the footnote that named him",
+      "text": "William Wilkinson, formerly British consul at Bucharest, published his Account of the Principalities of Wallachia and Moldavia in 1820 — a dry consular survey that mentions a voivode Dracula’s wars against the Turks and footnotes the name: Dracula in the Wallachian tongue means Devil, and the Wallachians gave it as a surname to persons particularly noted for their courage, their cruelty, or their cunning. Stoker copied the passage into his notes at Whitby in the summer of 1890, nearly word for word. This brain opens its sources ring with Wilkinson because the case for sources is rarely so clean: everything the novel’s author demonstrably took from history is on that page — a name, a gloss, a war across the Danube — and everything beyond it must prove itself separately. A consul’s footnote, a librarian’s shelf, a novelist’s eye: the whole Dracula begins as a citation.",
+      "status": "settled",
+      "sources": [
+        "Wilkinson, An Account of the Principalities of Wallachia and Moldavia (1820); the notes’ extracts (Eighteen-Bisang and Miller, 2008)"
+      ]
+    },
+    {
+      "id": "src-gerard",
+      "ring": "sources",
+      "title": "Emily Gerard — the folklore supplier",
+      "text": "Emily Gerard (1849–1905), a Scottish writer married to an Austrian cavalry officer stationed at Hermannstadt and Kronstadt, published “Transylvanian Superstitions” in The Nineteenth Century in July 1885 and expanded its material in The Land Beyond the Forest in 1888. Stoker’s notes show that he worked from the 1885 article, and he mined it deep. From Gerard come the novel’s working folklore: the nosferatu, the Scholomance where the devil teaches magic, the blue flames of St George’s Eve, the precautions of garlic and wild rose, the very texture of the peasants’ fear. She was writing colourful ethnography for British magazines, not gospel — her nosferatu is itself a transmission of village belief through a garrison wife’s ear — but she gave Stoker something no invention could: the sense of a lived system, a country where the vampire is not a metaphor but a neighbour.",
+      "status": "settled",
+      "sources": [
+        "Gerard, “Transylvanian Superstitions,” The Nineteenth Century 18 (July 1885); The Land Beyond the Forest (1888); the notes’ extracts"
+      ]
+    },
+    {
+      "id": "src-nosferatu",
+      "ring": "sources",
+      "title": "“Nosferatu” — a word with a forged passport",
+      "text": "CONTESTED: the word nosferatu, which the novel uses as the learned term for the un-dead, came to Stoker from Emily Gerard, who gave it its first English printing in 1885. But philologists have long doubted it is a genuine Romanian word at all: it appears in no Romanian dictionary; the language’s own vampire vocabulary runs to strigoi and moroi; and the word’s documented history begins earlier and elsewhere — in an 1865 German article by the Transylvanian Saxon historian Wilhelm Schmidt. The favoured explanation, itself unproven, derives it from a Greek word for plague-bearer, garbled somewhere in transmission. Gerard dignified it, Stoker canonised it, and Murnau’s film fixed it on the culture forever. The dispute is small and perfect: even the monster’s technical name is a document with a doubtful chain of custody — which is why this brain labels it contested and keeps it. Folklore is what survives the copying, errors included.",
+      "status": "contested",
+      "sources": [
+        "The word’s print history (Schmidt, 1865; Gerard, 1885); the etymological literature; the reference record on the term"
+      ]
+    },
+    {
+      "id": "src-strigoi",
+      "ring": "sources",
+      "title": "Strigoi and moroi — the folklore’s own words",
+      "text": "The Romanian record has its own vocabulary, and it is not the one the novel made famous. The strigoi — the word descends from the Latin strix, the screech-owl of ill omen — are the restless dead and, in some districts, living witches: troublesome, sickness-bearing, but in Gerard’s own sorting the lesser evil. The moroi are their kin, named perhaps from the Slavic word for the nightmare that sits on the chest. The decidedly evil blood-drinker of Gerard’s account is the figure she calls nosferatu — the imported word of the previous point. Stoker, working from her pages, took the system and simplified its labels: his novel runs on nosferatu and the Un-Dead, and the strigoi survive in it mainly as atmosphere. This point exists to keep the record straight in both directions — the folklore was richer than the novel, and the novel’s theft from it was specific, traceable, and smaller than the legend of the theft.",
+      "status": "settled",
+      "sources": [
+        "Gerard (1885) on the strigoi and the nosferatu; the Romanian folklore record; the reference record on strigoi and moroi"
+      ]
+    },
+    {
+      "id": "src-scholomance",
+      "ring": "sources",
+      "title": "The Scholomance — the devil’s school",
+      "text": "Gerard’s other great bequest is the Scholomance: a school hidden in the mountains where the devil himself teaches the secrets of nature, the language of animals, and every magic spell, to ten scholars at a time. When the course ends, nine go home; the tenth is the devil’s payment, kept to ride the dragon — the zmeu, stabled in a small lake high in the mountains south of Hermannstadt — and make the weather. Stoker took the school whole and gave his Count a place in its register: it is Van Helsing who reports, in the novel’s eighteenth chapter, that the Count “was a student of the Scholomance,” and that the devil claimed a scholar of his line in every generation. The detail does quiet work — it makes the Count learned in evil by curriculum, not merely by appetite — and it is pure Gerard, traceable to her page as precisely as the name is traceable to Wilkinson’s.",
+      "status": "settled",
+      "sources": [
+        "Gerard (1885) on the Scholomance; the novel, chapter 18; Schmidt’s earlier German account (1865)"
+      ]
+    },
+    {
+      "id": "src-vlad",
+      "ring": "sources",
+      "title": "Vlad III — what the connection is and isn’t",
+      "text": "CONTESTED, and filed with the record’s answer in the same point. The historical Vlad III (1431–1476/77) ruled Wallachia three times; his father, Vlad Dracul, took his name from the Order of the Dragon, so the son was Dracula, the Dragon’s son — and the old word for dragon also meant devil, which is the sense Wilkinson’s footnote caught. Vlad’s impalements are documented horrors, retailed in German pamphlets in his own lifetime. The identification of Stoker’s Count with this man was first proposed in print by Basil Kirtley in 1958 and made famous by Raymond T. McNally and Radu Florescu’s In Search of Dracula (1972), which argued that Stoker learned the prince’s story and built his Count on it. The notes refuse to carry the claim. Elizabeth Miller, working through them line by line for Dracula: Sense & Nonsense (2000), established what they contain: no Vlad, no Țepeș, no impaling, no atrocities — only Wilkinson’s footnote and a voivode who crossed the Danube against the Turks. The novel itself makes its Count a Szekely of Transylvania, claiming descent from Attila; Wallachia’s prince ruled a different country and is never named in it. The defensible minimum stands: Stoker took a name and a silhouette. The thick version — the Count as Vlad returned — is a twentieth-century construction, and it is labelled as such wherever it appears in this brain, Bran Castle’s marketing included.",
+      "status": "contested",
+      "sources": [
+        "Kirtley (1958); McNally and Florescu, In Search of Dracula (1972); Miller, Dracula: Sense & Nonsense (2000; 2nd ed. 2006); the notes (Eighteen-Bisang and Miller, 2008); the novel, chapters 3 and 18"
+      ]
+    },
+    {
+      "id": "src-vambery",
+      "ring": "sources",
+      "title": "Ármin Vámbéry — the dinner that may have mattered",
+      "text": "CONTESTED: in April 1890 Stoker dined with Ármin Vámbéry — Hungarian traveller, orientalist, professor at Budapest — after a Lyceum performance of The Dead Heart, and Stoker’s own reminiscences record the meeting warmly and say nothing of vampires. From that silence a large claim grew: McNally and Florescu credited Vámbéry with turning Stoker toward Transylvania and retailing the historical Dracula’s atrocities over dinner. The novel itself keeps a trace — Van Helsing cites “my friend Arminius, of Buda-Pesth University” as his authority on the Voivode Dracula. But the documents refuse to carry the dinner further: no letter between the men survives, Vámbéry’s own books never mention Vlad, his name appears nowhere in the Rosenbach notes, and Elizabeth Miller’s verdict stands as the record’s answer — there is no documented evidence that Vámbéry gave Stoker any information about Vlad Țepeș or vampires at all. This brain files the dinner as it files the word nosferatu: a real meeting, a real name in the text, and a chain of custody that breaks exactly where the legend needs it to hold.",
+      "status": "contested",
+      "sources": [
+        "Stoker, Personal Reminiscences of Henry Irving (1906); McNally and Florescu (1972); Miller, Dracula: Sense & Nonsense (2000); the notes"
+      ]
+    },
+    {
+      "id": "src-bathory",
+      "ring": "sources",
+      "title": "Elizabeth Báthory — the countess who is not in the notes",
+      "text": "CONTESTED: the Hungarian countess Elizabeth Báthory (1560–1614), tried in 1611 on charges of torturing and murdering servant girls — the testimony spoke of hundreds of victims, and legend added bathing in their blood, a detail her trial record does not contain — has been repeatedly proposed as a second historical model for the Count. The proposal’s strongest form is Raymond McNally’s, in 1983: Stoker owned and used Sabine Baring-Gould’s Book of Were-Wolves, which carries a short account of Báthory. The notes answer it the way they answer the Vlad thesis: Stoker took no notes from the Báthory section, and neither her name nor her story appears anywhere in his papers. Miller and Eighteen-Bisang’s joint verdict is the record’s: there is no evidence Báthory inspired the Count. She is kept in this brain because the claim is famous and the audit is instructive — the same discipline that sizes the Vlad connection to a footnote sizes this one to nothing at all.",
+      "status": "contested",
+      "sources": [
+        "McNally (1983); Baring-Gould, The Book of Were-Wolves (1865); Miller and Eighteen-Bisang on the notes; the Báthory trial record"
+      ]
+    },
+    {
+      "id": "src-carmilla",
+      "ring": "sources",
+      "title": "Carmilla — the elder vampire",
+      "text": "J. Sheridan Le Fanu’s Carmilla, published a quarter-century before Dracula (serialised 1871–72; in In a Glass Darkly, 1872) and set in the same Styrian forests Stoker first chose, is the Count’s clearest literary ancestor: a beautiful vampire who visits a young woman in her bedroom by night, wasting her by degrees while doctors puzzle — the Lucy plot in embryo — and who is destroyed by stake, beheading, and burning under a learned man’s direction. Le Fanu and Stoker were both Irishmen of the theatre-and-print world, and the connection has a paper edge: Stoker’s first theatre reviews were written for the Dublin Evening Mail, the paper Le Fanu had owned. The debt is not plagiarism but descent: Stoker took the vampire novella’s machinery — the diary testimony, the medical bafflement, the aristocratic predator — and rebuilt it at novel scale, with an empire’s paperwork for its engine.",
+      "status": "settled",
+      "sources": [
+        "Le Fanu, Carmilla (1872); the biographical record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "src-varney",
+      "ring": "sources",
+      "title": "Varney, Polidori, and the penny line",
+      "text": "Behind Carmilla stands the whole nineteenth-century vampire trade: John Polidori’s The Vampyre (1819), born of the same ghost-story summer as Frankenstein and modelled on Byron; and Varney the Vampire (1845–47), the penny dreadful serial that ran for hundreds of thousands of words and fixed the popular image — the tall, gaunt, fang-toothed intruder at the bedroom window. Stoker, who managed the Lyceum’s stars and read everything, inherited this machinery as common property. His originality was not the vampire but the dossier: he took the penny line’s monster and set against him, not a lone hero, but the entire documentary apparatus of the modern state and the modern marriage.",
+      "status": "settled",
+      "sources": [
+        "Polidori, The Vampyre (1819); Varney the Vampire (1845–47); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "src-baring",
+      "ring": "sources",
+      "title": "Baring-Gould and the folklore shelf",
+      "text": "The Reverend Sabine Baring-Gould’s The Book of Were-Wolves (1865) — a clergyman’s earnest survey of lycanthropy, corpse-lore, and the undead of Europe — stood on the shelf of sources Stoker’s century provided, part of the era’s strange industry of clerical and consular folklore-collecting. From such books the novel draws its scholarly confidence: Van Helsing speaks like a man who has read them all, and the hunters’ rulebook — invitation, running water, wild rose, the Host — is a collation of exactly this literature. The sources ring keeps Baring-Gould as the type of the shelf: respectable Victorian print, retailing peasant terror between hymns, waiting for a novelist to operationalise it. The shelf has one more duty in this brain: it is also where the Báthory claim lives, and dies, two points back.",
+      "status": "settled",
+      "sources": [
+        "Baring-Gould, The Book of Were-Wolves (1865); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "src-dmitry",
+      "ring": "sources",
+      "title": "The Dmitry — the real Demeter",
+      "text": "The Demeter had a real original, and she is documented to the hour. On 24 October 1885 the Russian schooner Dmitry of Narva, one hundred twenty tons, in ballast of silver sand, ran for Whitby in a gale; her master Sikki threaded the harbour entrance to cheers from the shore, then she drifted onto Tate Hill Sands and broke up over the following day — photographed in her ruin by Francis Meadow Sutcliffe, and abandoned by a crew who all survived. Five years later Stoker, holidaying in the town, sought the story out from the coastguard boatman William Petherick and carried the wreck home in his notes. The borrowings are exact, and the inventions are the point: Narva becomes Varna, an anagram; the silver sand stays; but the real ship lost nobody, while Stoker’s arrives with her captain dead at the wheel and a great dog leaping ashore. This brain keeps the Dmitry among the sources because she is the dossier method in miniature — a true document, faithfully copied where it served, and rewritten precisely where the horror needed it.",
+      "status": "settled",
+      "sources": [
+        "The Whitby record of the Dmitry wreck, 24 October 1885; Sutcliffe’s photographs; the notes"
+      ]
+    },
+    {
+      "id": "src-guest",
+      "ring": "sources",
+      "title": "Dracula’s Guest — the episode that reached print late",
+      "text": "CONTESTED in its claim, settled in its facts. In 1914, two years after Stoker’s death, his widow Florence published Dracula’s Guest and Other Weird Stories, and her preface made a claim this brain files with its answer attached: the title story, she wrote, was an episode from Dracula “originally excised owing to the length of the book.” It fits the novel’s seam — an unnamed Englishman, plainly Harker, spends Walpurgis Night, 30 April, in a ruined Munich graveyard the day before the novel opens with his departure; he finds the tomb of Countess Dolingen of Gratz — “The dead travel fast” — sleeps under a great wolf’s guard, and learns the Count himself had ordered his protection. Florence’s word is evidence, but it is not the whole record: Miller and Eighteen-Bisang, reading the surviving notes, hold that the Munich episode grew from the novel’s early plans yet was never its intended first chapter, and Clive Leatherdale agrees the famous “lost chapter” is a legend grown on a widow’s preface. What is certain is narrower, and enough: Stoker wrote it, set it aside, and it reached print only as his estate’s first act of publication.",
+      "status": "contested",
+      "sources": [
+        "Dracula’s Guest and Other Weird Stories (1914), Florence Stoker’s preface; Miller and Eighteen-Bisang on the notes; Leatherdale"
+      ]
+    },
+    {
+      "id": "aft-1897",
+      "ring": "afterlife",
+      "title": "1897 — publication and first notices",
+      "text": "Dracula reached the shops in the last week of May 1897, in yellow cloth, at six shillings, and the notices were respectful and a little stunned: the Daily Mail ranked its author with Poe and Wilkie Collins; others found the horror almost too well done, a book whose machinery of dread worked past comfort. Sales in Stoker’s lifetime were steady, never spectacular — the abridged shilling paperback of 1901 found the wider audience — and he died in 1912 a theatre manager who had also written a famous shocker. The verdict that has outlasted the press was private: his mother Charlotte’s letters of 1 June and 20 July 1897, kept in the maker ring, which placed the book beside Frankenstein and Poe nowhere. The book’s real career was posthumous, and it has now been continuous for well over a century: Dracula has never been out of print. Few novels can say as much; none of the other immortals in fiction earned it quite so literally.",
+      "status": "settled",
+      "sources": [
+        "The 1897 review record; Charlotte Stoker’s letters (Bram Stoker Estate transcriptions); the Constable edition record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-stage",
+      "ring": "afterlife",
+      "title": "The stage — Deane, Balderston, and the cape",
+      "text": "Stoker himself first put Dracula on stage — the single copyright reading at the Lyceum in 1897, with the Count in a small role. The stage Dracula who conquered was Hamilton Deane’s: the first adaptation Florence licensed, premiered at the Grand Theatre, Derby, on 15 May 1924, with Deane himself as Van Helsing. Deane moved the Count into the drawing room and dressed him for it — evening dress and an opera cloak, the better for the trapdoor vanish — and toured the play for three years before London took it at the Little Theatre on 14 February 1927, Raymond Huntley in the cape. Horace Liveright bought the American rights and had John L. Balderston revise the text; the Broadway production opened at the Fulton Theatre on 5 October 1927 and ran two hundred sixty-one performances, with Bela Lugosi as the Count and Edward Van Sloan as Van Helsing. Almost everything the world pictures as “Dracula” is this production’s tailoring: the novel’s moustached boyar in black became the dinner-jacketed seducer of the stage. The brain files the cape here, in the afterlife, where it was invented — not on the Count’s ring, where it never existed.",
+      "status": "settled",
+      "sources": [
+        "The Deane–Balderston stage record (Derby 1924; Little Theatre 1927; Fulton Theatre 1927); Bram Stoker Estate’s stage-and-screen chronology"
+      ]
+    },
+    {
+      "id": "aft-nosferatu",
+      "ring": "afterlife",
+      "title": "Nosferatu — the film the court tried to kill",
+      "text": "In 1922 the Berlin studio Prana-Film — founded the year before by Enrico Dieckmann and the occultist artist Albin Grau — released Nosferatu, eine Symphonie des Grauens: F. W. Murnau’s unauthorised Dracula, scripted by Henrik Galeen, premiered at a costume gala in the Marble Hall of the Berlin Zoological Garden on 4 March 1922 and in cinemas from 15 March. The disguises were thin and the publicity admitted the source — “freely adapted from Bram Stoker’s Dracula.” Names were changed: the Count became Max Schreck’s rat-toothed Orlok, Jonathan became Hutter, Mina became Ellen. One invention outran all the thefts: Galeen’s ending, in which the vampire, kept feeding by Ellen past the dawn, is destroyed by sunlight — a death Stoker never wrote, which the whole culture now believes is his. The estate’s answer to the film is the next point; the film’s survival is this one’s: prints were already abroad, beyond the German court’s reach, and the picture the law condemned became the earliest surviving Dracula film and a canonised masterpiece of Expressionist cinema.",
+      "status": "settled",
+      "sources": [
+        "The Nosferatu production and release record; the Bram Stoker Estate’s case chronology; EBSCO’s research record of the case"
+      ]
+    },
+    {
+      "id": "aft-florence",
+      "ring": "afterlife",
+      "title": "Florence Stoker — the widow who sued",
+      "text": "The Nosferatu lawsuit has a plaintiff, and she earns her own point. Florence Balcombe Stoker (1858–1937) — Bram’s widow and literary executor, living on shrinking royalties in Kensington — learned of Murnau’s film from a Berlin gala programme that reached her anonymously, crediting the picture as freely adapted from her husband’s novel, a novel nobody had asked her leave to film. In April 1922 she joined the Incorporated Society of Authors so that it would act for her; the Society engaged a Berlin lawyer, Manfred Wronker-Flatow, and sued. Prana-Film, bankrupted by its own publicity campaign within months of the premiere, could pay no damages; its receivers offered her a share of profits to license the film in the English-speaking world under the title Dracula, and she refused; she offered instead to sell the film rights outright for five thousand pounds, and they appealed. The courts ruled for her in 1924, the appeals failed, and in July 1925 came the definitive order: the negative and every print of Nosferatu to be surrendered and destroyed. She pursued the film still — a London Film Society screening that autumn was cancelled under pressure — though the Society of Authors withdrew from the case in January 1926, and she never saw the film she had condemned. In parallel she built the lawful afterlife with the same tenacity, licensing Deane’s stage play and, in 1931, the first Dracula filmed with her blessing. The estate won in law and lost in fact — but the losing was done by prints and time. The winning was hers.",
+      "status": "settled",
+      "sources": [
+        "The case record (Society of Authors; Wronker-Flatow; the July 1925 order) as documented by the Bram Stoker Estate and David J. Skal’s Hollywood Gothic"
+      ]
+    },
+    {
+      "id": "aft-lugosi",
+      "ring": "afterlife",
+      "title": "Universal 1931 — Lugosi fixes the face",
+      "text": "Universal bought the rights to both the novel and the Balderston play in June 1930 — its first choice for the Count, Lon Chaney, died that August — and Tod Browning’s Dracula premiered at New York’s Roxy Theatre on 12 February 1931, released for Valentine’s Day. It carried the stage play to the screen and Bela Lugosi’s performance into permanence: the accent — Hungarian vowels standing in for all Transylvania — the stare, the cape, the line readings quoted by people who have never seen the film. Lugosi had lobbied for the part and taken it for a reported five hundred dollars a week; the bargain bought him immortality and a typecasting he never escaped, and he was buried in the cape in 1956. The Universal picture made the Count a franchise and a Halloween certainty; it also completed the stage’s transformation of him into a gentleman. Between Stoker’s boyar and Lugosi’s count stands the whole history of adaptation: every generation gets the Dracula its wardrobe department deserves.",
+      "status": "settled",
+      "sources": [
+        "The Universal production record (rights purchase June 1930; Roxy premiere 12 February 1931); the stage-to-screen lineage"
+      ]
+    },
+    {
+      "id": "aft-spanish",
+      "ring": "afterlife",
+      "title": "Drácula — the night shift’s film",
+      "text": "Universal shot a second Dracula in 1931 on the same sets, after dark: George Melford’s Spanish-language Drácula, with Carlos Villarías as the Count and Lupita Tovar as Eva, made for the Spanish-speaking market in the brief window before dubbing. Melford’s crew studied Browning’s rushes each evening and then went to work determined to better them — longer takes, a camera that moves where Browning’s stands still, a staging often judged more fluid and more daring. For decades the film was effectively lost to view; a print surfaced in Cuba in the nineteen-seventies, and the restored Drácula is now frequently rated the finer of the two pictures. The brain keeps its point separate because the comparison is the afterlife’s cleanest lesson in adaptation: same script, same sets, same year — and a different film, by the simple means of a crew that refused to copy.",
+      "status": "settled",
+      "sources": [
+        "The Universal Spanish-version production record; the restoration and revaluation record"
+      ]
+    },
+    {
+      "id": "aft-hammer",
+      "ring": "afterlife",
+      "title": "Hammer — Lee, blood, and Technicolor",
+      "text": "Hammer Film’s Horror of Dracula (1958) rebooted the Count for the colour age: Christopher Lee, tall and feral and mostly silent, opposite Peter Cushing’s athletic Van Helsing, with blood in quantities 1897 could not have printed. The Hammer cycle ran for fifteen years of sequels, declining budgets, and rising hemlines, and for a generation Lee simply was Dracula — an identification he spent decades politely escaping. The brain notes the cycle’s real contribution: it returned appetite to the figure. After the stage’s drawing-room count and Universal’s mesmerist, Hammer’s was again a predator — closer in spirit to the thing in Harker’s journal than either, for all its liberties with the plot.",
+      "status": "settled",
+      "sources": [
+        "The Hammer production record (1958–1973); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-gorey",
+      "ring": "afterlife",
+      "title": "The Gorey revival — the Count in black and white",
+      "text": "The stage’s second canonical Dracula arrived fifty years after its first. On 20 October 1977 the Deane–Balderston play reopened at Broadway’s Martin Beck Theatre in a production designed entire by Edward Gorey: three pen-and-ink tableaux in black and white with a dash of red, bats hidden in the walls and furniture for audiences to hunt. Frank Langella’s Count — romantic where Lugosi’s was mesmeric — was nominated for a Tony; Gorey won one for his costumes; the production won for Most Innovative Production of a Revival and ran nine hundred twenty-five performances, with Raul Julia among Langella’s successors in the cape. When Langella carried the role into John Badham’s 1979 film, the line back to 1927 closed: the same play, a new century’s tailoring. This brain files Gorey’s production beside Deane’s because it did for the stage what Hammer had done for the screen — it gave a generation its own Dracula to picture, drawn this time in cross-hatching.",
+      "status": "settled",
+      "sources": [
+        "The 1977 Broadway production record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-herzog",
+      "ring": "afterlife",
+      "title": "Herzog’s Nosferatu — the homage",
+      "text": "In 1979 Werner Herzog did openly what Murnau had done by stealth: he remade Nosferatu — shot for shot in places — as an act of homage to the film he called the greatest ever made in Germany. Klaus Kinski wore Schreck’s rat-toothed, bald-headed makeup; Isabelle Adjani played Lucy as the story’s centre of will; Bruno Ganz was his Jonathan; Delft stood in for Wismar and Pernštejn Castle for the Count’s home, and the film was shot in English and German versions alike. One thing had changed since 1922: the novel was public property now, so the pirate’s disguises could come off — Herzog restored Stoker’s own names, and the Count is Dracula again. What he kept from Murnau is the weariness: Kinski’s Count is a creature tired of his centuries, and the death Lucy engineers for him — holding him feeding past the dawn — is the sunlight rule, the invention the whole culture believes is Stoker’s, perfected by its inventors’ heirs. The brain files the film as the afterlife’s most honest transaction: an unauthorised masterpiece answered, two generations on, by an authorised act of devotion to the theft.",
+      "status": "settled",
+      "sources": [
+        "The Nosferatu the Vampyre (1979) production record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-coppola",
+      "ring": "afterlife",
+      "title": "Coppola — Bram Stoker’s Dracula",
+      "text": "Francis Ford Coppola’s Bram Stoker’s Dracula, released 13 November 1992, put the author’s name in the title as a warranty. James V. Hart’s script restores what a century of adaptation had cut — the full band of hunters, the Demeter’s voyage, the Transylvanian ending — and Coppola shot it with the period’s own trickery, in-camera effects under his son Roman’s second unit rather than computers. The warranty covers the plot; it does not cover the engine. The film runs on a reincarnation romance — Vlad’s wife Elisabeta, dead by her own hand in 1462, returned in Mina — that is Hart’s invention entire, marketed under the tagline “Love Never Dies”; and it fuses the Count with the historical Vlad wholesale, the very join this brain’s sources ring files as contested. Gary Oldman’s shape-shifting Count, Winona Ryder’s Mina, Eiko Ishioka’s costumes: the film won three Academy Awards and grossed over two hundred fifteen million dollars, returning the Count to the centre of the culture. Filed as the afterlife’s richest paradox — the most faithful Dracula ever filmed, powered by the one thing Stoker never wrote.",
+      "status": "settled",
+      "sources": [
+        "The Bram Stoker’s Dracula (1992) production and awards record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-makt",
+      "ring": "afterlife",
+      "title": "Makt Myrkranna — the Icelandic rewrite",
+      "text": "CONTESTED in its boldest claim, settled in its strangeness. The oddest document in the afterlife is a translation that is not one. Serialised in Reykjavík’s Fjallkonan through 1900–01 and published in book form in 1901, Valdimar Ásmundsson’s Makt Myrkranna — “Powers of Darkness” — claims to render Dracula into Icelandic, and instead rewrites it: shorter, earthier, its Count a political conspirator with a cult at his back, worked up from the still earlier Swedish Mörkrets makter of 1899. It carries a preface in Stoker’s name presenting the tale as fact and invoking the Ripper murders — noticed in English by Richard Dalby in 1986, then shelved for a generation. In 2014 the Dutch scholar Hans Corneel de Roos finally read the Icelandic against the English and announced the difference to a startled field; his annotated translation, Powers of Darkness: The Lost Version of Dracula, followed in 2017. His boldest claim — that the variants descend from an early draft of Stoker’s own — is one of three theories in play and is filed here as contested. The rewrite itself is not in doubt. Iceland read a different Dracula for over a century, and nobody checked.",
+      "status": "contested",
+      "sources": [
+        "The Makt Myrkranna record (Fjallkonan 1900–01; book 1901); de Roos, Powers of Darkness (2017); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-eggers",
+      "ring": "afterlife",
+      "title": "Eggers’s Nosferatu — the theft, remade",
+      "text": "In December 2024 the afterlife completed its neatest loop. Robert Eggers’s Nosferatu — released on Christmas Day, with Bill Skarsgård as the Count, Nicholas Hoult as his Hutter, and Lily-Rose Depp as his Ellen — is not an adaptation of Stoker’s novel. It is a remake of Murnau’s: the unauthorised film of 1922, the one a German court ordered burned, remade a century later under its own stolen title, with its invented names, its plague-rats, and its death-by-sunrise intact. The picture was a major success — over one hundred eighty million dollars worldwide, and four Academy Award nominations — which settles the question the 1925 court thought it was answering. The estate’s destroyed property became the canonical text; the Count’s most famous modern incarnation descends not from the book Florence defended but from the theft she tried to kill. This brain files the loop without gloating: it is simply what the documents show, and it is the strongest single evidence for the closing point of this ring.",
+      "status": "settled",
+      "sources": [
+        "The Nosferatu (2024) release, box-office and Academy Awards record"
+      ]
+    },
+    {
+      "id": "aft-culture",
+      "ring": "afterlife",
+      "title": "The Count in the culture — from Sesame Street to the inbox",
+      "text": "By the later twentieth century the Count had escaped literature altogether and become a universal countersign: Count Chocula on the cereal box from 1971, the Count von Count counting thunder on Sesame Street from 1972, a thousand Halloween capes, the word “dracula” doing duty in headlines for blood banks, tax plans, and footballers. The twenty-first century added the form’s own homecoming: from May 2022, Matt Kirkland’s Dracula Daily emailed the novel to its subscribers document by document, each dated entry arriving on its own date, and a new generation read the dossier as a feed — hundreds of thousands of them, discovering in real time what Mina knew, that the book is a calendar. This is the fate the novel’s structure predicted for him — a figure assembled from documents can be reassembled by anyone, forever, from whatever documents their age provides. The brain files the kitsch without scorn: a monster who can survive breakfast cereal has achieved the thing his fictional self wanted, a kind of immortality — though at a price in dignity his boyar’s pride would have found steep.",
+      "status": "settled",
+      "sources": [
+        "The Sesame Street and cereal records; the Dracula Daily record (2022– ); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-tourism",
+      "ring": "afterlife",
+      "title": "The places now — Whitby’s industry, Bran’s claim",
+      "text": "The novel’s geography is now a tourist economy. Whitby keeps the faith in full: the abbey, the one hundred ninety-nine steps, the churchyard seat, a Dracula attraction, an annual Gothic carnival, and a memorial bench to Stoker above the harbour where he found the name. In Romania, Bran Castle is marketed worldwide as “Dracula’s Castle” — a handsome fortress the historical Vlad may have passed but never owned (his own fortress was Poenari), which resembles Stoker’s description hardly at all, and which Stoker, who never left Britain for the region, never saw; the label is marketing, and this brain files it as such. Snagov Monastery, Vlad’s reputed burial place, draws the historically minded. The honest shrine remains the least photogenic: a public library in Whitby, where the whole thing started with a footnote.",
+      "status": "settled",
+      "sources": [
+        "The Whitby and Bran records; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-scholars",
+      "ring": "afterlife",
+      "title": "The scholars — the dossier method turned on the book",
+      "text": "Dracula studies became, fittingly, an exercise in the novel’s own method: collation. Leonard Wolf’s annotated edition of 1975 and Leslie S. Klinger’s New Annotated Dracula of 2008 surround the text with its documents — Klinger going so far as to treat the novel, in his apparatus, as a true account for which Stoker served as the Harkers’ literary agent. The Rosenbach’s publication of Stoker’s notes let scholars test every claim against the author’s files — Elizabeth Miller’s work on the Vlad question being the model of the discipline, correcting a century of confident error from the primary papers. A Journal of Dracula Studies has existed since 1999. This brain is an amateur cousin of that scholarship and says so: the same rule — go back to the documents, label the readings — is the only inheritance it claims from the professionals.",
+      "status": "settled",
+      "sources": [
+        "Wolf (1975); Klinger (2008); the Journal of Dracula Studies record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-undead",
+      "ring": "afterlife",
+      "title": "Why he will not die",
+      "text": "The Count was killed at sunset on 6 November 1897, in a paragraph, by two knives — and has been resurrected by every generation since, in every medium invented after his death and several before it. The reasons are in this sphere: a villain built entirely from other people’s documents belongs to whoever keeps documents; a rulebook monster can be re-hunted by any age that learns the rules; a story about an old world invading a new one retells itself wherever the centuries rub. Stoker, the theatre manager, built better than he knew: he left no authentic originals, as his last page confesses — only copies, endlessly reprintable. The dossier cannot be closed because it was never sealed. Neither, therefore, can he.",
+      "status": "settled",
+      "sources": [
+        "The afterlife record as a whole; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-reverse",
+      "ring": "readings",
+      "title": "READING: reverse colonisation — Arata, 1990",
+      "text": "READING, LABELLED: the most influential modern account of the novel is Stephen D. Arata’s “The Occidental Tourist: Dracula and the Anxiety of Reverse Colonization” (Victorian Studies, 1990). Arata reads the Count’s emigration as the imperial nightmare inverted: the colonised periphery’s ancient lord comes to the capital, masters its own instruments — law, property, railways, print — and begins to colonise the coloniser, at the moment when British confidence in the imperial project was curdling into decline anxiety. The reading’s strength is its fit with the text’s facts, which this brain files in the Count ring: the studied England, the bought estates, the boxes quartered like garrisons. Its critics answer that the Count is no subaltern avenger but a feudal oppressor of his own peasants, and that “colonisation” run by an aristocrat against a metropolis strains the term. Both positions are live in the scholarship. The brain files the reading as the readings ring’s doorway because it is the lens through which the novel is now most often taught — and files it, like everything on this ring, as a reading.",
+      "status": "contested",
+      "sources": [
+        "Arata, Victorian Studies 33.4 (1990); the critical response surveyed in the Dracula criticism"
+      ]
+    },
+    {
+      "id": "rdg-invasion",
+      "ring": "readings",
+      "title": "READING: invasion literature — the enemy already inside",
+      "text": "READING, LABELLED: Dracula appeared in the middle of a publishing flood. Colonel Chesney’s “The Battle of Dorking” (1871) had founded the invasion-scare genre — tales of a complacent Britain overrun — and by the eighteen-nineties the newsstands carried a shelf of them yearly; William Le Queux’s The Great War in England in 1897 appeared the same season as Stoker’s novel. Read against that shelf, Dracula is the genre’s masterpiece and its inversion: the invader does not land with an army but arrives as cargo, buys his beachhead through a solicitor, and is already inside the house — inside the blood — before the defence understands there is a war. Patrick Brantlinger’s account of the “imperial Gothic” (Rule of Darkness, 1988) gives the reading its scholarly frame: the late-Victorian Gothic as the literature of an empire afraid of going native, going backward, being reclaimed by the darkness it administered. The fit is real; so is the strain — Stoker’s invader is defeated by the very modernity the scare stories distrusted. Filed as a reading, with its shelf-mates named.",
+      "status": "contested",
+      "sources": [
+        "Chesney (1871); Le Queux (1894/1897); Brantlinger, Rule of Darkness (1988); the invasion-literature scholarship"
+      ]
+    },
+    {
+      "id": "rdg-newwoman",
+      "ring": "readings",
+      "title": "READING: the New Woman — Mina at the typewriter",
+      "text": "READING, LABELLED: the novel names its own context. The “New Woman” — the term was fixed in print in 1894, in the wake of Sarah Grand’s article of that year — is joked about inside the text itself, when Mina wonders whether the New Women writers will one day propose that men and women see each other asleep before accepting each other. The reading built on that ground runs two ways, and the scholarship holds both. In one, Mina is the New Woman vindicated: shorthand, typewriter, railway timetables, a “man’s brain” in Van Helsing’s backhanded phrase, and the hunt’s actual general — while Lucy, punished for a flirtatiousness the letters make charming, is the old order’s sacrifice. In the other, the novel contains what it celebrates: Mina’s competence is spent entirely in the service of husband and fellowship, and the book ends with her as mother, her son on Van Helsing’s knee, the typewriter silent. Which of those the text performs — emancipation or containment — is a genuine and continuing critical dispute, and this brain files it unsettled, with the novel’s own joke as the exhibit both sides cite.",
+      "status": "contested",
+      "sources": [
+        "The novel’s own New Woman passage; Grand (1894) and the term’s print history; the feminist criticism of Dracula surveyed"
+      ]
+    },
+    {
+      "id": "rdg-disease",
+      "ring": "readings",
+      "title": "READING: disease — the blood’s terrors, era by era",
+      "text": "READING, LABELLED: every era reads Dracula through its own blood terror, and the readings are filed together because their succession is the evidence. For the novel’s first readers the available dread was syphilis — the century’s great secret epidemic, blood-borne, sexually passed, hereditary in its ruin — and critics have long read Lucy’s wasting, the transfusions that cannot save her, and the curse that passes mouth to mouth in its light; behind it stands the older association of vampirism with consumption and plague burial. In the nineteen-eighties and nineties the novel was reread, inevitably, through AIDS: a doom carried in blood and sex, feared out of proportion to knowledge, met by a frightened fellowship with rituals of purity. Neither reading is provable from the text, and neither is empty: the novel is engineered around contaminated blood, and each age supplies the contamination it fears. The brain’s discipline is to date the lenses. What the text says about blood is in the inner rings; what the blood has meant is here, labelled, in chronological order.",
+      "status": "contested",
+      "sources": [
+        "The disease readings as surveyed in the Dracula criticism (syphilis readings; the AIDS-era rereadings)"
+      ]
+    },
+    {
+      "id": "rdg-irish",
+      "ring": "readings",
+      "title": "READING: the Irish key — the landlord at the gate",
+      "text": "READING, LABELLED: Stoker was a Dubliner — born in Clontarf, educated at Trinity, a civil servant at Dublin Castle before Irving took him to London — and a line of modern criticism reads Dracula through Ireland: the absentee landlord draining a tenantry, the famine’s long shadow over a tale of a land’s lord feeding on its people, the Anglo-Irish writer anatomising empire from inside its theatre. Joseph Valente’s Dracula’s Crypt (2002) gives the reading its fullest scholarly form, finding in the novel the contradictions of the Anglo-Irish “metrocolonial” position — insider and outsider at once. Other scholars resist the key, noting how many locks it is asked to open and how little of Ireland the text names. This brain files the Irish reading where it belongs — among the serious interpretations, argued by serious critics, unprovable from the text alone. The facts it rests on are in the maker ring; the reading itself is the reader’s to weigh.",
+      "status": "contested",
+      "sources": [
+        "Valente, Dracula’s Crypt (2002); the Irish-studies criticism of Dracula; the biographical record"
+      ]
+    },
+    {
+      "id": "rdg-irving",
+      "ring": "readings",
+      "title": "READING: Irving — the manager’s master in the Count",
+      "text": "READING, LABELLED: from 1878 Stoker ran Henry Irving’s Lyceum — business manager, press agent, secretary — and gave the great actor-manager twenty-seven years of devotion that Irving rarely returned. A standing line of biography, argued most fully by Barbara Belford (1996), reads the Count off the employer: tall, saturnine, flamboyant, mesmerising — an egotist whose fascination made being drained by him a pleasure — transplanted into the boyar who keeps a young clerk prisoner and feeds on everyone within reach. Stoker did want Irving to play the part: at the 1897 Lyceum reading the Count was offered to him, and Irving’s whole review, in the anecdote the notes ring files as anecdote, was one word — “Dreadful!” The counter-case is also on the record: Paul Murray (2004) answers that the match rests on height, theatrical hours, and an exploitation Stoker never documented feeling. This brain files Irving where it files the Irish reading: a serious interpretation by serious biographers, resting on a real and documented servitude — and unprovable from the text alone.",
+      "status": "contested",
+      "sources": [
+        "Belford, Bram Stoker (1996); Murray, From the Shadow of Dracula (2004); Personal Reminiscences (1906)"
+      ]
+    },
+    {
+      "id": "rdg-antisemitism",
+      "ring": "readings",
+      "title": "READING: the Count and the antisemitic code — argued both ways",
+      "text": "READING, LABELLED, and argued against in the same point, as the scholarship argues it. Judith Halberstam’s Skin Shows (1995) reads the Count’s portrayal through the antisemitic codes of the eighteen-nineties: the hooked nose and hoarded gold, the blood-drinking alien who corrupts Christian women and cannot be kept out of the house — the blood libel’s silhouette, she argues, worn by a monster assembled from the era’s outsider templates. The reading has been influential and it has been resisted: other scholars answer that the novel’s actual Jewish characters are minor and uncaricatured, that the Count’s coding draws at least as much on the feudal aristocrat, the Catholic-era boyar, and the Eastern invader, and that no document in Stoker’s papers states the programme the reading requires. This brain takes no side it cannot document. It files the reading because the academy argues it in earnest, files the resistance because the record supports the resistance’s caution, and notes what both sides agree on: the Count was built to be the outsider an age could pour its fears into — which is precisely why the pourings differ.",
+      "status": "contested",
+      "sources": [
+        "Halberstam, Skin Shows (1995); the critical responses surveyed in the Dracula scholarship"
+      ]
+    },
+    {
+      "id": "rdg-queer",
+      "ring": "readings",
+      "title": "READING: desire in the castle — Craft, 1984",
+      "text": "READING, LABELLED: Christopher Craft’s “‘Kiss Me with Those Red Lips’: Gender and Inversion in Bram Stoker’s Dracula” (Representations, 1984) is the founding text of the queer reading, and its exhibit is the castle scene this brain files in the Count ring: the three women converging on the prone Harker, and the Count driving them off with the claim that reroutes the scene’s desire — “This man belongs to me.” Craft reads the novel’s erotics as a system of substitutions and inversions: the mouth at the throat standing in for what the text cannot stage, the Count’s threat to the men of England voiced as a promise to take their women and, through them, the men themselves. Later critics have extended the reading, qualified it, and historicised it against the decade of the Wilde trials — the novel appeared two years after Oscar Wilde, who had courted Florence Stoker, went to prison. The biographical rhyme is fact; the reading built on the whole is interpretation, and it is filed as the scholarship’s, not the text’s.",
+      "status": "contested",
+      "sources": [
+        "Craft, Representations 8 (1984); the subsequent queer criticism of Dracula"
+      ]
+    },
+    {
+      "id": "rdg-capital",
+      "ring": "readings",
+      "title": "READING: capital — Marx’s vampire and Moretti’s monopolist",
+      "text": "READING, LABELLED: the vampire was a figure for capital before Stoker wrote. Marx, in the first volume of Capital (1867), had set the sentence the criticism never stops quoting: capital is dead labour which, vampire-like, lives only by sucking living labour, and lives the more, the more labour it sucks. Franco Moretti’s “The Dialectic of Fear” (1982) built the reading of Dracula on that foundation: the Count as monopoly capital in aristocratic dress — he does not compete, he accumulates; he cannot reproduce himself, only convert others; his wealth is hoarded, sterile, and four centuries old, and like capital he must expand into new territory or die. The reading’s elegance is its danger, its critics answer: the Count is a feudal lord, not a bourgeois, and his economics are a castle’s, not a firm’s — to which Moretti’s reply, that monopoly is precisely feudalism inside capitalism, is itself part of the record. Filed as a reading: the Marx sentence is documentary, the Moretti structure is argument, and the novel supports the metaphor exactly as far as metaphors are supported.",
+      "status": "contested",
+      "sources": [
+        "Marx, Capital, vol. 1 (1867); Moretti, “The Dialectic of Fear,” in Signs Taken for Wonders (1982)"
+      ]
+    },
+    {
+      "id": "rdg-media",
+      "ring": "readings",
+      "title": "READING: the information thesis — the network against the mist",
+      "text": "READING, LABELLED: the best-supported of the readings, by this brain’s judgement — and a reading still. Whatever else it is, Dracula is a novel about media. Its heroes win because they can duplicate, transmit, and collate information faster than a creature who travels at the speed of mist: shorthand duplicated by typewriter, voice stored on wax, news by telegraph, bodies repaired by transfusion, pursuit by Bradshaw. The Count, for all his powers, is an information pauper — he leaves no documents, commands no network, and must learn England from a library like a student. Many critics take this as the book’s thesis about 1897: the future belongs to the networked. This brain records the furniture as fact, in the letters ring, and the thesis here, as the reading the novel’s own structure keeps demonstrating — which is the strongest thing that can be said of any reading, and still one step short of the text.",
+      "status": "contested",
+      "sources": [
+        "The media-and-information criticism of Dracula as surveyed; the novel’s structure as the exhibit"
+      ]
+    },
+    {
+      "id": "rdg-degeneration",
+      "ring": "readings",
+      "title": "READING: degeneration — the decade’s panic, in the text’s own words",
+      "text": "READING, LABELLED: the eighteen-nineties had a bestseller of cultural panic — Max Nordau’s Degeneration, Englished in 1895 — and a science of the born criminal in Cesare Lombroso’s anthropology, and Dracula speaks their language from inside: it is Van Helsing himself who classifies the Count, in the novel, as a “criminal type,” such as Nordau and Lombroso would call him, with a child-brain imperfectly formed. The reading built on that vocabulary takes the Count as atavism incarnate — the evolutionary past returning to feed on the future — and the hunters’ victory as the decade’s reassurance that science, properly allied with faith, can classify and destroy the throwback. The reading’s complication is also in the text: the classifiers win only by becoming believers, and the novel’s science kneels. Filed as a reading, with the unusual note that its key terms are not imported by the critics but quoted from the book — the one lens on this ring the author demonstrably had on his own desk.",
+      "status": "contested",
+      "sources": [
+        "Nordau, Degeneration (English ed., 1895); Lombroso’s criminal anthropology; the novel’s own classification passage; the degeneration criticism surveyed"
+      ]
+    },
+    {
+      "id": "opn-vlad",
+      "ring": "open",
+      "title": "What would settle the Vlad question?",
+      "text": "OPEN. The notes are the only surviving record of Stoker’s research, and they contain a name, a gloss, and a Danube crossing — no Vlad, no impaling, no atrocities. Miller’s audit establishes what the evidence holds; it cannot establish what Stoker heard in conversation, read in a book he did not excerpt, or absorbed from the air of the Lyceum. A single document would reopen everything: a letter, a diary page, an annotated volume in his hand connecting the Count to the Wallachian prince. None has surfaced in well over a century of looking, and the looking has been thorough and motivated — the claim is famous, and fame funds searches. Until one does, the honest position is the one this brain holds throughout: the connection is a name and a silhouette on the record, a biography and a legend off it, and the distance between those two statements is exactly the width of this question.",
+      "status": "open",
+      "sources": [
+        "The state of the evidence as surveyed in Miller (2000) and the notes scholarship"
+      ]
+    },
+    {
+      "id": "opn-brides",
+      "ring": "open",
+      "title": "Who were the three women?",
+      "text": "OPEN. The novel never says. Two dark, one fair; the fair one somehow known to Harker, as if from a dream; old enough in evil to laugh at their master’s anger; fed a child in a bag as one feeds animals one is fond of. Wives taken across four centuries? Victims kept? The Count’s own kin, as Van Helsing darkly implies? Stoker, who documented everything else to the last train time, documented nothing here — no document in the dossier touches their origin, and the hunters, who stake Lucy on a paragraph’s evidence, never even discuss them. Every adaptation invents what the text withholds. The question stands in this ring because it is the novel’s purest silence: three of its most famous figures, and the record is a locked room in a book made of keys.",
+      "status": "open",
+      "sources": [
+        "The novel, chapters 3–4; the adaptation record as the history of inventions"
+      ]
+    },
+    {
+      "id": "opn-origin",
+      "ring": "open",
+      "title": "Where did the Count come from?",
+      "text": "OPEN. Dracula gives its monster ancestry but no origin: a great house, warrior forefathers, a school of the devil where an ancestor — or he himself — was enrolled. But of the event that made him what he is — a death, a curse, a bargain, a first feeding — the novel says nothing at all. He enters the book already ancient, already complete, and the dossier form guarantees the silence: documents begin with his victims, and he keeps none. The adaptations cannot bear it and keep supplying the scene — Coppola’s apostate prince cursing heaven over his wife’s corpse is only the most famous invention. The scholarship cannot bear it either, and supplies Báthory, Vlad, Irving, Ireland. This brain files the fillings at their weights in the sources and readings rings, and keeps the hole itself here, labelled: the most documented monster in literature has no first page.",
+      "status": "open",
+      "sources": [
+        "The novel, passim; the adaptation and critical record as the history of supplied origins"
+      ]
+    },
+    {
+      "id": "opn-guest",
+      "ring": "open",
+      "title": "Where does Dracula’s Guest belong?",
+      "text": "OPEN. Florence said the story was cut from the novel for length; the notes scholars say the Munich episode grew from the early plans but was never the intended first chapter; and the typescript’s wanting pages keep a third possibility permanently unprovable. The story itself sits exactly on the novel’s seam — Walpurgis Night, the day before Harker’s journal opens — wearing the novel’s weather, its wolves, and a tombstone’s inscription the book’s readers recognise. If it is a severed chapter, the novel’s true first scene is a graveyard in Munich and the Count’s protection of his clerk begins before the clerk knows his name. If it is not, it is the author’s own spin-off, written in the novel’s margins and published by his widow as a relic. The documents support the narrower certainty only. The question is kept open because both answers are still argued from the same thin file — a widow’s preface against a hundred twenty-four pages of notes that do not mention the graveyard.",
+      "status": "open",
+      "sources": [
+        "Florence Stoker’s preface (1914); Miller and Eighteen-Bisang on the notes; Leatherdale’s assessment"
+      ]
+    },
+    {
+      "id": "opn-confession",
+      "ring": "open",
+      "title": "The ending’s confession — flaw, or the masterstroke?",
+      "text": "OPEN. Jonathan’s final note admits that the dossier contains hardly one authentic document — only typewritten copies, the originals unproducible — and that no stranger could be asked to believe it. Critics have read the paragraph as Stoker sawing through his own branch: the form’s whole claim was documentary proof, and the proof is confessed away. They have also read it as the form’s completion: a story about the limits of evidence ending by stating them, and a prophecy of the book’s own afterlife, in which the Count would survive precisely as copies without an original — every adaptation a transcript of a transcript. The paragraph supports both readings because it is both candid and functional, and the scholarship has not closed the question in over a century. This brain, which is itself a copy of documents about a book made of copies, declines to close it either.",
+      "status": "open",
+      "sources": [
+        "The novel’s final note; the critical debate surveyed"
+      ]
+    },
+    {
+      "id": "opn-why",
+      "ring": "open",
+      "title": "Why this book?",
+      "text": "OPEN. Of the eighteen books on Stoker’s shelf, one became immortal; of the century’s Gothic novels, one became a universal countersign, a figure known to people who have never read a page. The explanations on offer are all in this sphere, and none is sufficient alone: the dossier form, which made the monster public property by leaving him no voice of his own; the rulebook, which made him re-huntable by any age; the empty centre, which lets every generation pour in its own fear; the accident of a name found in a footnote; the widow who defended the copyright so fiercely that the theft she fought became a second, shadow canon. Perhaps the honest answer is the one the novel gives about its own evidence: the copies outlasted the original, and nobody can now say which copy did it. The question is left standing at the rim of the sphere, where this brain leaves everything it cannot file.",
+      "status": "open",
+      "sources": [
+        "The afterlife record as a whole; the critical explanations surveyed"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "mak-clontarf",
+      "to": "mak-charlotte",
+      "why": "The boy and the teller: the mother who stocked his imagination is the next point."
+    },
+    {
+      "from": "mak-clontarf",
+      "to": "mak-trinity",
+      "why": "The boy and the recovery: the invalid became an athlete, and the athlete is Trinity’s point."
+    },
+    {
+      "from": "mak-clontarf",
+      "to": "nts-first",
+      "why": "The boy and the book: what the grown man’s first notes already contain is the notes ring’s doorway."
+    },
+    {
+      "from": "mak-charlotte",
+      "to": "aft-1897",
+      "why": "The mother and the market: her verdict against the newspapers’ is the afterlife ring’s reception point."
+    },
+    {
+      "from": "mak-charlotte",
+      "to": "mak-clontarf",
+      "why": "The mother and the boy: the sickroom where her tales landed is the previous point."
+    },
+    {
+      "from": "mak-charlotte",
+      "to": "rdg-irish",
+      "why": "The mother and the reading: the Irish reading of the novel starts from this family’s Ireland."
+    },
+    {
+      "from": "mak-trinity",
+      "to": "mak-review",
+      "why": "The clerk and the critic: the night job at the Evening Mail is the next point."
+    },
+    {
+      "from": "mak-trinity",
+      "to": "let-dossier",
+      "why": "The clerk and the dossier: the Castle habit of collating paper became the novel’s form."
+    },
+    {
+      "from": "mak-trinity",
+      "to": "mak-manager",
+      "why": "The clerk and the theatre: the review that changed his life leads to the Lyceum."
+    },
+    {
+      "from": "mak-review",
+      "to": "mak-manager",
+      "why": "The review and the twenty-seven years: the Lyceum post is the next point."
+    },
+    {
+      "from": "mak-review",
+      "to": "src-carmilla",
+      "why": "The review and the elder vampire: the paper’s former owner wrote the Count’s clearest ancestor."
+    },
+    {
+      "from": "mak-review",
+      "to": "rdg-irving",
+      "why": "The review and the reading: whether Irving is also inside the Count is quarantined in the readings ring."
+    },
+    {
+      "from": "mak-manager",
+      "to": "nts-engineering",
+      "why": "The manager and the method: the notes’ calendars and timetables are a production manager’s habits."
+    },
+    {
+      "from": "mak-manager",
+      "to": "let-telegrams",
+      "why": "The manager and the machinery: the novel’s telegrams and Bradshaw are the Lyceum office at war."
+    },
+    {
+      "from": "mak-manager",
+      "to": "mak-shelf",
+      "why": "The manager and the shelf: what else the pen produced is the next point."
+    },
+    {
+      "from": "mak-shelf",
+      "to": "mak-cruden",
+      "why": "The shelf and the summers: where the seventh book was written is the next point."
+    },
+    {
+      "from": "mak-shelf",
+      "to": "src-guest",
+      "why": "The shelf and the fragment: the story Florence published from his papers is the sources ring’s point."
+    },
+    {
+      "from": "mak-shelf",
+      "to": "aft-1897",
+      "why": "The shelf and the reception: what the world made of the seventh book opens the afterlife."
+    },
+    {
+      "from": "mak-cruden",
+      "to": "nts-first",
+      "why": "The legend and the paper: the earliest dated notes are the notes ring’s check on all origin stories."
+    },
+    {
+      "from": "mak-cruden",
+      "to": "plc-castle",
+      "why": "The summers and the castle: the cliff country he holidayed in stands behind the novel’s fortress."
+    },
+    {
+      "from": "mak-cruden",
+      "to": "opn-why",
+      "why": "The legend and the question: why this book, of all his shelf, is the open ring’s closing question."
+    },
+    {
+      "from": "mak-death",
+      "to": "aft-florence",
+      "why": "The death and the widow: the estate he left became Florence’s three-year war, in the afterlife ring."
+    },
+    {
+      "from": "mak-death",
+      "to": "mak-manager",
+      "why": "The death and the beginning: the post that defined his working life is the manager point."
+    },
+    {
+      "from": "mak-death",
+      "to": "rdg-disease",
+      "why": "The death and the reading: the disease readings of the novel are quarantined in their own ring — and this certificate is not evidence for them."
+    },
+    {
+      "from": "nts-archive",
+      "to": "nts-first",
+      "why": "The archive and its first page: the earliest dated note is the next point."
+    },
+    {
+      "from": "nts-archive",
+      "to": "src-vlad",
+      "why": "The archive and the argument: the Vlad question is fought over these pages, in the sources ring."
+    },
+    {
+      "from": "nts-archive",
+      "to": "aft-scholars",
+      "why": "The archive and the scholars: the discipline these pages made possible is the afterlife ring’s point."
+    },
+    {
+      "from": "nts-first",
+      "to": "nts-wampyr",
+      "why": "The first page and the first draft: the Styrian Count Wampyr is the next point."
+    },
+    {
+      "from": "nts-first",
+      "to": "mak-cruden",
+      "why": "The first page and the legend: the crab nightmare is the maker ring’s rival origin story, filed at its weight."
+    },
+    {
+      "from": "nts-first",
+      "to": "cnt-household",
+      "why": "The first page and the scene: the women in the castle are the Count ring’s household point."
+    },
+    {
+      "from": "nts-wampyr",
+      "to": "nts-whitby",
+      "why": "The draft and the turn: Whitby replaced Wampyr with Dracula, and Styria with Transylvania."
+    },
+    {
+      "from": "nts-wampyr",
+      "to": "src-carmilla",
+      "why": "The draft and the inheritance: Styria was Le Fanu’s ground before it was Stoker’s."
+    },
+    {
+      "from": "nts-wampyr",
+      "to": "hnt-vanhelsing",
+      "why": "The draft and the professor: Windshoeffel’s descendant directs the hunt in the finished book."
+    },
+    {
+      "from": "nts-whitby",
+      "to": "src-wilkinson",
+      "why": "The turn and the book: Wilkinson’s Account is the sources ring’s doorway."
+    },
+    {
+      "from": "nts-whitby",
+      "to": "plc-whitby",
+      "why": "The turn and the town: Whitby itself — the storm, the seat, the steps — is the places ring’s point."
+    },
+    {
+      "from": "nts-whitby",
+      "to": "nts-outline",
+      "why": "The turn and the plan: with name and country fixed, the outline followed."
+    },
+    {
+      "from": "nts-outline",
+      "to": "nts-engineering",
+      "why": "The plan and the machining: the calendars and moon-phases are the next point."
+    },
+    {
+      "from": "nts-outline",
+      "to": "nts-typescript",
+      "why": "The plan and the paper: the typescript that reached the printer is the notes ring’s later point."
+    },
+    {
+      "from": "nts-outline",
+      "to": "let-dates",
+      "why": "The plan and the calendar: the finished novel’s visible clock is the letters ring’s point."
+    },
+    {
+      "from": "nts-engineering",
+      "to": "let-dossier",
+      "why": "The engineering and the form: the dossier the reader assembles mirrors the one the author assembled."
+    },
+    {
+      "from": "nts-engineering",
+      "to": "plc-transylvania",
+      "why": "The engineering and the country: the armchair geography is the places ring’s point."
+    },
+    {
+      "from": "nts-engineering",
+      "to": "nts-whitby",
+      "why": "The engineering and the name: the Whitby extracts are the machining’s most famous input."
+    },
+    {
+      "from": "nts-typescript",
+      "to": "nts-publication",
+      "why": "The typescript and the title: the name it does not carry was settled in the same spring it went to the printer."
+    },
+    {
+      "from": "nts-typescript",
+      "to": "nts-archive",
+      "why": "The typescript and the notes: the book’s two surviving paper trails, Philadelphia holding the other."
+    },
+    {
+      "from": "nts-typescript",
+      "to": "src-guest",
+      "why": "The typescript and the fragment: the short story some connect to its lost opening is the sources ring’s point."
+    },
+    {
+      "from": "nts-reading",
+      "to": "aft-stage",
+      "why": "The reading and the road: the stage Dracula who conquered came from Derby, twenty-seven years later."
+    },
+    {
+      "from": "nts-reading",
+      "to": "nts-publication",
+      "why": "The reading and the week: publication followed eight days after, and is the next point."
+    },
+    {
+      "from": "nts-reading",
+      "to": "rdg-irving",
+      "why": "The reading and the reading: the Irving-as-model argument is quarantined in the readings ring."
+    },
+    {
+      "from": "nts-publication",
+      "to": "aft-1897",
+      "why": "The publication and the notices: what the reviewers and his mother made of it opens the afterlife."
+    },
+    {
+      "from": "nts-publication",
+      "to": "nts-whitby",
+      "why": "The publication and the footnote: the name on the cover began in the Whitby library."
+    },
+    {
+      "from": "nts-publication",
+      "to": "mak-shelf",
+      "why": "The publication and the shelf: the seventh of eighteen books is the maker ring’s point."
+    },
+    {
+      "from": "let-dossier",
+      "to": "let-mina",
+      "why": "The dossier and its editor: Mina’s collation is the machine’s heart."
+    },
+    {
+      "from": "let-dossier",
+      "to": "nts-engineering",
+      "why": "The dossier and its maker: the novel was itself assembled as one, in the notes."
+    },
+    {
+      "from": "let-dossier",
+      "to": "let-unreliable",
+      "why": "The dossier and its confession: the last page files the objection to the whole form."
+    },
+    {
+      "from": "let-jonathan",
+      "to": "pry-jonathan-castle",
+      "why": "The journal and the prisoner: Jonathan as the Count’s prey is the prey ring’s point."
+    },
+    {
+      "from": "let-jonathan",
+      "to": "hnt-jonathan",
+      "why": "The journal and the hunter: the clerk’s arc closes the hunters ring’s account of him."
+    },
+    {
+      "from": "let-jonathan",
+      "to": "let-dossier",
+      "why": "The journal and the dossier: the first document is the machine’s foundation."
+    },
+    {
+      "from": "let-mina",
+      "to": "hnt-mina",
+      "why": "The editor and the compass: Mina as hunter is the hunters ring’s point."
+    },
+    {
+      "from": "let-mina",
+      "to": "cnt-blood",
+      "why": "The editor and the curse: the attack on the headquarters is the Count ring’s darkest point."
+    },
+    {
+      "from": "let-mina",
+      "to": "rdg-newwoman",
+      "why": "The editor and the reading: what the academy makes of Mina is quarantined in the readings ring."
+    },
+    {
+      "from": "let-lucy",
+      "to": "pry-lucy",
+      "why": "The letters and the wasting: Lucy’s destruction is the prey ring’s central sorrow."
+    },
+    {
+      "from": "let-lucy",
+      "to": "hnt-arthur",
+      "why": "The letters and the fiancé: the man she accepted is the hunters ring’s point."
+    },
+    {
+      "from": "let-lucy",
+      "to": "let-dates",
+      "why": "The letters and the clock: the stopping of the correspondence is calendrical suspense."
+    },
+    {
+      "from": "let-seward",
+      "to": "hnt-seward",
+      "why": "The diary and the doctor: Seward as hunter is the hunters ring’s point."
+    },
+    {
+      "from": "let-seward",
+      "to": "pry-renfield",
+      "why": "The diary and the patient: Renfield, read through the cylinders, is the prey ring’s point."
+    },
+    {
+      "from": "let-seward",
+      "to": "rdg-media",
+      "why": "The diary and the reading: the information thesis is quarantined in the readings ring."
+    },
+    {
+      "from": "let-demeter",
+      "to": "pry-demeter",
+      "why": "The log and the crew: the sailors’ own point is in the prey ring."
+    },
+    {
+      "from": "let-demeter",
+      "to": "src-dmitry",
+      "why": "The log and the original: the real wreck behind the Demeter is the sources ring’s point."
+    },
+    {
+      "from": "let-demeter",
+      "to": "plc-searoad",
+      "why": "The log and the map: the Varna-to-Whitby track is the places ring’s sea road."
+    },
+    {
+      "from": "let-news",
+      "to": "pry-children",
+      "why": "The papers and the children: the bloofer lady’s victims hold their own point in the prey ring."
+    },
+    {
+      "from": "let-news",
+      "to": "let-dossier",
+      "why": "The papers and the dossier: the public record is one layer of the machine."
+    },
+    {
+      "from": "let-news",
+      "to": "plc-whitby",
+      "why": "The papers and the port: the Gazette’s storm report belongs to Whitby’s point."
+    },
+    {
+      "from": "let-telegrams",
+      "to": "hnt-methods",
+      "why": "The furniture and the toolkit: the hunt’s full inventory is the hunters ring’s point."
+    },
+    {
+      "from": "let-telegrams",
+      "to": "hnt-victory",
+      "why": "The furniture and the finish: the final chase is won against the sun."
+    },
+    {
+      "from": "let-telegrams",
+      "to": "rdg-media",
+      "why": "The furniture and the thesis: the reading built on it is quarantined in the readings ring."
+    },
+    {
+      "from": "let-dates",
+      "to": "nts-engineering",
+      "why": "The calendar and its maker: Stoker checked the moons behind these dates, in the notes."
+    },
+    {
+      "from": "let-dates",
+      "to": "cnt-death",
+      "why": "The calendar and the sunset: the clock’s last entry is the Count’s death."
+    },
+    {
+      "from": "let-dates",
+      "to": "let-unreliable",
+      "why": "The calendar and the coda: the note seven years later closes the file — and opens the doubt."
+    },
+    {
+      "from": "let-unreliable",
+      "to": "opn-confession",
+      "why": "The confession and the question: flaw or masterstroke is the open ring’s point."
+    },
+    {
+      "from": "let-unreliable",
+      "to": "let-dossier",
+      "why": "The confession and the machine: the form’s limit is stated by the form itself."
+    },
+    {
+      "from": "let-unreliable",
+      "to": "aft-undead",
+      "why": "The confession and the afterlife: unsealed copies are why the Count cannot be closed."
+    },
+    {
+      "from": "cnt-arrival",
+      "to": "aft-stage",
+      "why": "The boyar and the costume: the evening dress was invented at Derby in 1924."
+    },
+    {
+      "from": "cnt-arrival",
+      "to": "cnt-scholar",
+      "why": "The boyar and the library: the Count as scholar is the next point."
+    },
+    {
+      "from": "cnt-arrival",
+      "to": "cnt-voice",
+      "why": "The boyar and the silence: he is described by everyone and narrates nothing."
+    },
+    {
+      "from": "cnt-scholar",
+      "to": "cnt-plan",
+      "why": "The scholar and the plan: the study served an emigration, and the plan is the next point."
+    },
+    {
+      "from": "cnt-scholar",
+      "to": "src-vlad",
+      "why": "The scholar and the ancestor: the Szekely boast against the Wallachian record is the Vlad point."
+    },
+    {
+      "from": "cnt-scholar",
+      "to": "plc-castle",
+      "why": "The scholar and the house: the library stands inside the fortress, in the places ring."
+    },
+    {
+      "from": "cnt-powers",
+      "to": "cnt-limits",
+      "why": "The powers and the prices: the limits are the next point, and they are what kill him."
+    },
+    {
+      "from": "cnt-powers",
+      "to": "hnt-vanhelsing",
+      "why": "The catalogue and its author: the professor who compiled it is the hunters ring’s doorway."
+    },
+    {
+      "from": "cnt-powers",
+      "to": "pry-animals",
+      "why": "The powers and the kingdom: the animals he commands hold their own point in the prey ring."
+    },
+    {
+      "from": "cnt-limits",
+      "to": "cnt-powers",
+      "why": "The limits and the powers: the two halves of the rulebook face each other."
+    },
+    {
+      "from": "cnt-limits",
+      "to": "plc-earth",
+      "why": "The limits and the earth: the boxes are the rulebook’s material form, in the places ring."
+    },
+    {
+      "from": "cnt-limits",
+      "to": "aft-nosferatu",
+      "why": "The limits and the invention: the sunlight rule is Murnau’s, and its point is in the afterlife."
+    },
+    {
+      "from": "cnt-plan",
+      "to": "rdg-reverse",
+      "why": "The plan and the reading: Arata’s reverse colonisation is the readings ring’s doorway."
+    },
+    {
+      "from": "cnt-plan",
+      "to": "plc-carfax",
+      "why": "The plan and the beachhead: Carfax, bought by deed, is the places ring’s point."
+    },
+    {
+      "from": "cnt-plan",
+      "to": "plc-london",
+      "why": "The plan and the chessboard: the scattered London earth is the places ring’s point."
+    },
+    {
+      "from": "cnt-household",
+      "to": "pry-brides",
+      "why": "The household and its appetite: the brides hold their own point in the prey ring."
+    },
+    {
+      "from": "cnt-household",
+      "to": "opn-brides",
+      "why": "The household and the question: who they were is the open ring’s point."
+    },
+    {
+      "from": "cnt-household",
+      "to": "nts-first",
+      "why": "The household and the first note: the woman at the throat is in the notes of 8 March 1890."
+    },
+    {
+      "from": "cnt-blood",
+      "to": "pry-mina",
+      "why": "The curse and the victim: Mina’s peril, fought with open eyes, is the prey ring’s point."
+    },
+    {
+      "from": "cnt-blood",
+      "to": "hnt-mina",
+      "why": "The curse and the compass: the hunters’ use of the link is the hunters ring’s point."
+    },
+    {
+      "from": "cnt-blood",
+      "to": "cnt-death",
+      "why": "The curse and the release: the scar vanishes at the sunset of 6 November."
+    },
+    {
+      "from": "cnt-death",
+      "to": "let-dates",
+      "why": "The death and the calendar: the clock that ran from May closes here."
+    },
+    {
+      "from": "cnt-death",
+      "to": "nts-typescript",
+      "why": "The death and the deletion: the typescript’s destroyed castle is the notes ring’s point."
+    },
+    {
+      "from": "cnt-death",
+      "to": "aft-undead",
+      "why": "The death and the failure to stay dead: the afterlife ring closes on it."
+    },
+    {
+      "from": "cnt-voice",
+      "to": "let-dossier",
+      "why": "The silence and the machine: the dossier form is what makes the silence total."
+    },
+    {
+      "from": "cnt-voice",
+      "to": "opn-origin",
+      "why": "The silence and the question: the origin the novel never gives him is the open ring’s point."
+    },
+    {
+      "from": "cnt-voice",
+      "to": "cnt-arrival",
+      "why": "The silence and the testimony: everything this ring knows of him is reported speech and description."
+    },
+    {
+      "from": "hnt-vanhelsing",
+      "to": "nts-wampyr",
+      "why": "The professor and the draft: Windshoeffel stood against Count Wampyr in the Styrian plan."
+    },
+    {
+      "from": "hnt-vanhelsing",
+      "to": "cnt-powers",
+      "why": "The professor and the catalogue: his inventory of the Count’s powers opens the rulebook."
+    },
+    {
+      "from": "hnt-vanhelsing",
+      "to": "hnt-oath",
+      "why": "The professor and the fellowship: the crew he convenes is the hunters ring’s point."
+    },
+    {
+      "from": "hnt-seward",
+      "to": "let-seward",
+      "why": "The doctor and the diary: the wax cylinders are the letters ring’s point."
+    },
+    {
+      "from": "hnt-seward",
+      "to": "pry-renfield",
+      "why": "The doctor and the patient: Renfield, his charge and his oracle, is the prey ring’s point."
+    },
+    {
+      "from": "hnt-seward",
+      "to": "hnt-methods",
+      "why": "The doctor and the toolkit: the transfusions are the methods point’s exhibit."
+    },
+    {
+      "from": "hnt-arthur",
+      "to": "pry-vampirelucy",
+      "why": "The fiancé and the tomb: what he staked is the prey ring’s cruellest exhibit."
+    },
+    {
+      "from": "hnt-arthur",
+      "to": "hnt-cost",
+      "why": "The fiancé and the invoice: what the hunt cost him is counted in the cost point."
+    },
+    {
+      "from": "hnt-arthur",
+      "to": "let-lucy",
+      "why": "The fiancé and the letters: the proposal he won is in Lucy’s May correspondence."
+    },
+    {
+      "from": "hnt-quincey",
+      "to": "cnt-death",
+      "why": "The American and the sunset: his knife and Harker’s end the Count."
+    },
+    {
+      "from": "hnt-quincey",
+      "to": "hnt-cost",
+      "why": "The American and the invoice: his death is the cost point’s largest entry."
+    },
+    {
+      "from": "hnt-quincey",
+      "to": "hnt-oath",
+      "why": "The American and the fellowship: the brother by choice is the oath point’s proof."
+    },
+    {
+      "from": "hnt-jonathan",
+      "to": "let-jonathan",
+      "why": "The witness and the journal: the dossier’s foundation stone is the letters ring’s point."
+    },
+    {
+      "from": "hnt-jonathan",
+      "to": "pry-jonathan-castle",
+      "why": "The witness and the prison: his captivity is the prey ring’s point."
+    },
+    {
+      "from": "hnt-jonathan",
+      "to": "let-unreliable",
+      "why": "The witness and the coda: his final note confesses the dossier’s limit."
+    },
+    {
+      "from": "hnt-mina",
+      "to": "let-mina",
+      "why": "The compass and the editor: her collation is the letters ring’s point."
+    },
+    {
+      "from": "hnt-mina",
+      "to": "pry-mina",
+      "why": "The compass and the peril: her victimhood, fought awake, is the prey ring’s point."
+    },
+    {
+      "from": "hnt-mina",
+      "to": "hnt-victory",
+      "why": "The compass and the chase: her trances plot the final pursuit."
+    },
+    {
+      "from": "hnt-oath",
+      "to": "hnt-methods",
+      "why": "The fellowship and the toolkit: what the round table actually carried is the methods point."
+    },
+    {
+      "from": "hnt-oath",
+      "to": "plc-carfax",
+      "why": "The fellowship and the grail: the Purfleet earth is the places ring’s point."
+    },
+    {
+      "from": "hnt-oath",
+      "to": "hnt-cost",
+      "why": "The fellowship and the price: the oath’s invoice is the cost point."
+    },
+    {
+      "from": "hnt-methods",
+      "to": "let-telegrams",
+      "why": "The toolkit and the nervous system: the infrastructure is the letters ring’s point."
+    },
+    {
+      "from": "hnt-methods",
+      "to": "plc-earth",
+      "why": "The toolkit and the boxes: the sterilising campaign is the places ring’s point."
+    },
+    {
+      "from": "hnt-methods",
+      "to": "rdg-media",
+      "why": "The toolkit and the thesis: the reading built on the toolkit is quarantined in the readings ring."
+    },
+    {
+      "from": "hnt-cost",
+      "to": "hnt-victory",
+      "why": "The cost and the finish: the chase they paid for is the next point."
+    },
+    {
+      "from": "hnt-cost",
+      "to": "pry-mrswestenra",
+      "why": "The cost and the debit column: Mrs Westenra’s death belongs to the hunters’ secrecy, in the prey ring."
+    },
+    {
+      "from": "hnt-cost",
+      "to": "hnt-oath",
+      "why": "The cost and the oath: the price was sworn to in advance."
+    },
+    {
+      "from": "hnt-victory",
+      "to": "plc-galatz",
+      "why": "The chase and the map: the Galatz road is the places ring’s last chart."
+    },
+    {
+      "from": "hnt-victory",
+      "to": "cnt-death",
+      "why": "The chase and the sunset: the interception is the Count ring’s closing point."
+    },
+    {
+      "from": "hnt-victory",
+      "to": "let-dates",
+      "why": "The chase and the calendar: the whole pursuit is the dossier’s clock made visible."
+    },
+    {
+      "from": "pry-lucy",
+      "to": "let-lucy",
+      "why": "The wasting and the letters: the girl before the patient is the letters ring’s point."
+    },
+    {
+      "from": "pry-lucy",
+      "to": "pry-vampirelucy",
+      "why": "The wasting and the rising: what came back is the next point."
+    },
+    {
+      "from": "pry-lucy",
+      "to": "pry-mrswestenra",
+      "why": "The wasting and the mother: the garlic removed in kindness is her point."
+    },
+    {
+      "from": "pry-vampirelucy",
+      "to": "hnt-arthur",
+      "why": "The tomb and the hand: Arthur’s duty is the hunters ring’s point."
+    },
+    {
+      "from": "pry-vampirelucy",
+      "to": "pry-children",
+      "why": "The tomb and the children: her smallest victims hold their own point."
+    },
+    {
+      "from": "pry-vampirelucy",
+      "to": "pry-lucy",
+      "why": "The tomb and the wasting: the case that led here is the previous point."
+    },
+    {
+      "from": "pry-mina",
+      "to": "cnt-blood",
+      "why": "The peril and the curse: the transaction that marked her is the Count ring’s point."
+    },
+    {
+      "from": "pry-mina",
+      "to": "hnt-mina",
+      "why": "The peril and the compass: her generalship is the hunters ring’s point."
+    },
+    {
+      "from": "pry-mina",
+      "to": "rdg-newwoman",
+      "why": "The peril and the reading: the New Woman argument over Mina is quarantined in the readings ring."
+    },
+    {
+      "from": "pry-renfield",
+      "to": "hnt-seward",
+      "why": "The acolyte and the doctor: Seward’s reading of him is the hunters ring’s point."
+    },
+    {
+      "from": "pry-renfield",
+      "to": "cnt-limits",
+      "why": "The acolyte and the rule: the invitation that admitted the Count is the rulebook’s darkest clause."
+    },
+    {
+      "from": "pry-renfield",
+      "to": "plc-carfax",
+      "why": "The acolyte and the address: the asylum beside Carfax is the places ring’s point."
+    },
+    {
+      "from": "pry-demeter",
+      "to": "let-demeter",
+      "why": "The crew and the log: the document itself is the letters ring’s point."
+    },
+    {
+      "from": "pry-demeter",
+      "to": "src-dmitry",
+      "why": "The crew and the original: the real ship lost nobody, and the sources ring keeps her."
+    },
+    {
+      "from": "pry-demeter",
+      "to": "plc-searoad",
+      "why": "The crew and the track: the sea road is the places ring’s point."
+    },
+    {
+      "from": "pry-jonathan-castle",
+      "to": "let-jonathan",
+      "why": "The prisoner and the journal: the shorthand record is the letters ring’s point."
+    },
+    {
+      "from": "pry-jonathan-castle",
+      "to": "hnt-jonathan",
+      "why": "The prisoner and the knife: the clerk’s recovery is the hunters ring’s point."
+    },
+    {
+      "from": "pry-jonathan-castle",
+      "to": "plc-castle",
+      "why": "The prisoner and the house: the fortress that held him is the places ring’s point."
+    },
+    {
+      "from": "pry-brides",
+      "to": "cnt-household",
+      "why": "The brides and the household: the castle’s economy is the Count ring’s point."
+    },
+    {
+      "from": "pry-brides",
+      "to": "opn-brides",
+      "why": "The brides and the question: their identity is the open ring’s point."
+    },
+    {
+      "from": "pry-brides",
+      "to": "nts-first",
+      "why": "The brides and the first note: the woman at the throat predates the novel’s name."
+    },
+    {
+      "from": "pry-children",
+      "to": "pry-vampirelucy",
+      "why": "The children and the lady: the thing that took them walking is the previous point."
+    },
+    {
+      "from": "pry-children",
+      "to": "let-news",
+      "why": "The children and the papers: their only documents are the newspapers’."
+    },
+    {
+      "from": "pry-children",
+      "to": "hnt-cost",
+      "why": "The children and the invoice: the hunt’s cost accounting includes them."
+    },
+    {
+      "from": "pry-mrswestenra",
+      "to": "pry-lucy",
+      "why": "The mother and the wasting: her daughter’s case is the prey ring’s centre."
+    },
+    {
+      "from": "pry-mrswestenra",
+      "to": "hnt-cost",
+      "why": "The mother and the invoice: the hunters count her among their costs."
+    },
+    {
+      "from": "pry-mrswestenra",
+      "to": "pry-animals",
+      "why": "The mother and the wolf: the animal that came through the window is the next point."
+    },
+    {
+      "from": "pry-animals",
+      "to": "cnt-powers",
+      "why": "The kingdom and the catalogue: command of beasts is in Van Helsing’s inventory."
+    },
+    {
+      "from": "pry-animals",
+      "to": "pry-renfield",
+      "why": "The kingdom and the bottom rung: Renfield’s flies are the economy in miniature."
+    },
+    {
+      "from": "pry-animals",
+      "to": "plc-szgany",
+      "why": "The kingdom and the road: the people who move the monster are the places ring’s point."
+    },
+    {
+      "from": "plc-castle",
+      "to": "cnt-household",
+      "why": "The house and the household: the three women and the wolves are the Count ring’s point."
+    },
+    {
+      "from": "plc-castle",
+      "to": "plc-transylvania",
+      "why": "The house and the country: the armchair geography that built it is the next point."
+    },
+    {
+      "from": "plc-castle",
+      "to": "aft-tourism",
+      "why": "The house and the claimants: Bran Castle’s marketing is the afterlife ring’s point."
+    },
+    {
+      "from": "plc-transylvania",
+      "to": "src-gerard",
+      "why": "The country and its supplier: Gerard’s folklore built the texture, in the sources ring."
+    },
+    {
+      "from": "plc-transylvania",
+      "to": "nts-engineering",
+      "why": "The country and the machining: the notes made the map agree with itself."
+    },
+    {
+      "from": "plc-transylvania",
+      "to": "plc-castle",
+      "why": "The country and the castle: the fortress at its centre is the previous point."
+    },
+    {
+      "from": "plc-whitby",
+      "to": "nts-whitby",
+      "why": "The port and the footnote: the library visit is the notes ring’s turning point."
+    },
+    {
+      "from": "plc-whitby",
+      "to": "src-dmitry",
+      "why": "The port and the wreck: the Dmitry’s real landfall is the sources ring’s point."
+    },
+    {
+      "from": "plc-whitby",
+      "to": "aft-tourism",
+      "why": "The port and the industry: Whitby’s Dracula economy is the afterlife ring’s point."
+    },
+    {
+      "from": "plc-carfax",
+      "to": "cnt-plan",
+      "why": "The seat and the plan: the conveyance was the emigration’s first act."
+    },
+    {
+      "from": "plc-carfax",
+      "to": "pry-renfield",
+      "why": "The seat and the door: Renfield’s cell adjoins it, in the prey ring."
+    },
+    {
+      "from": "plc-carfax",
+      "to": "plc-earth",
+      "why": "The seat and the soil: the twenty boxes in its chapel are the earth point."
+    },
+    {
+      "from": "plc-london",
+      "to": "hnt-methods",
+      "why": "The city and the campaign: the sterilising is the methods point’s exhibit."
+    },
+    {
+      "from": "plc-london",
+      "to": "cnt-scholar",
+      "why": "The city and the student: the directories he studied it from are the scholar point."
+    },
+    {
+      "from": "plc-london",
+      "to": "plc-earth",
+      "why": "The city and the boxes: the caches themselves are the earth point."
+    },
+    {
+      "from": "plc-searoad",
+      "to": "let-demeter",
+      "why": "The road and the log: the voyage’s document is the letters ring’s point."
+    },
+    {
+      "from": "plc-searoad",
+      "to": "plc-galatz",
+      "why": "The road and the return: the Galatz chart is the places ring’s last map."
+    },
+    {
+      "from": "plc-searoad",
+      "to": "src-dmitry",
+      "why": "The road and the original: the real ship sailed from Narva, in the sources ring."
+    },
+    {
+      "from": "plc-exeter",
+      "to": "hnt-jonathan",
+      "why": "The pole and the clerk: Exeter’s solicitor is the hunters ring’s spine."
+    },
+    {
+      "from": "plc-exeter",
+      "to": "let-unreliable",
+      "why": "The pole and the coda: the final note is written from this England."
+    },
+    {
+      "from": "plc-exeter",
+      "to": "plc-carfax",
+      "why": "The pole and the beachhead: the sale that joined them was Exeter paperwork."
+    },
+    {
+      "from": "plc-galatz",
+      "to": "hnt-victory",
+      "why": "The map and the chase: the staff exercise is the hunters ring’s closing point."
+    },
+    {
+      "from": "plc-galatz",
+      "to": "plc-szgany",
+      "why": "The map and its people: the guard on the wagon is the next point."
+    },
+    {
+      "from": "plc-galatz",
+      "to": "cnt-death",
+      "why": "The map and the sunset: where the road ends is the Count ring’s close."
+    },
+    {
+      "from": "plc-szgany",
+      "to": "plc-galatz",
+      "why": "The people and the road: the chart they carried him on is the previous point."
+    },
+    {
+      "from": "plc-szgany",
+      "to": "cnt-death",
+      "why": "The people and the sunset: their stand at the wagon is the death scene."
+    },
+    {
+      "from": "plc-szgany",
+      "to": "hnt-cost",
+      "why": "The people and the invoice: the final battle’s cost is counted on both sides."
+    },
+    {
+      "from": "plc-earth",
+      "to": "cnt-limits",
+      "why": "The earth and the rulebook: the need for native soil is the limits point’s heaviest clause."
+    },
+    {
+      "from": "plc-earth",
+      "to": "plc-carfax",
+      "why": "The earth and the chapel: twenty of the boxes waited at Carfax."
+    },
+    {
+      "from": "plc-earth",
+      "to": "hnt-methods",
+      "why": "The earth and the campaign: the sterilising of the boxes is the methods point."
+    },
+    {
+      "from": "src-wilkinson",
+      "to": "nts-whitby",
+      "why": "The footnote and the holiday: the copying happened in the Whitby library."
+    },
+    {
+      "from": "src-wilkinson",
+      "to": "src-vlad",
+      "why": "The footnote and the fight: what Wilkinson does not contain is the Vlad point’s whole subject."
+    },
+    {
+      "from": "src-wilkinson",
+      "to": "cnt-scholar",
+      "why": "The footnote and the boast: the Count’s own history of himself is the scholar point."
+    },
+    {
+      "from": "src-gerard",
+      "to": "src-nosferatu",
+      "why": "The supplier and the word: the term she handed him has a forged passport, and it is the next point."
+    },
+    {
+      "from": "src-gerard",
+      "to": "src-scholomance",
+      "why": "The supplier and the school: the Scholomance is Gerard’s other famous bequest."
+    },
+    {
+      "from": "src-gerard",
+      "to": "plc-transylvania",
+      "why": "The supplier and the country: her essays built the reading-room Transylvania."
+    },
+    {
+      "from": "src-nosferatu",
+      "to": "src-gerard",
+      "why": "The word and its carrier: Gerard’s article is the previous point."
+    },
+    {
+      "from": "src-nosferatu",
+      "to": "src-strigoi",
+      "why": "The word and the real vocabulary: strigoi and moroi are the next point."
+    },
+    {
+      "from": "src-nosferatu",
+      "to": "aft-nosferatu",
+      "why": "The word and the film: Murnau’s title made the doubtful word immortal."
+    },
+    {
+      "from": "src-strigoi",
+      "to": "src-nosferatu",
+      "why": "The words and the impostor: the previous point is the word that displaced them."
+    },
+    {
+      "from": "src-strigoi",
+      "to": "src-gerard",
+      "why": "The words and the sorting: Gerard’s two categories are her article’s frame."
+    },
+    {
+      "from": "src-strigoi",
+      "to": "cnt-limits",
+      "why": "The words and the rulebook: the countermeasures the folklore prescribed became the novel’s rules."
+    },
+    {
+      "from": "src-scholomance",
+      "to": "src-gerard",
+      "why": "The school and the supplier: Gerard’s article is the sources ring’s second point."
+    },
+    {
+      "from": "src-scholomance",
+      "to": "cnt-scholar",
+      "why": "The school and the student: the Count’s learning is the scholar point’s dark half."
+    },
+    {
+      "from": "src-scholomance",
+      "to": "src-vlad",
+      "why": "The school and the report: Van Helsing’s chapter-18 biography of the Count is also the Vlad point’s key text."
+    },
+    {
+      "from": "src-vlad",
+      "to": "src-wilkinson",
+      "why": "The connection and the document: what Wilkinson actually gave him is the sources ring’s doorway."
+    },
+    {
+      "from": "src-vlad",
+      "to": "src-vambery",
+      "why": "The connection and the dinner: the other bridge claimed between Stoker and Vlad is the next contested point."
+    },
+    {
+      "from": "src-vlad",
+      "to": "aft-coppola",
+      "why": "The connection and the film: the 1992 movie fuses what the record keeps apart."
+    },
+    {
+      "from": "src-vlad",
+      "to": "opn-vlad",
+      "why": "The connection and the question: what could ever settle it is the open ring’s point."
+    },
+    {
+      "from": "src-vambery",
+      "to": "src-vlad",
+      "why": "The dinner and the thesis: the claim it was built to support is the previous point."
+    },
+    {
+      "from": "src-vambery",
+      "to": "nts-archive",
+      "why": "The dinner and the silence: the notes’ absence of his name is checkable in the archive."
+    },
+    {
+      "from": "src-vambery",
+      "to": "mak-review",
+      "why": "The dinner and the theatre: the meeting happened in the Lyceum’s world, in the maker ring."
+    },
+    {
+      "from": "src-bathory",
+      "to": "src-baring",
+      "why": "The countess and the book: the volume that carries her is the folklore-shelf point."
+    },
+    {
+      "from": "src-bathory",
+      "to": "src-vlad",
+      "why": "The countess and the prince: the two historical-model claims share one audit."
+    },
+    {
+      "from": "src-bathory",
+      "to": "opn-origin",
+      "why": "The countess and the question: the Count’s origin, which the novel never gives, invites these fillings — the open ring’s point."
+    },
+    {
+      "from": "src-carmilla",
+      "to": "nts-wampyr",
+      "why": "The elder and the draft: Styria was Carmilla’s ground in Stoker’s first plan."
+    },
+    {
+      "from": "src-carmilla",
+      "to": "mak-review",
+      "why": "The elder and the paper: Le Fanu owned the Evening Mail Stoker reviewed for."
+    },
+    {
+      "from": "src-carmilla",
+      "to": "pry-lucy",
+      "why": "The elder and the wasting: the Lucy plot’s embryo is the prey ring’s centre."
+    },
+    {
+      "from": "src-varney",
+      "to": "src-carmilla",
+      "why": "The line and its heir: Carmilla refined the penny machinery into literature."
+    },
+    {
+      "from": "src-varney",
+      "to": "let-dossier",
+      "why": "The line and the difference: the dossier is what Stoker added."
+    },
+    {
+      "from": "src-varney",
+      "to": "aft-culture",
+      "why": "The line and the flood: the popular image Varney fixed is the culture point’s ancestor."
+    },
+    {
+      "from": "src-baring",
+      "to": "src-bathory",
+      "why": "The shelf and the countess: his Báthory pages are the claim’s only bridge to Stoker."
+    },
+    {
+      "from": "src-baring",
+      "to": "cnt-limits",
+      "why": "The shelf and the rulebook: the collated folklore became the Count’s limits."
+    },
+    {
+      "from": "src-baring",
+      "to": "src-wilkinson",
+      "why": "The shelf and the consul: Wilkinson’s Account is the shelf’s most consequential volume."
+    },
+    {
+      "from": "src-dmitry",
+      "to": "let-demeter",
+      "why": "The original and the log: the fictional document is the letters ring’s hinge."
+    },
+    {
+      "from": "src-dmitry",
+      "to": "pry-demeter",
+      "why": "The original and the crew: the invented dead are the prey ring’s point."
+    },
+    {
+      "from": "src-dmitry",
+      "to": "plc-whitby",
+      "why": "The original and the port: Tate Hill Sands is Whitby’s ground."
+    },
+    {
+      "from": "src-guest",
+      "to": "opn-guest",
+      "why": "The episode and the question: its true place is the open ring’s point."
+    },
+    {
+      "from": "src-guest",
+      "to": "aft-florence",
+      "why": "The episode and the widow: the estate’s first publication was hers, in the afterlife ring."
+    },
+    {
+      "from": "src-guest",
+      "to": "nts-typescript",
+      "why": "The episode and the typescript: the lost-opening theory leans on the typescript’s wanting pages."
+    },
+    {
+      "from": "aft-1897",
+      "to": "mak-charlotte",
+      "why": "The notices and the mother: her letters are the maker ring’s point."
+    },
+    {
+      "from": "aft-1897",
+      "to": "nts-publication",
+      "why": "The notices and the object: the yellow cloth and the six shillings are the notes ring’s close."
+    },
+    {
+      "from": "aft-1897",
+      "to": "aft-stage",
+      "why": "The notices and the stage: the first conquest after print was Derby, 1924."
+    },
+    {
+      "from": "aft-stage",
+      "to": "nts-reading",
+      "why": "The stage and the first attempt: Stoker’s own 1897 reading is the notes ring’s point."
+    },
+    {
+      "from": "aft-stage",
+      "to": "aft-lugosi",
+      "why": "The stage and the screen: Lugosi carried the production to Universal."
+    },
+    {
+      "from": "aft-stage",
+      "to": "aft-gorey",
+      "why": "The stage and the revival: the play’s second canonical production is the Gorey point."
+    },
+    {
+      "from": "aft-stage",
+      "to": "cnt-arrival",
+      "why": "The stage and the text: the boyar the tailors replaced is the Count ring’s doorway."
+    },
+    {
+      "from": "aft-nosferatu",
+      "to": "aft-florence",
+      "why": "The film and the plaintiff: Florence’s three-year campaign is the next point."
+    },
+    {
+      "from": "aft-nosferatu",
+      "to": "cnt-limits",
+      "why": "The film and the rulebook: the sunlight death contradicts the novel’s stated limits."
+    },
+    {
+      "from": "aft-nosferatu",
+      "to": "aft-herzog",
+      "why": "The film and the homage: Herzog’s 1979 remake answers it openly."
+    },
+    {
+      "from": "aft-nosferatu",
+      "to": "aft-eggers",
+      "why": "The film and the remake: in 2024 the theft itself was remade."
+    },
+    {
+      "from": "aft-florence",
+      "to": "aft-nosferatu",
+      "why": "The plaintiff and the film: the picture she sued over is the previous point."
+    },
+    {
+      "from": "aft-florence",
+      "to": "src-guest",
+      "why": "The plaintiff and the publication: her first act as executor was Dracula’s Guest, in the sources ring."
+    },
+    {
+      "from": "aft-florence",
+      "to": "mak-death",
+      "why": "The plaintiff and the inheritance: the estate she defended begins at the maker ring’s close."
+    },
+    {
+      "from": "aft-lugosi",
+      "to": "aft-stage",
+      "why": "The face and the tailoring: the production Lugosi carried over is the stage point."
+    },
+    {
+      "from": "aft-lugosi",
+      "to": "aft-spanish",
+      "why": "The face and the shadow: the same sets at night held a second film, and it is the next point."
+    },
+    {
+      "from": "aft-lugosi",
+      "to": "aft-hammer",
+      "why": "The face and the successor: Lee’s feral Count answered Lugosi’s gentleman a generation later."
+    },
+    {
+      "from": "aft-spanish",
+      "to": "aft-lugosi",
+      "why": "The night shift and the day shift: Browning’s film is the previous point."
+    },
+    {
+      "from": "aft-spanish",
+      "to": "aft-undead",
+      "why": "The night shift and the moral: a lost print that returned is the afterlife’s theme in miniature."
+    },
+    {
+      "from": "aft-spanish",
+      "to": "aft-culture",
+      "why": "The night shift and the audience: the markets the Count conquered are the culture point."
+    },
+    {
+      "from": "aft-hammer",
+      "to": "aft-lugosi",
+      "why": "The predator and the gentleman: Lugosi’s Count is the contrast."
+    },
+    {
+      "from": "aft-hammer",
+      "to": "cnt-arrival",
+      "why": "The predator and the text: the boyar of the journal is the Count ring’s doorway."
+    },
+    {
+      "from": "aft-hammer",
+      "to": "aft-herzog",
+      "why": "The predator and the weary one: Kinski’s Count followed Lee’s within the decade."
+    },
+    {
+      "from": "aft-gorey",
+      "to": "aft-stage",
+      "why": "The revival and the original: Deane’s 1924 tailoring is the stage point."
+    },
+    {
+      "from": "aft-gorey",
+      "to": "aft-lugosi",
+      "why": "The revival and the inheritance: Langella’s romantic Count answered Lugosi’s mesmerist."
+    },
+    {
+      "from": "aft-gorey",
+      "to": "aft-herzog",
+      "why": "The revival and the contemporary: Herzog’s homage opened the same year as Badham’s film."
+    },
+    {
+      "from": "aft-herzog",
+      "to": "aft-nosferatu",
+      "why": "The homage and the original: Murnau’s film is the afterlife’s third point."
+    },
+    {
+      "from": "aft-herzog",
+      "to": "aft-eggers",
+      "why": "The homage and the heir: Eggers remade the same theft in 2024."
+    },
+    {
+      "from": "aft-herzog",
+      "to": "cnt-limits",
+      "why": "The homage and the rule: the sunlight death still contradicts the novel’s limits."
+    },
+    {
+      "from": "aft-coppola",
+      "to": "src-vlad",
+      "why": "The paradox and the join: the Vlad fusion is the sources ring’s contested point."
+    },
+    {
+      "from": "aft-coppola",
+      "to": "aft-makt",
+      "why": "The paradox and the other rewrite: the Icelandic Count is the next point."
+    },
+    {
+      "from": "aft-coppola",
+      "to": "aft-undead",
+      "why": "The paradox and the pattern: invention wearing the warranty of fidelity is why he will not die."
+    },
+    {
+      "from": "aft-makt",
+      "to": "nts-typescript",
+      "why": "The rewrite and the draft question: de Roos’s theory leans on the early drafts in the notes."
+    },
+    {
+      "from": "aft-makt",
+      "to": "aft-scholars",
+      "why": "The rewrite and the discipline: its discovery is the scholars point’s exhibit of method."
+    },
+    {
+      "from": "aft-makt",
+      "to": "opn-guest",
+      "why": "The rewrite and the cousin: Dracula’s Guest poses the same species of question, in the open ring."
+    },
+    {
+      "from": "aft-eggers",
+      "to": "aft-nosferatu",
+      "why": "The remake and the stolen original: Murnau’s film is the afterlife’s third point."
+    },
+    {
+      "from": "aft-eggers",
+      "to": "aft-florence",
+      "why": "The remake and the plaintiff: the woman who tried to burn the original is the lawsuit point."
+    },
+    {
+      "from": "aft-eggers",
+      "to": "aft-herzog",
+      "why": "The remake and the first homage: Herzog walked this road in 1979."
+    },
+    {
+      "from": "aft-culture",
+      "to": "let-dossier",
+      "why": "The culture and the form: the feed is the dossier’s native medium, a century early."
+    },
+    {
+      "from": "aft-culture",
+      "to": "src-varney",
+      "why": "The culture and the penny line: the popular image began in the penny press."
+    },
+    {
+      "from": "aft-culture",
+      "to": "aft-undead",
+      "why": "The culture and the conclusion: reassemblability is the closing point’s argument."
+    },
+    {
+      "from": "aft-tourism",
+      "to": "plc-whitby",
+      "why": "The industry and the port: Whitby’s own point is in the places ring."
+    },
+    {
+      "from": "aft-tourism",
+      "to": "src-vlad",
+      "why": "The claim and the record: Bran’s marketing spends the contested connection as fact."
+    },
+    {
+      "from": "aft-tourism",
+      "to": "plc-castle",
+      "why": "The claim and the description: Stoker’s castle matches no Romanian fortress."
+    },
+    {
+      "from": "aft-scholars",
+      "to": "nts-archive",
+      "why": "The scholars and the archive: the Rosenbach pages are their laboratory."
+    },
+    {
+      "from": "aft-scholars",
+      "to": "src-vlad",
+      "why": "The scholars and the model case: Miller’s audit is the sources ring’s contested point."
+    },
+    {
+      "from": "aft-scholars",
+      "to": "aft-makt",
+      "why": "The scholars and the catch: de Roos’s Icelandic discovery is method vindicated."
+    },
+    {
+      "from": "aft-undead",
+      "to": "let-unreliable",
+      "why": "The immortality and the confession: the last page predicted the copies."
+    },
+    {
+      "from": "aft-undead",
+      "to": "cnt-death",
+      "why": "The immortality and the sunset: the death that did not take is the Count ring’s close."
+    },
+    {
+      "from": "aft-undead",
+      "to": "opn-why",
+      "why": "The immortality and the question: whether the explanation suffices is the open ring’s last point."
+    },
+    {
+      "from": "rdg-reverse",
+      "to": "cnt-plan",
+      "why": "The reading and the facts: the emigration plan it interprets is the Count ring’s point."
+    },
+    {
+      "from": "rdg-reverse",
+      "to": "rdg-invasion",
+      "why": "The reading and its sibling: the invasion-scare reading shares the decade’s anxieties."
+    },
+    {
+      "from": "rdg-reverse",
+      "to": "plc-carfax",
+      "why": "The reading and the beachhead: the conveyance at Carfax is its favourite exhibit."
+    },
+    {
+      "from": "rdg-invasion",
+      "to": "rdg-reverse",
+      "why": "The reading and its sibling: Arata’s colonisation argument is the neighbouring lens."
+    },
+    {
+      "from": "rdg-invasion",
+      "to": "plc-london",
+      "why": "The reading and the chessboard: the quartered boxes are its map."
+    },
+    {
+      "from": "rdg-invasion",
+      "to": "let-news",
+      "why": "The reading and the chorus: the newspapers’ failure to see the invasion is its evidence."
+    },
+    {
+      "from": "rdg-newwoman",
+      "to": "let-mina",
+      "why": "The reading and the editor: the competence it argues over is the letters ring’s point."
+    },
+    {
+      "from": "rdg-newwoman",
+      "to": "hnt-mina",
+      "why": "The reading and the compass: her generalship is the hunters ring’s point."
+    },
+    {
+      "from": "rdg-newwoman",
+      "to": "pry-lucy",
+      "why": "The reading and the sacrifice: Lucy’s case is the prey ring’s centre."
+    },
+    {
+      "from": "rdg-disease",
+      "to": "cnt-blood",
+      "why": "The reading and the transaction: the blood curse is the Count ring’s point."
+    },
+    {
+      "from": "rdg-disease",
+      "to": "hnt-methods",
+      "why": "The reading and the transfusions: the newest medicine of 1897 is the methods point."
+    },
+    {
+      "from": "rdg-disease",
+      "to": "mak-death",
+      "why": "The reading and the certificate: Stoker’s own death certificate is not evidence for this reading, and the maker ring says so."
+    },
+    {
+      "from": "rdg-irish",
+      "to": "mak-clontarf",
+      "why": "The reading and the ground: the Dubliner’s beginnings are the maker ring’s doorway."
+    },
+    {
+      "from": "rdg-irish",
+      "to": "mak-trinity",
+      "why": "The reading and the Castle: the clerk’s eight years in the administration are documented fact."
+    },
+    {
+      "from": "rdg-irish",
+      "to": "rdg-reverse",
+      "why": "The reading and its cousin: the colonisation argument runs parallel, from the other shore."
+    },
+    {
+      "from": "rdg-irving",
+      "to": "mak-manager",
+      "why": "The reading and the servitude: the twenty-seven years are the maker ring’s documented fact."
+    },
+    {
+      "from": "rdg-irving",
+      "to": "nts-reading",
+      "why": "The reading and the refusal: the Lyceum reading and the one word are the notes ring’s point."
+    },
+    {
+      "from": "rdg-irving",
+      "to": "mak-review",
+      "why": "The reading and the meeting: the 1876 review that began it is the maker ring’s point."
+    },
+    {
+      "from": "rdg-antisemitism",
+      "to": "cnt-arrival",
+      "why": "The reading and the description: the boyar as written is the Count ring’s doorway — the text both sides cite."
+    },
+    {
+      "from": "rdg-antisemitism",
+      "to": "rdg-invasion",
+      "why": "The reading and its neighbour: the invasion lens shares the outsider frame."
+    },
+    {
+      "from": "rdg-antisemitism",
+      "to": "src-vlad",
+      "why": "The reading and the discipline: the notes, again, are where such claims go to be tested."
+    },
+    {
+      "from": "rdg-queer",
+      "to": "cnt-household",
+      "why": "The reading and the scene: the interruption in the moonlit room is the household point."
+    },
+    {
+      "from": "rdg-queer",
+      "to": "pry-brides",
+      "why": "The reading and the women: the brides are the prey ring’s point."
+    },
+    {
+      "from": "rdg-queer",
+      "to": "mak-review",
+      "why": "The reading and the rhyme: Wilde’s courtship of Florence is the maker ring’s documented fact."
+    },
+    {
+      "from": "rdg-capital",
+      "to": "plc-earth",
+      "why": "The reading and the hoard: the fifty boxes are its material exhibit, in the places ring."
+    },
+    {
+      "from": "rdg-capital",
+      "to": "cnt-plan",
+      "why": "The reading and the expansion: the emigration as market entry is the plan point."
+    },
+    {
+      "from": "rdg-capital",
+      "to": "rdg-reverse",
+      "why": "The reading and its rival: Arata’s coloniser and Moretti’s capitalist compete for the same facts."
+    },
+    {
+      "from": "rdg-media",
+      "to": "let-telegrams",
+      "why": "The reading and the furniture: the nervous system is the letters ring’s point."
+    },
+    {
+      "from": "rdg-media",
+      "to": "let-dossier",
+      "why": "The reading and the form: the dossier itself is the thesis’s first proof."
+    },
+    {
+      "from": "rdg-media",
+      "to": "cnt-voice",
+      "why": "The reading and the silence: the Count’s documentlessness is the Count ring’s point."
+    },
+    {
+      "from": "rdg-degeneration",
+      "to": "hnt-vanhelsing",
+      "why": "The reading and the classifier: the professor who quotes Nordau is the hunters ring’s doorway."
+    },
+    {
+      "from": "rdg-degeneration",
+      "to": "rdg-disease",
+      "why": "The reading and its neighbour: the blood terrors and the atavism panic are the decade’s twin dreads."
+    },
+    {
+      "from": "rdg-degeneration",
+      "to": "src-baring",
+      "why": "The reading and the shelf: the folklore industry and the panic literature were one print culture."
+    },
+    {
+      "from": "opn-vlad",
+      "to": "src-vlad",
+      "why": "The question and the audit: the contested point it hangs on is in the sources ring."
+    },
+    {
+      "from": "opn-vlad",
+      "to": "src-vambery",
+      "why": "The question and the dinner: the other unprovable bridge is the Vámbéry point."
+    },
+    {
+      "from": "opn-vlad",
+      "to": "nts-archive",
+      "why": "The question and the archive: the papers that would have to change are the Rosenbach’s."
+    },
+    {
+      "from": "opn-brides",
+      "to": "pry-brides",
+      "why": "The question and the exhibit: the brides’ point is in the prey ring."
+    },
+    {
+      "from": "opn-brides",
+      "to": "cnt-household",
+      "why": "The question and the household: their place in the castle’s economy is documented; their origin is not."
+    },
+    {
+      "from": "opn-brides",
+      "to": "opn-origin",
+      "why": "The question and its twin: the Count’s own origin is the neighbouring silence."
+    },
+    {
+      "from": "opn-origin",
+      "to": "cnt-voice",
+      "why": "The hole and the silence: the Count narrates nothing, so nothing reaches back past his victims."
+    },
+    {
+      "from": "opn-origin",
+      "to": "src-bathory",
+      "why": "The hole and a filling: the Báthory claim is the sources ring’s audit."
+    },
+    {
+      "from": "opn-origin",
+      "to": "aft-coppola",
+      "why": "The hole and the famous filling: Coppola’s 1462 prologue is invention entire."
+    },
+    {
+      "from": "opn-guest",
+      "to": "src-guest",
+      "why": "The question and the audit: the contested point is in the sources ring."
+    },
+    {
+      "from": "opn-guest",
+      "to": "aft-makt",
+      "why": "The question and the cousin: the Icelandic rewrite poses the same species of problem."
+    },
+    {
+      "from": "opn-guest",
+      "to": "nts-typescript",
+      "why": "The question and the wanting pages: the typescript’s gaps are the notes ring’s point."
+    },
+    {
+      "from": "opn-confession",
+      "to": "let-unreliable",
+      "why": "The question and the text: the confession itself is the letters ring’s closing point."
+    },
+    {
+      "from": "opn-confession",
+      "to": "aft-undead",
+      "why": "The question and the evidence: the afterlife’s behaviour is the strongest exhibit for the prophecy reading."
+    },
+    {
+      "from": "opn-confession",
+      "to": "let-dossier",
+      "why": "The question and the machine: the form it judges is the letters ring’s doorway."
+    },
+    {
+      "from": "opn-why",
+      "to": "aft-undead",
+      "why": "The question and the survey: the afterlife ring’s closing point is its evidence base."
+    },
+    {
+      "from": "opn-why",
+      "to": "mak-shelf",
+      "why": "The question and the shelf: the seventeen other books are the maker ring’s point."
+    },
+    {
+      "from": "opn-why",
+      "to": "rdg-media",
+      "why": "The question and a candidate: the information reading is the readings ring’s strongest claimant."
+    },
+    {
+      "from": "core",
+      "to": "mak-charlotte",
+      "why": "The centre: the mother who told the tales also wrote the book’s best review."
+    },
+    {
+      "from": "core",
+      "to": "nts-whitby",
+      "why": "The centre: a footnote in a seaside library renamed the monster and moved his country."
+    },
+    {
+      "from": "core",
+      "to": "let-dossier",
+      "why": "The centre: a novel with no narrator, assembled from paper by its own characters."
+    },
+    {
+      "from": "core",
+      "to": "cnt-death",
+      "why": "The centre: two knives at sunset, at his own gate, on 6 November."
+    },
+    {
+      "from": "core",
+      "to": "hnt-mina",
+      "why": "The centre: the hunt’s archivist, compass, and general staff in one person."
+    },
+    {
+      "from": "core",
+      "to": "pry-lucy",
+      "why": "The centre: the wasting of Lucy is the dossier’s long central sorrow."
+    },
+    {
+      "from": "core",
+      "to": "plc-castle",
+      "why": "The centre: the fortress on the precipice where the paperwork begins."
+    },
+    {
+      "from": "core",
+      "to": "src-vlad",
+      "why": "The centre: the contested ancestor, filed with the record’s answer attached."
+    },
+    {
+      "from": "core",
+      "to": "aft-nosferatu",
+      "why": "The centre: the film a court ordered burned, which made the Count immortal a second time."
+    },
+    {
+      "from": "core",
+      "to": "rdg-reverse",
+      "why": "The centre: the academy’s most influential lens, labelled a reading."
+    },
+    {
+      "from": "core",
+      "to": "opn-why",
+      "why": "The centre: the question the whole sphere cannot close."
+    }
+  ],
+  "genesis_sha256": "c5e8d4841c889ee2e01248964e5bedd38b4fb61fb1d074c267df0c1b113341a3",
+  "patches": []
+}
