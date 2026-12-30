@@ -1,0 +1,2299 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "433d9e36-e95f-44cf-a000-1289424528fe",
+  "title": "The Starry Night",
+  "preamble": "A sphere brain on The Starry Night — Vincent van Gogh’s June 1889 canvas from the Saint-Paul asylum at Saint-Rémy, the most loved night in art, with the record and the readings kept apart. Here is the painting: a size-30 canvas, unsigned, its invented village sleeping under a real dawn — Venus checked against the sky of 1889 and standing; the crescent moon checked and failing; a cypress planted where no cypress stood at that scale. Here is the painter, plainly: thirty-six years old, a voluntary patient, painting between crises in a ground-floor studio, calm at his easel by the asylum’s own reports — his illness in the record, never used as the picture’s explanation. Here are the letters, the archive everything certain comes from: letter 776’s barred window, letter 777’s morning star, letter 782’s starry-sky study, letter 783’s obelisk cypress, and the verdicts — “the rest says nothing to me” in September 1889, “stars too big — another failure” in November, the painting unnamed. Here is the sky, measured twice over: Boime’s and Whitney’s astronomy of the 1980s, the turbulence claims of 2006 and 2024 and the answer of 2025, and the challenge of 2026 that would move the painted dawn to 22 July. And here is the road: Theo, Jo, Leclercq, Schuffenecker, van Stolk’s thirty-two years, Rosenberg, and MoMA in 1941, where the canvas was bought with three other pictures and has hung ever since. The readings — Revelation, Joseph’s dream, the death-tree cypress, the agitated mind — are quarantined in their own ring, labelled readings; the questions the record does not close are held open at the rim.",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "The Starry Night — the SBF 1.0 parent brain (Elsewhere line), fetched live from github.com/VeritasO/mystery-brains on 2026-12-30, with its book page (starry-night-brain.html)",
+      "MoMA — the collection record and the Provenance Research Project for The Starry Night (object 472.1941)",
+      "The Van Gogh Letters, Van Gogh Museum / Huygens ING edition (2009) — letters 776, 777, 779, 780, 782, 783, 805, 806, 816, 822, and Theo’s letter of 22 October 1889",
+      "Boime, “Van Gogh’s Starry Night: A History of Matter and a Matter of History”, Arts Magazine (December 1984); Whitney, “The Skies of Vincent van Gogh”, Art History (September 1986)",
+      "Zhao, Berns, Taplin and Coddington, the MoMA–RIT multispectral pigment-mapping study, Proc. SPIE 6810 (2008)",
+      "Aragón and colleagues (2006; Journal of Mathematical Imaging and Vision, 2008); Ma, Huang and colleagues, Physics of Fluids (September 2024); Bourgault and colleagues, Bulletin of the American Meteorological Society (August 2025) — the turbulence claim and its answer",
+      "Kim, Kang, Song and Jin, “The actual sky of Van Gogh’s Starry Night: a multidisciplinary reconstruction”, Scientific Reports 16 (22 October 2026), with the objections of Olson and Schaefer as reported in Sky & Telescope and Science News (October 2026)",
+      "Schapiro (1950), Loevgren (1971), Soth (1986), Pickvance (1986), Hulsker (1986), Naifeh and Smith (2011) — the readings, the catalogues, and the biography",
+      "The reference record (en.wikipedia.org/wiki/The_Starry_Night and its cited sources, retrieved December 2026), used as corroboration and refresh, never as sole carrier"
+    ],
+    "method": "Genesis minted from the live SBF 1.0 parent: all 77 parent points carried in the parent’s seven rings, 15 carried texts refreshed where the record is more exact or has moved (the morning-star letter redated to letter 777’s true window, the pigment record corrected to Indian yellow, the provenance rebuilt from MoMA’s own research, the September and November verdicts quoted from the numbered letters), and 25 points added — the names the canvas has carried, the one lifetime sale, the twenty-one window views, the forensic-dating field, Whitney’s audit, the 2026 July challenge, the size-30 canvas, letters 776, 805–806 and 822, the 1905 exhibition, Jo’s 1914 edition of the letters, six readings quarantined in their own ring, and seven open questions at the rim. Documented fact is filed settled; argued claims contested, with claimant and disputant named; interpretation is labelled a reading wherever it appears; the painter’s illness is carried in the plain language of the asylum’s own documents and is never used as an explanation of the art. Quotations from the letters are brief and exact. No personal material of any kind."
+  },
+  "rings": [
+    {
+      "id": "painting",
+      "name": "THE PAINTING"
+    },
+    {
+      "id": "painter",
+      "name": "THE PAINTER"
+    },
+    {
+      "id": "saint-remy",
+      "name": "SAINT-RÉMY"
+    },
+    {
+      "id": "sky",
+      "name": "THE SKY"
+    },
+    {
+      "id": "making",
+      "name": "THE MAKING"
+    },
+    {
+      "id": "letters",
+      "name": "THE LETTERS"
+    },
+    {
+      "id": "afterlife",
+      "name": "THE AFTERLIFE"
+    },
+    {
+      "id": "readings",
+      "name": "THE READINGS"
+    },
+    {
+      "id": "open",
+      "name": "THE OPEN QUESTIONS"
+    }
+  ],
+  "core": {
+    "id": "core",
+    "title": "THE NIGHT",
+    "text": "One breath: in June 1889, in the asylum of Saint-Paul-de-Mausole in Provence, Vincent van Gogh — 36 years old, half a year past the ear crisis, admitted at his own request — painted the view east from his barred bedroom window as he remembered it at dawn: Venus blazing, a crescent moon that was not in that sky, a village that was not in that valley, a cypress that was not in that field, and above it all a sky in magnificent, impossible motion. A view from an asylum window becomes the most loved night sky in art. He thought the canvas an exaggeration and something of a failure; he was dead within fourteen months and his brother within six more; and the brother’s widow carried the picture — through collectors, across an ocean, into the Museum of Modern Art in 1941 — until the whole world knew it by heart. That is the whole story; the sphere around this point is its evidence, ring by ring."
+  },
+  "memories": [
+    {
+      "id": "p-canvas",
+      "ring": "painting",
+      "title": "The canvas itself — 73.7 × 92.1 cm",
+      "text": "Oil on canvas, 73.7 by 92.1 centimetres — the standard French size-30 canvas — painted in June 1889 at Saint-Rémy-de-Provence and left unsigned; van Gogh rarely signed the works he doubted. In the catalogues raisonnés it is F612 (de la Faille) and JH1731 (Hulsker). It was painted indoors, in a studio room, from memory and observation combined. Today it is MoMA 472.1941 — “Acquired through the Lillie P. Bliss Bequest (by exchange)” — hanging in gallery 501 of the museum’s fifth-floor Alfred H. Barr, Jr. Galleries: the museum’s defining picture.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-cypress",
+      "ring": "painting",
+      "title": "The cypress — a black-green flame",
+      "text": "The huge cypress in the left foreground rises like a dark flame, its fronds curling in the same rhythms as the sky. Cypresses shaded the asylum grounds and every Provençal graveyard — trees of mourning and eternity — and van Gogh was obsessed with them that June. No cypress stood in his window view at this scale: it is a foreground invention, planted to weld the earth to the heavens.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-village",
+      "ring": "painting",
+      "title": "The village that was never there",
+      "text": "Below the hills sleeps a quiet village — lit windows, dark roofs, a church. It was not the view from his window: Saint-Rémy lay in another direction, hidden by the asylum walls and the angle of the room. The village is invented, assembled from memory — which is why its church looks Dutch. Say it plainly: the most famous landscape in modern art is a place that never existed.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-spire",
+      "ring": "painting",
+      "title": "The spire — a Dutch accent",
+      "text": "The white church carries a tall, slender spire of a kind Provence does not build — Provençal churches wear squat Romanesque towers. Scholars read the spire as a memory of the Netherlands, of Nuenen, where his father preached: the painter's childhood rising in the middle of a French night. It is one of the strongest proofs the village came from inside him.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-hills",
+      "ring": "painting",
+      "title": "The hills — the Alpilles",
+      "text": "The rolling blue ridge across the middle distance is the one landscape element close to what he could actually see: the Alpilles, the small limestone chain south of Saint-Rémy, simplified into a single long wave. Even here he edits — the real ridge is jagged and rocky; the painted one flows like water, tuned to the sky above it.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-eleven",
+      "ring": "painting",
+      "title": "Eleven orbs",
+      "text": "Count the lights: eleven orbs — ten stars and a crescent moon — each haloed in rings of radiating paint. The number has invited a biblical reading: Joseph's dream in Genesis, of the sun, the moon and eleven stars bowing down, was a text the pastor's son knew by heart. It is a tempting pattern and an unprovable one — labelled here as speculation, not fact.",
+      "status": "contested",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-spiral",
+      "ring": "painting",
+      "title": "The great spiral",
+      "text": "Across the centre of the sky rolls an enormous spiral, a wave of cloud or wind that dwarfs everything else on the canvas. Nothing in a Provençal June sky looks like this at night; it is the painting's boldest invention and its signature. Viewers have seen in it a galaxy, a breaking wave, a whirlwind — the picture's engine of motion, turning a quiet night into weather.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-moon-p",
+      "ring": "painting",
+      "title": "The crescent moon, upper right",
+      "text": "In the upper right corner hangs a fat golden crescent, ringed with light like the stars. It is the largest single light in the picture after the morning star — and, as the sky ring shows, it is not the moon that actually stood over Provence that June. Van Gogh painted the moon he needed, not the one he saw.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-windows",
+      "ring": "painting",
+      "title": "The lit windows",
+      "text": "Scattered through the village are small rectangles of warm yellow light — windows lit before dawn, each one rhyming with a star above. The device is the painting's quietest: heaven and earth answering each other in the same colour. Nobody is awake in that village; the lights are pure promise.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-two-halves",
+      "ring": "painting",
+      "title": "Turmoil above, calm below",
+      "text": "The composition is two pictures held in tension: a sky in violent motion over a village in perfect stillness, joined by the cypress like a bolt of dark lightning. Critics have read it as agitation over peace, heaven over earth, the inner life over the outer. The tension is deliberate — and it is why the eye never rests and never leaves.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record for the work (object 472.1941)",
+        "The SBF 1.0 parent book",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "p-catalogue",
+      "ring": "painting",
+      "title": "The names it has carried",
+      "text": "Before it was The Starry Night it was two words in a packing list. In his own letters the canvas is “a new study of a starry sky” (letter 782, June 1889), then “Night study” in the consignment list of September 1889 (letter 805), then “Night effect” in the letter that held it back for postage (letter 806). The world’s title — The Starry Night, La Nuit étoilée, De sterrennacht — settled on it later, in the catalogues and exhibitions of the afterlife. In the catalogues raisonnés it stands as F612 in de la Faille’s numbering and JH1731 in Hulsker’s; at MoMA it is object 472.1941. Four systems of naming, one canvas: the maker’s shrug, the scholars’ numbers, the museum’s accession, and the title the whole earth knows it by.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (letters 782, 805, 806)",
+        "De la Faille (1970) and Hulsker (1986), the catalogues raisonnés",
+        "MoMA’s collection record for 472.1941"
+      ]
+    },
+    {
+      "id": "v-age",
+      "ring": "painter",
+      "title": "Thirty-six, with fourteen months to live",
+      "text": "In June 1889 Vincent van Gogh is 36 years old, a painter for barely nine years, supported entirely by his brother Theo's money, and known to almost no one. He has sold almost nothing — the one documented sale of his lifetime is still months away. The Starry Night is painted in the last full summer of his life; he will be dead in fourteen months, at 37.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-ear",
+      "ring": "painter",
+      "title": "The ear, December 1888",
+      "text": "On the night of 23 December 1888 in Arles, after the final collapse of his partnership with Paul Gauguin, van Gogh severed much of his own ear with a razor and had it delivered to a young woman at a brothel. He was found near death the next morning. The crisis — part breakdown, part catastrophe he never explained — is the wound that leads, five months later, to the asylum door.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-arles",
+      "ring": "painter",
+      "title": "Arles — the furnace year",
+      "text": "The year before the asylum was the most productive of his life: the Yellow House, the Sunflowers, the Night Café, Starry Night over the Rhône — hundreds of canvases painted in a fever of work in the Provençal light. Arles gave him his style and broke his health; the two facts are inseparable. The Saint-Rémy night is an Arles ambition painted in a locked room.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-attacks",
+      "ring": "painter",
+      "title": "The attacks — a diagnosis still argued",
+      "text": "From December 1888 he suffered repeated attacks: hallucinations, confusion, terror, stretches of lost time, followed by lucidity and shame. His doctors spoke of a form of epilepsy. A century of retrospective diagnosis — bipolar disorder, porphyria, Ménière's disease, absinthe poisoning, lead poisoning — has settled nothing; every label here is labelled debated.",
+      "status": "contested",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-chose",
+      "ring": "painter",
+      "title": "He chose the asylum",
+      "text": "The move to Saint-Paul was his own decision. After the Arles neighbours petitioned against the 'madman' in their midst and another attack landed him in hospital, van Gogh asked to be admitted to the asylum at Saint-Rémy, hoping rest would let him work. On 8 May 1889 he entered voluntarily — and stayed a year.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-work-rate",
+      "ring": "painter",
+      "title": "Painting between the crises",
+      "text": "Between attacks he worked at full flood: roughly 150 paintings in his year at Saint-Rémy — the Irises, the Cypresses, the Wheatfield with Reaper, the copies after Delacroix and Millet, and this canvas. The asylum's own record describes a patient who was calm and lucid when painting. Work was not the symptom; it was the treatment he prescribed himself.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-pastors-son",
+      "ring": "painter",
+      "title": "The pastor's son",
+      "text": "He was born in a Dutch parsonage, son and grandson of Reformed ministers, and had himself preached as a lay evangelist among the Borinage miners before art took him. By 1889 the church was behind him but the hunger wasn't: his letters reach for the stars the way sermons reach for heaven. The night sky was, for him, a religious subject painted without a church.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-need",
+      "ring": "painter",
+      "title": "A terrible need of religion",
+      "text": "'I have a terrible need of — dare I say the word — religion,' he wrote to Theo in September 1888. 'Then I go out at night to paint the stars.' The Starry Night is that sentence kept: painted nine months later, by a man who had found no congregation and made the sky his.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-body",
+      "ring": "painter",
+      "title": "Coffee, absinthe, hunger",
+      "text": "He lived badly for years: coffee and bread for days, absinthe, cheap tobacco, bouts of near-starvation when Theo's allowance went on paint. Malnutrition and drink are part of every medical theory of his crises — and part of why a 37-year-old body failed so fast. The letters are full of meals skipped for canvas.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-death-soon",
+      "ring": "painter",
+      "title": "Auvers, July 1890",
+      "text": "He left Saint-Rémy in May 1890 for Auvers-sur-Oise, painted some seventy canvases in seventy days, then shot himself in a wheatfield on 27 July and died two days later, Theo at his side. Nothing in June 1889 says he knew the end was close — but the Starry Night belongs to the narrow window between the asylum door and the grave, and its fame is inseparable from that knowledge, which only we have.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters (Van Gogh Museum / Huygens ING edition, 2009)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "v-sale",
+      "ring": "painter",
+      "title": "The one sale — The Red Vineyard, 1890",
+      "text": "In January 1890, while Vincent was still a patient at Saint-Rémy, one of his canvases was shown at the Brussels exhibition of the artists’ group Les XX: The Red Vineyard, painted at Arles in November 1888. The Belgian artist Anna Boch bought it for 400 francs. It is the one sale of his lifetime that the record firmly documents — the famous story of the painter who sold nothing is wrong by exactly one picture. Theo brought him the news; the honour and the money alike were modest, and he went back to work. The Starry Night, painted seven months before the sale, was never offered for sale in his lifetime at all.",
+      "status": "settled",
+      "sources": [
+        "The Les XX exhibition record, Brussels (1890)",
+        "Naifeh and Smith, Van Gogh: The Life (2011)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-asylum",
+      "ring": "saint-remy",
+      "title": "Saint-Paul-de-Mausole",
+      "text": "The asylum was a former Augustinian monastery, Saint-Paul-de-Mausole, in the foothills of the Alpilles a mile south of Saint-Rémy-de-Provence. It was a private institution, half empty, taking a small number of paying patients; its director, Dr Théophile Peyron, was a former naval doctor. Van Gogh's room and board were paid by Theo.",
+      "status": "settled",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-arrival",
+      "ring": "saint-remy",
+      "title": "8 May 1889 — admitted",
+      "text": "He arrived on 8 May 1889 and would stay until 16 May 1890. The admission register recorded his attacks and hallucinations in the language of the time, in the aftermath of the Arles crises. He came voluntarily, with a suitcase of canvases and the hope that quiet would cure him.",
+      "status": "settled",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-two-rooms",
+      "ring": "saint-remy",
+      "title": "Two rooms — one to sleep, one to paint",
+      "text": "Peyron gave him two rooms: a small bedroom on the upper floor, and a ground-floor room to use as a studio — a generosity that made the Saint-Rémy year possible. Lacking models and unable at first to leave the grounds, he painted the garden, the corridors, and copies after the masters in that studio. The Starry Night was painted in the studio, not at the window.",
+      "status": "settled",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-window",
+      "ring": "saint-remy",
+      "title": "The east-facing window",
+      "text": "His bedroom window faced east, over a walled field of wheat, toward the Alpilles. From it he watched the sun rise and — in the hour before dawn — the morning star, Venus, blazing. He wrote the view up in letters; he drew it; and in the Wheatfield with Cypresses and a dozen other canvases the enclosure below the window appears again and again.",
+      "status": "settled",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-bars",
+      "ring": "saint-remy",
+      "title": "The barred view",
+      "text": "The window had iron bars — he mentions them himself, and the view in several of his drawings of the room keeps them. In The Starry Night the bars are gone. What he painted is the view with its cage removed: the night as it would look to a free man standing in the field, not to a patient looking out.",
+      "status": "settled",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-view-debate",
+      "ring": "saint-remy",
+      "title": "Which view, exactly? (debated)",
+      "text": "Scholars have paced the asylum grounds with the canvas in hand and disagree about how much of the painting matches the real east view. The hills fit, roughly; the village does not exist in that direction at all; the cypress is out of scale. The settled conclusion is only this: it is a composite — observed sky, remembered landscape, invented foreground — and the exact recipe is debated to this day.",
+      "status": "contested",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-garden",
+      "ring": "saint-remy",
+      "title": "The garden he painted first",
+      "text": "His first Saint-Rémy subjects were under his window: the irises in the asylum garden, painted in his first week — a study he considered, characteristically, just a study. The grounds gave him irises, roses, the garden's cypresses and its old pines; when he could not work outside, the garden was his whole world, and he made it enough.",
+      "status": "settled",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-rules",
+      "ring": "saint-remy",
+      "title": "Baths, walks, and limits",
+      "text": "The regime was the era's standard: two cold baths a week, plain food, walks in the grounds — at first accompanied, later, as trust grew, alone with his easel in the surrounding fields. He could not go into the village at will. The discipline bored and steadied him in about equal measure; the letters complain about the food and praise the quiet.",
+      "status": "settled",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-crisis-inside",
+      "ring": "saint-remy",
+      "title": "The July crisis",
+      "text": "In mid-July 1889, weeks after finishing The Starry Night, he suffered his worst Saint-Rémy attack — after a trip to Arles he returned in a state that lasted weeks, during which, the reports say, he tried to swallow his paints and turpentine. He emerged lucid, frightened of himself, and begging Theo's forgiveness. The calm of the painted village was made by a man who knew exactly what his own storms cost.",
+      "status": "settled",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-leaving",
+      "ring": "saint-remy",
+      "title": "16 May 1890 — discharged to Auvers",
+      "text": "After a year he judged himself well enough to leave, and Peyron agreed. He travelled north — a night in Paris with Theo, seeing his canvases stacked in the apartment — then to Auvers-sur-Oise, to the care of Dr Paul Gachet. He carried the Saint-Rémy canvases with him; The Starry Night went to Paris, into Theo's keeping.",
+      "status": "settled",
+      "sources": [
+        "Dr Peyron’s reports and the asylum record, as published",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "s-peyron",
+      "ring": "saint-remy",
+      "title": "Dr Peyron — the director's reports",
+      "text": "Nearly everything the record knows about the asylum year, it knows because Théophile Peyron wrote it down. A former naval doctor, he had directed Saint-Paul since 1874 and would die in post in January 1895; before Vincent even arrived he promised Theo, on 29 April 1889, that the painter would be given 'the greatest liberty compatible with his mental state' and every facility to paint. The day after admission he signed the certificate the law required — the '24-hour' certificate, preserved in Doiteau and Leroy's La folie de Van Gogh: acute mania with hallucinations of sight and hearing, the ear mutilation, and his judgement that van Gogh was 'subject to attacks of epilepsy, very distant from each other' and needed prolonged observation. His letters to Theo are the asylum year's spine: guarded on prognosis in May 1889 — the attack, he feared, was the result of a state of epilepsy, and 'one should be concerned about the future' — then report after report of crisis and calm, including the July 1889 attack in which, he recorded, his patient had tried to swallow his paints and turpentine, and the desolate note of April 1890 that Vincent 'usually sits with his head in his hands, and if someone speaks to him, it is as though it hurts him.' The reports are a doctor's documents, not a friend's: measured, diagnostic, and — read against the canvases they surround — the plainest evidence that the man who painted the night was also, intermittently, very ill.",
+      "status": "settled",
+      "sources": [
+        "Doiteau and Leroy, La folie de Van Gogh (1928), preserving the certificates and reports",
+        "Dr Peyron’s letters to Theo, in the Van Gogh Letters edition"
+      ]
+    },
+    {
+      "id": "s-views",
+      "ring": "saint-remy",
+      "title": "One view, twenty-one times",
+      "text": "The Starry Night is the only nocturne in a series. The view from the bedroom window — the enclosed wheatfield, the wall, the Alpilles’ diagonal — was painted and drawn no fewer than twenty-one times during the asylum year: at sunrise, at moonrise, in full sun, under cloud, in wind, after rain. Fifteen of the versions show cypresses beyond the far wall; in six of them, this canvas among them, the trees are exaggerated toward the viewer. The first of the series, the mountainous landscape F611, is described in letter 779 (9 June 1889) — the countryside glimpsed from the window, a wheatfield “ravaged and knocked to the ground after a storm”. Every other version works by daylight or under a quiet sky. The night canvas is where the window’s real contents were most freely rebuilt — and it is the one the world kept.",
+      "status": "settled",
+      "sources": [
+        "Hulsker, The Complete Van Gogh (1986), for the count of the series",
+        "Letter 779, to Theo, 9 June 1889",
+        "Pickvance, Van Gogh in Saint-Rémy and Auvers (1986)"
+      ]
+    },
+    {
+      "id": "k-venus",
+      "ring": "sky",
+      "title": "Venus, the morning star",
+      "text": "The great white-gold star just above the hills, just to the right of the cypress, is Venus. In the late spring of 1889 Venus was a morning star near the greatest brilliance of its apparition, rising well before dawn in the east — precisely what a man in an east-facing room would see. On the mornings of the letter that records the sighting (letter 777, written between about 31 May and 6 June 1889), Venus rose more than an hour and a half before the sun and stood at about magnitude −4.7 by modern recomputation: “which looked very big” is, astronomically, an understatement. Art historian Albert Boime made the identification in 1984, matching the canvas to the real sky; the Harvard astronomer Charles A. Whitney confirmed it independently in 1986. It is the painting’s firmest piece of astronomy.",
+      "status": "settled",
+      "sources": [
+        "Boime, Arts Magazine (December 1984)",
+        "Whitney, Art History (September 1986)",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "k-morning-letter",
+      "ring": "sky",
+      "title": "Seen before dawn, painted by day",
+      "text": "The observation is dated by the letter that carries it: letter 777, written between about Friday 31 May and Thursday 6 June 1889 — early June, not the mid-June date older tellings often give it. “This morning I saw the countryside from my window a long time before sunrise with nothing but the morning star, which looked very big.” The Van Gogh Museum edition’s note identifies the morning star as Venus. The observation was real and recent — but the canvas was worked up indoors, in daylight, from memory. The Starry Night is a dawn remembered at noon.",
+      "status": "settled",
+      "sources": [
+        "Boime, Arts Magazine (December 1984)",
+        "Whitney, Art History (September 1986)",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "k-moon",
+      "ring": "sky",
+      "title": "The moon that wasn't there",
+      "text": "The painting’s lush crescent moon does not match the sky of the letter mornings: by modern recomputation the real moon before dawn in early-to-mid June 1889 was a waning gibbous — between roughly three-quarters and fully lit on the seven mornings before the 18 June letter — and no crescent shared a dark dawn sky with Venus until 21 June. Boime’s reconstruction made the mismatch famous, and Boime offered the rescue: van Gogh may first have painted the gibbous moon, then reverted to the older, heraldic crescent, the wide aureole around it the ghost of the fuller disc. The crescent is a stylisation, chosen for design. Where the canvas can be checked against the sky, it is faithful about Venus and free about the moon.",
+      "status": "settled",
+      "sources": [
+        "Boime, Arts Magazine (December 1984)",
+        "Whitney, Art History (September 1986)",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "k-date",
+      "ring": "sky",
+      "title": "Dating the sky",
+      "text": "The canvas is dated by a sentence in a letter. On or about 18 June 1889 van Gogh wrote to Theo (letter 782): “At last I have a landscape with olive trees, and also a new study of a starry sky.” The Van Gogh Museum edition identifies that study as this canvas, F612 — so the painting existed, in a state he could report, by the middle of June 1889. Combined with letter 777’s dawn a fortnight earlier and Venus’s position, the painted morning is usually placed in the first half of June. Few famous paintings can be dated to a fortnight by the stars in them and a brother’s post; this one nearly can. The 2026 challenge to the June dating has its own point in this ring.",
+      "status": "settled",
+      "sources": [
+        "Boime, Arts Magazine (December 1984)",
+        "Whitney, Art History (September 1986)",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "k-mistral",
+      "ring": "sky",
+      "title": "The mistral, made visible",
+      "text": "Provence's mistral — the cold north wind that pours down the Rhône valley — scours the sky to a hard transparency and sets every cypress streaming sideways. Generations of readers have seen the painted swirls as the mistral given form: wind you can watch. It is an interpretation, not a document — but the wind is real, he complained about it in letters, and it bends his cypresses in canvas after canvas.",
+      "status": "contested",
+      "sources": [
+        "Boime, Arts Magazine (December 1984)",
+        "Whitney, Art History (September 1986)",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "k-galaxy",
+      "ring": "sky",
+      "title": "A galaxy in the swirl? (debated)",
+      "text": "The central spiral has often been compared to a spiral galaxy — specifically to Lord Rosse's 1845 drawing of the Whirlpool Galaxy, endlessly reproduced in the popular astronomy books van Gogh could have browsed in Paris. Whether he ever saw such an image is unproven. The resemblance is real; the influence is debated.",
+      "status": "contested",
+      "sources": [
+        "Boime, Arts Magazine (December 1984)",
+        "Whitney, Art History (September 1986)",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "k-aries",
+      "ring": "sky",
+      "title": "Stars in Aries (debated)",
+      "text": "Boime further argued that several of the painted stars sit where stars of the constellation Aries actually stood in the dawn sky that June. The match is suggestive rather than exact — the orbs are placed by composition as much as by chart — and later scholars have treated it cautiously. It stands in this brain as a debated reading, not a measurement.",
+      "status": "contested",
+      "sources": [
+        "Boime, Arts Magazine (December 1984)",
+        "Whitney, Art History (September 1986)",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "k-turbulence",
+      "ring": "sky",
+      "title": "Turbulence, measured (2006)",
+      "text": "In 2006 José Luis Aragón and colleagues analysed digital images of The Starry Night and other van Goghs and found that the luminance patterns of the swirls follow the statistical scaling of Kolmogorov's theory of turbulence — the mathematics of real eddies in real fluids. Of the works tested, the match was strongest in paintings made around his most agitated periods. A mind in crisis had, somehow, drawn fluid dynamics.",
+      "status": "contested",
+      "sources": [
+        "Aragón, Naumis, Bai, Torres and Maini, “Turbulent luminance in impassioned van Gogh paintings” (2006; Journal of Mathematical Imaging and Vision, 2008)"
+      ]
+    },
+    {
+      "id": "k-turbulence-2024",
+      "ring": "sky",
+      "title": "Hidden turbulence (2024)",
+      "text": "In September 2024 physicists publishing in Physics of Fluids reported 'hidden turbulence' in the canvas: measuring the relative brightness and spacing of the swirling strokes, they found the pattern consistent with Kolmogorov scaling at scales the painter could only have reached by intuition. The 1889 sky keeps passing 21st-century physics checks it was never set.",
+      "status": "contested",
+      "sources": [
+        "Ma, Huang and colleagues, “Hidden turbulence in van Gogh’s The Starry Night”, Physics of Fluids 36 (17 September 2024)"
+      ]
+    },
+    {
+      "id": "k-milkyway",
+      "ring": "sky",
+      "title": "Not the Milky Way",
+      "text": "The long swirling band is sometimes casually called the Milky Way, but the galaxy's band does not curl into a vortex, and the painted form sits where wind and cloud belong in the composition. Astronomers who have studied the picture read the band as stylised cloud or mistral-driven air. The only named body in this sky that survives checking is Venus.",
+      "status": "settled",
+      "sources": [
+        "Boime, Arts Magazine (December 1984)",
+        "Whitney, Art History (September 1986)",
+        "The studies named in the points"
+      ]
+    },
+    {
+      "id": "k-turbulence-answer",
+      "ring": "sky",
+      "title": "The turbulence, challenged (2025)",
+      "text": "DEBATED — the answer the record now carries beside the claim. In August 2025 Daniel Bourgault and colleagues, writing in the Bulletin of the American Meteorological Society, took aim at the turbulence readings filed elsewhere in this ring: run the same statistics on an image with no fluid motion in it at all — their test case was Degas' A Woman Seated beside a Vase of Flowers — and, they showed, a similar 'turbulent' signature comes out. If the pattern appears where no turbulence exists, the pattern alone cannot prove the painted sky encodes real turbulence. The challenge does not touch what the 2006 and 2024 teams measured — the scaling is there in the strokes — it disputes what the measurement means: a rhyme between a painter's hand and a physicist's curve may be a property of images, not a message from the flow. The brain files the answer with the claim, as it files every contested reading here: the sky keeps its mathematics, and the argument over them stays open.",
+      "status": "contested",
+      "sources": [
+        "Bourgault, Chavanne, Lemelin, Grégorio, Galbraith and Finlay, Bulletin of the American Meteorological Society 106 (22 August 2025)"
+      ]
+    },
+    {
+      "id": "k-dating",
+      "ring": "sky",
+      "title": "Dating paintings by their skies",
+      "text": "This canvas founded a small science. In December 1984 the art historian Albert Boime published the first astronomical reconstruction of the painting (Arts Magazine, “A History of Matter and a Matter of History”), identifying Venus and arguing that the dawn in the picture was a real one. In September 1986 the Harvard astronomer Charles A. Whitney, working independently and contemporaneously, published his own audit (Art History): Venus confirmed, Aries doubted. The Texas State astronomer Donald W. Olson later made forensic dating of artworks a discipline of its own — his “celestial sleuthing” has dated photographs and paintings across the history of art — and in the argument of 2026 he is the June dating’s most quoted defender, insisting that letter 782’s sentence is evidence no reconstruction may wave away. The field’s discipline is this brain’s too: a painted sky is testimony, and testimony gets checked.",
+      "status": "settled",
+      "sources": [
+        "Boime, Arts Magazine 59 (December 1984)",
+        "Whitney, Art History 9 (September 1986)",
+        "Olson, Celestial Sleuth (2014), and his statements of October 2026"
+      ]
+    },
+    {
+      "id": "k-whitney",
+      "ring": "sky",
+      "title": "Whitney’s independent sky (1986)",
+      "text": "Filed contested in its conclusions, settled as an event: in September 1986 Charles A. Whitney of Harvard published an astronomical audit of the painting independent of Boime’s, and reached a split verdict. Venus: confirmed — the two men, working separately, agree, and the ground there is firm. Aries: not proven. The great swirl Whitney read two ways at once — as a spiral galaxy, of the kind Lord Rosse had drawn in 1845 and Camille Flammarion’s bestselling astronomy books had carried everywhere; and as wind, the mistral that had such a hold on van Gogh’s Provençal years. Whitney matters because he was an astronomer checking an art historian: where the two audits agree, this brain files settled; where they divide, it files the question open.",
+      "status": "contested",
+      "sources": [
+        "Whitney, “The Skies of Vincent van Gogh”, Art History 9 (September 1986)"
+      ]
+    },
+    {
+      "id": "k-kim",
+      "ring": "sky",
+      "title": "The July challenge — Kim and colleagues, 2026",
+      "text": "CONTESTED. On 22 October 2026, Elijah Jeong-hyun Kim, Suna Kang, Jungwoo Song and Ho Jin published in Scientific Reports a multidisciplinary reconstruction arguing that the painted sky matches not mid-June but the dawn of about 22 July 1889. On that morning, they show, a waning crescent moon, brilliant Venus and the V-shaped Hyades cluster in Taurus stood together within the painter’s field of view — and a Procrustes shape analysis fitted the painted star group to the Hyades better than to Boime’s Aries. The claim answers the June sky’s oldest embarrassment, its gibbous moon, by moving the painting five weeks later. The objections are specific and on the record: Donald Olson answers that letter 782 already reports “a new study of a starry sky” by about 18 June, that the reconstruction’s narrow field of view cannot contain the painting’s wide hills, and that Venus does not sit in the painted relation to the Hyades; the astronomer Bradley Schaefer adds that the Hyades’ positions and orientation do not match the painted group. The June dating still stands on the artist’s own letter; the July sky stands on a fit. Filed contested, at full strength both ways.",
+      "status": "contested",
+      "sources": [
+        "Kim, Kang, Song and Jin, Scientific Reports 16:31109 (22 October 2026)",
+        "Sky & Telescope (October 2026), carrying Olson’s and Schaefer’s objections",
+        "Science News (22 October 2026)"
+      ]
+    },
+    {
+      "id": "m-studio",
+      "ring": "making",
+      "title": "Made indoors, from memory",
+      "text": "For all its plein-air energy, The Starry Night is a studio painting — composed in his ground-floor workroom from memory, sketches and the dawns he had watched. At Saint-Rémy he had come to trust memory as a method, writing that painting from memory let the imagination work. The canvas is the proof of the method: everything in it is remembered, and the remembering is the style.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-impasto",
+      "ring": "making",
+      "title": "Impasto — paint as terrain",
+      "text": "The paint is laid on thick and left standing — ridges, ropes and furrows of it, each stroke following the form it describes: swirling for sky, streaming for cypress, flat calm for the village roofs. Under raking light the surface itself moves; the picture is half sculpture. He worked wet-into-wet, fast, rarely correcting — the urgency is physical.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-ultramarine",
+      "ring": "making",
+      "title": "Ultramarine and cobalt — a blue night",
+      "text": "The sky is built from the era's modern blues — synthetic ultramarine and cobalt — over a ground he let glow through. There is almost no black in the night at all: he had written the year before that he did not use black for night, because the night is coloured. The darkness here is the deepest blue he could buy, and it shines.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-chrome",
+      "ring": "making",
+      "title": "Chrome yellows — stars that may dim",
+      "text": "The lights, measured — the stars and moon do not burn in the chrome yellow older tellings assume. The pigment mapping of the canvas (Zhao and colleagues, MoMA and the Rochester Institute of Technology, 2008) identifies the lights as Indian yellow — a rare and costly pigment — together with zinc yellow, set into the ultramarine-and-cobalt night. Chrome yellow is the century’s other great yellow, the one van Gogh used across his work, and the one conservators have shown can darken with age and light; in some of his canvases the lemons have browned. On this canvas the team’s simulation of the un-aged surface — before the lead white darkened and yellowed — shows a night brighter than the one we inherit. The painting we see is the painting, slightly dimmed.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-complement",
+      "ring": "making",
+      "title": "Complementary fire",
+      "text": "Blue-violet sky against yellow-orange stars: the canvas runs on complementary opposition, the Delacroix colour doctrine van Gogh had absorbed and preached for years. Each colour makes its opposite burn hotter; the stars are bright because the night around them is their enemy. It is colour theory you can feel in your chest.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-rhone",
+      "ring": "making",
+      "title": "The sibling — Starry Night over the Rhône",
+      "text": "Nine months earlier at Arles he had painted the same ambition calmly: stars and gaslight doubled in the Rhône, the Great Bear overhead, lovers on the bank. The Saint-Rémy canvas is that picture's wilder twin — the river become wind, the reflections become spirals. He had been trying to paint the night for a year; the asylum version is the one the world kept.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-cafe",
+      "ring": "making",
+      "title": "Café Terrace — the first night",
+      "text": "The first of the three great night pieces, painted at Arles in September 1888: a gaslit café terrace under a star-studded sky, done, he boasted, without a touch of black for the night. Together the Café Terrace, the Rhône and the asylum canvas form his night trilogy — a year-long argument that darkness is the richest colour there is.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-copies",
+      "ring": "making",
+      "title": "Copies after the masters",
+      "text": "At Saint-Rémy, starved of models, he painted a series of copies after Delacroix, Millet and Rembrandt prints — translating black-and-white into his own colour. The exercise fed The Starry Night directly: the swirling draughtsmanship of Delacroix is in its sky. Even his most original canvas is in conversation with the dead.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-failure",
+      "ring": "making",
+      "title": "He thought it a failure",
+      "text": "Van Gogh did not believe in this painting. In the letters around it he classes the starry night among his exaggerations — the arrangement invented, the stars too large — and he rated other Saint-Rémy canvases above it. The documents are on the letters ring, dated: the consignment letters of September 1889 (805 and 806) leave the canvas in “the rest” that “says nothing to me”, held back once to save 3.50 francs of postage; and the letter to Bernard of November 1889 (822) calls reaching for stars that are too big “another failure” — his words, carried in full on the letters ring, with the caveat that he names no canvas there. The most loved night in art was, to its maker, an experiment that had gone too far. The gap between the maker’s verdict and the world’s is the widest in modern art.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-drawing",
+      "ring": "making",
+      "title": "The reed-pen drawing",
+      "text": "A reed-pen drawing after the canvas was made in the same year — Cypresses in Starry Night, the whole composition re-thought in ink, spirals and all, of the kind he made as records of major canvases for Theo. The drawing is the painting’s first reproduction; it is also the ancestor of the billion reproductions that followed. Its own afterlife is a parable of the century: it belonged to the Kunsthalle Bremen, was carried off in 1945, and resurfaced in the so-called Baldin Collection — the cache of Bremen works taken to the Soviet Union — where its ownership remains disputed. The drawing survives; where it belongs is still argued.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-wheatfield",
+      "ring": "making",
+      "title": "Wheatfield with Cypresses — the daylight sibling",
+      "text": "In the last days of June 1889, days after the starry night, van Gogh carried his easel beyond the asylum walls and painted the walled wheatfield in daylight: ripe wheat streaming in the mistral, the Alpilles behind, and two cypresses rising like dark flames at the right. He painted the composition three times — the first version outdoors on the spot, now the Metropolitan Museum's, with a wheat husk and grains of gravel still embedded in its paint, the field's own signature; a second at the same size in the studio that September, now London's National Gallery, which in 1923 became the first van Gogh in a British public collection; and a third, smaller repetition, now in Philadelphia. He counted the canvas among the best of his summer — the cypress letter of 25 June is its manifesto — and the Met's curator Susan Alyson Stein names it the 'daytime counterpart' of The Starry Night: the same field, the same trees, the same wind, at noon instead of dawn. The two great versions hung together at the Met's Van Gogh's Cypresses exhibition in 2023, for the first time since both were on sale in Paris in 1901.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-olivetrees",
+      "ring": "making",
+      "title": "The Olive Trees — the daylight complement",
+      "text": "The starry sky has a twin, and van Gogh announced them in one breath. Writing to Theo on about 18 June 1889, he reports: 'At last I have a landscape with olive trees, and also a new study of a starry sky.' The olive canvas — gnarled trees under a great white cloud, the Alpilles standing behind — is near enough the night piece's size, painted in the same weeks from the same countryside, and he judged them together ever after: that September he grouped 'the olive trees with the white cloud and the mountains behind, as well as the rise of the moon and the night effect' as twin exaggerations, their outlines 'accentuated as in some old woodcuts.' Where the night canvas invents, the day canvas observes — but the drawing is the same deliberate, contoured hand. The two hang together still: MoMA's Olive Trees (72.6 × 91.4 cm) shares the museum's fifth-floor gallery 501 with The Starry Night, day beside night, as their maker paired them in a single sentence.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, the pigment-mapping study (2008)",
+        "The Van Gogh Letters",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "m-conservation",
+      "ring": "making",
+      "title": "Under the instruments — the MoMA technical record",
+      "text": "The most examined night in art has a laboratory file as well as a legend. In the 2000s the unframed canvas was studied in MoMA's conservation studio by scientists from the Rochester Institute of Technology working with the museum's conservator James Coddington: multispectral imaging and spectrophotometry, decomposed by Kubelka-Munk pigment mapping into a chart of what is actually on the canvas (Zhao, Berns, Taplin and Coddington, 2008). The maps draw a line through the sky: the deep blue around the stars is predominantly ultramarine, while the swirling sky and the ring around the moon are predominantly cobalt blue; the pale green strokes haloing the moon are emerald green — and the cypress's dark green, the study showed, is not. The stars and moon burn in Indian yellow and zinc yellow. The team went one step further and simulated the painting as it looked before its lead white darkened and yellowed — the 1889 night, digitally un-aged. The record matters because it is checkable: every claim in it is a measurement, and it confirms from the object itself what the letters only say.",
+      "status": "settled",
+      "sources": [
+        "Zhao, Berns, Taplin and Coddington, “An Investigation of Multispectral Imaging for the Mapping of Pigments in Paintings”, Proc. SPIE 6810 (2008)"
+      ]
+    },
+    {
+      "id": "m-size",
+      "ring": "making",
+      "title": "A canvas of thirty",
+      "text": "The Starry Night is painted on a standard French canvas size — the toile de 30, 73 by 92 centimetres — the ready-primed format Paris colourmen sold and Theo shipped south. It is the size van Gogh reserved for his set pieces: the Rhône night of September 1888 is a canvas of thirty too. The fact matters to the picture’s feel: the most intimate of subjects, a view from a bedroom window, is given the dimensions of a public statement. He was not sketching. Whatever he doubted about the result, the canvas itself declares the ambition.",
+      "status": "settled",
+      "sources": [
+        "The standard French canvas formats, as used in his correspondence and orders",
+        "MoMA’s record for this canvas; the Musée d’Orsay’s for the Rhône canvas"
+      ]
+    },
+    {
+      "id": "l-night-alive",
+      "ring": "letters",
+      "title": "'The night is more alive'",
+      "text": "'I often think that the night is more alive and more richly coloured than the day,' he wrote to Theo from Arles in September 1888. It is the thesis of all three night paintings, stated before any of them existed. When the asylum canvas came, nine months later, it was this sentence with a view attached.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-religion",
+      "ring": "letters",
+      "title": "'A terrible need of religion'",
+      "text": "To Theo, late September 1888: he has 'a terrible need of — dare I say the word — religion,' and so goes out at night to paint the stars. The letters let us watch the painting being conceived as an act of devotion by a man who had left the church. Read beside the canvas, the swirls stop looking like weather and start looking like prayer.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-dream",
+      "ring": "letters",
+      "title": "'The sight of the stars makes me dream'",
+      "text": "In July 1888 he wrote to Theo that the sight of the stars made him dream, and asked why the shining dots of the sky should not be as accessible as the black dots on a map of France. A year before the asylum, the night sky was already his elsewhere — the place his mind went when this one failed. The painting is a map of that country.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-bernard",
+      "ring": "letters",
+      "title": "To Bernard — the wish, April 1888",
+      "text": "Writing to the young painter Émile Bernard in April 1888, van Gogh said a starry sky was something he really wanted to try to paint. Bernard — the friend he theorised with most freely — got the ambition before the fact. Their exchange matters: the night pictures were argued into existence between two painters before either had seen one.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-morning-star",
+      "ring": "letters",
+      "title": "'The morning star, which looked very big'",
+      "text": "The painting’s birth certificate is a letter with a number: letter 777, to Theo, written between about 31 May and about 6 June 1889 — the dating of the 2009 Van Gogh Museum edition, which supersedes the mid-June date older books often give it. “This morning I saw the countryside from my window a long time before sunrise with nothing but the morning star, which looked very big.” The edition’s note names the morning star: Venus. Almost everything certain about this painting is certain because of sentences like this one; the letters are its frame and its archive.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-list",
+      "ring": "letters",
+      "title": "The 18 June list",
+      "text": "Letter 782, to Theo, on or about 18 June 1889, is where the canvas enters the record: “At last I have a landscape with olive trees, and also a new study of a starry sky.” The edition identifies the study as F612, this painting. In the same letter he fends off a reading in advance, insisting of the night piece that it is “not a return to the romantic or to religious ideas, no” — a sentence the readings ring must answer to. The letter is how the canvas gets its date: not a signature, not a receipt, but a line in a brother’s post.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-cypress-letter",
+      "ring": "letters",
+      "title": "'As beautiful as an Egyptian obelisk'",
+      "text": "Letter 783, to Theo, 25 June 1889 — a week after the starry sky was announced, the cypresses get their manifesto. “The cypresses still preoccupy me,” he writes. “I’d like to do something with them like the canvases of the sunflowers, because it astonishes me that no one has yet done them as I see them. It’s beautiful as regards lines and proportions, like an Egyptian obelisk. And the green has such a distinguished quality. It’s the dark patch in a sun-drenched landscape, but it’s one of the most interesting dark notes, the most difficult to hit off exactly that I can imagine.” The flame in the painting’s foreground is explained in the painter’s own hand — a monument and a problem of colour, not an emblem.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-doubt",
+      "ring": "letters",
+      "title": "The letters doubt it",
+      "text": "The correspondence is also where the painting gets its worst reviews — from its author. In the consignment letter of September 1889 (letter 805) he groups the night study with the olive trees and the moonrise: “these are exaggerations from the point of view of the arrangement, their lines are contorted like those of the ancient woodcuts” — and of the whole batch, only six canvases are “a little good”; the night study stands in “the rest” that “says nothing to me”. Through 1889 he returns to the fear that in the night pieces he had exaggerated, invented too much, let the imagination run off with the motif. He never withdrew the canvas; he simply never believed in it. Posterity’s favourite was the artist’s own question mark.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-theo-reply",
+      "ring": "letters",
+      "title": "Theo's answering voice",
+      "text": "Theo’s side of the correspondence survives too. The canvases reached Paris in two batches that autumn, and on 22 October 1889 Theo answered — warm about the man, candid about the work: “I clearly sense what preoccupies you in the new canvases like the village in the moonlight or the mountains, but I feel that the search for style takes away the real sentiment of things.” Vincent replied in early November (letter 816) conceding nothing essential: “the fact is that I feel greatly driven to seek style if you like, but I mean by that a more manly and more deliberate drawing. If that will make me more like Bernard or Gauguin, I can’t do anything about it.” The Starry Night reached Paris as one canvas among dozens in a trunk. Its elevation waited for readers Theo would not live to meet.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-last",
+      "ring": "letters",
+      "title": "The letter in his pocket",
+      "text": "When he died at Auvers, an unfinished letter to Theo was found on him — drafted days before, carrying the sentence: 'Well, my own work, I am risking my life for it, and my reason has half foundered in it.' The correspondence that began the night paintings ends in his coat pocket. Jo van Gogh-Bonger would publish the letters in 1914, and the world would read its way into the paintings through them.",
+      "status": "settled",
+      "sources": [
+        "The Van Gogh Letters — letter numbers are the Van Gogh Museum / Huygens ING edition (2009)",
+        "The SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "l-window",
+      "ring": "letters",
+      "title": "Letter 776 — the window, in his words",
+      "text": "A fortnight after his admission, on or about 23 May 1889, van Gogh described his window to Theo (letter 776): “Through the iron-barred window I can make out a square of wheat in an enclosure, a perspective in the manner of Van Goyen, above which in the morning I see the sun rise in its glory.” It is the first document of the view — the bars, the enclosure, the Alpilles’ line, the morning sky — written before any canvas of the series was begun. Everything the sky ring checks against astronomy begins in this sentence, and everything the painting invents is measured against it.",
+      "status": "settled",
+      "sources": [
+        "Letter 776, to Theo, on or about 23 May 1889"
+      ]
+    },
+    {
+      "id": "l-consignment",
+      "ring": "letters",
+      "title": "Letters 805–806 — “Night study”, and the postage",
+      "text": "On or about 20 September 1889 van Gogh sent Theo the list of the canvases he was shipping to Paris (letter 805). The Starry Night appears in it under a two-word label — “Night study” — and in the same letter he grades the batch: “All in all the only things I consider a little good in it are the Wheatfield, the Mountain, the Orchard, the Olive trees with the blue hills and the Portrait and the Entrance to the quarry, and the rest says nothing to me.” The night study is in “the rest”. Eight days later (letter 806, 28 September) he explains a shortage: three studies — Poppies, Moonrise, and the “Night effect” — had been pulled from the roll because removing them made the parcel 3.50 francs cheaper to send; they followed the same day in a second batch. The most famous painting in the world reached Paris as a postage saving, in the second consignment, under its third name in four months.",
+      "status": "settled",
+      "sources": [
+        "Letter 805, to Theo, on or about 20 September 1889",
+        "Letter 806, to Theo, 28 September 1889"
+      ]
+    },
+    {
+      "id": "l-failure",
+      "ring": "letters",
+      "title": "“Stars too big” — the Bernard letter, 822",
+      "text": "CONTESTED as to its target; the words are his. On or about 26 November 1889 van Gogh wrote to Émile Bernard (letter 822) a long lecture against painting biblical scenes out of one’s head — Bernard’s canvases are “a setback”, un échec — and then turned the same word on himself. Recalling how Gauguin at Arles had led him into painting from imagination: “When Gauguin was in Arles, I once or twice allowed myself to be led astray into abstraction, as you know. But that was a delusion, dear friend, and one soon comes up against a brick wall. And yet, once again I allowed myself to be led astray into reaching for stars that are too big — another failure — and I have had my fill of that.” He names no painting. That the sentence aims at The Starry Night is an interpretation — championed by the biographers Naifeh and Smith, accepted by most curators, on the ground that no other late canvas swells its stars into haloed wheels while the Rhône night’s are small and calm. It remains an interpretation, and this brain files it as one: the words are van Gogh’s; the target is scholarship’s.",
+      "status": "contested",
+      "sources": [
+        "Letter 822, to Émile Bernard, on or about 26 November 1889",
+        "Naifeh and Smith, Van Gogh: The Life (2011), for the identification"
+      ]
+    },
+    {
+      "id": "a-theo",
+      "ring": "afterlife",
+      "title": "Theo follows him in six months",
+      "text": "Theo van Gogh, broken in health and mind, died in Utrecht on 25 January 1891 — six months, almost to the day, after Vincent. He was 33. The brothers are buried side by side at Auvers, under ivy from Dr Gachet's garden: the painter and the man who paid for the paint, together the whole firm of van Gogh.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-jo",
+      "ring": "afterlife",
+      "title": "Jo — the steward",
+      "text": "The inheritance fell to Theo's widow, Johanna van Gogh-Bonger, 28 years old, with a baby son and hundreds of unsold canvases the world valued at nothing. She made it her life's work: exhibiting, lending, selling sparingly and strategically, and editing the letters for publication. The fame of The Starry Night is, in large part, the fame Jo built — the greatest act of stewardship in modern art.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-journey-owners",
+      "ring": "afterlife",
+      "title": "The canvas's own journey",
+      "text": "The canvas’s own journey, as MoMA’s Provenance Research Project documents it. Theo’s, in Paris, from September 1889. On Theo’s death it passed to Jo in Amsterdam (January 1891), held in trust for her son Vincent Willem. She sold it to the poet-critic Julien Leclercq in December 1900; Leclercq passed it by exchange to Émile Schuffenecker in February 1901; Jo bought it back by July 1905; in 1906 it went through the Oldenzeel Gallery in Rotterdam to Georgette P. van Stolk, who kept it thirty-two years; in 1938 the dealer Paul Rosenberg bought it; and in 1941 MoMA acquired it from his gallery by exchange. Each owner was a believer before the world was.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941"
+      ]
+    },
+    {
+      "id": "a-1935",
+      "ring": "afterlife",
+      "title": "The 1935 retrospective",
+      "text": "MoMA's great van Gogh retrospective of 1935–36 — the museum's landmark early show, which then toured America — put the Saint-Rémy canvases before a mass public for the first time. The crowds came, and kept coming. The 1930s are when van Gogh stops being a painters' painter and becomes a popular saint of art.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-moma",
+      "ring": "afterlife",
+      "title": "MoMA, 1941 — the bequest",
+      "text": "In 1941 the Museum of Modern Art acquired The Starry Night from the Paul Rosenberg Gallery — Rosenberg himself a refugee who had fled occupied Paris for New York in 1940. The credit line records the mechanism: “Acquired through the Lillie P. Bliss Bequest (by exchange).” Bliss, one of the museum’s founders, had left her collection with the then-novel provision that works could be sold or exchanged to strengthen the whole; by the museum director Glenn Lowry’s account, the price of the night sky was three Bliss pictures — Cézanne’s Portrait of Victor Chocquet, a Cézanne still life, and Toulouse-Lautrec’s portrait of May Belfort. The canvas has been the museum’s cornerstone ever since — the picture visitors cross oceans to stand in front of, hung today in gallery 501 of the fifth-floor galleries. A canvas painted in a locked room became the centrepiece of the museum of the modern.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s collection record and Provenance Research Project for 472.1941",
+        "Glenn Lowry’s account of the 1941 exchange, as reported (2025)"
+      ]
+    },
+    {
+      "id": "a-song",
+      "ring": "afterlife",
+      "title": "'Vincent' — Don McLean, 1971",
+      "text": "'Starry, starry night' — Don McLean wrote his ballad 'Vincent' in 1971 after reading a biography of the painter, and the song carried the canvas far beyond the museum: into radios, classrooms and the shared memory of people who have never seen the original. For millions, the painting is heard before it is seen.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-doctorwho",
+      "ring": "afterlife",
+      "title": "'Vincent and the Doctor', 2010",
+      "text": "The 2010 Doctor Who episode brought van Gogh — played by Tony Curran — forward in time to hear his work praised in a museum, and sent a generation to tears; its final scene is set before The Starry Night, its sky briefly alive. It is the painting's most beloved screen appearance, and the measure of its place in the culture: the canvas is now where fiction goes to talk about being unseen.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-loving",
+      "ring": "afterlife",
+      "title": "Loving Vincent, 2017",
+      "text": "The first fully oil-painted feature film, Loving Vincent (2017) was made from some 65,000 painted frames by over a hundred artists, animating his canvases — the starry sky among them — into a moving investigation of his death. The painting style he invented to seize a moment became, 128 years later, a medium for cinema.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-immersive",
+      "ring": "afterlife",
+      "title": "The immersive rooms",
+      "text": "In the immersive van Gogh exhibitions that have toured the world since the late 2010s, The Starry Night is projected at the scale of walls and floors — visitors stand inside the swirls. It is a strange fate for a picture whose maker wanted it looked at: the most reproduced night in art is now also a room you can walk into.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-stays-home",
+      "ring": "afterlife",
+      "title": "It stays home",
+      "text": "The canvas itself almost never travels now; it is too important, and too asked-for, to leave MoMA. What travels is its image — on posters, umbrellas, phone cases, textbook covers, beyond counting. The original hangs still in New York, behind glass, while its double circles the earth: a night painted from a barred window, seen by more eyes than any night before it.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-aurier",
+      "ring": "afterlife",
+      "title": "Aurier — the first critic",
+      "text": "The first serious word the world said about van Gogh was said while he was still in the asylum, by a 24-year-old Symbolist poet. In January 1890 the new journal Mercure de France opened its series 'Les Isolés' with Albert Aurier's essay on Vincent van Gogh — the first article ever devoted to him. Émile Bernard had shown Aurier Vincent's letters, and the essay reads the man through them: a violent, tender genius whose art, Aurier wrote, was 'too simple and at the same time too subtle for the contemporary bourgeois mind.' His phrase for the cypresses — 'nightmarish, flame-like black silhouettes' — is the first description of this painting's foreground in print. Vincent answered from Saint-Rémy on 9 or 10 February 1890, in the only letter he ever wrote to a critic: 'I rediscover my canvases in your article, but better than they really are — richer, more significant.' He deflected the praise to Monticelli, promised a study of cypresses in thanks, and went back to work. Aurier died in 1892, aged 27; the fame he had announced arrived without either of them.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-1901",
+      "ring": "afterlife",
+      "title": "1901 — Paris sees him at last",
+      "text": "Eleven years after Auvers, Paris held the reckoning. On 15 March 1901 the Galerie Bernheim-Jeune opened the first van Gogh retrospective — 71 paintings, the fruit of the decade in which Jo had guarded, lent and placed the work — and the young painters of the next movement walked in as unknowns and came out as converts. Maurice de Vlaminck, 24 and not yet a Fauve, is reported to have said that that day he had loved van Gogh more than his own father. This canvas was in the hands of the show's own circle that winter: Jo had sold it in December 1900 to Julien Leclercq, the poet-critic who catalogued the exhibition, and weeks before the opening Leclercq passed it by exchange to Émile Schuffenecker, Gauguin's old friend, himself a lender to the show. The retrospective did not make The Starry Night famous overnight — that took the century — but it is the moment the afterlife stops being one widow's campaign and becomes art history.",
+      "status": "settled",
+      "sources": [
+        "MoMA’s Provenance Research Project record for 472.1941",
+        "The SBF 1.0 parent book",
+        "The records named in the points"
+      ]
+    },
+    {
+      "id": "a-1905",
+      "ring": "afterlife",
+      "title": "Amsterdam, 1905 — the widow’s exhibition",
+      "text": "In the summer of 1905 the Stedelijk Museum in Amsterdam mounted the largest van Gogh exhibition yet attempted — hundreds of paintings and drawings, drawn from Jo’s holdings and from the collectors her decade of placing had made. Fourteen years after Auvers, the oeuvre stood assembled in one building for the first time, and the young art of the new century came to look at it. The Starry Night itself was by then in Rotterdam, beginning its thirty-two years with Georgette P. van Stolk — but the exhibition is the moment the afterlife’s centre of gravity shifts from one widow’s rooms to the museums of Europe. Jo lived to see the reputation made: she died in 1925, the letters published, the prices rising, the work placed where it could not be lost.",
+      "status": "settled",
+      "sources": [
+        "The Stedelijk Museum exhibition record (1905)",
+        "The standard Jo van Gogh-Bonger literature"
+      ]
+    },
+    {
+      "id": "a-letters-book",
+      "ring": "afterlife",
+      "title": "1914 — Jo publishes the letters",
+      "text": "Jo’s second act of stewardship was editorial. In 1914 she published Brieven aan zijn broeder — “Letters to His Brother” — the correspondence with Theo in three volumes, with her own memoir of Vincent as its introduction. The world that had ignored the paintings now read its way into them: the morning star, the obelisk cypress, the doubts and the verdicts are public knowledge because the widow of the man they were written to decided they belonged to everyone. Every quotation on this brain’s letters ring descends from her edition; the modern scholarly edition (Van Gogh Museum and Huygens ING, 2009) that numbers the letters is its heir.",
+      "status": "settled",
+      "sources": [
+        "Brieven aan zijn broeder (Amsterdam, 1914), edited by Johanna van Gogh-Bonger",
+        "The Van Gogh Letters, Van Gogh Museum / Huygens ING edition (2009)"
+      ]
+    },
+    {
+      "id": "rdg-revelation",
+      "ring": "readings",
+      "title": "READING — Schapiro’s apocalypse",
+      "text": "READING. Meyer Schapiro, in his 1950 monograph, read the canvas as a visionary picture created under “the pressure of feeling”, its hidden content the Book of Revelation: the woman clothed with the sun, with the moon under her feet and a crown of stars, whose newborn child is threatened by the dragon — and in the companion Olive Trees, painted the same month, he professed to see a mother and child hidden in the clouds. It is the most influential of the religious readings, and it is a reading: no letter names Revelation, and the painter’s own sentence about the night pictures — “not a return to the romantic or to religious ideas” — stands in the record against it. Filed contested, as every point in this ring is.",
+      "status": "contested",
+      "sources": [
+        "Schapiro, Vincent van Gogh (New York, 1950)"
+      ]
+    },
+    {
+      "id": "rdg-joseph",
+      "ring": "readings",
+      "title": "READING — Loevgren’s eleven stars",
+      "text": "READING. Sven Loevgren (1971) built the symbolist case at full strength: the picture “visualized in purely symbolic terms”, an “infinitely expressive picture” of the artist’s absorption into the cosmos — its eleven orbs the sun, the moon and eleven stars of Joseph’s dream in Genesis 37, bowing down before him, a text the pastor’s son knew by heart; its cypress the Mediterranean tree of death. The count is real — ten stars and a crescent moon; the dream is real; the connection is asserted, not documented. Van Gogh never mentions Joseph in the letters that survive. Filed contested.",
+      "status": "contested",
+      "sources": [
+        "Loevgren, The Genesis of Modernism (1971)"
+      ]
+    },
+    {
+      "id": "rdg-religious",
+      "ring": "readings",
+      "title": "READING — a religious subject in disguise",
+      "text": "READING. Lauren Soth (1986) argued that the canvas is “a traditional religious subject in disguise” and a “sublimated image of [Van Gogh’s] deepest religious feelings” — its Prussian blue and citron yellow borrowed from Delacroix’s paintings of Christ, its crescent moon a sign not of astronomy but of “consolation”. Soth aimed the argument at Schapiro and Loevgren as much as at the sceptics, disputing their moon while keeping their sacred. Against the whole family of religious readings stands the painter’s own demurrer, written of this picture in June 1889: “It’s not a return to the romantic or to religious ideas, no.” Readers have gone on finding the sacred in the sky for a century anyway — which may say as much about readers as about the canvas. Filed contested.",
+      "status": "contested",
+      "sources": [
+        "Soth, “Van Gogh’s Agony”, Art Bulletin 68 (1986)"
+      ]
+    },
+    {
+      "id": "rdg-cypress",
+      "ring": "readings",
+      "title": "READING — the cypress: death tree or dark note?",
+      "text": "READING. The Mediterranean reads the cypress as mourning’s tree, and Loevgren filed this one so. Schapiro called it “a vague symbol of a human striving”; Boime, the “symbolic counterpart of Van Gogh’s own striving for the Infinite through non-orthodox channels”; Jirat-Wasiutyński, a “rustic and natural obelisk” linking the heavens and the earth. The painter’s own words pull both ways: in April 1888 he wrote to Bernard of “funereal cypresses”; in June 1889, to Theo, of the obelisk, the distinguished green, “the most interesting dark note” — the language of a formal problem, not a symbol. Whether he planted a meaning or solved a difficulty of line and colour is argued still. Filed contested.",
+      "status": "contested",
+      "sources": [
+        "Loevgren (1971); Schapiro (1950); Boime (1984); Jirat-Wasiutyński, Art Bulletin 75 (1993)",
+        "His letters of April 1888 and 25 June 1889 (letter 783)"
+      ]
+    },
+    {
+      "id": "rdg-agitation",
+      "ring": "readings",
+      "title": "READING — the agitation reading, and its limit",
+      "text": "READING. A durable tradition reads the sky as the inside of a crisis: Schapiro’s “pressure of feeling”, Loevgren’s “hallucinatory character”, Naifeh and Smith’s painter in a “state of heightened reality”, his defences breached as the July breakdown gathered. The record sets the limit plainly. The canvas was painted in a lucid interval, weeks before the July attack, by a man the asylum’s own reports describe as calm and absorbed when working; it was composed indoors from studies, drawn after in reed pen, appraised coolly by its maker for the rest of the year, and argued about as a question of method — observation against invention — in letter after letter. That the painting feels like weather inside a mind is its effect. That illness painted it is a claim the documents do not carry. Filed contested: the feeling honoured, the mechanism refused.",
+      "status": "contested",
+      "sources": [
+        "Schapiro (1950); Loevgren (1971); Naifeh and Smith (2011)",
+        "Dr Peyron’s reports, as carried in this brain"
+      ]
+    },
+    {
+      "id": "rdg-why",
+      "ring": "readings",
+      "title": "READINGS — why this one?",
+      "text": "READINGS. The fame has candidate explanations, each partial. The image itself: a sky anyone can recognise across a room, and a child can draw from memory. The story: the asylum window, the ear, the early death, the brother, the widow — told at first hand in letters the world can read. The carriers: Jo’s campaign, the 1901 retrospective, the 1935 crowds, MoMA’s centrality since 1941, McLean’s song in 1971, the immersive rooms of the 2020s. And the feedback of fame itself, each reproduction recruiting the next. None of these explains why this canvas, and not the Rhône night or the Cypresses, carries the whole oeuvre’s weight — the mechanisms are all visible, and their sum is not an answer. Filed contested; the open form of the question closes this brain.",
+      "status": "contested",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "opn-date",
+      "ring": "open",
+      "title": "OPEN — June, or 22 July?",
+      "text": "OPEN. The letters give the canvas to mid-June 1889: letter 782, written on or about 18 June, already reports “a new study of a starry sky”. The reconstruction of October 2026 answers that the painted sky — crescent, Venus, Hyades together in one frame — only assembled itself at dawn on about 22 July. Both cannot be the morning the sky was seen; both can be true of a painting composed from many mornings and finished from memory in a studio. Whether the canvas keeps one dawn or a whole summer of them is a question the documents, so far, decline to close. The reference record itself has begun to wobble: the painting’s encyclopedia entry now leads with the July date.",
+      "status": "open",
+      "sources": [
+        "Letter 782 (c. 18 June 1889)",
+        "Kim and colleagues, Scientific Reports (2026), and the published objections"
+      ]
+    },
+    {
+      "id": "opn-view",
+      "ring": "open",
+      "title": "OPEN — how much of the view was seen?",
+      "text": "OPEN. The hills fit the window; the village does not exist in that direction; the cypress divides the scholars. Pickvance held that no cypress stood in the eastward sightline and counted the tree among the picture’s inventions, an “arbitrary collage of separate motifs”; Boime and Jirat-Wasiutyński held that cypresses stood near the enclosure wall, and Naifeh and Smith add that van Gogh “telescoped” the view in this series, pulling distant forms close. The window is fixed, the letters are fixed, the grounds of Saint-Paul can still be walked — and the recipe of seen to invented is argued there still, canvas in hand.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "opn-moon",
+      "ring": "open",
+      "title": "OPEN — why a crescent?",
+      "text": "OPEN. The sky of the letter mornings held a waning gibbous moon; the canvas hangs a fat golden crescent. Boime’s answer — that van Gogh painted the gibbous moon first and reverted to the heraldic crescent, the aureole its ghost — is an inference from the paint, not a document. A remembered crescent from another night; a design’s need for a counterweight to Venus; a symbolist’s consolation (Soth): the candidates stand in a row, none proven. The one light in the picture that fails the sky is the one nobody can explain.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "opn-spiral",
+      "ring": "open",
+      "title": "OPEN — what is the spiral?",
+      "text": "OPEN. A spiral galaxy, on the Boime–Whitney reading, by way of Lord Rosse’s 1845 drawing of the Whirlpool and Flammarion’s bestsellers. A comet, Boime’s alternative. The mistral made visible — Whitney’s other answer. Stylised cloud. Or pure invention: “abstraction”, as its maker feared when he taxed himself with stars too big. The turbulence measurements of 2006 and 2024 describe the statistics of its strokes, not its subject, and the 2025 answer disputes even what the statistics mean. The painting’s most famous form is the one its documentation touches least.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "opn-eleven",
+      "ring": "open",
+      "title": "OPEN — eleven orbs: pattern or accident?",
+      "text": "OPEN. Ten stars and a crescent moon: the count that invites Genesis 37 is exact, and the pastor’s son knew the text by heart. But the count is also what a composition of this size — a moon in the corner, Venus by the cypress, a field of stars between — happens to add up to. No letter mentions Joseph, or eleven, or a dream of sheaves and stars. The number sits in the canvas like a signature nobody signed.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "opn-failure",
+      "ring": "open",
+      "title": "OPEN — did “stars too big” mean this canvas?",
+      "text": "OPEN. The Bernard letter of November 1889 names no painting. The identification rests on fit: no other late canvas swells its stars into haloed wheels, and the Rhône night’s stars, painted under Gauguin’s eye the previous autumn, are small and calm. Most curators accept the aim; the record cannot prove it. And the stakes are not small: if the aim is wrong, then the most famous verdict ever passed on this painting — its maker’s “another failure” — was never passed on it at all.",
+      "status": "open",
+      "sources": [
+        "Letter 822, to Émile Bernard (c. 26 November 1889)",
+        "Naifeh and Smith (2011)"
+      ]
+    },
+    {
+      "id": "opn-why",
+      "ring": "open",
+      "title": "OPEN — why this one became the Van Gogh",
+      "text": "OPEN. Of the twenty-one views from one window, one is the world’s picture; of some nine hundred canvases, one is the name. The readings ring lists the mechanisms — image, story, steward, museum, song, reproduction — and none of them, nor all of them added together, quite amounts to a reason. The question is left where this brain leaves its subject: open, in the dark, with the lights on.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "p-canvas",
+      "why": "The whole story hangs on one object: a canvas 73.7 by 92.1 centimetres, painted in June 1889."
+    },
+    {
+      "from": "core",
+      "to": "p-village",
+      "why": "The invented village is the painting's central fact — the famous view is partly a place that never existed."
+    },
+    {
+      "from": "core",
+      "to": "p-spiral",
+      "why": "The spiral is the signature — the invention by which the whole world knows the picture."
+    },
+    {
+      "from": "core",
+      "to": "v-ear",
+      "why": "The ear crisis is the road that leads to the asylum, and so to the window."
+    },
+    {
+      "from": "core",
+      "to": "s-window",
+      "why": "Everything begins at one barred, east-facing window."
+    },
+    {
+      "from": "core",
+      "to": "k-venus",
+      "why": "Venus is the painting's firmest fact — the one light that can be checked against the real sky."
+    },
+    {
+      "from": "core",
+      "to": "m-failure",
+      "why": "The maker's verdict against his own canvas is the story's great irony."
+    },
+    {
+      "from": "core",
+      "to": "l-morning-star",
+      "why": "The morning-star letter is the painting's birth certificate, in his own words."
+    },
+    {
+      "from": "core",
+      "to": "a-jo",
+      "why": "Without Jo's stewardship there is no fame to explain."
+    },
+    {
+      "from": "core",
+      "to": "a-moma",
+      "why": "MoMA 1941 is where the asylum canvas becomes the world's picture."
+    },
+    {
+      "from": "p-canvas",
+      "to": "p-cypress",
+      "why": "The cypress is the canvas's largest single form — the object and its anchor."
+    },
+    {
+      "from": "p-cypress",
+      "to": "p-spiral",
+      "why": "Cypress and spiral share one rhythm: the flame below answers the wave above."
+    },
+    {
+      "from": "p-spiral",
+      "to": "p-eleven",
+      "why": "The spiral rolls through a field of eleven haloed orbs."
+    },
+    {
+      "from": "p-eleven",
+      "to": "p-moon-p",
+      "why": "Of the eleven orbs, the crescent moon is the largest and the least accurate."
+    },
+    {
+      "from": "p-moon-p",
+      "to": "p-windows",
+      "why": "The moon's gold is answered below by the windows' gold — heaven rhyming with earth."
+    },
+    {
+      "from": "p-windows",
+      "to": "p-village",
+      "why": "The lit windows are what make the invented village feel inhabited."
+    },
+    {
+      "from": "p-village",
+      "to": "p-spire",
+      "why": "The village's Dutch spire is the proof it came from memory, not from the window."
+    },
+    {
+      "from": "p-spire",
+      "to": "p-hills",
+      "why": "Spire and hills are the painting's two memories: Holland in front, Provence behind."
+    },
+    {
+      "from": "p-hills",
+      "to": "p-two-halves",
+      "why": "The calm hills set the stillness the sky's turmoil is measured against."
+    },
+    {
+      "from": "p-canvas",
+      "to": "p-two-halves",
+      "why": "The tension of the two halves is the canvas's whole design."
+    },
+    {
+      "from": "p-spiral",
+      "to": "p-windows",
+      "why": "The spiral's motion stops at the village edge — below it, only the windows stir."
+    },
+    {
+      "from": "p-village",
+      "to": "p-hills",
+      "why": "The invented village is tucked under the one real element, the Alpilles ridge."
+    },
+    {
+      "from": "v-age",
+      "to": "v-arles",
+      "why": "The 36-year-old of 1889 was made by the Arles year that preceded him."
+    },
+    {
+      "from": "v-arles",
+      "to": "v-ear",
+      "why": "The furnace year ends in the December catastrophe."
+    },
+    {
+      "from": "v-ear",
+      "to": "v-attacks",
+      "why": "The ear crisis was the first and worst of the attacks that then recurred."
+    },
+    {
+      "from": "v-attacks",
+      "to": "v-chose",
+      "why": "It was the attacks — and the neighbours' fear of them — that made him choose the asylum."
+    },
+    {
+      "from": "v-chose",
+      "to": "v-work-rate",
+      "why": "The asylum he chose gave him the conditions for his most prolific year."
+    },
+    {
+      "from": "v-work-rate",
+      "to": "v-body",
+      "why": "The flood of work ran on coffee, absinthe and skipped meals."
+    },
+    {
+      "from": "v-body",
+      "to": "v-death-soon",
+      "why": "The failed body is part of why the story ends at Auvers in 1890."
+    },
+    {
+      "from": "v-pastors-son",
+      "to": "v-need",
+      "why": "The pastor's son, unchurched, is the man who needed religion and painted stars."
+    },
+    {
+      "from": "v-need",
+      "to": "v-work-rate",
+      "why": "The need that sent him out at night in Arles kept him working through Saint-Rémy."
+    },
+    {
+      "from": "v-age",
+      "to": "v-death-soon",
+      "why": "Thirty-six in the painting June; dead at thirty-seven — the dates frame everything."
+    },
+    {
+      "from": "v-attacks",
+      "to": "v-body",
+      "why": "Every theory of the attacks runs through the ruined body — drink, hunger, poison."
+    },
+    {
+      "from": "s-asylum",
+      "to": "s-arrival",
+      "why": "The place and the arrival: Saint-Paul, 8 May 1889."
+    },
+    {
+      "from": "s-arrival",
+      "to": "s-two-rooms",
+      "why": "Admission brought the two rooms that made the year's work possible."
+    },
+    {
+      "from": "s-two-rooms",
+      "to": "s-window",
+      "why": "The bedroom of the two rooms held the east-facing window."
+    },
+    {
+      "from": "s-window",
+      "to": "s-bars",
+      "why": "The window he describes is the window with bars — the bars are part of the view."
+    },
+    {
+      "from": "s-bars",
+      "to": "s-view-debate",
+      "why": "Because the painted view removes the bars and adds a village, scholars debate what the window really showed."
+    },
+    {
+      "from": "s-view-debate",
+      "to": "s-garden",
+      "why": "Whatever the window showed, the garden below it is documented in paint from his first week."
+    },
+    {
+      "from": "s-garden",
+      "to": "s-rules",
+      "why": "The garden was his permitted world under the asylum's rules."
+    },
+    {
+      "from": "s-rules",
+      "to": "s-crisis-inside",
+      "why": "The regime steadied him but could not prevent the July crisis."
+    },
+    {
+      "from": "s-crisis-inside",
+      "to": "s-leaving",
+      "why": "The crises he survived inside are what he had to be free of to leave."
+    },
+    {
+      "from": "s-window",
+      "to": "s-view-debate",
+      "why": "The window is the fixed point every reconstruction of the view starts from."
+    },
+    {
+      "from": "s-asylum",
+      "to": "s-rules",
+      "why": "Saint-Paul's regime — baths, walks, limits — is the asylum as he lived it daily."
+    },
+    {
+      "from": "k-venus",
+      "to": "k-morning-letter",
+      "why": "The letter is the eyewitness record of the Venus observation."
+    },
+    {
+      "from": "k-morning-letter",
+      "to": "k-date",
+      "why": "The dawn he describes helps date the canvas to mid-June."
+    },
+    {
+      "from": "k-date",
+      "to": "k-moon",
+      "why": "Dating the sky is what exposes the moon: on those nights it was no crescent."
+    },
+    {
+      "from": "k-moon",
+      "to": "k-aries",
+      "why": "The moon fails the check that the Aries stars partly pass — the sky is half chart, half invention."
+    },
+    {
+      "from": "k-aries",
+      "to": "k-venus",
+      "why": "Venus and the Aries stars are Boime's twin anchors for the real sky in the picture."
+    },
+    {
+      "from": "k-mistral",
+      "to": "k-galaxy",
+      "why": "Wind and galaxy are the two great rival readings of the same swirls."
+    },
+    {
+      "from": "k-galaxy",
+      "to": "k-milkyway",
+      "why": "The galaxy reading must first clear away the lazy one — that the band is the Milky Way."
+    },
+    {
+      "from": "k-milkyway",
+      "to": "k-mistral",
+      "why": "If the band is not the galaxy, it is air: the mistral reading takes the field."
+    },
+    {
+      "from": "k-turbulence",
+      "to": "k-turbulence-2024",
+      "why": "The 2024 study extends the 2006 result with the physics of the strokes themselves."
+    },
+    {
+      "from": "k-turbulence",
+      "to": "k-mistral",
+      "why": "The turbulence studies give the mistral reading a mathematical spine: the swirls behave like real moving air."
+    },
+    {
+      "from": "k-venus",
+      "to": "k-moon",
+      "why": "The two brightest lights split the verdict — Venus checks out, the moon does not."
+    },
+    {
+      "from": "m-studio",
+      "to": "m-impasto",
+      "why": "The studio method is written on the surface: memory laid down in sculptural paint."
+    },
+    {
+      "from": "m-impasto",
+      "to": "m-ultramarine",
+      "why": "The impasto carries the blues — the night is built up, stroke on stroke."
+    },
+    {
+      "from": "m-ultramarine",
+      "to": "m-chrome",
+      "why": "Blue night and chrome-yellow lights are the canvas's two pigment poles."
+    },
+    {
+      "from": "m-chrome",
+      "to": "m-complement",
+      "why": "The chrome stars burn as they do because of the complementary law that sets them against the blue."
+    },
+    {
+      "from": "m-complement",
+      "to": "m-copies",
+      "why": "The complementary doctrine came to him through Delacroix — the master he was copying at Saint-Rémy."
+    },
+    {
+      "from": "m-copies",
+      "to": "m-studio",
+      "why": "The copies were studio work too — the asylum workroom held both his most borrowed and most original canvases."
+    },
+    {
+      "from": "m-rhone",
+      "to": "m-cafe",
+      "why": "Rhône and Café Terrace are the Arles pair — the night tried twice in one September."
+    },
+    {
+      "from": "m-cafe",
+      "to": "m-ultramarine",
+      "why": "The Café Terrace is where the no-black night — all colour — was first proved."
+    },
+    {
+      "from": "m-failure",
+      "to": "m-drawing",
+      "why": "He drew the canvas he doubted, carefully, in ink — doubt and care in the same gesture."
+    },
+    {
+      "from": "m-drawing",
+      "to": "m-studio",
+      "why": "The drawing records a composition that was fixed in the studio, not improvised at a window."
+    },
+    {
+      "from": "m-impasto",
+      "to": "m-failure",
+      "why": "The exaggeration he feared is precisely the impasto's freedom — the strokes that outran the motif."
+    },
+    {
+      "from": "l-night-alive",
+      "to": "l-religion",
+      "why": "The two September 1888 sentences are one thought: the living night, and the need that sent him into it."
+    },
+    {
+      "from": "l-religion",
+      "to": "l-dream",
+      "why": "Religion, dream, stars — the letters of 1888 circle the same sky."
+    },
+    {
+      "from": "l-dream",
+      "to": "l-bernard",
+      "why": "What he confessed to Theo he argued with Bernard: the night was a shared project of the correspondence."
+    },
+    {
+      "from": "l-bernard",
+      "to": "l-morning-star",
+      "why": "The wish of April 1888 is answered by the observation of June 1889."
+    },
+    {
+      "from": "l-morning-star",
+      "to": "l-list",
+      "why": "The morning-star letter and the 18 June list together bracket the canvas's making."
+    },
+    {
+      "from": "l-list",
+      "to": "l-cypress-letter",
+      "why": "A week apart in the same June post: the starry sky finished, the cypresses begun."
+    },
+    {
+      "from": "l-cypress-letter",
+      "to": "l-doubt",
+      "why": "Confidence about the cypress, doubt about the stars — the letters hold both verdicts at once."
+    },
+    {
+      "from": "l-doubt",
+      "to": "l-theo-reply",
+      "why": "His doubts were written to the one reader whose answering voice steadied him."
+    },
+    {
+      "from": "l-theo-reply",
+      "to": "l-last",
+      "why": "Theo's replies end where the correspondence ends — with the unfinished letter in a dead man's pocket."
+    },
+    {
+      "from": "l-night-alive",
+      "to": "l-list",
+      "why": "The thesis of September 1888 becomes an item on a work-list in June 1889: the idea, filed as a study."
+    },
+    {
+      "from": "l-dream",
+      "to": "l-last",
+      "why": "The stars he dreamed of reaching frame the life; the last letter is where the dreaming stops."
+    },
+    {
+      "from": "a-theo",
+      "to": "a-jo",
+      "why": "Theo's death made Jo the steward — the whole afterlife passes through her hands."
+    },
+    {
+      "from": "a-jo",
+      "to": "a-journey-owners",
+      "why": "Jo set the canvas on its journey, selling it first to Leclercq in 1901."
+    },
+    {
+      "from": "a-journey-owners",
+      "to": "a-1935",
+      "why": "The owners kept it in believers' hands until the museums — and 1935 — came for it."
+    },
+    {
+      "from": "a-1935",
+      "to": "a-moma",
+      "why": "The retrospective built the public that MoMA's 1941 acquisition crowned."
+    },
+    {
+      "from": "a-moma",
+      "to": "a-stays-home",
+      "why": "MoMA's cornerstone no longer travels; the staying home began with the bequest."
+    },
+    {
+      "from": "a-song",
+      "to": "a-doctorwho",
+      "why": "Song and screen are the twin carriers of the painting into popular memory."
+    },
+    {
+      "from": "a-doctorwho",
+      "to": "a-loving",
+      "why": "Television's van Gogh and cinema's painted van Gogh belong to the same decade of devotion."
+    },
+    {
+      "from": "a-loving",
+      "to": "a-immersive",
+      "why": "The film that animated his canvases and the rooms that project them are one impulse: to get inside the paint."
+    },
+    {
+      "from": "a-immersive",
+      "to": "a-stays-home",
+      "why": "The image travels at building scale precisely because the original cannot."
+    },
+    {
+      "from": "a-jo",
+      "to": "a-1935",
+      "why": "Jo's decades of stewardship are the precondition of the 1935 triumph she did not live to see."
+    },
+    {
+      "from": "a-moma",
+      "to": "a-song",
+      "why": "The museum's picture is the one the song sings about — fame feeding fame."
+    },
+    {
+      "from": "p-cypress",
+      "to": "l-cypress-letter",
+      "why": "The obelisk letter is the cypress's own explanation, in the painter's hand."
+    },
+    {
+      "from": "p-cypress",
+      "to": "s-garden",
+      "why": "Cypresses stood in the asylum garden — the invention grew from trees he walked among."
+    },
+    {
+      "from": "p-village",
+      "to": "s-view-debate",
+      "why": "The village is the centre of the view debate: it is the element that cannot have been seen."
+    },
+    {
+      "from": "p-spire",
+      "to": "v-pastors-son",
+      "why": "The Dutch spire is the parsonage childhood surfacing in a French night."
+    },
+    {
+      "from": "p-moon-p",
+      "to": "k-moon",
+      "why": "The painted crescent meets the real moon — and they do not match."
+    },
+    {
+      "from": "p-eleven",
+      "to": "v-pastors-son",
+      "why": "Only the pastor's son would leave a possible Genesis pattern — eleven stars — hidden in a sky."
+    },
+    {
+      "from": "p-spiral",
+      "to": "k-galaxy",
+      "why": "The spiral is where the galaxy reading lives."
+    },
+    {
+      "from": "p-spiral",
+      "to": "k-mistral",
+      "why": "The spiral is also where the mistral reading lives — one form, two explanations."
+    },
+    {
+      "from": "p-windows",
+      "to": "l-night-alive",
+      "why": "The lit windows are the 'night more alive than day' at village scale."
+    },
+    {
+      "from": "s-window",
+      "to": "k-morning-letter",
+      "why": "The window is where the dawn of the letter was watched."
+    },
+    {
+      "from": "s-window",
+      "to": "l-morning-star",
+      "why": "His own sentence about the window's dawn is the painting's nearest document."
+    },
+    {
+      "from": "s-bars",
+      "to": "p-canvas",
+      "why": "The canvas is the barred view with the bars removed — freedom is its first edit."
+    },
+    {
+      "from": "s-asylum",
+      "to": "v-chose",
+      "why": "The asylum exists in this story because he chose it."
+    },
+    {
+      "from": "s-crisis-inside",
+      "to": "v-attacks",
+      "why": "The July crisis inside the asylum is one of the recurring attacks, in its worst form."
+    },
+    {
+      "from": "s-two-rooms",
+      "to": "m-studio",
+      "why": "The ground-floor room Peyron gave him is the studio where the canvas was made."
+    },
+    {
+      "from": "s-leaving",
+      "to": "v-death-soon",
+      "why": "He left Saint-Rémy in May 1890; Auvers and the end were ten weeks away."
+    },
+    {
+      "from": "v-arles",
+      "to": "m-rhone",
+      "why": "The Rhône canvas is the Arles year's night masterpiece — the asylum picture's sibling."
+    },
+    {
+      "from": "v-arles",
+      "to": "m-cafe",
+      "why": "The Café Terrace, too, is an Arles September canvas."
+    },
+    {
+      "from": "v-need",
+      "to": "l-religion",
+      "why": "The painter point and the letter point carry the same sentence — the need, and its record."
+    },
+    {
+      "from": "v-pastors-son",
+      "to": "l-dream",
+      "why": "The pastor's son is the dreamer of the July 1888 letter."
+    },
+    {
+      "from": "v-work-rate",
+      "to": "m-copies",
+      "why": "The copies after the masters are part of the Saint-Rémy flood of work."
+    },
+    {
+      "from": "k-venus",
+      "to": "l-morning-star",
+      "why": "The letter's 'very big' morning star is the astronomers' Venus — word and sky agree."
+    },
+    {
+      "from": "k-turbulence",
+      "to": "m-impasto",
+      "why": "What the physicists measured is the impasto: the statistics live in the strokes."
+    },
+    {
+      "from": "m-rhone",
+      "to": "l-night-alive",
+      "why": "The Rhône picture is the thesis — night richer than day — proved on water."
+    },
+    {
+      "from": "m-chrome",
+      "to": "a-stays-home",
+      "why": "The dimming chrome yellows are why the guarded original matters: the image fades, the object is kept."
+    },
+    {
+      "from": "m-failure",
+      "to": "l-doubt",
+      "why": "The failure verdict lives in the letters — that is where he recorded it."
+    },
+    {
+      "from": "m-drawing",
+      "to": "l-list",
+      "why": "The drawing travelled to Theo in the same traffic as the letters that date the canvas."
+    },
+    {
+      "from": "a-jo",
+      "to": "l-last",
+      "why": "Jo published the letters — the steward of the canvas was also the editor of the last letter."
+    },
+    {
+      "from": "a-doctorwho",
+      "to": "p-spiral",
+      "why": "The episode's famous moment is the painted sky — spiral and all — coming alive."
+    },
+    {
+      "from": "v-ear",
+      "to": "s-arrival",
+      "why": "The ear crisis of December is the direct road to the admission of May."
+    },
+    {
+      "from": "k-date",
+      "to": "l-list",
+      "why": "The dating of the sky rests on the 18 June letter's work-list."
+    },
+    {
+      "from": "s-peyron",
+      "to": "s-asylum",
+      "why": "He directed it for two decades; the asylum this brain describes is the house as Peyron ran it."
+    },
+    {
+      "from": "s-peyron",
+      "to": "s-arrival",
+      "why": "The admission's paper is his: the 24-hour certificate he signed the day after Vincent arrived."
+    },
+    {
+      "from": "s-peyron",
+      "to": "s-two-rooms",
+      "why": "The two rooms were his grant — the liberty he had promised Theo in writing before the admission."
+    },
+    {
+      "from": "s-peyron",
+      "to": "s-crisis-inside",
+      "why": "The July crisis is known from his reports: the paints and turpentine are Peyron's words before they are this brain's."
+    },
+    {
+      "from": "s-peyron",
+      "to": "v-attacks",
+      "why": "His word for the attacks was epilepsy — the label every later diagnosis in this ring argues with."
+    },
+    {
+      "from": "m-wheatfield",
+      "to": "p-cypress",
+      "why": "The flame tree by daylight: the same cypress, promoted from foreground invention to the whole subject."
+    },
+    {
+      "from": "m-wheatfield",
+      "to": "s-window",
+      "why": "The field it shows is the walled enclosure below his bedroom window — the barred view, walked out into."
+    },
+    {
+      "from": "m-wheatfield",
+      "to": "l-cypress-letter",
+      "why": "The obelisk letter of 25 June 1889 is this canvas's manifesto, written while it dried."
+    },
+    {
+      "from": "m-wheatfield",
+      "to": "k-mistral",
+      "why": "The wind is in it literally: painted outdoors in the mistral, with the field's husk and gravel still in the paint."
+    },
+    {
+      "from": "m-olivetrees",
+      "to": "p-hills",
+      "why": "The same Alpilles stand behind the grove — the ridge the night canvas simplified into a wave."
+    },
+    {
+      "from": "m-olivetrees",
+      "to": "l-list",
+      "why": "One sentence of the 18 June letter announces both: the olive landscape and the new study of a starry sky."
+    },
+    {
+      "from": "m-olivetrees",
+      "to": "m-wheatfield",
+      "why": "The other daylight sibling of the same weeks — the June canvases divide the field between them."
+    },
+    {
+      "from": "m-olivetrees",
+      "to": "a-moma",
+      "why": "Both halves of the pair are MoMA's now, hung in the same fifth-floor gallery."
+    },
+    {
+      "from": "m-conservation",
+      "to": "p-canvas",
+      "why": "The record belongs to this object: MoMA 472.1941, unframed on the conservation studio's easel."
+    },
+    {
+      "from": "m-conservation",
+      "to": "m-ultramarine",
+      "why": "The maps confirm the division of labour this point describes — ultramarine around the stars, cobalt in the swirls."
+    },
+    {
+      "from": "m-conservation",
+      "to": "m-chrome",
+      "why": "The yellows were measured too: Indian yellow and zinc yellow in the stars and moon — the lights, identified."
+    },
+    {
+      "from": "m-conservation",
+      "to": "m-impasto",
+      "why": "The imaging reads the surface this point celebrates: stroke by stroke, the terrain became data."
+    },
+    {
+      "from": "m-conservation",
+      "to": "a-moma",
+      "why": "The museum that acquired the canvas in 1941 also built its technical file — keeper of the picture and of its evidence."
+    },
+    {
+      "from": "a-aurier",
+      "to": "l-bernard",
+      "why": "Bernard was the conduit: he showed Aurier the letters, and the letters lit the essay."
+    },
+    {
+      "from": "a-aurier",
+      "to": "p-cypress",
+      "why": "His 'nightmarish, flame-like black silhouettes' — the first words ever printed about this foreground."
+    },
+    {
+      "from": "a-aurier",
+      "to": "v-death-soon",
+      "why": "He announced the fame in January; by July the painter was dead. Neither man lived to see it arrive."
+    },
+    {
+      "from": "a-aurier",
+      "to": "a-1901",
+      "why": "The first critic opened the road the first retrospective completed, eleven years on."
+    },
+    {
+      "from": "a-1901",
+      "to": "a-jo",
+      "why": "The loans were her decade's work made visible — the steward's campaign, hung on walls at last."
+    },
+    {
+      "from": "a-1901",
+      "to": "a-journey-owners",
+      "why": "That winter the canvas passed from Jo to Leclercq, the show's cataloguer, and on to Schuffenecker — the journey and the exhibition share a cast."
+    },
+    {
+      "from": "a-1901",
+      "to": "a-1935",
+      "why": "The next time a museum put the Saint-Rémy canvases before a mass public, a generation had passed."
+    },
+    {
+      "from": "a-1901",
+      "to": "m-wheatfield",
+      "why": "The sibling was in the dealer's stock: the two great Wheatfield versions were on sale at Bernheim-Jeune that season, not to meet again until 2023."
+    },
+    {
+      "from": "k-turbulence-answer",
+      "to": "k-turbulence-2024",
+      "why": "The claim it answers: the 2024 team's 'hidden turbulence', stated in this ring at full strength."
+    },
+    {
+      "from": "k-turbulence-answer",
+      "to": "k-turbulence",
+      "why": "And the 2006 original — the challenge is to what both measurements mean, not to the measurements."
+    },
+    {
+      "from": "k-turbulence-answer",
+      "to": "k-aries",
+      "why": "The ring's other cautionary tale: a suggestive match, treated carefully ever since. The turbulence now gets the same discipline."
+    },
+    {
+      "from": "p-catalogue",
+      "to": "p-canvas",
+      "why": "The object all four namings attach to."
+    },
+    {
+      "from": "p-catalogue",
+      "to": "l-consignment",
+      "why": "The packing list where the maker’s own two-word name stands."
+    },
+    {
+      "from": "v-sale",
+      "to": "v-age",
+      "why": "The 36-year-old of June 1889 had this still ahead of him."
+    },
+    {
+      "from": "v-sale",
+      "to": "a-theo",
+      "why": "The brother who reported the sale was dead within a year of it."
+    },
+    {
+      "from": "s-views",
+      "to": "s-window",
+      "why": "The window whose view the series repeats."
+    },
+    {
+      "from": "s-views",
+      "to": "m-wheatfield",
+      "why": "The daylight version of the same field and trees."
+    },
+    {
+      "from": "s-views",
+      "to": "p-canvas",
+      "why": "The series’ single nocturne."
+    },
+    {
+      "from": "k-dating",
+      "to": "k-venus",
+      "why": "The identification the whole field stands on."
+    },
+    {
+      "from": "k-dating",
+      "to": "k-aries",
+      "why": "The claim the field received cautiously from the start."
+    },
+    {
+      "from": "k-dating",
+      "to": "k-kim",
+      "why": "The newest case the discipline has to judge."
+    },
+    {
+      "from": "k-whitney",
+      "to": "k-venus",
+      "why": "The point of agreement between the two audits."
+    },
+    {
+      "from": "k-whitney",
+      "to": "k-galaxy",
+      "why": "The galaxy reading in Whitney’s form."
+    },
+    {
+      "from": "k-whitney",
+      "to": "k-mistral",
+      "why": "The wind reading Whitney also carried."
+    },
+    {
+      "from": "k-kim",
+      "to": "k-date",
+      "why": "The dating the challenge must overcome: the artist’s own letter."
+    },
+    {
+      "from": "k-kim",
+      "to": "k-moon",
+      "why": "The crescent the July sky would explain."
+    },
+    {
+      "from": "k-kim",
+      "to": "k-aries",
+      "why": "The older pattern-match the Hyades claim displaces."
+    },
+    {
+      "from": "k-kim",
+      "to": "opn-date",
+      "why": "The question this challenge leaves standing."
+    },
+    {
+      "from": "m-size",
+      "to": "p-canvas",
+      "why": "The object whose dimensions this point explains."
+    },
+    {
+      "from": "m-size",
+      "to": "m-rhone",
+      "why": "The sibling night, on the same size of canvas."
+    },
+    {
+      "from": "l-window",
+      "to": "s-window",
+      "why": "The window the letter describes."
+    },
+    {
+      "from": "l-window",
+      "to": "s-bars",
+      "why": "The bars are in the letter before they are out of the painting."
+    },
+    {
+      "from": "l-window",
+      "to": "l-morning-star",
+      "why": "The next letter in the sequence watches the same window before sunrise."
+    },
+    {
+      "from": "l-consignment",
+      "to": "m-failure",
+      "why": "The verdict this letter documents."
+    },
+    {
+      "from": "l-consignment",
+      "to": "a-journey-owners",
+      "why": "The sending of 28 September 1889 is where the canvas’s journey begins."
+    },
+    {
+      "from": "l-consignment",
+      "to": "p-catalogue",
+      "why": "The maker’s own names for the picture are recorded here."
+    },
+    {
+      "from": "l-failure",
+      "to": "l-bernard",
+      "why": "The friend the lecture was written to — the ambition of April 1888 answered by the verdict of November 1889."
+    },
+    {
+      "from": "l-failure",
+      "to": "m-failure",
+      "why": "The maker’s low estimate, of which this letter is the sharpest document."
+    },
+    {
+      "from": "l-failure",
+      "to": "opn-failure",
+      "why": "Whether the sentence names this canvas is left open."
+    },
+    {
+      "from": "a-1905",
+      "to": "a-jo",
+      "why": "Her campaign, made visible at museum scale."
+    },
+    {
+      "from": "a-1905",
+      "to": "a-1935",
+      "why": "The next time the Saint-Rémy canvases faced a mass public, a generation had passed."
+    },
+    {
+      "from": "a-letters-book",
+      "to": "l-last",
+      "why": "The unfinished letter her edition carried into the world."
+    },
+    {
+      "from": "a-letters-book",
+      "to": "a-jo",
+      "why": "The steward of the canvas was also the editor of the correspondence."
+    },
+    {
+      "from": "rdg-revelation",
+      "to": "p-spiral",
+      "why": "The form the reading is built on."
+    },
+    {
+      "from": "rdg-revelation",
+      "to": "rdg-religious",
+      "why": "The rival religious reading, which disputes this one’s moon."
+    },
+    {
+      "from": "rdg-joseph",
+      "to": "p-eleven",
+      "why": "The count the reading is built on."
+    },
+    {
+      "from": "rdg-joseph",
+      "to": "v-pastors-son",
+      "why": "The childhood that would have put Genesis in his head."
+    },
+    {
+      "from": "rdg-religious",
+      "to": "l-list",
+      "why": "The painter’s own demurrer stands in letter 782."
+    },
+    {
+      "from": "rdg-religious",
+      "to": "rdg-revelation",
+      "why": "The senior religious reading this one argues with."
+    },
+    {
+      "from": "rdg-cypress",
+      "to": "p-cypress",
+      "why": "The tree the argument is about."
+    },
+    {
+      "from": "rdg-cypress",
+      "to": "l-cypress-letter",
+      "why": "His own account of the tree: an obelisk and a dark note."
+    },
+    {
+      "from": "rdg-agitation",
+      "to": "v-attacks",
+      "why": "The crises the reading is built from."
+    },
+    {
+      "from": "rdg-agitation",
+      "to": "s-peyron",
+      "why": "The asylum record that bounds the reading."
+    },
+    {
+      "from": "rdg-agitation",
+      "to": "s-crisis-inside",
+      "why": "The July attack came after the canvas, not during it."
+    },
+    {
+      "from": "rdg-why",
+      "to": "a-moma",
+      "why": "The museum’s centrality is one of the mechanisms."
+    },
+    {
+      "from": "rdg-why",
+      "to": "a-song",
+      "why": "The song is another."
+    },
+    {
+      "from": "rdg-why",
+      "to": "opn-why",
+      "why": "The open form of the same question."
+    },
+    {
+      "from": "opn-date",
+      "to": "k-kim",
+      "why": "The claim that reopens it."
+    },
+    {
+      "from": "opn-date",
+      "to": "k-date",
+      "why": "The letter that seems to close it."
+    },
+    {
+      "from": "opn-view",
+      "to": "s-view-debate",
+      "why": "The scholarly form of the question."
+    },
+    {
+      "from": "opn-view",
+      "to": "p-village",
+      "why": "The element that cannot have been seen."
+    },
+    {
+      "from": "opn-moon",
+      "to": "k-moon",
+      "why": "The mismatch the question starts from."
+    },
+    {
+      "from": "opn-moon",
+      "to": "p-moon-p",
+      "why": "The painted crescent itself."
+    },
+    {
+      "from": "opn-spiral",
+      "to": "k-galaxy",
+      "why": "The galaxy candidate."
+    },
+    {
+      "from": "opn-spiral",
+      "to": "k-mistral",
+      "why": "The wind candidate."
+    },
+    {
+      "from": "opn-spiral",
+      "to": "p-spiral",
+      "why": "The form itself."
+    },
+    {
+      "from": "opn-eleven",
+      "to": "p-eleven",
+      "why": "The count."
+    },
+    {
+      "from": "opn-eleven",
+      "to": "rdg-joseph",
+      "why": "The reading the count invites."
+    },
+    {
+      "from": "opn-failure",
+      "to": "l-failure",
+      "why": "The letter the question is about."
+    },
+    {
+      "from": "opn-why",
+      "to": "rdg-why",
+      "why": "The mechanisms, argued as readings."
+    },
+    {
+      "from": "opn-why",
+      "to": "a-stays-home",
+      "why": "The fame’s present state: the image travels, the canvas stays."
+    },
+    {
+      "from": "core",
+      "to": "k-kim",
+      "why": "The newest challenge: a 2026 reconstruction that would move the painted dawn to 22 July 1889."
+    },
+    {
+      "from": "core",
+      "to": "opn-why",
+      "why": "The question the whole afterlife cannot close: why this one?"
+    }
+  ],
+  "patches": [],
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "Dvc5wwmlRUkGitFAaUVGPdqdyo54WbYiGsp7Pv29wvMqLCy8slulWNqNMkMue0feTJ80owEQ7oGQz60RtVRcBA=="
+  },
+  "genesis_sha256": "01b1be32fe4444c900084480884e62f6b9eb82d8b4b71399a1a312ae1294c5da"
+}
