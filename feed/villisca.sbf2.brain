@@ -1,0 +1,2842 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "73141bd5-08a3-4ae4-aa6a-446a745fff5d",
+  "title": "Villisca",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "parent": "SBF 1.0 parent: “THE VILLISCA CASE BRAIN” — the Elsewhere book villisca-brain.html in the live repository VeritasO/mystery-brains, whose embedded brain is identical, point for point, with the standalone villisca.case.brain (both fetched live from GitHub at build time; the local tree is stale and was not used). This 2.0 genesis is minted from it, restructured and refreshed against the record through December 2026.",
+    "sources": [
+      "The SBF 1.0 parent book (above), itself built from the surviving investigation record as carried by the State Historical Society of Iowa’s published summary, Lawson & Atkinson’s review essay in The Annals of Iowa, Zenor’s “Iowa Gothic,” the coroner’s inquest record, the 1916–1917 grand jury and trial reporting, and the modern scholarship",
+      "The reference record (en.wikipedia.org/wiki/Villisca_axe_murders and en.wikipedia.org/wiki/Henry_Lee_Moore, retrieved December 2026), itself citing the Iowa summaries, the trial record, and the parole record — used as corroboration, never as sole carrier",
+      "Smithsonian Magazine, “The Ax Murderer Who Got Away” (2012), for the labeled reconstruction of the entry and the lamp",
+      "Klingensmith, “The 1910’s Ax Murders — An Overview of the Crimes and the McClaughry Theory” (2006), and The Topeka State Journal of 8 May 1913, for the series cases and the theory’s announcement",
+      "Epperly, Fiend Incarnate: Villisca Axe Murders of 1912 (2021), for the modern archive, the census of what survives, and the printed corrections to the legend layer",
+      "Refresh to December 2026: the Villisca Axe Murder House’s own published history and the National Park Service’s National Register listing (the Linn restoration, the 1997/1998 listing variance, the January 2024 change of ownership); the Montgomery County History Center’s collection record for the axe"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the case. The documented record — the people, the town, the found state, the investigation’s acts, the trials — is filed settled; testimony is labeled testimony and filed at its strength; reconstructions are labeled reconstructions; suspect candidacies and claims are labeled candidacies and claims, each carrying its claimant and the record’s answer in the same point or its wired pair — no person is presented as the killer, and the one man tried stands acquitted in the record and in this brain. Unknowns are filed as open lacunae. The eight are carried as people first. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "K4fBSPLqJtJdCpcXVQo2pt/vBLYGubVxgilNuG2rRW/5FkUd1BL13b00erkzf82QzoLcEgbZpZeORlHxXDLvDA=="
+  },
+  "preamble": "A sphere brain on the Villisca axe murders: the eight people first — Josiah and Sarah Moore, their four children, and the two Stillinger sisters who were guests for one night; the railroad town of two thousand and its unlocked doors; the Children’s Day service that filled the family’s last evening, and the walk home in the dark; the night of 9–10 June 1912 in the record’s labeled reconstruction — the covered faces and mirrors, the bacon beside the wiped axe, the locked house, the silence; the discovery, and the town’s own destruction of the scene by noon; the candidacies, each an allegation carrying the record’s answer — a senator and a hired-killer theory, a transient, a brother-in-law, and the travelling preacher who confessed, recanted, and was acquitted; the alleged series of Midwest axe murders, its cases filed as cases and its single hand filed as theory; and the questions a century has not closed, in the house that still stands. No one is named here as the killer, because the record names no one.",
+  "core": {
+    "id": "core",
+    "title": "THE CASE — one breath",
+    "text": "On the evening of Sunday 9 June 1912, in the railroad town of Villisca, Iowa, Josiah and Sarah Moore took their four children to the Children’s Day service at the Presbyterian church — a program Sarah herself had coordinated — and walked home in the dark with two guests, the Stillinger sisters, who had asked to spend the night. Sometime after midnight, someone who had perhaps waited in the attic, among two spent cigarettes, took the family’s own axe from the yard and killed all eight of them in their beds: the parents first, then the children, then — after going back upstairs to strike the parents again — the two girls downstairs. He covered their faces, covered every mirror in the house, laid a four-pound slab of bacon beside the axe, washed his hands in a bowl on the kitchen table, and left a locked house. A neighbour found the silence at seven in the morning; by nine the town had walked through the scene and destroyed it. The investigation ran for a decade — a hired-killer theory built on a business feud, a transient with an axe, a travelling preacher who confessed, recanted, and was acquitted — and charged no one else, ever. The case is unsolved. This brain holds what the record holds — beginning, as it should, with the eight themselves."
+  },
+  "rings": [
+    {
+      "id": "people",
+      "name": "THE PEOPLE"
+    },
+    {
+      "id": "town",
+      "name": "THE TOWN"
+    },
+    {
+      "id": "evening",
+      "name": "THE EVENING"
+    },
+    {
+      "id": "night",
+      "name": "THE NIGHT"
+    },
+    {
+      "id": "discovery",
+      "name": "THE DISCOVERY"
+    },
+    {
+      "id": "candidacies",
+      "name": "THE CANDIDACIES"
+    },
+    {
+      "id": "series",
+      "name": "THE SERIES"
+    },
+    {
+      "id": "open",
+      "name": "THE OPEN QUESTIONS"
+    }
+  ],
+  "memories": [
+    {
+      "id": "josiah",
+      "ring": "people",
+      "title": "Josiah B. Moore — the implement dealer",
+      "text": "Josiah B. Moore — Joe — was 43, and by the standard accounts one of Villisca’s most prosperous and best-liked men: the Moore Implement Company, holder of the John Deere account, in the house at 508 East 2nd Street. He had come to that prosperity through Frank F. Jones’s store, working seven years for Jones before leaving in 1907 to compete with him, taking the John Deere line with him — the parting that founded the town’s great business rivalry, and, years later, the only motive-theory the case would ever build. On the last evening of his life he sat in the Presbyterian church watching his children perform in the Children’s Day program his wife had coordinated. In the reconstruction, he was killed first, and struck more times than any of the other seven — a fact the record holds without explaining, and this brain holds the same way.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary of the case; Lawson & Atkinson, “The Villisca Axe Murders: A Review Essay,” The Annals of Iowa (2003)"
+      ]
+    },
+    {
+      "id": "sarah",
+      "ring": "people",
+      "title": "Sarah Moore — the program was hers",
+      "text": "Sarah Moore, née Montgomery, was 39, the mother of the four children and the coordinator of the Children’s Day program — the Sunday-school service of speeches and recitations that filled the family’s last evening. The program was her work: she had rehearsed the town’s children, her own among them, and the evening of 9 June was in that sense her evening, the whole family turned out in their best for it. She walked home from it between 9:45 and 10 with her husband, her children and the two Stillinger girls. She was killed beside Josiah in the master bedroom, in the first minutes of the reconstruction. The record gives her few words of her own; it gives her the program, and the walk home in the dark at the head of her family.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "herman",
+      "ring": "people",
+      "title": "Herman Montgomery Moore — eleven",
+      "text": "Herman Montgomery Moore was 11, the eldest of the four children. He performed his piece in his mother’s Children’s Day program on the evening of 9 June and walked home with the family. He slept upstairs in the children’s bedroom with his brother and sisters, and he was killed there in the reconstruction’s second passage — after his parents, before the girls downstairs. Nothing in the record suggests he woke. He stands in this brain as the record holds him: the eldest child of a prosperous house, eleven years old, whose whole documented life is a family’s ordinary happiness and one Sunday evening at church.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; the coroner’s inquest record"
+      ]
+    },
+    {
+      "id": "katherine",
+      "ring": "people",
+      "title": "Mary Katherine Moore — the invitation",
+      "text": "Mary Katherine Moore — Katherine — was 10. It was her invitation that brought the Stillinger sisters to the house that night: she asked her friends Ina and Lena to spend the night, and their parents gave permission, and the girls walked to church with the family and home again after. Every account of the case passes through that small, ordinary kindness — a ten-year-old asking her friends to stay over after the church program. She performed in the program her mother had coordinated. She was killed upstairs in the children’s bedroom with her brothers and sister. The invitation is hers in this brain because it is the hinge of the night: without it, the guest room downstairs would have been empty.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "boyd",
+      "ring": "people",
+      "title": "Arthur Boyd Moore — seven",
+      "text": "Arthur Boyd Moore — Boyd — was 7, the third of the four children. He performed in the Children’s Day program, walked home in the dark with his family, and slept upstairs in the children’s bedroom. He was killed there with his brother and sisters, in the passage of the reconstruction that followed his parents’ deaths. The record holds nothing of him but his family’s life and this night, and this brain adds nothing to it: a seven-year-old boy, in a house the town called happy, on the last evening of the town’s innocence about itself.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "paul",
+      "ring": "people",
+      "title": "Paul Vernon Moore — five",
+      "text": "Paul Vernon Moore was 5, the youngest of the Moore children and the youngest of the eight who died. He was at the Children’s Day service with his family — at five, among the smallest performers or the smallest watchers; the record does not trouble to say which, and this brain does not guess. He slept upstairs with his brother and sisters and was killed with them. He is the measure of the case’s indiscriminate hand: whoever came up those stairs that night came for the household entire, down to its five-year-old.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "lena",
+      "ring": "people",
+      "title": "Lena Gertrude Stillinger — twelve",
+      "text": "Lena Gertrude Stillinger was 12 (11 in some accounts — the Iowa record says 12, and this brain uses it with the variance flagged), the elder of the two visiting sisters, a neighbour’s daughter spending the night at her friend Katherine’s house after the church program. She slept downstairs in the guest room with her little sister. Of the eight, the record believes she alone woke: she was found lying crosswise on the bed — the found state on which the belief rests. The investigators of 1912 read a mark on her arm as a defensive wound; the case’s modern historian, Dr. Epperly, corrected that reading in print — the mark was blood that washed away when her body was prepared for burial. Both the belief and its correction stand in this brain, the correction attached where the claim is made. Here she is a twelve-year-old at a sleepover, which is what she was.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary (age 12); Epperly, Fiend Incarnate (2021), on the corrected reading of the mark"
+      ]
+    },
+    {
+      "id": "ina",
+      "ring": "people",
+      "title": "Ina May Stillinger — eight",
+      "text": "Ina May Stillinger was 8, the younger of the two visiting sisters. She had asked — with Lena — for permission to spend the night at the Moores’, and she went to the Children’s Day service with the family and walked home with them in the dark. She slept in the downstairs guest room beside her sister, in a bed in someone else’s house, on a night that was meant to be a treat. She was killed there, last in the reconstruction’s sequence. The record believes she never woke. She stands in this brain beside her sister: two guests, whose presence in the house was a child’s invitation and whose deaths are the plainest measure of the killer’s intent — whoever came that night left no witness, not even a guest of eight.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "stillingers",
+      "ring": "people",
+      "title": "Joseph and Mary Stillinger — the girls’ parents",
+      "text": "Joseph and Mary Stillinger were the parents of Lena and Ina — farmers of the Villisca countryside, near neighbours in the way of that country, whose daughters were the Moore children’s friends. Their part in the record is the smallest act in the case and the one with the longest shadow: asked for permission, they gave it, in the ordinary way of parents whose girls had been invited to a friend’s house after the church program. By the next afternoon they had lost both daughters in someone else’s house, on a night that was meant to be a treat. The girls were buried in the Villisca Cemetery near the family they had visited — the guests of one night lying in the town’s earth beside their hosts. The record gives the parents few words; this brain gives them their standing: the case has eight dead, and it has the people who said yes to an ordinary kindness and lived with the answer.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; the cemetery record"
+      ]
+    },
+    {
+      "id": "ross",
+      "ring": "people",
+      "title": "Ross Moore — the brother with the key",
+      "text": "Ross Moore was Josiah’s brother, a druggist in the town, and he held his own copy of the key to 508 East 2nd Street — the detail that made him the discoverer. Called by Mary Peckham on the Monday morning, he knocked and shouted at the silent house, then let himself in with his key while she waited on the porch. He opened the guest bedroom door off the parlour and found the Stillinger girls. He went no further into the house. He came out and sent for the marshal — the call went through his brother’s store — and what he had seen in that one doorway was the whole case in miniature: covered bodies, blood on the bedstead, and a house that had been locked from the world. He lived the rest of his life as the man who opened the door.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "peckham",
+      "ring": "people",
+      "title": "Mary Peckham — the neighbour who noticed",
+      "text": "Mary Peckham was the Moores’ elderly neighbour to the west, and the discovery begins with her attention: at about seven on the Monday morning she noticed that the Moore house was quiet and deserted — the family not out for their morning chores, the shades still drawn. She knocked and got no answer; she tried the door and found it locked; she let the Moores’ chickens out, a neighbour’s small duty done in the middle of the wrongness, and she called Ross Moore. Every investigation has a first observer; Villisca’s was an old woman who knew her neighbours’ habits well enough to know, by seven in the morning, that something was terribly wrong — and who then stood on the porch, waiting, while the brother went in.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "horton",
+      "ring": "people",
+      "title": "Henry ‘Hank’ Horton — the marshal",
+      "text": "Henry ‘Hank’ Horton was Villisca’s peace officer — its marshal, and, the record notes, its night watchman that Sunday night: the town’s whole watch, in a town that had never needed one. Sent for on the Monday morning, he went through the house Ross Moore could not finish entering, room by room and bed by bed, and came out with the words the record has kept for him: that there was somebody murdered in every bed. They are reported words, and this brain carries them as reported. What followed — the all-call, the crowds, the hours before the scene was secured — happened on his watch and beyond his strength: one officer, eight bodies, and a whole town pressing at the door.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "villisca-town",
+      "ring": "town",
+      "title": "Villisca in 1912 — a town of two thousand",
+      "text": "Villisca, in Montgomery County in Iowa’s south-west corner, held about two thousand people in 1912 — a railroad town, prosperous on farm trade, where in the phrase the record keeps returning to, everyone was known to everyone else by sight. It was the kind of town the age produced by the hundred: church-centred, store-lined, certain of its own safety. Doors went unlocked at night, because crime was not the sort of thing you worried about. That certainty is a fact of the case, not a detail: it is why a house could stand silent until seven in the morning, why a killer could come and go as a stranger in a town that noticed strangers, and why the murders, when they came, broke something in the town that has never entirely been repaired.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; Zenor, “Iowa Gothic,” The Palimpsest (1977)"
+      ]
+    },
+    {
+      "id": "house",
+      "ring": "town",
+      "title": "508 East 2nd Street — the house",
+      "text": "The Moore house at 508 East 2nd Street was a modest two-storey frame house, among the town’s larger and better-appointed properties. Upstairs, two bedrooms: the parents’, and the children’s, where the four Moore children slept. Downstairs, a parlour, a kitchen, and a guest bedroom off the parlour, where visiting children were put. An attic above, reached from within. The layout is a fact of the case, not a detail: the killer’s night was a walk through this small geography — up the stairs to the parents, across to the children, back to the parents, down to the guests — in a creaking house, in the dark, by lamplight turned low, waking no one who could raise the town. The house still stands, and its rooms are still arranged as they were; THE OPEN QUESTIONS returns to what it has become.",
+      "status": "settled",
+      "sources": [
+        "The coroner’s inquest record; the National Register nomination for the Josiah B. and Sara Moore House"
+      ]
+    },
+    {
+      "id": "implement",
+      "ring": "town",
+      "title": "Two implement stores — the rivalry",
+      "text": "Villisca’s farm trade ran through its implement stores, and its implement trade had two names: Frank F. Jones, the established dealer, later a state senator; and Josiah Moore, who had worked for Jones seven years before leaving in 1907 to open the Moore Implement Company in competition — taking with him the John Deere account, the trade’s prize. The rivalry was public, total, and known to every farmer in the county. Nothing in it was criminal; business partings of exactly this kind happened in every town in America. It stands in this ring because the investigation later built its largest theory on it — a hired killing, commissioned out of a business feud — and the theory’s whole foundation is this ordinary, documented fact: two stores, one account, and a town that watched them compete.",
+      "status": "settled",
+      "sources": [
+        "Lawson & Atkinson (2003); State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "church",
+      "ring": "town",
+      "title": "The Presbyterian church — the town at prayer",
+      "text": "The Presbyterian church stood a short walk from East 2nd Street, and on Sunday evenings it held the town’s other government: the congregation that knew the Moores as pillars — Sarah coordinating the Sunday school’s Children’s Day program, the children drilled in their recitations, Josiah in his place. The church is where the eight were last seen alive together, and it is where the travelling preacher George Kelly had come to teach at the Children’s Day services — the stranger folded into the town’s most familiar room. The town’s church life matters to the record because it fixed the evening’s timetable to the minute — the program ended at 9:30 — and because it was the congregation, the next morning, that first counted the empty places.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; the inquest record"
+      ]
+    },
+    {
+      "id": "railroad",
+      "ring": "town",
+      "title": "The railroad — how strangers came and went",
+      "text": "The railroad made Villisca and unmade its safety in the same gesture. It carried the farm trade that fed the implement stores; it carried travelling preachers to the church’s services and section crews to the town’s edges; and it carried men whom nobody knew, who slept where they could and were gone by the next train. On the morning of 10 June an early train left Villisca at 5:19 with the Rev. George Kelly aboard, hours before the bodies were found; that same morning a railroad crew arrived with Andrew Sawyer among them. Both men became candidacies. The railroad is the case’s open door: in a town where everyone was known by sight, the rails were how an unknown man could be present at midnight and absent by dawn — the fact on which every stranger-theory in this brain is built.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "red-oak",
+      "ring": "town",
+      "title": "Red Oak — the county seat",
+      "text": "Red Oak, the seat of Montgomery County, a dozen miles from Villisca, is the case’s second town: the place of its law. The coroner’s work and the grand juries belonged to the county; the trials of 1917 were held in Red Oak’s courtroom, and the Rundles’ film screened there in 2004, in the very room. When the centennial came in 2012, the commemoration gathered not in Villisca but in Red Oak — the axe displayed on loan, the historians answering questions. And the axe itself rests there now, in the collection of the Montgomery County History Center. Villisca holds the house and the graves; Red Oak holds the paper and the weapon. The case has always lived in both towns at once.",
+      "status": "settled",
+      "sources": [
+        "The trial record of 1917; the centennial record of 2012; the Montgomery County History Center’s collection"
+      ]
+    },
+    {
+      "id": "locked-doors",
+      "ring": "town",
+      "title": "The town after — locks, guns, and drawn shades",
+      "text": "The record of the days after is a record of a town relearning its own houses. People who had never locked a door bought locks; shades that had never been drawn stayed drawn; the hardware trade in bolts and firearms, by the standard accounts, emptied its shelves. Families slept together in single rooms, or not in their houses at all. Suspicion did what the killer had not: it set neighbour watching neighbour — the travelling preacher, the senator, the transient, the brother-in-law, each in turn the town’s whispered name. Villisca’s fear is part of the case’s evidence about itself: a community that had defined safety as familiarity discovered that familiarity was the thing it could no longer trust, and it never quite got the old definition back.",
+      "status": "settled",
+      "sources": [
+        "Lawson & Atkinson (2003); Zenor, “Iowa Gothic” (1977)"
+      ]
+    },
+    {
+      "id": "newspapers",
+      "ring": "town",
+      "title": "The sensation — the world arrives by train",
+      "text": "Within days Villisca was a national story: the Chicago Day Book’s illustrated account of 14 June is one of hundreds. Correspondents arrived by the same railroad that carried the sightseers — and the sightseers came in their thousands, to a town of two thousand, to look at a house. The case became the age’s template for the crime it could not file: the whole family, the farm tool, the stranger, the unsolved night — a story the newspapers of 1912 told in the language of sensation because the language of explanation failed. The press also entered the investigation itself: period newspapers proposed theories, including the sedative theory carried in THE OPEN QUESTIONS, and the feud between Wilkerson and Jones was fought in print and from platforms for years. The town’s grief and the nation’s entertainment were, from the first week, the same event — the record does not let them be separated.",
+      "status": "settled",
+      "sources": [
+        "The Day Book (Chicago), 14 June 1912; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "funerals",
+      "ring": "town",
+      "title": "The funerals — the town shuts down",
+      "text": "The funerals of the eight were held on 12 June, two days after the discovery — services in the town square, by the Iowa record’s account — and they drew thousands: mourners arriving by train to a town that closed its stores and emptied its streets for them. Eight coffins: the parents, the four children, and the two little guests, buried out of the same grief. The scale is the record’s measure of what the town understood itself to have lost: not eight residents but its whole idea of itself, interred in one afternoon. The bodies had been released only the night before the discovery’s long day ended — carried to the fire station that served as a morgue — and the funerals came with a speed that belonged to the era’s necessities and its decencies alike.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary (“Pieces of Iowa’s Past,” 2015)"
+      ]
+    },
+    {
+      "id": "cemetery",
+      "ring": "town",
+      "title": "The Villisca Cemetery — the graves",
+      "text": "The eight lie in the Villisca Cemetery: the six Moores together in the family’s ground, the two Stillinger sisters near them — the guests of one night buried in the town’s earth beside their hosts, as the night itself had arranged them. The stones are the record’s simplest documents: names, dates, and the single shared terminus of 10 June 1912 that needs no commentary and gets none here. Everything else in this brain — the theories, the trials, the century of retelling — is argument built around this plot of ground, where the argument has never once changed the facts. The cemetery is where the town’s part of the story ends; the rest belongs to the investigation, and to the questions.",
+      "status": "settled",
+      "sources": [
+        "The cemetery record; State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "childrens-day",
+      "ring": "evening",
+      "title": "The Children’s Day program — the last evening",
+      "text": "The Children’s Day program was the Sunday school’s annual evening: children performing the speeches and recitations they had rehearsed, before the congregation and the town. Sarah Moore had coordinated it. The Moore children performed their pieces; the Stillinger girls, the family’s guests for the night, were there with them; the Rev. George Kelly, come to Villisca the day before to teach at the Children’s Day services, was in the room. The program ended at 9:30 p.m. — the record’s fixed point, the hinge of every timeline in this brain. Nothing about the evening was unusual, and that is its weight: the case’s last documented hours are a church program, a proud mother, and children performing, preserved in the record with a precision the night that followed nowhere matches.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; the inquest record"
+      ]
+    },
+    {
+      "id": "invitation",
+      "ring": "evening",
+      "title": "The invitation — two guests for the night",
+      "text": "Mary Katherine Moore invited the Stillinger sisters to spend the night. The girls had asked their parents’ permission and received it — the ordinary machinery of a childhood treat, run through two households in the ordinary way. Lena, 12, and Ina, 8, were near neighbours’ daughters; the guest room off the parlour was the Moores’ spare bed, and sleepovers after the church program were the town’s common coin. The invitation stands in this brain as its own point because the whole shape of the night turns on it: it is why the downstairs guest room was occupied, why the dead numbered eight and not six, and why two more names stand in the cemetery. A ten-year-old’s kindness, and her friends’ parents’ yes — nothing in the case is more ordinary, or more fateful.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "walk-home",
+      "ring": "evening",
+      "title": "The walk home — 9:45 in the dark",
+      "text": "After the program the family walked home: Josiah and Sarah, the four children, and the two Stillinger girls, arriving at 508 East 2nd Street between 9:45 and 10 p.m. It is the last sighting of the eight alive by anyone outside the house — and it is barely a sighting at all: a family walking a short, familiar route on a June night, noticed by no one in particular, remembered afterwards by everyone. The walk fixes the window. Whatever happened in that house happened after 10 p.m. and before Mary Peckham’s knock at seven; the doctors would narrow it to the hours after midnight. Between the church door and the bedroom doors there is nothing — no encounter, no stranger, no alarm — and the record’s emptiness here is itself a fact: the evening closed over the family without a ripple.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; the inquest record"
+      ]
+    },
+    {
+      "id": "attic",
+      "ring": "evening",
+      "title": "The attic — two spent cigarettes",
+      "text": "Two spent cigarettes were found in the attic of the Moore house. From those two small objects the investigators built the evening’s most consequential inference: that the killer had entered the house — by a window or the unlocked back door — and waited in the attic, smoking, until the family and their guests came home from church and slept. The cigarettes are record; the waiting man is inference, and this brain keeps the label on him. But the inference does work no other object in the case can do: it explains the lamp prepared, the axe fetched, the household’s geography known — and it gives the night a watcher, present in the house while the children were still performing their recitations at the church. Whether he was there is unproven. That the investigation needed him there is the attic’s real testimony.",
+      "status": "settled",
+      "sources": [
+        "The coroner’s inquest record; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "barn-watch",
+      "ring": "evening",
+      "title": "The barn — the imprint by the knothole",
+      "text": "Investigators found an imprint in the hay in the Moores’ barn, beside a knothole in the boards, and believed — their word, and this brain’s label — that the killer had lain there and watched the family for some time before the night of the murders. Belief is not finding: an imprint in hay is a shape any sleeper, tramp or hired hand could have left, and the record offers nothing that dates it. The point stands because the belief matters: it is the second of the investigation’s two watching-places, the barn outside and the attic within, and together they built the picture the case has never escaped — a killer who studied this family, at his leisure, before he ever lifted the axe. The picture may be true. The record holds the imprint; the watcher is the investigators’ construction, and it is carried here as theirs.",
+      "status": "settled",
+      "sources": [
+        "The inquest record as carried in the State Historical Society of Iowa’s summary"
+      ]
+    },
+    {
+      "id": "entry",
+      "ring": "evening",
+      "title": "Entry — no forced entry established",
+      "text": "No forced entry was ever established. The doors of the Moore house were found locked on the Monday morning; the windows offered no certain answer; and the likeliest door — in the Smithsonian’s reconstruction, a back door whose latch a stranger lifted, in a town where doors went unlocked — is a reconstruction, labeled as such. The entry is one of the case’s clean voids, and it matters in both directions: it fits a killer who found the house open, as any Villisca house might be; and it fits, just as well, the locked-house problem of the morning after, when the doors stood locked against Ross Moore’s key-bearing arrival. How the killer got in, and how he got out of a house found locked, are the same unanswered question asked at both ends of the night — THE OPEN QUESTIONS keeps it open.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; Smithsonian Magazine, “The Ax Murderer Who Got Away” (2012), labeled reconstruction"
+      ]
+    },
+    {
+      "id": "axe",
+      "ring": "evening",
+      "title": "The axe — the family’s own",
+      "text": "The weapon was the Moore family’s own axe, taken from the yard — from the coal shed, in some reconstructions — and carried through the house. No weapon was brought to Villisca; the killer armed himself from the household he killed, as the killers of Hinterkaifeck, ten years later and an ocean away, would arm themselves from that farm’s tools. The fact does quiet work in every theory: it fits the opportunist who found what he needed, and the planner who knew where it hung; it excludes no one. After the killings the axe was wiped — partially cleaned, the blood traces not all removed — and left leaning against the south wall of the guest room, beside the bacon. In the morning it was handled by hundreds of the crowd before the scene was secured, and whatever it might have told a fingerprint man died in their hands.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "lamp",
+      "ring": "evening",
+      "title": "The lamp — chimney off, wick turned down",
+      "text": "A lamp was found in the house with its glass chimney removed and its wick turned down so it would give off only the faintest light — found upstairs, in the standard summary; the Smithsonian’s reconstruction has the killer taking it from a dresser, setting the chimney carefully under a chair, and bending the wick to keep the flame a glimmer. The lamp is the night’s most practical object and its most eloquent: whoever moved through that house did not blunder in the dark but lit his way, deliberately, at the lowest light that would serve — enough to find the beds, not enough to wake the sleepers or show at the windows. It is reconstruction where the record reconstructs and record where it finds; either way, the care it shows is the fact. The murders were not frenzy at the door. They were lit, room by room, by a man who had prepared his light.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; Smithsonian Magazine (2012), labeled reconstruction"
+      ]
+    },
+    {
+      "id": "sleeping-house",
+      "ring": "evening",
+      "title": "The sleeping house — who lay where",
+      "text": "By some time after ten the house was asleep, and its arrangement is the night’s map. Upstairs: Josiah and Sarah in the master bedroom; Herman, Katherine, Boyd and Paul in the children’s bedroom. Downstairs: Lena and Ina Stillinger in the guest room off the parlour, the parlour between them and the stairs. Eight people, six of them children, in a small frame house whose floors creaked and whose doors were the ordinary doors of 1912. The arrangement matters because the night’s central impossibility is written in it: a man with an axe crossed this house at least twice, up and down, room to room, and not one of the eight raised a sound the town could hear. The doctors’ answer was the hours after midnight, when sleep is deepest. The newspapers’ answer was a drug. The record’s answer is that there is none — the house slept, and the question stands in THE OPEN QUESTIONS.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; the found state as recorded by the coroner’s jury"
+      ]
+    },
+    {
+      "id": "reconstruction",
+      "ring": "night",
+      "title": "RECONSTRUCTION — the investigation’s reading of the found state",
+      "text": "RECONSTRUCTION — everything in this ring is the investigators’ and the coroner’s reading of the house as it was found, labeled as such. There is no witness account of the night from inside the house, and no survivor. The sequence — parents, children, parents again, then the girls — is inferred from the found state of the rooms, the bodies and the weapon; the hour, between midnight and 2 a.m., is the doctors’ estimate. The readings are careful and the labels are honest, and between them stands the night itself, which no one saw. This brain follows the reconstruction because it is the best the record can do, and marks it at every step because the record’s best is not the same as knowledge. Where the reconstruction rests on a single object — a lamp, a bowl, a slab of bacon — the point says so.",
+      "status": "settled",
+      "sources": [
+        "The coroner’s inquest record; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "parents-night",
+      "ring": "night",
+      "title": "The master bedroom — Josiah and Sarah",
+      "text": "The reconstruction begins upstairs, in the master bedroom. Josiah was killed first, or among the first, and received more blows than any other victim — the record counts the difference without explaining it. The axe, swung high in the small room, gouged the ceiling: the mark survived as the reconstruction’s most physical sentence, a measurement of the swing that killed him. Sarah was killed beside him. Both were killed with the flat work of the family’s own axe, in their bed, in the hours after midnight, apparently without waking the children across the landing. What the record knows ends there. Why Josiah was struck so many more times than the others — hatred, certainty, or the simple order of a first killing done thoroughly — is a question the theories have fed on for a century, and the record answers none of them.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; the found state as recorded by the coroner’s jury"
+      ]
+    },
+    {
+      "id": "children-night",
+      "ring": "night",
+      "title": "The children’s bedroom — four children",
+      "text": "From the master bedroom the reconstruction crosses to the children’s room, where Herman (11), Katherine (10), Boyd (7) and Paul (5) were killed in their beds. Nothing in the record suggests any of the four woke, or cried out, or reached a door: the house’s silence, which the whole town’s sleep confirms, held through the killing of four children in one room. Their faces were afterwards covered with garments — a dress over Katherine’s, a gauze undershirt over Herman’s, the bedclothes drawn up over the little boys — the coverings that stand in their own point in this ring. They are stated here as the record states them, without decoration: four children who had performed their pieces at the church that evening, dead in the room where they slept, in the middle of a town that heard nothing.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; the found state as recorded by the coroner’s jury"
+      ]
+    },
+    {
+      "id": "girls-night",
+      "ring": "night",
+      "title": "The guest room — Ina and Lena",
+      "text": "Last in the reconstruction, the killer came downstairs to the guest room off the parlour, where the Stillinger sisters slept. Ina, 8, was killed in the bed; the record believes she never woke. It was here the axe was left — wiped, leaning against the south wall — and here the bacon was laid beside it, and here Ross Moore would stop the next morning, at the first door he opened, having seen enough. The guest room is where the night’s work ended, and its found state is the fullest the record gives of any room: the weapon placed, the slab beside it, the two covered bodies, the blood on the bedstead. Two guests, killed last, in a house that was not theirs — the proof, if the household’s own dead were not proof enough, that the killer’s purpose was the emptying of the house entire.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; the found state as recorded by the coroner’s jury"
+      ]
+    },
+    {
+      "id": "lena-night",
+      "ring": "night",
+      "title": "Lena — the one who woke",
+      "text": "Stated once, at the record’s level. Investigators believed that of the eight, Lena Stillinger alone was awake when she was killed: she was found lying crosswise on the bed. The 1912 reading added a defensive wound on her arm; the case’s modern historian, Dr. Epperly, examined that reading and corrected it in print — the mark was blood that washed off when her body was prepared for burial, not a wound at all. This brain carries the belief, its original ground, and its correction together, because the record now holds all three. The record also carries contemporary speculation about the position of her body and what it was said to mean; later investigation examined that speculation and found no evidence to support it, and this brain records the speculation only in order to record its answer. What stands is the crosswise bed: one child, of eight, believed to have met the night awake. No point in this brain speculates about her fear. The record’s restraint is kept here as the record kept it.",
+      "status": "settled",
+      "sources": [
+        "The inquest record (the 1912 belief); Epperly, Fiend Incarnate (2021), the correction"
+      ]
+    },
+    {
+      "id": "return-night",
+      "ring": "night",
+      "title": "The return upstairs — the blows after death",
+      "text": "The reconstruction’s hardest passage: after killing the four children, the killer went back into the master bedroom and struck Josiah and Sarah again — blows delivered to the already dead, Josiah’s face destroyed in the course of them. It is stated here once, at the record’s level, because the record states it and because every theory of the night must carry it: the killings were not a single efficient passage through a house but a return, a second visit to the first room, before the descent to the girls. What the return means — rage at Josiah in particular, a killer’s thoroughness, a ritual the record cannot parse — the record does not say. The theories say it for him, in their several voices, and each such saying is labeled a theory where this brain carries it.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; the found state as recorded by the coroner’s jury"
+      ]
+    },
+    {
+      "id": "coverings",
+      "ring": "night",
+      "title": "The coverings — faces, mirrors, glass",
+      "text": "Afterwards, the killer covered the house. The victims’ faces and heads were covered with bedclothes and garments — Josiah and Sarah under the drawn-up bedding, a dress laid over Katherine, a gauze undershirt over Herman, the little boys covered, the girls covered. And every mirror in the house was covered — blankets and clothing taken from the dressers and hung over the mirrors and over the glass in the doors; the shades drawn down. The covering of the dead is a gesture the record shares with Colorado Springs, where the victims’ heads were likewise covered and bedsheets stretched across the windows — a rhyme between cases that McClaughry’s series theory would later make much of. What the coverings mean is not in the record: remorse, ritual, a man who could not bear to be looked at by the dead or by his own reflection — the interpretations are a century deep and are labeled interpretations wherever they appear. The acts themselves are fact, and they took time: the killer stayed, and worked, in the house he had emptied.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "bacon",
+      "ring": "night",
+      "title": "The bacon — four pounds beside the axe",
+      "text": "A slab of bacon of about four pounds was taken from the icebox and laid next to the axe in the guest room. In some accounts a second piece of bacon was found under a bed — a variant, carried as a variant. That is the whole of the record on the case’s most famous object: no note, no explanation, no parallel established in any other crime of the series, nothing in a century of investigation that says why a man who had killed eight people paused at the icebox and carried a slab of bacon to the room where he left his weapon. The theories have supplied what the record withholds — ritual, insult, a madman’s signature, a red herring of pure chance — and every one of them is a story told about an object that does not speak. This brain leaves the bacon where the record leaves it: beside the axe, unexplained, the strangest sentence in the case and the one no reading has ever parsed.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "ring": "night",
+      "title": "The kitchen table — bloody water, untouched food, a stranger’s keychain",
+      "text": "On the kitchen table investigators found a plate of untouched food and a bowl of bloody water — read by the investigation as the killer having washed his hands in the bowl before he left, a reading labeled as such. The untouched food raises its own small question — set out by whom, and when: a household’s leavings, or the killer’s own pause at the table — and the record does not answer it. And downstairs was found a fragment of a keychain that belonged to no member of the Moore family: the night’s one small object that points outward, to an owner never traced. A washed pair of hands, an untasted plate, a stranger’s broken keychain — the kitchen holds the killer’s leavings, and like the bacon they are facts in search of a grammar the record has never supplied.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "silence",
+      "ring": "night",
+      "title": "The empty centre — no witness, no sound",
+      "text": "Eight people were killed in a small frame house, in a town of two thousand, in the middle of a June night — and no one heard anything. No neighbour woke; no dog is recorded to have barked the town awake; the children across the landing slept through their parents’ deaths, and the parents through the approach. The silence is the night’s central fact, stranger in its way than the bacon: it is what the doctors’ midnight estimate, the newspapers’ sedative, and a century of reconstruction have all been invented to explain. This brain leaves the space empty on purpose. Whatever moved through that house moved quietly enough to defeat a town’s sleep, and the record, which can describe his lamp and his bowl and his coverings in detail, cannot give him a single sound.",
+      "status": "settled",
+      "sources": [
+        "The inquest record; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "peckham-knock",
+      "ring": "discovery",
+      "title": "Seven o’clock — the neighbour’s knock",
+      "text": "At about seven on the Monday morning, Mary Peckham noticed what the whole case turns on: the Moore house was quiet. The family had not come out to do their morning chores; the shades were still drawn; the house stood deserted in a street of waking houses. She went to the door and knocked, and knocked, and got no answer. She tried the door and found it locked. Then — the detail the record keeps, because it is the last ordinary act of the old Villisca — she let the Moores’ chickens out, and she called Ross Moore. An elderly neighbour’s knowledge of her neighbours’ habits was the investigation’s first instrument: she could not say what had happened in that house, but by seven in the morning she knew, with certainty, that something had.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "ross-door",
+      "ring": "discovery",
+      "title": "The brother’s key — the guest room door",
+      "text": "Ross Moore came at about eight, knocked and shouted at his brother’s house without answer, and then did the thing only he could do: he unlocked the front door with his own copy of the key, while Mary Peckham waited on the porch. He went into the parlour and opened the guest bedroom door. Inside were the Stillinger girls, covered on the bed, and blood on the bedstead. He went no further. He came out of the house and sent Peckham for the marshal — the message routed, in the town’s small way, through the telephone and his brother’s store, where the employee Ed Selley fetched Horton. Ross Moore’s discovery is the record’s study in restraint: one doorway, one look, and a man who understood at once that the house was now evidence and a grave, and that his part was to guard the threshold of both.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "horton-walk",
+      "ring": "discovery",
+      "title": "The marshal’s walk — ‘somebody murdered in every bed’",
+      "text": "Marshal Henry ‘Hank’ Horton went through the house alone, room by room: the guest room, the parlour, the kitchen, and up the stairs to the children’s bedroom and the master bedroom. He came out and reported to Ross Moore — in the words the record has preserved for him, as reported words — that there was somebody murdered in every bed. It was the whole case in one sentence, and it was accurate: eight people, in the five beds of the house, every one dead of axe blows. Horton had been the town’s night watchman the night before, its whole defence in the hours the doctors would fix for the murders; the record does not reproach him, and neither does this brain. One man cannot watch a sleeping town. But the sentence he brought out of the house is where the town’s old life ends: from that doorway on, Villisca was a crime scene that happened to have streets.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "allcall",
+      "ring": "discovery",
+      "title": "The all-call — the town told at once",
+      "text": "At about 8:40 the town’s central telephone office issued an ‘all call’ — an alert rung through to every household in Villisca — advising the town of the murders. By modern instinct it was exactly wrong: within minutes, townspeople were crowding toward East 2nd Street, and the house that a careful investigation would have sealed stood open to its neighbours’ horror. By the instinct of 1912 it was the town telling itself, in the fastest way it had, that its world had changed. The all-call is the hinge between discovery and disaster: before it, three people knew; after it, everyone did, and everyone came. What the crowd then did to the scene stands in its own point. The call itself stands here as the record keeps it — the moment a private catastrophe became a public one, at the speed of a telephone exchange.",
+      "status": "settled",
+      "sources": [
+        "State Historical Society of Iowa, published summary; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "crowds",
+      "ring": "discovery",
+      "title": "The trampled scene — the town walks through",
+      "text": "People were let into the house to view the scene. For hours the crowd moved through the rooms — neighbours, the curious, the grief-stricken and the ghoulish together — while the sheriff struggled and failed to gain control. The murder weapon was handled by hundreds of hands. Pieces of Josiah’s skull were taken away as souvenirs. Whatever the house held — a fingerprint on the lamp, a fibre, a footprint, the one object out of place that cracks a case — much of it was destroyed or carried off by the town itself before the National Guard closed the street. The coroner, arriving later that morning, was beside himself at the interference, and the record shares his judgment: the contamination of the scene is the investigation’s first and self-inflicted wound, the reason a case with eight bodies and a left-behind weapon could starve for evidence. Hinterkaifeck’s neighbours trampled that farm the same way, ten years later — the era’s grief had no crime-scene discipline, and both cases paid for it forever.",
+      "status": "settled",
+      "sources": [
+        "Lawson & Atkinson (2003); State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "guard",
+      "ring": "discovery",
+      "title": "The National Guard — a perimeter by 10:30",
+      "text": "By 10:30 that morning, at the coroner’s urging, the National Guard had established a secure perimeter around the house — soldiers between the town and the scene, hours after the scene had ceased to be one. The guard did the other work of that day as well: a town that had found eight of its own butchered, with the killer uncaught and possibly among them, was a town the authorities feared might turn on a suspect, and the soldiers’ presence was order as much as evidence. A local druggist who arrived with a camera to photograph the scene was turned away — ‘too ghoulish,’ he was told — in a decade when drugstores sold postcards of crime scenes: the record’s small, perfect emblem of a town not knowing whether it was mourning or spectating. By the time the perimeter stood, the funerals were two days away and the investigation was already behind its own first morning.",
+      "status": "settled",
+      "sources": [
+        "Lawson & Atkinson (2003); State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "coroner",
+      "ring": "discovery",
+      "title": "The coroner — jury, doctors, and the estimate",
+      "text": "Dr. Lindquist, the county coroner, arrived later that morning, viewed the scene, and met with Horton and Sheriff Oren Jackson to gather what was known. His jury was called together in the late afternoon and viewed the bodies in the house; the doctors’ examination fixed the deaths, by estimate, between midnight and 2 a.m., all from severe head trauma. The coroner’s pace reads now as agonizing slowness; it was the era’s procedure, executed by country doctors in a trampled house, and its estimate of the hour is the closest thing the case has to a timestamp. Lindquist’s anger at the crowd’s interference stands in the record beside his findings — the county’s own officer, saying on the first day what the century has said since: the scene was destroyed by the people who loved the dead.",
+      "status": "settled",
+      "sources": [
+        "The coroner’s inquest record; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "morgue",
+      "ring": "discovery",
+      "title": "The fire station — the slow removal",
+      "text": "Permission to remove the bodies came only after 10 p.m. The fire station was set up as a temporary morgue, and it was close to 2 a.m. before the last of the eight was carried there — a full day, almost to the hour, since the family had walked home from church. The removal’s slowness is the era’s, not negligence’s portrait: a coroner’s jury to view the bodies in place, doctors to examine them, a county’s procedure to satisfy, in a house the whole town had walked through. But the day it made — the eight lying in their beds from dawn to the small hours while the machinery ground — is part of what the town remembered, and part of why the funerals, when they came on 12 June, came with the force they did.",
+      "status": "settled",
+      "sources": [
+        "Lawson & Atkinson (2003); State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "cooper",
+      "ring": "discovery",
+      "title": "Dr. Cooper — the first physician in the house",
+      "text": "Dr. J. H. Cooper was, by the modern archive’s account, the first physician to examine the victims in the house — one of the country doctors of that long day, inside the rooms before the procedure had a shape. His standing in this brain is double. In 1912 he is a name in the discovery’s margin: the first medical eyes on the eight. In 1955 he became something rarer — the first living voice of the case’s second investigation, when a college student named Edgar Epperly drove to Villisca with two friends and interviewed him, beginning the archive that would spend sixty years gathering back what the first morning scattered. The two moments are one point because they are one lesson: the record of Villisca survives where someone, early or late, wrote down what a witness said while the witness still lived.",
+      "status": "settled",
+      "sources": [
+        "Epperly, Fiend Incarnate (2021), on his 1955 interview with Dr. Cooper"
+      ]
+    },
+    {
+      "id": "inquest",
+      "ring": "discovery",
+      "title": "The coroner’s inquest — 11 June",
+      "text": "On 11 June a coroner’s inquest was convened — the formal opening of the legal record. At it, witnesses reportedly stated that Samuel E. Moyer, Josiah’s brother-in-law, had threatened to kill Moore; the inquest thus produced the case’s first named candidacy within a day, and the investigation’s first clearance followed it, when Moyer’s alibi was established. The inquest’s other work was the record itself: the found state of the house, the lamp, the cigarettes, the keychain fragment, the bacon — the inventory on which everything since has been built. It is worth holding the proportion: the inquest sat one day after the discovery, in a town still ringed by soldiers, and the questions it could not answer in June 1912 are, in their substance, the questions this brain’s last ring still carries.",
+      "status": "settled",
+      "sources": [
+        "The coroner’s inquest record (11 June 1912); Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "bloodhounds",
+      "ring": "discovery",
+      "title": "Bloodhounds — the trail that was lost",
+      "text": "Bloodhounds were brought in — the era’s instrument for the question the locked house posed: which way did he go? Period accounts describe a trail followed toward the Nodaway River and lost there, read at the time as the killer washing or wading the scent away; the accounts are carried here as period reporting, not as finding. The hounds belong to the discovery’s morning world: a search for a man on foot, in farmland, by scent — in a case where the railroad ran through the town and a train had left at 5:19 with at least one future suspect aboard. Whether the killer walked to the river or rode the rails out of the county is the fork the whole investigation would pace for a decade, and the bloodhounds’ lost trail is its first marker: the physical pursuit ended within hours, in water, and everything after was paper.",
+      "status": "settled",
+      "sources": [
+        "Period reporting of June 1912, as carried in Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "detectives",
+      "ring": "discovery",
+      "title": "The investigation — too many hands, no one in charge",
+      "text": "The investigation of the Villisca murders was never one investigation. The county sheriff, state agents, the Burns International Detective Agency’s men, a Department of Justice agent, and private detectives retained by interested parties all worked the case across the decade — and worked it, in the standard review’s judgment, at cross purposes: theories were not only pursued but owned, defended in newspapers and from platforms, and carried into civil court. The Burns detective Wilkerson’s hired-killer theory and the federal agent McClaughry’s series theory were both announced to the press as solutions years before either met a grand jury. Lawson and Atkinson’s review essay — the case’s scholarly spine — reads the failure as structural: a trampled scene, no single authority, and detectives who became advocates. The candidacies that follow in this brain cannot be understood without that frame: each was somebody’s case, in both senses of the word.",
+      "status": "settled",
+      "sources": [
+        "Lawson & Atkinson, “The Villisca Axe Murders: A Review Essay,” The Annals of Iowa (2003)"
+      ]
+    },
+    {
+      "id": "forensics",
+      "ring": "discovery",
+      "title": "The forensic frontier — what 1912 could not do",
+      "text": "The Villisca case was investigated at the exact hinge of forensic history, and the hinge shows. Fingerprint identification was a young science — young enough that a detective could build an argument on its absence, claiming a gloved ex-prisoner as the killer precisely because no prints were found; at Kelly’s trial, Dr. Lindquist testified that there were no fingerprints on the axe handle. Toxicology was not routinely performed at autopsies in 1912, which is why the newspapers’ sedative theory could be proposed and never tested. There was no blood typing to speak of, no fibre science, no way to date a cigarette or read a handled lamp. Against that frontier stands the morning: the one instrument the era did possess — an untouched scene — was surrendered to the crowd before noon. The case is not only a whodunit; it is a measurement of what its century could prove, taken at the moment the proof was trampled.",
+      "status": "settled",
+      "sources": [
+        "The trial record of 1917 (Lindquist’s testimony); Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "kelly",
+      "ring": "candidacies",
+      "title": "CANDIDACY — the Rev. George Kelly: the only man tried",
+      "text": "CANDIDACY — the only one ever tried, and acquitted. George Kelly (his name is rendered variously in the record — George Lyn George Kelly, George Lyn Jacklin Kelly, Lyn Kelly) was an English-born travelling minister who came to Villisca on 8 June 1912 to teach at the Children’s Day services and sat in the church that last evening. He left on the 5:19 a.m. train, hours before the bodies were found. Five years later he was indicted, confessed under interrogation, recanted, was tried twice, and was acquitted — the sequence stands in its own points beside this one, in the record’s order. What was offered for the candidacy: his presence that night, his departure before dawn, his letters, his return visit, and the confession. What the record answers: a known history of mental disturbance reaching back to adolescence, accusations of peeping and of asking girls to pose nude, a 1914 federal conviction for obscene mail and a confinement at St. Elizabeths Hospital — a man whose detailed knowledge of the murders even the authorities of the day could not separate from his imagination. The jury heard all of it. The jury acquitted him. This brain charges no one, and against Kelly it carries a verdict the law already delivered.",
+      "status": "contested",
+      "sources": [
+        "Lawson & Atkinson (2003); the trial record of 1917; State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "kelly-letters",
+      "ring": "candidacies",
+      "title": "Kelly’s letters — the fascination that fed the file",
+      "text": "In the weeks after the murders, Kelly wrote many letters — to the police, to investigators, to the family of the deceased — displaying a consuming fascination with the case. A private investigator, playing on it, wrote back inviting details the minister might know; Kelly replied at length, claiming to have heard sounds on the night and possibly to have witnessed the murders. Those letters are the candidacy’s strangest documents, and they cut both ways, which is why the record keeps them and this brain labels them: a killer returning in ink to his crime, or a disturbed man inserting himself into the sensation of the year — the authorities themselves could not decide, and his known mental illness is the record’s own caution, stated by the men who held the letters. Nothing in them was ever verified against the house. They stand as what they are: the writings of a man the law would arrest, hear confess, hear recant, and acquit — fascination documented, knowledge unproven.",
+      "status": "contested",
+      "sources": [
+        "Lawson & Atkinson (2003); State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "kelly-return",
+      "ring": "candidacies",
+      "title": "Kelly’s return — the Scotland Yard pose, and a bloodstained shirt",
+      "text": "About two weeks after the murders, Kelly came back to Villisca. By the standard accounts he presented himself as a Scotland Yard detective and talked his way through the murder house — a stranger touring the scene in a false character, in a town still ringed with grief. In the same season he sent a bloodstained shirt away to be cleaned, at Macedonia, Iowa; investigators retrieved the shirt and chased its stains, and the episode entered his file. The shirt was never connected to the house, and Kelly had explanations of his own for it, as he had for everything; the record carries the episode, not a conclusion from it. Together with the letters, the return built the portrait the authorities could not put down: a man who would not leave the case alone. Whether that portrait is a killer’s compulsion or an ill man’s obsession is the question his whole candidacy turns on — and it is the question the juries of 1917 answered, in the end, by acquitting him.",
+      "status": "contested",
+      "sources": [
+        "Lawson & Atkinson (2003); the standard case literature on the 1912 return and the Macedonia shirt"
+      ]
+    },
+    {
+      "id": "kelly-confession",
+      "ring": "candidacies",
+      "title": "1917 — the arrest, the interrogation, the signed confession",
+      "text": "The road to the confession ran through St. Elizabeths. Confined there after his 1914 federal conviction for sending obscene material through the mail, Kelly wrote to Iowa’s attorney general, George Cosson, about his earlier claims of involvement; Cosson replied, in substance, that Kelly was not a suspect and should get well. But in the spring of 1917 a Montgomery County grand jury indicted him — for the murder of Lena Stillinger alone, the one count the state chose to carry — and a bench warrant issued on 30 April 1917. On 14 May Kelly presented himself to the Montgomery County sheriff. He was held through the summer and interrogated at length. On 31 August 1917, after hours of interrogation, he signed a confession to the murders — in it, by the standard accounts, he said that God had commanded him. He recanted it, saying it had been forced from him. The three documents — indictment, confession, recantation — are the candidacy’s core, and they stand or fall together: a confession signed by a confined, mentally ill man after a summer in jail and hours of questioning, withdrawn by its own signer before any jury heard it.",
+      "status": "contested",
+      "sources": [
+        "The trial record of 1917; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "kelly-train",
+      "ring": "candidacies",
+      "title": "The train witnesses — a pillar that moved",
+      "text": "TESTIMONY — offered, then changed. Among the state’s supports for the Kelly prosecution was a story from the 5:19 train: an elderly couple who had ridden out of Villisca that morning said Kelly had spoken of the murders — of dead souls in Villisca — before the bodies were found, knowledge a man could only have, the argument ran, from the house itself. At the trial, the couple changed their account. The episode is carried at exactly its record strength: testimony given, testimony altered, its weight gone. It matters beyond itself because it is the pattern of the whole Kelly file in miniature — the striking detail that drew the investigators, and the ground shifting under it when the detail was finally examined in a courtroom.",
+      "status": "contested",
+      "sources": [
+        "The trial record of 1917, as carried in Lawson & Atkinson (2003) and the standard literature"
+      ]
+    },
+    {
+      "id": "kelly-trials",
+      "ring": "candidacies",
+      "title": "The trials — a hung jury, then acquittal",
+      "text": "Kelly’s first trial opened in Red Oak on 4 September 1917, the state prosecuting its single count — the murder of Lena Stillinger — with Attorney General H. M. Havner himself for the prosecution. The axe was brought into the courtroom. Dr. Lindquist testified that there were no fingerprints on its handle. The confession was read, and its recantation heard; the train couple’s story was given, and changed. The jury hung — eleven of the twelve for acquittal. Tried again in November 1917, Kelly was ACQUITTED. The state never tried him for the other seven deaths; he walked out of Red Oak a free man, the only person ever tried for any of the eight killings, and the law’s last word on Villisca was a verdict of not guilty. Any telling of this case that keeps the confession and drops the acquittal is not a telling of this case.",
+      "status": "settled",
+      "sources": [
+        "The trial record of 1917; Lawson & Atkinson (2003); State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "kelly-aftermath",
+      "ring": "candidacies",
+      "title": "Kelly after — the Bowery, the hospitals, an unmarked grave",
+      "text": "What became of the acquitted man is carried here at the strength the record gives it — which is less than certainty, and the point says so. After Red Oak, Kelly went east: by the compiled accounts he preached for a time at the Bowery Mission in New York, and he spent later stretches of his life in psychiatric institutions — the confinement that bookends a life the courts had twice confined before, at St. Elizabeths, without ever convicting him of murder. By most accounts he died on 6 April 1959, in a state hospital in upstate New York, and was buried in the Bronx beside his wife, in an unmarked plot. Those closing details rest on research compiled in part from Dr. Epperly’s work, and other researchers — the Rundles among them — have described the end of his life somewhat differently; the disagreement is carried, not smoothed. What is not in dispute: acquitted in 1917, he was never charged again, and he died a free man in law, whatever his confinements in fact. The candidacy that consumed the investigation consumed him too — a disturbed man, a signed confession, and a verdict that stands.",
+      "status": "contested",
+      "sources": [
+        "Epperly’s compiled research, as reported in the modern literature; the Rundles’ differing account noted"
+      ]
+    },
+    {
+      "id": "jones",
+      "ring": "candidacies",
+      "title": "CANDIDACY — Frank F. Jones: the rivalry, and a theory of hiring",
+      "text": "CANDIDACY — contested; never charged. Frank Fernando Jones was Villisca’s established implement dealer and later an Iowa state senator; Josiah Moore had worked for him seven years before leaving in 1907 with the John Deere account, and the rivalry was the town’s open knowledge. The candidacy against Jones is not that he held the axe — no one has ever claimed it — but the Burns detective Wilkerson’s theory that he HIRED the killing (the next points carry the theory and its named instrument). Offered for it: the documented rivalry, and a rumour that Moore had been involved with Jones’s daughter-in-law — a rumour the standard record itself marks as supported by no evidence, carried here because the theory cannot be stated without it and cannot be believed because of it. The record’s answer: no document, payment, witness or act ever connected Jones to any arrangement to kill; the theory’s case was heard by a grand jury at its fullest, and no indictment followed; Jones was never charged with anything. A senator’s name, a business feud, and a theory — the candidacy stands exactly that tall, and no taller.",
+      "status": "contested",
+      "sources": [
+        "Lawson & Atkinson (2003); State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "wilkerson",
+      "ring": "candidacies",
+      "title": "James N. Wilkerson — the detective who authored a theory",
+      "text": "James N. Wilkerson, a detective of the William J. Burns International Detective Agency, is not a candidacy but the author of one — and this brain attributes his theory to him everywhere it appears, because the theory is Wilkerson’s, not the record’s. He alleged that Frank F. Jones hired William Mansfield — ‘Insane Blackie,’ in Wilkerson’s naming — to murder Josiah Moore. He argued the absence of fingerprints supported him: Mansfield, an ex-prisoner, knew fingerprint identification and would have worn gloves. He pressed the case publicly for years, addressing crowds — the Red Oak Express reported him talking to a big one in September 1917 — and the feud with Jones reached the civil courts in a slander suit. His theory’s fate is its own point in this ring: the grand jury declined it, and his agency ended by paying damages to the man he accused. Detectives are supposed to follow evidence; the record of this one is of a man who built a conclusion and then a career of defending it — the investigation’s clearest warning about itself.",
+      "status": "settled",
+      "sources": [
+        "Lawson & Atkinson (2003); Red Oak Express, 27 September 1917; the Mansfield damages record"
+      ]
+    },
+    {
+      "id": "mansfield",
+      "ring": "candidacies",
+      "title": "CANDIDACY — William Mansfield: the alibi and the damages",
+      "text": "CANDIDACY — contested; investigated, released, never indicted, and afterwards compensated by a court. William Mansfield, of Blue Island, Illinois, was Wilkerson’s named instrument: arrested and brought to Montgomery County from Kansas City in 1916, interrogated, and offered to a grand jury as Jones’s hired killer. Offered for the candidacy: one identification — R. H. Thorpe, a Shenandoah restaurant owner, said Mansfield was the man he saw on the morning after the murders boarding a train at Clarinda, saying he had walked from Villisca [TESTIMONY — one man’s identification, contested]. The record’s answer is unusually complete. Payroll records placed Mansfield in Illinois at the time of the Villisca murders — an alibi investigators could not break. In July 1916 the grand jury declined to indict him, and he was released. And in 1918 he sued the Burns Agency for what had been done to him, and won: $2,250 in damages, a court’s own verdict on the theory that had named him. Few candidacies in any case file carry their refutation so fully documented — alibi, refusal to indict, and damages against the accusers, all in the record.",
+      "status": "contested",
+      "sources": [
+        "Lawson & Atkinson (2003); Mansfield v. William J. Burns International Detective Agency (1918)"
+      ]
+    },
+    {
+      "id": "sawyer",
+      "ring": "candidacies",
+      "title": "CANDIDACY — Andrew Sawyer: the transient and his axe",
+      "text": "CANDIDACY — resting on testimony; never charged; the authorities concluded he could not have done it. Andrew Sawyer arrived in Villisca on the morning of 10 June 1912 with a railroad section crew — a stranger with an axe, in a town hunting a stranger with an axe. His foreman, Thomas Dyer, reported that Sawyer slept in his clothes, kept an axe beside him as he slept, and talked constantly and strangely about the murders; some accounts add that a brother-in-law also reported his talk. He was arrested and questioned at length. Nothing connected him to the house — no presence the night before, no evidence, nothing but a labourer’s axe, a traveller’s oddness, and talk. He was released, and the record’s own conclusion stands: the authorities determined he could not have committed the crime. His candidacy is the case’s purest specimen of its kind — a man made suspect by arriving, by carrying the era’s commonest tool, and by being unable to stop talking about the thing the whole continent was talking about.",
+      "status": "contested",
+      "sources": [
+        "Lawson & Atkinson (2003); State Historical Society of Iowa, published summary"
+      ]
+    },
+    {
+      "id": "moyer",
+      "ring": "candidacies",
+      "title": "CANDIDACY — Samuel E. Moyer: the threat and the alibi",
+      "text": "CANDIDACY — the record’s smallest: a reported threat, and an established alibi. Samuel E. Moyer was Josiah Moore’s brother-in-law. At the coroner’s inquest on 11 June, witnesses reportedly stated that Moyer had threatened to kill Moore — the first name the legal record produced, one day after the discovery. Investigators examined him and determined that he had an alibi for the night. He was cleared, and he stays cleared in this brain: the candidacy is carried because the inquest carried it, and because its shape is instructive — a family quarrel’s words, reported at an inquest, weighed against a verified whereabouts, and dismissed. The record is full of louder theories; this one is what a candidacy looks like when the machinery works quickly and the answer is no.",
+      "status": "contested",
+      "sources": [
+        "The coroner’s inquest record (11 June 1912); Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "henry-lee-moore",
+      "ring": "candidacies",
+      "title": "CANDIDACY — Henry Lee Moore: convicted elsewhere, never charged here",
+      "text": "CANDIDACY — a pattern attribution; never charged with Villisca. Henry Lee Moore (no relation to the Villisca Moores) was a railroad labourer and ex-convict, released from the Kansas reformatory at Hutchinson in April 1911. In December 1912, months after Villisca, he murdered his mother, Georgia Moore, and his grandmother, Mary Wilson, with an axe in Columbia, Missouri; he was convicted of those murders on 14 March 1913 and sentenced to life. [Carried corrected, openly: some summaries misstate his conviction as ‘the Showman family, Columbia, 1911.’ The Showman family died at Ellsworth, Kansas, in October 1911 — a crime of the alleged series, not his conviction; his own convicted crime was Columbia, December 1912, and it stands as its own case in THE SERIES.] For Villisca itself there is no evidence placing him in the town — only the series theory of the next ring, which is one investigator’s construction. He served thirty-six years, was paroled in December 1949, his sentence commuted in 1956, and he died in St. Louis on 30 September 1963, never charged with the eight deaths in Iowa. A man convicted of killing his own mother and grandmother with an axe is not thereby convicted of Villisca, and this brain keeps the two files as separate as the law did.",
+      "status": "contested",
+      "sources": [
+        "The Missouri trial record of 1913; the parole and commutation record of 1949 and 1956; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "grand-juries",
+      "ring": "candidacies",
+      "title": "The grand juries — one indictment in a decade",
+      "text": "The legal record’s balance sheet. Grand juries sat on the Villisca murders repeatedly across the decade: in July 1916, hearing Wilkerson’s case against Mansfield at its fullest, they declined to indict him; in 1917, hearing the case against Kelly, they indicted — the only indictment the murders ever produced — and a trial jury then acquitted him, after a first jury had hung eleven-to-one for acquittal. Jones was never indicted; Sawyer and Moyer were cleared without charge; Henry Lee Moore was never charged; the standard lists also name a Loving Mitchell among those investigated and cleared. That is the whole of it: ten years, two countries’ worth of detectives, a confession, and a final count of zero convictions. The grand juries are the record’s most honest instrument — citizens hearing the theories at their strongest and returning, nearly every time, the same answer the case still gives: not proven, against anyone.",
+      "status": "settled",
+      "sources": [
+        "The grand jury record of 1916–1917; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "series",
+      "ring": "series",
+      "title": "THEORY — McClaughry’s series: one man on the rails",
+      "text": "PATTERN THEORY — one investigator’s construction, contested. M. W. McClaughry, a Department of Justice agent assigned to the Villisca case, proposed in 1913 that a single man had committed a string of family axe murders across the Midwest in 1911–12, all near railroad lines, and that the man was Henry Lee Moore. The list, as he built it: Colorado Springs (September 1911) — Henry F. Wayne, his wife and child, and Mrs. A. J. Burnham and her two children, with bedsheets stretched across the windows, the axe wiped, the heads covered, rhymes with Villisca that are documented and real; Monmouth, Illinois — the Dawson family, three killed, where the weapon in some accounts was a pipe, not an axe, a crack in the pattern this brain carries rather than papers over; Ellsworth, Kansas — the Showman family, five killed, October 1911; Paola, Kansas — Rollin Hudson and his wife, 5 June 1912, four days before Villisca; and Columbia, where Moore was convicted of killing his own. McClaughry announced his theory solved in May 1913 — in the press tellings, some two dozen homicides cleared. No charge followed anywhere. The similarities are genuine; the single hand is an inference laid over them, and later scholarship has widened and questioned the list in both directions. The theory stands here as its author left it: the case’s most powerful pattern, and an unproven one.",
+      "status": "contested",
+      "sources": [
+        "The Topeka State Journal, 8 May 1913; Klingensmith, “The 1910’s Ax Murders” (2006); Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "billy",
+      "ring": "series",
+      "title": "‘Billy the Axman’ — the press’s phantom",
+      "text": "The series theory acquired a person in the newspapers before it acquired a proof in any file. When McClaughry announced his construction in May 1913 — the Topeka State Journal carried it at the top of its front page on 8 May, ascribing some twenty-five murders in four states to the man in the Missouri penitentiary — the press named the supposed travelling killer ‘Billy the Axman,’ and the name did what names do: it made a pattern into a person, and a person can be hunted, feared, and sold in headlines in a way a pattern cannot. The phantom is carried here as a press artifact, labeled as such: no witness ever described Billy, no evidence ever bore his name, and the two constructions that would later compete for the series — McClaughry’s Moore, the Jameses’ Mueller — are both, in part, attempts to give the phantom a face. The record holds rhymes between houses. Billy is what the age’s newspapers made of the rhymes.",
+      "status": "contested",
+      "sources": [
+        "The Topeka State Journal, 8 May 1913; the press record of 1913 as carried in the case literature"
+      ]
+    },
+    {
+      "id": "colorado",
+      "ring": "series",
+      "title": "Colorado Springs, 1911 — the Wayne and Burnham houses",
+      "text": "A CASE IN THE ALLEGED SERIES — filed as a case; the single hand is the theory of the series point, not a fact of this one. On the night of Sunday 17 September 1911, in two houses a few steps apart where Dale Street meets Harrison Place in Colorado Springs, six people were killed in their sleep: Henry F. Wayne, his wife Blanche, and their baby daughter, in the house at 743 Harrison Place; and Alice May Burnham and her two small children, Alice and John, in the house on Dale Street, the Wayne house directly behind it. Both families were in the city for the Modern Woodmen tuberculosis sanatorium north of town — Wayne a patient whose term had lately ended, Burnham an employee of the place. The skulls of all six were crushed with the blunt side of an axe, and the faces were covered with bedsheets. The axe had been borrowed days before from a neighbour, J. R. Evans, by Mrs. Wayne; Mrs. Evans found it bloodstained by the Wayne back door on the Monday and set it aside, thinking it had been used to kill chickens. No one knew anything was wrong until Wednesday 20 September, when Mrs. Burnham’s sister forced the door. Arthur J. Burnham — the one survivor of the two households, who slept at the sanatorium where he worked — was arrested within the hour and cleared on his employers’ word that he had been there all night. No one was ever charged. The record’s own lists do not quite agree — some print the name as H. C. Wayne, and the ages shift from paper to paper — and this brain carries the disagreement rather than a tidied version. What is not in dispute: two households, one night, covered faces, a borrowed axe, a railroad city. It is where the alleged series begins.",
+      "status": "settled",
+      "sources": [
+        "The Colorado Springs record of September 1911, as carried in Klingensmith (2006) and the case literature"
+      ]
+    },
+    {
+      "id": "monmouth",
+      "ring": "series",
+      "title": "Monmouth, 1911 — the Dawsons, and the pipe",
+      "text": "A CASE IN THE ALLEGED SERIES — filed as a case; the linkage is theory. On the night of Saturday 30 September 1911, in the house at 1008 South First Street, Monmouth, Illinois — south of the railroad tracks — William E. Dawson, his wife Charity, and their daughter Georgia were killed in their beds, their skulls crushed. Dawson was the custodian of the First Presbyterian Church, a man with a prison past for horse theft who had, by every account, reformed; he was found because on Sunday morning he did not come to unlock the church. Cash and jewellery lay untouched by the bodies. The barn axe was examined and set aside — it carried chicken feathers. The weapon surfaced a fortnight later, when a chicken-wire fence came down in the yard: an eighteen-inch length of gas pipe, with blood and hair on it — the crack in the pattern this brain carries openly, since a pipe is not an axe. In the same yard lay a pocket flashlight inscribed ‘Lovey’ and ‘Colo. Springs, Sept. 4, ’11’ — a thing, not an inference: something in the Dawson yard pointed back at Colorado Springs. Monmouth built its own answers, as Villisca would: a grudge theory (Dawson had once testified against a man); Charles Marzyck, the Ellsworth suspect, who had worked in a Monmouth cigar factory; an arrest in St. Louis in 1915, announced as a solution and doubted at once by Monmouth’s own police chief. And Monmouth is the one case of the string that ends in a conviction: John Wesley Knight, a Black labourer, was convicted in 1918 and sentenced to nineteen years at Joliet — a verdict the town’s own historians have questioned ever since, and which this brain files as they file it: a conviction the record does not let stand unexamined. Whether the Dawsons died by the series’ hand or by a local one is exactly what the record cannot say.",
+      "status": "settled",
+      "sources": [
+        "The Monmouth record of 1911–1918, as carried in Klingensmith (2006) and the case literature"
+      ]
+    },
+    {
+      "id": "ellsworth",
+      "ring": "series",
+      "title": "Ellsworth, 1911 — the Showman family",
+      "text": "A CASE IN THE ALLEGED SERIES — filed as a case; the linkage is theory. On the night of Sunday 15 October 1911, in a two-room cabin at 9th and Park in west Ellsworth, Kansas — a few hundred yards from the nearest neighbour, at the junction of the Kansas Pacific and the Frisco railroads — William Showman, a chauffeur, his wife Pauline, and their three small children, Lester, Fern and Fenton, were killed in their beds, their heads crushed with the blunt side of an axe. The family had spent the evening visiting a neighbour, Mrs. O. W. Snook; it was Mrs. Snook who found them, at about five the next afternoon. The killer had come in through a window, its screen removed; the door was jammed; the blinds were drawn; the windows and the telephone were covered; the lamp’s chimney had been taken off and left under a kitchen chair; the axe was wiped clean with a rag and left in the room; the heads were covered. Pauline’s body had been drawn to the foot of the bed and posed — the detail the Ellsworth Reporter circled in print and would not describe, beyond saying it showed an abnormal hatred. Nothing was taken. Bloodhounds took the scent from the rag and ran it to the junction of the two rail lines, where it ended. Ellsworth built its answer on kinship and grievance: Charles Marzyck, Pauline’s former brother-in-law, an ex-convict whose forgery conviction the Showmans’ testimony had helped to win; his divorced wife told the officers he had been in Colorado Springs and knew Monmouth, and for a season the whole string hung on her word. He was hunted across the Midwest; the record shows no trial for Ellsworth. Within four days the Ellsworth Reporter was printing Colorado Springs, Monmouth and Ellsworth side by side as near-identical — the pattern was not a later invention; contemporaries saw it in the month it happened. The case is unsolved, and Ellsworth’s historical society was still presenting new research on it in 2026.",
+      "status": "settled",
+      "sources": [
+        "The Ellsworth record of October 1911, as carried in Klingensmith (2006) and the case literature"
+      ]
+    },
+    {
+      "id": "paola",
+      "ring": "series",
+      "title": "Paola, 1912 — Rollin and Anna Hudson",
+      "text": "A CASE IN THE ALLEGED SERIES — filed as a case; the linkage is theory. On the night of Wednesday 5 June 1912 — four days before Villisca — Rollin Hudson, twenty-one, and his wife Anna were killed in their bed in Paola, Kansas, a town at the crossing of two railroads, some seventy miles southwest of Kansas City. They had been in Paola a matter of weeks, come, by the town’s account, to save a failing marriage; the town knew almost nothing else of them. They were found when Rollin did not come to work. The blows had been struck through the comforter drawn over the bodies. The wire reports filed Paola among the axe murders, and it has been counted one since; the closer record names a coal pick, its broken handle found in an empty lot — a second crack in the pattern, carried here as Monmouth’s pipe is carried. The entry was by a back window, its screen pried away; the curtains were drawn; a coal-oil lamp without its chimney stood by the bed; valuables lay untouched; and the Miami Republican raised, as a possibility only, chloroform. The same night, an intruder pried the screen at the Longmeyer house nearby, knocked down a lamp chimney, and fled when Mrs. Longmeyer woke — the string’s one interrupted visit, in the record. Neighbours had seen a stranger in a dark suit and a straw boater at the Hudson porch that evening, a man who had asked about the family through the town; the police named him a suspect at once, and the record carries him no further. A Kansas City detective ran Anna’s former sweetheart, Roy ‘Hookey’ Adams, to Akron, Ohio, and cleared him on the strength of a job application made the night of the murders. The sheriff’s printed opinion was that the man who had spent a year killing whole families across the country had come to Paola. Wilkerson — the Burns detective who built Villisca’s hired-killer theory — would in time lay Paola, too, at William Mansfield’s door; no charge followed, there or anywhere. The Hudsons are the series’ quietest dead: two people, newly come, almost unremembered by their town, and argued over ever since by men who never knew them.",
+      "status": "settled",
+      "sources": [
+        "The Paola record of June 1912, as carried in Klingensmith (2006) and the case literature"
+      ]
+    },
+    {
+      "id": "columbia",
+      "ring": "series",
+      "title": "Columbia, 1912 — the crime Henry Lee Moore was convicted of",
+      "text": "A CASE IN ITS OWN RIGHT — the one conviction in this ring, and the only one of these houses where the law named its man. On the night of 17 December 1912, in Columbia, Missouri, Georgia Moore and her mother, Mary Wilson, were killed in their home with an axe — a rusty axe with a broken handle, ordinarily used for handling coal. The accused was Georgia’s son and Mary’s grandson, Henry Lee Moore, who had travelled to Columbia by train the day before and registered at the Central Hotel under an alias. He protested his innocence throughout. Tried in March 1913, he was found guilty of both murders on 14 March, after a four-day trial, and the jury that convicted him spared him execution: life imprisonment in the Missouri penitentiary. His appeals failed. He served thirty-six years; Governor Forrest Smith paroled him on 2 December 1949; his sentence was commuted on 30 July 1956; he was last recorded living at a Salvation Army centre in St. Louis, and he died there on 30 September 1963, aged eighty-eight — a convicted double murderer, and never, at any point, charged with any other death. Columbia is carried as its own case because the law kept it that way: whatever the series theory made of it afterwards, in the record it is a son convicted of killing his mother and grandmother, on evidence a jury weighed, in a courtroom — the ring’s one closed file.",
+      "status": "settled",
+      "sources": [
+        "The Missouri trial record of March 1913; the parole record of 1949 and commutation of 1956"
+      ]
+    },
+    {
+      "id": "moore-timeline",
+      "ring": "series",
+      "title": "The theory’s hinge — Moore’s calendar, 1911–1912",
+      "text": "McClaughry’s construction rests on a calendar, and the calendar is real. Henry Lee Moore was convicted of forgery in Kansas in 1910 and held in the state reformatory at Hutchinson; he was released in April 1911. The alleged series begins five months later, at Colorado Springs in September 1911, and runs through the autumn and the following June. In December 1912 Moore killed his mother and grandmother at Columbia — the crime of which he was actually convicted — and was arrested; the string of family murders, as McClaughry listed it, stops there. Moore, from prison, denied any part in the other crimes. The hinge is genuinely striking: release, then the string; imprisonment, then its end. It is also, standing alone, a coincidence-shaped object — a calendar can frame a man as neatly as it can frame a pattern, and everything the theory adds to the calendar is inference. This brain files the calendar as record and the frame as theory, which is where McClaughry’s own evidence leaves them.",
+      "status": "settled",
+      "sources": [
+        "The Kansas reformatory record; the Missouri trial record; Klingensmith (2006)"
+      ]
+    },
+    {
+      "id": "series-cracks",
+      "ring": "series",
+      "title": "The counter-case — where the pattern breaks",
+      "text": "The series theory’s difficulties, filed together at their full strength, because a pattern is only as good as its worst fit. First, the weapons: at Monmouth the killer used a length of gas pipe, not an axe; at Paola, on the closest reading, a coal pick. Second, the alibi-shaped hole: when the Colorado Springs inquiry tested McClaughry’s man against that first case, the Hutchinson reformatory’s superintendent reported that Moore had been writing to him at the time — from home, in Columbia. Third, the calendar’s edge: a further crime with similar characteristics occurred at Blue Island in 1914, after Moore was in prison for life — the string, on its own terms, did not stop when he did. Fourth, the base rate: in 1911 an axe stood in every farmyard in America, whole families slept in unlocked houses beside rail lines, and covered faces and drawn shades are what grief and decency did in more houses than the killer’s. None of this disproves the series; a travelling killer may have varied his weapon, and the letters may mislead. But the theory that began as an announcement of solved cases ends, on examination, as a list of rhymes with documented exceptions — which is why this brain files the cases as cases, the theory as a theory, and the hand as unproven.",
+      "status": "contested",
+      "sources": [
+        "Klingensmith, “The 1910’s Ax Murders” (2006); the Colorado Springs inquiry record of 1913"
+      ]
+    },
+    {
+      "id": "mueller",
+      "ring": "series",
+      "title": "A LITERARY THEORY — the Man from the Train",
+      "text": "A LITERARY THEORY — two authors’, labeled with its nature. In The Man from the Train (2017), Bill James and Rachel McCarthy James proposed Paul Mueller, a German emigrant who had worked as a farmhand and was sought in connection with the 1897 axe murders of the Newton family near West Brookfield, Massachusetts, as a serial killer of families in farmhouses near railroads across two decades — with Villisca among his crimes, and Hinterkaifeck, in the same book, rated a toss-up for the same hand. It is McClaughry’s pattern argument rebuilt a century later on a different name: the same rhymes — the farm tool, the whole household, the covered faces, the railroad — arranged into a single travelling killer. Its strength is pattern; its weakness is everything else — no evidence places Mueller in Villisca in 1912. It is carried here because the case’s literature carries it, and because it closes the circle this brain opened with: the theory of Villisca and the theory of Hinterkaifeck are, in the end, one theory, told about two farmhouses an ocean apart.",
+      "status": "contested",
+      "sources": [
+        "James & McCarthy James, The Man from the Train (2017), carried as a labeled literary theory"
+      ]
+    },
+    {
+      "id": "q-who",
+      "ring": "open",
+      "title": "Who was in the house?",
+      "text": "The first question is still the whole question. The record cannot say who entered 508 East 2nd Street after midnight on 10 June 1912. Every candidacy in the ring before the series is an attempt to fill the blank — the minister, the hired man, the transient, the brother-in-law — and every one of them carries its refutation in the same point. What the night itself offers is a stranger’s keychain fragment on the floor, two cigarettes in an attic, and a locked house in the morning. A century of investigation has added names. It has not subtracted the blank.",
+      "status": "open",
+      "sources": [
+        "The whole record, as carried in this brain"
+      ]
+    },
+    {
+      "id": "q-number",
+      "ring": "open",
+      "title": "One man, or more?",
+      "text": "The record cannot say how many entered the house — one killer or more than one was never established, and the record’s own grammar, ‘the killer or killers,’ is preserved in this brain wherever the number matters. The night’s work argues both ways at once: one lamp, one axe, one sequence of rooms reads as a single pair of hands; the silence of eight sleepers, the covered mirrors, the washed hands and the return upstairs read as time and composure that a second pair would make easier. No finding ever separated the possibilities. Every candidacy in this brain names one man, because candidacies must; the question underneath them — how many the blank contains — was never answered by anyone.",
+      "status": "open",
+      "sources": [
+        "The inquest record; Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "q-attic",
+      "ring": "open",
+      "title": "Did he wait in the attic?",
+      "text": "Two spent cigarettes in an attic built the case’s most durable picture: the killer inside the house before the family came home, smoking in the dark above the ceilings, listening to the house settle into sleep. The picture explains much — the prepared lamp, the fetched axe, the unerring geography — and it is an inference from two cigarette ends, which is all it has ever been. A hired hand, a tramp, a member of the household’s own world could have left them on any day of any week; the record cannot date a cigarette. The question stands because the picture is load-bearing: remove the waiting man and the night becomes a series of improvisations by someone who nevertheless never put a foot wrong; keep him, and the murders were a plan executed from inside the family’s own roof. The record holds the cigarettes. The man is ours — the investigators’ first, and every reteller’s since.",
+      "status": "open",
+      "sources": [
+        "The inquest record (the cigarettes); the inference as carried in Lawson & Atkinson (2003)"
+      ]
+    },
+    {
+      "id": "q-unwaking",
+      "ring": "open",
+      "title": "How did no one wake?",
+      "text": "Eight people, five beds, one small creaking house — and the only one believed to have woken is a twelve-year-old girl in the last room. The doctors’ answer was the hour: between midnight and 2 a.m., sleep is at its deepest, and the blows were heavy and first. Neither answer closes the question. Parents slept through the killing of the children across the landing; four children slept through the killing of their parents; the town slept through all of it. The silence is the fact; every explanation of it is a patch laid over the case’s central impossibility, and the patches are labeled wherever this brain uses them.",
+      "status": "open",
+      "sources": [
+        "The inquest record; the doctors’ estimate of 10 June 1912"
+      ]
+    },
+    {
+      "id": "q-sedative",
+      "ring": "open",
+      "title": "The newspapers’ sedative — a theory that cannot be tested",
+      "text": "A PERIOD THEORY — carried as a period artifact, with its answer. The newspapers of 1912, reaching for an explanation of the unwaking house, proposed that the killer had slipped a sedative into the family’s milk or cocoa. The theory was never tested, and now can never be: toxicology was not routinely performed at autopsies in 1912, no samples survive, and the question the theory answers is one the era’s science could not even pose. It stands in this ring because it is instructive — the first of a century of patches laid over the silence, invented within days, unfalsifiable from birth. The record’s answer to it is not that it is false; it is that nothing in the record supports it, and nothing ever can. A theory nothing could test is a story about its tellers, and it is filed as one.",
+      "status": "contested",
+      "sources": [
+        "The press of June 1912; Lawson & Atkinson (2003), on the era’s autopsy practice"
+      ]
+    },
+    {
+      "id": "q-motive",
+      "ring": "open",
+      "title": "What was it for?",
+      "text": "No motive for the Villisca murders has ever been established. The record offers exactly one motive-shaped object: a business rivalry, from which Wilkerson built a hiring — a theory a grand jury declined and a damages court later weighed against its author. Beyond it, the field is empty: no robbery (nothing was taken that the record can find), no grievance documented against Sarah or the children or the little guests, no quarrel that reaches the Stillingers at all. The series theory answers the question by dissolving it — a pattern killer needs no local reason — and the answer’s convenience is its weakness, labeled as such in its point. Eight people died in their beds, six of them children, two of them guests, and the record cannot say what any of it was for. Of all the case’s questions, this is the one the families’ descendants inherited most directly, and it is the one with the least attached to it.",
+      "status": "open",
+      "sources": [
+        "The whole record, as carried in this brain"
+      ]
+    },
+    {
+      "id": "q-bacon",
+      "ring": "open",
+      "title": "The bacon — what does it mean?",
+      "text": "Four pounds of bacon, taken from the icebox and laid beside the wiped axe in the guest room — and, in some accounts, a second piece under a bed. The record offers no explanation, and a century of theorizing has produced only stories: a ritual signature, an insult to the household, a madman’s logic, a stage-dressing, a thing carried for a purpose as mundane as a dog to quiet or a hand to grease, dropped and forgotten. Each story tells more about its teller than about the bacon. The question stands in this ring because the object will not dissolve: it was done deliberately, after the killings, by a man who also took time to cover mirrors and wash his hands — a man performing a sequence of acts whose grammar we have never recovered. The bacon is the case’s purest open question: small, concrete, documented, and absolutely silent.",
+      "status": "open",
+      "sources": [
+        "The inquest record; the variant accounts as carried in the case literature"
+      ]
+    },
+    {
+      "id": "q-coverings",
+      "ring": "open",
+      "title": "The coverings — why cover the faces, and the mirrors?",
+      "text": "The killer covered the dead, and then he covered the mirrors. The faces under bedclothes and garments admit human readings — shame, remorse, a tenderness too late, a wish not to be watched by what he had made — and the covered mirrors and door-glass admit theirs: ritual, superstition, the folk-belief that the dead must not be reflected, or simply darkness made thorough. The Colorado Springs rhyme — heads covered, bedsheets over windows — made the coverings into evidence for the series theory, a signature repeated across states. But a signature repeated is still not a meaning recovered, and the interpretations are a century deep precisely because the acts are so legible and so mute. The record knows what was covered, in what order, with what cloths. Why is not in the record, and this brain does not pretend otherwise.",
+      "status": "open",
+      "sources": [
+        "The inquest record; the interpretations labeled as interpretations in the case literature"
+      ]
+    },
+    {
+      "id": "q-lena",
+      "ring": "open",
+      "title": "Lena’s found state — what can it say?",
+      "text": "One child found crosswise on a bed is the only resistance the record has ever claimed, and the question is what it can honestly be asked to prove. The investigators of 1912 believed she woke, and read a mark on her arm as a defensive wound — her fight, preserved in their finding. The case’s modern historian examined the reading and withdrew its ground: the mark was blood that washed off in the preparing of her body; there was no wound. What survives the correction is the crosswise bed, and the belief it supports and no more: that in the last room, at the last, the night’s silence may have broken for one person. It does not say when she woke, or what she saw, or whether anything she did altered anything. The record around her has shown what happens when a case asks a child’s body to testify beyond its strength: the contemporary speculation about her position was examined and found unsupported, and this brain carries that speculation only with its answer attached. What remains is small and sufficient: of the eight, she alone is believed to have met the killer awake. The record honours her best by not making her carry the case.",
+      "status": "contested",
+      "sources": [
+        "The inquest record (the 1912 belief); Epperly, Fiend Incarnate (2021), the correction"
+      ]
+    },
+    {
+      "id": "q-evidence-lost",
+      "ring": "open",
+      "title": "The lost evidence — what did the first morning cost?",
+      "text": "Before the National Guard closed the street, the town had walked through the house for hours: the weapon handled by hundreds, the rooms trodden by the curious and the grieving, pieces of a victim’s skull carried off as souvenirs. The question is not rhetorical — it is the case’s practical wound. What would a sealed scene have held? A fingerprint on the prepared lamp or the axe; a fibre; the true state of the doors and windows before the crowd’s hands; the keychain fragment’s context. Some of it might have named the killer by noon. None of it survives. The same failure, in the same years, gutted Hinterkaifeck — the era investigated its worst crimes with its worst habits, crowds first and science after — and both cases are, in part, monuments to the cost. The evidence question is the one open question that was once, briefly, answerable.",
+      "status": "open",
+      "sources": [
+        "Lawson & Atkinson (2003); the coroner’s recorded anger of 10 June 1912"
+      ]
+    },
+    {
+      "id": "q-entry",
+      "ring": "open",
+      "title": "The locked house — how in, how out?",
+      "text": "The doors of the Moore house were found locked on the Monday morning, and Ross Moore opened one with his own copy of the key. The reconstruction’s killer therefore left a locked house behind him — by a door he locked from outside with a key, by a latch that caught behind him, or by a way the record never found; some accounts add that the house’s own keys were taken. No forced entry was established at the other end of the night either. Between the two stands the case’s neatest impossibility: a man materialised inside a sleeping house and dematerialised out of a locked one, and the record, which can describe his lamp and his bowl in detail, cannot describe either passage. Every candidacy must quietly solve this question to stand at all; none of them solves it in the open, where it belongs.",
+      "status": "open",
+      "sources": [
+        "The inquest record; the discovery record of 10 June 1912"
+      ]
+    },
+    {
+      "id": "q-series",
+      "ring": "open",
+      "title": "One man on the rails — or a pattern imposed afterwards?",
+      "text": "Colorado Springs, Monmouth, Ellsworth, Paola, Villisca: families in their beds, farm tools, covered faces, railroad towns, nothing taken. The rhyme is real — it was noticed by 1913 and it has never gone away. The question is what a rhyme proves. McClaughry laid it over Henry Lee Moore; the Jameses, a century later, laid it over Paul Mueller; the two constructions cannot both be right, and each borrows its strength from the same similarities. Against the pattern stand its cracks — a pipe at Monmouth, not an axe; a coal pick at Paola; letters placing McClaughry’s man at home in the theory’s first month; a similar crime at Blue Island after his imprisonment; the base rate of an era when axes stood in every yard and whole families slept in unlocked houses beside rail lines. Pattern is the mind’s first instrument and its first error, and this case has been its subject for a hundred years. The series may be the answer. It may be the story the record’s silences invite. The record itself holds the rhymes and withholds the hand.",
+      "status": "contested",
+      "sources": [
+        "Klingensmith (2006); the series literature in both directions"
+      ]
+    },
+    {
+      "id": "q-house",
+      "ring": "open",
+      "title": "The house today — museum, sale, and the haunting talk",
+      "text": "The house at 508 East 2nd Street still stands, and its modern keeping is part of the record. In 1994 Darwin and Martha Linn, Villisca historians who kept the town’s museum, bought the deteriorating house — by the house’s own history, to save it from demolition — and restored it to its 1912 appearance: the later siding removed, the plumbing and electricity taken out, the rooms as they were, no modern utilities at all. The restoration won the Iowa Historic Preservation Alliance’s “Preservation at its Best” award in 1997, and the house was listed on the National Register of Historic Places as the Josiah B. and Sara Moore House — on 1 December 1997 by the Park Service’s listing, in 1998 by the house’s own history; the variance is carried, not resolved. Darwin Linn died in 2011; Martha kept the house for twelve more years, and in January 2024, at eighty-seven, she sold it to Lance Zaal, whose US Ghost Adventures now operates it — daytime tours and overnight stays, as under the Linns. Around it has grown the modern folklore of the case: hauntings, recordings, presences in the children’s room. This brain carries that reputation exactly as it carries Hinterkaifeck’s devil — as folklore and commerce, evidence of what the living bring to a house, not of anything in it. The eight deserve the distinction: their deaths were a crime, investigated and unsolved, not an atmosphere. And yet the house’s survival is also the record’s luck — the one case among its kind whose scene can still be walked, measured, and stood inside, asking its questions in the rooms where they were made.",
+      "status": "settled",
+      "sources": [
+        "The Villisca Axe Murder House’s own published history (murderhouse.com); the National Park Service’s National Register listing; the ownership record of January 2024"
+      ]
+    },
+    {
+      "id": "q-town",
+      "ring": "open",
+      "title": "The town today — living with it",
+      "text": "Villisca today is a town of some eleven hundred people, and the murders are, inescapably, its famous fact — the thing the world knows it for, the story its museum tells, the reason strangers drive its streets. The Linns kept the town’s own museum, the Olson-Linn Museum on the square, beside their keeping of the house: the case held locally, by neighbours, as history before it was ever an attraction. The film that defines the case’s modern telling took its title from the town’s condition — not solving the mystery, but living with it. A century on, that is the accurate description: the town buried its eight, locked its doors, watched its name become a byword, and went on being a town. This brain files the town’s present beside its past because the record does: the case’s longest sentence was served by the place itself.",
+      "status": "settled",
+      "sources": [
+        "The modern record of Villisca; the house’s own published history"
+      ]
+    },
+    {
+      "id": "q-epperly",
+      "ring": "open",
+      "title": "Dr. Edgar V. Epperly — the modern archive",
+      "text": "The case’s second investigation was one man’s life. Edgar V. Epperly came to Villisca first in 1955, a college student who drove out with two friends and interviewed Dr. Cooper, the first physician to examine the victims — beginning a method he kept for more than sixty years: find the living while they still lived, and write down what they said. He became a professor of education at Luther College in Decorah, served as a governor-appointed member of the State Historical Society of Iowa’s board, and built, piece by piece, the case’s modern archive: essays and articles, and a photographic archive of the case now housed at the Iowa State Archives. He was the primary consultant and on-screen historian of the 2004 film, and in 2021 he set the research of a lifetime down in a book, Fiend Incarnate: Villisca Axe Murders of 1912. His discipline was subtraction. Of the whole physical scene, his census is short: the house, the axe, and a handful of photographs survive as originals — the furnishings dispersed, the bedding burned, the house cleaned and repapered within days. And he corrected the legend layer in print, against the grain of the case’s retelling: no evidence of a half-eaten meal left at the scene; and the mark on Lena Stillinger’s arm, so often told as a defensive wound, was blood that washed off when her body was prepared for burial. Much of what this brain can check, it can check because Epperly kept it. The archive is his answer to the first morning’s destruction: what the town trampled in an hour, he spent sixty years gathering back.",
+      "status": "settled",
+      "sources": [
+        "Epperly, Fiend Incarnate (2021); the State Historical Society of Iowa’s record of his archive"
+      ]
+    },
+    {
+      "id": "q-documentary",
+      "ring": "open",
+      "title": "‘Villisca: Living with a Mystery’ — the film (2004)",
+      "text": "The case’s modern telling is a film, and its title is its thesis: not solving the mystery, but living with it. Villisca: Living with a Mystery, by Kelly and Tammy Rundle of Fourth Wall Films, premiered in Des Moines on 10 June 2004 — ninety-two years to the day after the bodies were found — after ten years in the making. The Rundles gathered more than fifty interviews: historians, forensic experts including the former FBI profiler Robert K. Ressler, townspeople, and eyewitnesses who had been children in the Villisca of 1912. They also did archival work of the first order: they unearthed a forgotten Bureau of Criminal Investigation case file, and successfully petitioned a judge for access to five thousand pages of secret grand jury testimony. They travelled to the other houses of the alleged series — the film screened in Ellsworth in 2004, and in Red Oak in the very courtroom where the trials of 1916 and 1917 were held. The film argues the series reading and reveals, as its own candidate, a man who had served time in the Kansas State Reformatory — the Henry Lee Moore direction of McClaughry’s old theory; that is the film’s argument, filed here as an argument, not adopted as this brain’s. It played in more than sixty cities, qualified for the 2005 Academy Award competition for documentary features, reached DVD in 2006, and drew some eighty thousand Iowa viewers in three public-television showings. Between the museum in the house and this film, the case has two modern doors; the film is the one that opens the record.",
+      "status": "settled",
+      "sources": [
+        "Fourth Wall Films’ published record of the film (2004); the centennial coverage"
+      ]
+    },
+    {
+      "id": "q-centennial",
+      "ring": "open",
+      "title": "What survives — the centennial, 2012",
+      "text": "On the weekend of 9–10 June 2012, a hundred years on, the commemoration was held not in Villisca but in Red Oak, the town of the trials: the axe displayed on loan, Dr. Epperly answering questions, the Rundles previewing AXMAN, their short film about Epperly himself, and the collection of Dr. Bruce Stillians — a former Villisca resident with family ties to the story, and another man who gave the case decades — set out for view. A century after the funerals shut the town down, the county gathered around the one object that was in the room. The record’s survival is that narrow, and that real: a house that still stands, an axe in a case in Red Oak, some photographs, and the paper — the inquest, the trials, the archive one student began in 1955. The rest is memory, and memory is what this brain exists to check.",
+      "status": "settled",
+      "sources": [
+        "The centennial record of June 2012, as carried in the case literature"
+      ]
+    },
+    {
+      "id": "q-axe",
+      "ring": "open",
+      "title": "The axe — the object that survives",
+      "text": "What physically survives of the night of 9–10 June 1912 can be listed, on Dr. Epperly’s census, in one sentence: the house, the axe, and a handful of photographs. Everything else — the furniture, the bedding, the bowl, the lamp as it stood — was dispersed, burned, or cleaned away in the days after, by a town burying its dead. The axe itself, taken from the scene by the authorities on 10 June 1912, stayed in official keeping for a century: formally donated to the historical society in 2006, it is held in the collection of the Montgomery County History Center in Red Oak, and it was displayed on loan at the centennial. The object’s biography is the case’s in miniature: fetched from a yard, wiped, handled by hundreds, kept by the county, and finally laid in a case — the one witness that was in every room and can be asked nothing.",
+      "status": "settled",
+      "sources": [
+        "Epperly’s census, in Fiend Incarnate (2021); the Montgomery County History Center’s collection record"
+      ]
+    },
+    {
+      "id": "q-literature",
+      "ring": "open",
+      "title": "The case in print — the scholarly spine",
+      "text": "The case’s literature, like its investigation, has a spine of serious work inside a crowd of retelling. B. J. Zenor’s “Iowa Gothic,” in the State Historical Society’s Palimpsest of 1977, was the first modern sifting of the record from the legend. Lawrence Lawson and David Atkinson’s review essay in The Annals of Iowa (2003) remains the standard scholarly account — the source this brain leans on most, and the origin of its discipline about candidacies. Beth Klingensmith’s 2006 seminar overview is the series question’s careful map. Epperly’s Fiend Incarnate (2021) is the archive become a book. Around the spine stands the shelf: the Jameses’ literary theory, the film, the house’s own histories, and the internet’s endless retelling, in which the defensive wound that was not a wound and the meal that was never eaten go on being served. This brain’s method point is simple: where the spine and the shelf disagree, the spine is followed and the disagreement is carried.",
+      "status": "settled",
+      "sources": [
+        "Zenor (1977); Lawson & Atkinson (2003); Klingensmith (2006); Epperly (2021)"
+      ]
+    },
+    {
+      "id": "q-record",
+      "ring": "open",
+      "title": "The record itself — what kind of thing survives",
+      "text": "It is worth stating plainly what “the record” means in this brain, because the case is often told as if its evidence were a single solid thing. It is not. It is a coroner’s inquest taken in a trampled house; trial transcripts from 1917; grand jury testimony sealed for most of a century and opened by a filmmaker’s petition; a file a federal agent built around a theory; newspapers that were advocates as much as witnesses; and the archive one historian assembled from interviews begun in 1955, when witnesses still lived. Inside it, the small disagreements breed: a girl’s age given as eleven and as twelve; a victim’s initials printed two ways; a famous wound that dissolves on examination. This brain has carried those disagreements unsanded wherever they matter, because they are the record’s honest texture: a century-old case does not come with clean edges, and a telling that gives it clean edges has made them up.",
+      "status": "settled",
+      "sources": [
+        "The record as a whole, as carried in this brain"
+      ]
+    },
+    {
+      "id": "q-answer",
+      "ring": "open",
+      "title": "What any answer must answer",
+      "text": "This brain ends where the investigators of 1912, 1916 and 1917 all ended: with the list of things an answer would have to explain, in one pair of hands — or however many pairs it took. A house entered without force and left locked. A lamp prepared to a glimmer. Two cigarettes in an attic, and perhaps a man waiting in the dark above a family at church. Parents killed, children killed, parents struck again, guests killed last. Faces covered, mirrors covered, shades drawn. A four-pound slab of bacon laid beside a wiped axe. Hands washed in a bowl. A stranger’s keychain fragment on the floor. A town that heard nothing, and a scene destroyed by its own grief before noon. Any account of Villisca that answers some of these by forgetting the others is a story, not a solution. The record holds all of them at once, unsolved, and so — deliberately, and in the open — does this brain.",
+      "status": "open",
+      "sources": [
+        "The whole record, as carried in this brain"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "josiah",
+      "to": "sarah",
+      "why": "Husband and wife: they died in the same bed, in the reconstruction’s first passage."
+    },
+    {
+      "from": "josiah",
+      "to": "implement",
+      "why": "The dealer and his store: his prosperity, and the rivalry inside it, stand in the town ring."
+    },
+    {
+      "from": "josiah",
+      "to": "ross",
+      "why": "Brothers: one held the house, the other held its key — and opened it."
+    },
+    {
+      "from": "josiah",
+      "to": "jones",
+      "why": "The rivalry’s two men: Josiah’s departure from Jones’s store founded the feud the theory was built on."
+    },
+    {
+      "from": "sarah",
+      "to": "josiah",
+      "why": "Wife and husband: the program’s coordinator, and the dealer in his place beside her."
+    },
+    {
+      "from": "sarah",
+      "to": "katherine",
+      "why": "Mother and daughter: Sarah’s program, and Katherine’s invitation out of it — the evening’s two hinges."
+    },
+    {
+      "from": "sarah",
+      "to": "childrens-day",
+      "why": "The coordinator and her program: the last evening was Sarah’s work before it was the case’s."
+    },
+    {
+      "from": "herman",
+      "to": "katherine",
+      "why": "Brother and sister: the two eldest children, who performed together and died in the same room."
+    },
+    {
+      "from": "herman",
+      "to": "paul",
+      "why": "Eldest and youngest: the children’s room held the family’s whole span, eleven to five."
+    },
+    {
+      "from": "herman",
+      "to": "children-night",
+      "why": "The boy and the room: his death stands in the night’s second passage."
+    },
+    {
+      "from": "katherine",
+      "to": "sarah",
+      "why": "Daughter and mother: the invitation was asked in the evening of the mother’s program."
+    },
+    {
+      "from": "katherine",
+      "to": "boyd",
+      "why": "Sister and brother: Katherine’s guests downstairs, Boyd upstairs — the invitation divided the house."
+    },
+    {
+      "from": "katherine",
+      "to": "lena",
+      "why": "The invitation: Katherine asked Lena to stay the night — the friendship that filled the guest room."
+    },
+    {
+      "from": "katherine",
+      "to": "invitation",
+      "why": "The inviter and the invitation: Katherine’s ask, given its own point in the evening ring."
+    },
+    {
+      "from": "boyd",
+      "to": "paul",
+      "why": "Brothers: seven and five, the youngest of the children’s room."
+    },
+    {
+      "from": "boyd",
+      "to": "katherine",
+      "why": "Brother and sister: Boyd slept upstairs; Katherine’s guests slept below."
+    },
+    {
+      "from": "paul",
+      "to": "boyd",
+      "why": "The two youngest brothers, five and seven."
+    },
+    {
+      "from": "paul",
+      "to": "herman",
+      "why": "Youngest and eldest: the children’s room held the family’s whole span."
+    },
+    {
+      "from": "lena",
+      "to": "ina",
+      "why": "Sisters and guests: Lena woke; Ina, the record believes, never did."
+    },
+    {
+      "from": "lena",
+      "to": "stillingers",
+      "why": "The elder daughter of Joseph and Mary Stillinger, guests by her parents’ permission."
+    },
+    {
+      "from": "lena",
+      "to": "lena-night",
+      "why": "The girl and the record of her waking: her people’s point and her night point hold the two halves."
+    },
+    {
+      "from": "lena",
+      "to": "q-lena",
+      "why": "What her found state can say, and what it must not be made to say."
+    },
+    {
+      "from": "ina",
+      "to": "lena",
+      "why": "Younger sister and elder: eight and twelve, the guests of one night."
+    },
+    {
+      "from": "ina",
+      "to": "stillingers",
+      "why": "The younger daughter: her parents’ yes sent her to the Moores’ spare bed."
+    },
+    {
+      "from": "ina",
+      "to": "girls-night",
+      "why": "The guest and the guest room: Ina’s death stands in the night’s last passage."
+    },
+    {
+      "from": "stillingers",
+      "to": "lena",
+      "why": "Their elder daughter, twelve, the guest who woke."
+    },
+    {
+      "from": "stillingers",
+      "to": "ina",
+      "why": "Their younger daughter, eight, the guest who never woke."
+    },
+    {
+      "from": "stillingers",
+      "to": "invitation",
+      "why": "The permission they gave is the invitation point’s other half."
+    },
+    {
+      "from": "stillingers",
+      "to": "cemetery",
+      "why": "Their daughters lie near the Moores in the town’s ground."
+    },
+    {
+      "from": "ross",
+      "to": "josiah",
+      "why": "Brothers: one held the house, the other held its key."
+    },
+    {
+      "from": "ross",
+      "to": "peckham",
+      "why": "The discoverers: her notice, his key — the discovery took both."
+    },
+    {
+      "from": "ross",
+      "to": "horton",
+      "why": "The threshold: Ross stopped at the door and sent for Horton to go through the house."
+    },
+    {
+      "from": "ross",
+      "to": "ross-door",
+      "why": "The brother in both rings: the man, and the morning he opened the door."
+    },
+    {
+      "from": "peckham",
+      "to": "ross",
+      "why": "Her call, his key: the discovery took both neighbours’ parts."
+    },
+    {
+      "from": "peckham",
+      "to": "peckham-knock",
+      "why": "The neighbour in both rings: her attention, and the knock it produced."
+    },
+    {
+      "from": "horton",
+      "to": "ross",
+      "why": "The marshal and the brother: Ross stopped at the door; Horton went through the house."
+    },
+    {
+      "from": "horton",
+      "to": "villisca-town",
+      "why": "The watchman and the town: one man was the whole night watch of two thousand people."
+    },
+    {
+      "from": "horton",
+      "to": "horton-walk",
+      "why": "The marshal in both rings: the man, and his walk through the house."
+    },
+    {
+      "from": "villisca-town",
+      "to": "house",
+      "why": "Town and house: one address in a town of two thousand carries the whole case."
+    },
+    {
+      "from": "villisca-town",
+      "to": "railroad",
+      "why": "Town and rails: the railroad made Villisca’s prosperity and its one open door."
+    },
+    {
+      "from": "villisca-town",
+      "to": "horton",
+      "why": "The town and its watch: one marshal for two thousand sleepers."
+    },
+    {
+      "from": "house",
+      "to": "villisca-town",
+      "why": "The house and its town: one address among two thousand people."
+    },
+    {
+      "from": "house",
+      "to": "sleeping-house",
+      "why": "The house and its arrangement: the town ring’s geography is the evening ring’s map of beds."
+    },
+    {
+      "from": "house",
+      "to": "q-house",
+      "why": "The house then and now: the scene of 1912, and the museum that keeps it."
+    },
+    {
+      "from": "implement",
+      "to": "josiah",
+      "why": "The store and its founder: Josiah’s seven years inside Jones’s business."
+    },
+    {
+      "from": "implement",
+      "to": "wilkerson",
+      "why": "The rivalry and its theorist: Wilkerson built the hiring theory on this documented feud."
+    },
+    {
+      "from": "implement",
+      "to": "jones",
+      "why": "The feud’s other man, and the candidacy built on him."
+    },
+    {
+      "from": "church",
+      "to": "childrens-day",
+      "why": "The church and its program: the institution, and the evening that filled it."
+    },
+    {
+      "from": "church",
+      "to": "kelly",
+      "why": "The minister and the congregation: Kelly came to Villisca for the church’s Children’s Day."
+    },
+    {
+      "from": "church",
+      "to": "sarah",
+      "why": "The church and its coordinator: Sarah’s program was the congregation’s evening."
+    },
+    {
+      "from": "railroad",
+      "to": "villisca-town",
+      "why": "The rails and the town they made: prosperity and the open door in one fact."
+    },
+    {
+      "from": "railroad",
+      "to": "sawyer",
+      "why": "The rails and the transient: Sawyer arrived by the town’s open door, the morning after."
+    },
+    {
+      "from": "railroad",
+      "to": "kelly",
+      "why": "The rails and the minister: Kelly left on the 5:19 train, hours before the discovery."
+    },
+    {
+      "from": "railroad",
+      "to": "bloodhounds",
+      "why": "Foot or rails: the hounds lost the trail at the river; the trains had been leaving since 5:19."
+    },
+    {
+      "from": "red-oak",
+      "to": "grand-juries",
+      "why": "The county seat and its juries: the law’s work was done in Red Oak."
+    },
+    {
+      "from": "red-oak",
+      "to": "q-axe",
+      "why": "The weapon’s resting place is in Red Oak’s keeping."
+    },
+    {
+      "from": "red-oak",
+      "to": "q-centennial",
+      "why": "The centennial gathered in the trials’ town, not the murders’."
+    },
+    {
+      "from": "locked-doors",
+      "to": "allcall",
+      "why": "The fear and its first hour: the all-call told the town; the locking began the same day."
+    },
+    {
+      "from": "locked-doors",
+      "to": "house",
+      "why": "The habit and the address that taught it: the town bought locks because of one house on East 2nd Street."
+    },
+    {
+      "from": "locked-doors",
+      "to": "guard",
+      "why": "The town’s own perimeter came second: the Guard ringed one house; the locks ringed them all."
+    },
+    {
+      "from": "newspapers",
+      "to": "wilkerson",
+      "why": "The press and the feud: Wilkerson’s theory was fought in print and from platforms for years."
+    },
+    {
+      "from": "newspapers",
+      "to": "q-sedative",
+      "why": "The press and the patch: the sedative theory was the newspapers’ answer to the unwaking house."
+    },
+    {
+      "from": "newspapers",
+      "to": "billy",
+      "why": "The press and the phantom: the same papers that reported the cases named their supposed author."
+    },
+    {
+      "from": "funerals",
+      "to": "cemetery",
+      "why": "The funerals and the graves: the town’s mourning, and where it put the eight."
+    },
+    {
+      "from": "funerals",
+      "to": "coroner",
+      "why": "The release and the burial: the coroner’s slow day ended just in time for the funerals."
+    },
+    {
+      "from": "funerals",
+      "to": "morgue",
+      "why": "The morgue and the funerals: the fire station’s night, and the square’s afternoon."
+    },
+    {
+      "from": "cemetery",
+      "to": "funerals",
+      "why": "The graves and the funerals: the town put its eight here in one afternoon."
+    },
+    {
+      "from": "cemetery",
+      "to": "stillingers",
+      "why": "The sisters lie near their hosts, as their parents’ loss arranged."
+    },
+    {
+      "from": "cemetery",
+      "to": "q-house",
+      "why": "The two survivals: the graves in the cemetery and the house on East 2nd Street, still standing."
+    },
+    {
+      "from": "childrens-day",
+      "to": "invitation",
+      "why": "The program and its aftermath: the invitation was given in the program’s own evening."
+    },
+    {
+      "from": "childrens-day",
+      "to": "walk-home",
+      "why": "The program and the walk: 9:30’s ending, and the dark road home by ten."
+    },
+    {
+      "from": "childrens-day",
+      "to": "church",
+      "why": "The program and its house: the congregation’s room, the town’s timetable."
+    },
+    {
+      "from": "childrens-day",
+      "to": "kelly",
+      "why": "The program and the preacher: Kelly sat in the congregation on the family’s last evening."
+    },
+    {
+      "from": "childrens-day",
+      "to": "sarah",
+      "why": "The program and its maker: the evening was Sarah Moore’s work."
+    },
+    {
+      "from": "invitation",
+      "to": "katherine",
+      "why": "The invitation and the inviter: a ten-year-old’s ask, in her own point among the people."
+    },
+    {
+      "from": "invitation",
+      "to": "stillingers",
+      "why": "The invitation and the permission: two households’ ordinary machinery."
+    },
+    {
+      "from": "invitation",
+      "to": "walk-home",
+      "why": "The guests and the walk: the Stillinger girls walked home with the family they would die among."
+    },
+    {
+      "from": "invitation",
+      "to": "childrens-day",
+      "why": "The invitation was given in the program’s own evening."
+    },
+    {
+      "from": "walk-home",
+      "to": "sleeping-house",
+      "why": "The arrival and the arrangement: the walk home ends in the house asleep, mapped bed by bed."
+    },
+    {
+      "from": "walk-home",
+      "to": "childrens-day",
+      "why": "The walk and the program: 9:30 at the church door, home by ten."
+    },
+    {
+      "from": "walk-home",
+      "to": "invitation",
+      "why": "The walk and the guests: eight people on the dark road, two of them visitors."
+    },
+    {
+      "from": "attic",
+      "to": "barn-watch",
+      "why": "The two watching-places: the investigators believed he waited in both the barn and the attic."
+    },
+    {
+      "from": "attic",
+      "to": "entry",
+      "why": "The attic and the entry: the waiting man presupposes a way in — the case’s clean void."
+    },
+    {
+      "from": "attic",
+      "to": "q-attic",
+      "why": "The object and the question: two cigarettes, and the man built on them."
+    },
+    {
+      "from": "barn-watch",
+      "to": "attic",
+      "why": "The watching-places pair: hay outside, cigarettes above."
+    },
+    {
+      "from": "barn-watch",
+      "to": "q-attic",
+      "why": "The two watching-places and one question: the barn imprint and the attic cigarettes ask the same thing of the record."
+    },
+    {
+      "from": "entry",
+      "to": "attic",
+      "why": "Entry and the attic: a waiting man presupposes a way in."
+    },
+    {
+      "from": "entry",
+      "to": "q-entry",
+      "why": "Entry and identity: the unforced door is part of what any named killer must explain."
+    },
+    {
+      "from": "entry",
+      "to": "q-who",
+      "why": "The void at both ends of the night faces the void of the name."
+    },
+    {
+      "from": "axe",
+      "to": "lamp",
+      "why": "The prepared instruments: the axe fetched from the yard, the lamp turned down to a glimmer."
+    },
+    {
+      "from": "axe",
+      "to": "girls-night",
+      "why": "The weapon’s journey: taken from the yard, left wiped in the guest room beside the bacon."
+    },
+    {
+      "from": "axe",
+      "to": "forensics",
+      "why": "The axe and the new science: what its handle might have told, and why it cannot."
+    },
+    {
+      "from": "axe",
+      "to": "q-axe",
+      "why": "The axe then and now: the weapon of that night, and the object in the case at Red Oak."
+    },
+    {
+      "from": "lamp",
+      "to": "axe",
+      "why": "The lamp and the axe: the night’s two prepared instruments."
+    },
+    {
+      "from": "lamp",
+      "to": "reconstruction",
+      "why": "The lamp and the reading: the prepared light is one of the reconstruction’s load-bearing objects."
+    },
+    {
+      "from": "lamp",
+      "to": "silence",
+      "why": "The glimmer and the silence: light enough to work by, low enough to keep the whole house asleep."
+    },
+    {
+      "from": "sleeping-house",
+      "to": "house",
+      "why": "The arrangement and the address: the evening’s map is the town ring’s geography, asleep."
+    },
+    {
+      "from": "sleeping-house",
+      "to": "parents-night",
+      "why": "The arrangement and the first passage: the parents’ bed is where the reconstruction begins."
+    },
+    {
+      "from": "sleeping-house",
+      "to": "q-unwaking",
+      "why": "The map and its impossibility: eight sleepers in five beds, and the question of the sound that never came."
+    },
+    {
+      "from": "sleeping-house",
+      "to": "walk-home",
+      "why": "The map and the arrival: the walk home ends in these beds."
+    },
+    {
+      "from": "reconstruction",
+      "to": "parents-night",
+      "why": "The reading and its first passage: the master bedroom is where the reconstruction opens."
+    },
+    {
+      "from": "reconstruction",
+      "to": "lamp",
+      "why": "The reading and its instrument: the prepared lamp is one of its load-bearing objects."
+    },
+    {
+      "from": "reconstruction",
+      "to": "coroner",
+      "why": "The estimate and the sequence: the doctors’ midnight-to-two is the reconstruction’s clock."
+    },
+    {
+      "from": "parents-night",
+      "to": "reconstruction",
+      "why": "The first passage and its frame: this room is where the labeled reading opens."
+    },
+    {
+      "from": "parents-night",
+      "to": "children-night",
+      "why": "Sequence: the parents, then the children across the landing — the reconstruction’s order."
+    },
+    {
+      "from": "parents-night",
+      "to": "return-night",
+      "why": "The room revisited: the killer came back to the master bedroom — the return is its own point."
+    },
+    {
+      "from": "parents-night",
+      "to": "coverings",
+      "why": "The coverings at their first: the bedding drawn up over Josiah and Sarah."
+    },
+    {
+      "from": "children-night",
+      "to": "parents-night",
+      "why": "Sequence: across the landing from the parents — the reconstruction’s second passage."
+    },
+    {
+      "from": "children-night",
+      "to": "girls-night",
+      "why": "Sequence: upstairs, then down — the children, then the guests in the last passage."
+    },
+    {
+      "from": "children-night",
+      "to": "coverings",
+      "why": "The children and their coverings: dress, gauze, bedclothes — the acts in their own point."
+    },
+    {
+      "from": "girls-night",
+      "to": "children-night",
+      "why": "Sequence: the last passage follows the children’s room."
+    },
+    {
+      "from": "girls-night",
+      "to": "lena-night",
+      "why": "The room and the waking: Lena’s point stands inside the guest room’s, as she stood inside its night."
+    },
+    {
+      "from": "girls-night",
+      "to": "bacon",
+      "why": "The room’s two leavings: the wiped axe against the wall, and the bacon laid beside it."
+    },
+    {
+      "from": "girls-night",
+      "to": "axe",
+      "why": "The room and the weapon’s end: fetched from the yard, left here wiped."
+    },
+    {
+      "from": "lena-night",
+      "to": "girls-night",
+      "why": "The waking inside the room’s account: the last passage, and its one believed witness."
+    },
+    {
+      "from": "lena-night",
+      "to": "lena",
+      "why": "The night point and the girl’s own: the finding weighed against who she was."
+    },
+    {
+      "from": "lena-night",
+      "to": "q-lena",
+      "why": "The finding and the question: what the crosswise bed can say, and what it must not be made to say."
+    },
+    {
+      "from": "lena-night",
+      "to": "q-epperly",
+      "why": "The correction and its maker: Epperly’s printed answer stands against the legend here."
+    },
+    {
+      "from": "return-night",
+      "to": "parents-night",
+      "why": "The return and the room: the first passage, revisited before the last."
+    },
+    {
+      "from": "return-night",
+      "to": "coverings",
+      "why": "The staying: the return upstairs and the covering of the house are one fact — the killer had time, and used it."
+    },
+    {
+      "from": "coverings",
+      "to": "parents-night",
+      "why": "The coverings at their first room: the bedding over Josiah and Sarah."
+    },
+    {
+      "from": "coverings",
+      "to": "children-night",
+      "why": "The coverings in the children’s room: a dress, a gauze undershirt, drawn-up bedclothes."
+    },
+    {
+      "from": "coverings",
+      "to": "series",
+      "why": "The rhyme: covered heads and sheeted windows at Colorado Springs are the series theory’s strongest stitch."
+    },
+    {
+      "from": "coverings",
+      "to": "q-coverings",
+      "why": "The acts and the question: what was covered is record; why is not."
+    },
+    {
+      "from": "bacon",
+      "to": "girls-night",
+      "why": "The bacon and the room it was left in: beside the wiped axe, against the south wall."
+    },
+    {
+      "from": "bacon",
+      "to": "kitchen",
+      "why": "The leavings: the bacon in the guest room, the bloody water on the kitchen table — one man’s pauses."
+    },
+    {
+      "from": "bacon",
+      "to": "q-bacon",
+      "why": "The object and its open question: documented, deliberate, and silent."
+    },
+    {
+      "from": "kitchen",
+      "to": "bacon",
+      "why": "The kitchen and the guest room: the night’s leavings, room by room."
+    },
+    {
+      "from": "kitchen",
+      "to": "q-who",
+      "why": "The stranger’s keychain: the kitchen’s small object points outward, to the unanswered who."
+    },
+    {
+      "from": "silence",
+      "to": "lamp",
+      "why": "The silence and the glimmer: light low enough to keep the house asleep."
+    },
+    {
+      "from": "silence",
+      "to": "q-unwaking",
+      "why": "The silence and its explanations: the empty centre of the night is the open question of the unwaking house."
+    },
+    {
+      "from": "silence",
+      "to": "reconstruction",
+      "why": "The silence inside the reading: the reconstruction can order the rooms; it cannot give them sound."
+    },
+    {
+      "from": "peckham-knock",
+      "to": "ross-door",
+      "why": "The knock and the key: Peckham’s notice summoned the only man who could open the house."
+    },
+    {
+      "from": "peckham-knock",
+      "to": "peckham",
+      "why": "The knock and the neighbour: her morning, in her own point among the people."
+    },
+    {
+      "from": "ross-door",
+      "to": "peckham-knock",
+      "why": "The key and the knock: her notice, his arrival."
+    },
+    {
+      "from": "ross-door",
+      "to": "horton-walk",
+      "why": "The doorway and the walk: Ross stopped; Horton went through every room."
+    },
+    {
+      "from": "ross-door",
+      "to": "ross",
+      "why": "The door and the brother: the morning’s act, and the man who carried it for life."
+    },
+    {
+      "from": "horton-walk",
+      "to": "ross-door",
+      "why": "The walk and the doorway: Horton went where Ross could not."
+    },
+    {
+      "from": "horton-walk",
+      "to": "allcall",
+      "why": "The report and the telling: Horton’s sentence out of the house, then the all-call to the town."
+    },
+    {
+      "from": "horton-walk",
+      "to": "horton",
+      "why": "The walk and the watchman: the man, and the morning that defined him."
+    },
+    {
+      "from": "allcall",
+      "to": "horton-walk",
+      "why": "The telling and the report: the marshal’s sentence, then the town’s instrument."
+    },
+    {
+      "from": "allcall",
+      "to": "crowds",
+      "why": "The telling and the trampling: within minutes of the call, the crowd was in the rooms."
+    },
+    {
+      "from": "allcall",
+      "to": "locked-doors",
+      "why": "The call and the locking: the town told itself at 8:40; by nightfall it had changed its doors."
+    },
+    {
+      "from": "crowds",
+      "to": "allcall",
+      "why": "The trampling and the telling: the crowd came because the town told itself."
+    },
+    {
+      "from": "crowds",
+      "to": "guard",
+      "why": "The crowd and the perimeter: the Guard closed at 10:30 what the town had walked through since nine."
+    },
+    {
+      "from": "crowds",
+      "to": "q-evidence-lost",
+      "why": "The trampling and its cost: the open question of the lost evidence is the crowd’s point, priced."
+    },
+    {
+      "from": "crowds",
+      "to": "forensics",
+      "why": "The crowd and the science: whatever the handle held died in the crowd’s hands."
+    },
+    {
+      "from": "guard",
+      "to": "crowds",
+      "why": "The perimeter and the crowd: soldiers at 10:30, against a morning already lost."
+    },
+    {
+      "from": "guard",
+      "to": "coroner",
+      "why": "The perimeter and the procedure: behind the soldiers, the coroner’s jury finally viewed the bodies."
+    },
+    {
+      "from": "guard",
+      "to": "locked-doors",
+      "why": "Order imposed on both: soldiers around the one house, new locks on every door in town."
+    },
+    {
+      "from": "coroner",
+      "to": "guard",
+      "why": "The coroner and the perimeter: his urging put the soldiers around the house."
+    },
+    {
+      "from": "coroner",
+      "to": "inquest",
+      "why": "The examination and the inquest: the coroner’s day of findings became the inquest’s record."
+    },
+    {
+      "from": "coroner",
+      "to": "reconstruction",
+      "why": "The coroner and the reading: his doctors’ estimate is the reconstruction’s clock."
+    },
+    {
+      "from": "coroner",
+      "to": "funerals",
+      "why": "The coroner and the release: his slow day ended just in time for the funerals."
+    },
+    {
+      "from": "morgue",
+      "to": "coroner",
+      "why": "The removal and the examination: the coroner’s permission, given after 10 p.m."
+    },
+    {
+      "from": "morgue",
+      "to": "funerals",
+      "why": "The morgue and the square: the fire station’s night, then the funerals’ afternoon."
+    },
+    {
+      "from": "cooper",
+      "to": "coroner",
+      "why": "The physician and the coroner: two doctors of the same long day."
+    },
+    {
+      "from": "cooper",
+      "to": "q-epperly",
+      "why": "The interview and the archive: Cooper was where Epperly’s sixty years began."
+    },
+    {
+      "from": "inquest",
+      "to": "coroner",
+      "why": "The inquest and the examination: the coroner’s findings, given legal form."
+    },
+    {
+      "from": "inquest",
+      "to": "moyer",
+      "why": "The inquest and its first name: Moyer’s reported threat was heard, and answered by his alibi."
+    },
+    {
+      "from": "inquest",
+      "to": "q-evidence-lost",
+      "why": "The record and the absence: the inquest’s inventory was taken in a scene the crowd had already destroyed."
+    },
+    {
+      "from": "bloodhounds",
+      "to": "railroad",
+      "why": "The hounds and the rails: scent lost at the river; trains leaving since dawn."
+    },
+    {
+      "from": "bloodhounds",
+      "to": "q-evidence-lost",
+      "why": "The lost trail and the lost record: the physical pursuit and the physical evidence failed on the same morning."
+    },
+    {
+      "from": "detectives",
+      "to": "crowds",
+      "why": "The investigation and its first wound: the scene was gone before the detectives arrived."
+    },
+    {
+      "from": "detectives",
+      "to": "wilkerson",
+      "why": "The frame and its clearest case: Wilkerson the advocate, in his own point."
+    },
+    {
+      "from": "detectives",
+      "to": "series",
+      "why": "The frame and its widest case: McClaughry’s announced solution."
+    },
+    {
+      "from": "detectives",
+      "to": "grand-juries",
+      "why": "The hands and the juries: the citizens who kept answering the advocates, no."
+    },
+    {
+      "from": "forensics",
+      "to": "crowds",
+      "why": "The science and the crowd: the era’s one instrument was the scene, and the scene was surrendered."
+    },
+    {
+      "from": "forensics",
+      "to": "axe",
+      "why": "The frontier and the weapon: a handle handled by hundreds tells nothing."
+    },
+    {
+      "from": "forensics",
+      "to": "q-sedative",
+      "why": "The frontier and the untested theory: no toxicology, no answer — the sedative stands untestable."
+    },
+    {
+      "from": "forensics",
+      "to": "mansfield",
+      "why": "The frontier argued backwards: Wilkerson read absent fingerprints as a gloved man’s signature."
+    },
+    {
+      "from": "kelly",
+      "to": "kelly-letters",
+      "why": "The man and his ink: the letters fed the file the trials closed."
+    },
+    {
+      "from": "kelly",
+      "to": "kelly-confession",
+      "why": "The man and the confession: arrest, interrogation, signature, recantation."
+    },
+    {
+      "from": "kelly",
+      "to": "kelly-trials",
+      "why": "The man and the verdicts: one indictment, two juries, one acquittal."
+    },
+    {
+      "from": "kelly",
+      "to": "church",
+      "why": "The candidacy and the congregation: he came to Villisca for its Children’s Day."
+    },
+    {
+      "from": "kelly",
+      "to": "railroad",
+      "why": "The candidacy and the train: the 5:19 departure, hours before the discovery."
+    },
+    {
+      "from": "kelly-letters",
+      "to": "kelly",
+      "why": "The letters and their writer: fascination is the candidacy’s engine and its warning."
+    },
+    {
+      "from": "kelly-letters",
+      "to": "kelly-return",
+      "why": "The letters and the return: ink first, then the man himself, posing as a detective."
+    },
+    {
+      "from": "kelly-letters",
+      "to": "grand-juries",
+      "why": "The letters and the charge: the file Kelly’s fascination fed was the file the 1917 grand jury indicted on."
+    },
+    {
+      "from": "kelly-return",
+      "to": "kelly-letters",
+      "why": "The return and the letters: the same fascination, in person and in ink."
+    },
+    {
+      "from": "kelly-return",
+      "to": "kelly",
+      "why": "The return and the candidacy: an episode in the file, not a conclusion from it."
+    },
+    {
+      "from": "kelly-return",
+      "to": "crowds",
+      "why": "The return and the crowds: he toured a house the town itself had walked through."
+    },
+    {
+      "from": "kelly-confession",
+      "to": "kelly",
+      "why": "The confession and the candidacy: its core documents, standing together."
+    },
+    {
+      "from": "kelly-confession",
+      "to": "kelly-trials",
+      "why": "The confession and its testing: two juries weighed what the interrogation produced."
+    },
+    {
+      "from": "kelly-confession",
+      "to": "grand-juries",
+      "why": "The indictment and its source: the spring 1917 grand jury’s one charge."
+    },
+    {
+      "from": "kelly-train",
+      "to": "kelly-trials",
+      "why": "The testimony and the trial it failed to hold up."
+    },
+    {
+      "from": "kelly-train",
+      "to": "kelly",
+      "why": "The pillar and the candidacy: the file’s pattern in miniature."
+    },
+    {
+      "from": "kelly-train",
+      "to": "railroad",
+      "why": "The testimony and the train: the 5:19 carried both the minister and the story about him."
+    },
+    {
+      "from": "kelly-trials",
+      "to": "kelly-confession",
+      "why": "The trials and their central document: confession and recantation, weighed together."
+    },
+    {
+      "from": "kelly-trials",
+      "to": "kelly-train",
+      "why": "The trials and the testimony that moved under them."
+    },
+    {
+      "from": "kelly-trials",
+      "to": "kelly-aftermath",
+      "why": "The verdict and the life after it: what acquittal did and did not settle."
+    },
+    {
+      "from": "kelly-trials",
+      "to": "forensics",
+      "why": "The trials and the testimony about the axe: no fingerprints on the handle."
+    },
+    {
+      "from": "kelly-trials",
+      "to": "grand-juries",
+      "why": "The indictment and the acquittal: the grand jury charged him; two trial juries would not convict him."
+    },
+    {
+      "from": "kelly-aftermath",
+      "to": "kelly-trials",
+      "why": "The aftermath and the verdict: acquittal freed him in law, not in life."
+    },
+    {
+      "from": "kelly-aftermath",
+      "to": "kelly",
+      "why": "The aftermath and the candidacy: the file’s last page is an unmarked grave."
+    },
+    {
+      "from": "jones",
+      "to": "wilkerson",
+      "why": "The target and the theorist: Jones’s candidacy exists only inside Wilkerson’s theory of him."
+    },
+    {
+      "from": "jones",
+      "to": "mansfield",
+      "why": "The theory and its named instrument: the man Wilkerson said Jones hired."
+    },
+    {
+      "from": "jones",
+      "to": "grand-juries",
+      "why": "The theory unindicted: Jones’s name was heard at the feud’s fullest and never charged."
+    },
+    {
+      "from": "jones",
+      "to": "implement",
+      "why": "The candidacy and its foundation: two stores, one account, a documented feud."
+    },
+    {
+      "from": "jones",
+      "to": "q-motive",
+      "why": "The candidacy and the void: the rivalry is the only motive ever offered, and the record weighs it here."
+    },
+    {
+      "from": "wilkerson",
+      "to": "jones",
+      "why": "The theorist and his target: the candidacy is Wilkerson’s construction."
+    },
+    {
+      "from": "wilkerson",
+      "to": "mansfield",
+      "why": "The theorist and his instrument: Wilkerson named Mansfield; the record answered for him."
+    },
+    {
+      "from": "wilkerson",
+      "to": "detectives",
+      "why": "The theorist and the frame: the advocate-detective is the fragmented investigation’s emblem."
+    },
+    {
+      "from": "wilkerson",
+      "to": "newspapers",
+      "why": "The theorist and the press: his case was fought in print and from platforms."
+    },
+    {
+      "from": "wilkerson",
+      "to": "paola",
+      "why": "The theorist’s reach: in time he laid Paola, too, at Mansfield’s door."
+    },
+    {
+      "from": "mansfield",
+      "to": "wilkerson",
+      "why": "The instrument and the theorist: the candidacy was authored before it was investigated."
+    },
+    {
+      "from": "mansfield",
+      "to": "grand-juries",
+      "why": "The refusal: the July 1916 grand jury heard the case against Mansfield and declined to indict."
+    },
+    {
+      "from": "mansfield",
+      "to": "jones",
+      "why": "The instrument and the alleged employer: a hiring no document ever supported."
+    },
+    {
+      "from": "mansfield",
+      "to": "forensics",
+      "why": "The candidacy and the absent prints: Wilkerson’s gloves argument, answered by a payroll book."
+    },
+    {
+      "from": "sawyer",
+      "to": "railroad",
+      "why": "The transient and the rails: he arrived by the town’s open door, the morning after."
+    },
+    {
+      "from": "sawyer",
+      "to": "moyer",
+      "why": "The two quick candidacies: a brother-in-law’s threat and a transient’s talk — testimony, weighed and set aside."
+    },
+    {
+      "from": "sawyer",
+      "to": "q-who",
+      "why": "The transient and the blank: Sawyer is what the unanswered who looked like, one morning in June."
+    },
+    {
+      "from": "moyer",
+      "to": "inquest",
+      "why": "The candidacy and its hearing: the inquest produced the name and the clearance in a day."
+    },
+    {
+      "from": "moyer",
+      "to": "sawyer",
+      "why": "The two small candidacies: a threat and a talker, both weighed, both set aside."
+    },
+    {
+      "from": "henry-lee-moore",
+      "to": "series",
+      "why": "The man and the construction: McClaughry’s series is the only bridge between Henry Lee Moore and Villisca."
+    },
+    {
+      "from": "henry-lee-moore",
+      "to": "columbia",
+      "why": "The man and his convicted crime: Columbia, in its own point, as the law kept it."
+    },
+    {
+      "from": "henry-lee-moore",
+      "to": "q-motive",
+      "why": "The convicted man and the void: his own Columbia crime needed no local reason either — the parallel the theory leans on."
+    },
+    {
+      "from": "grand-juries",
+      "to": "mansfield",
+      "why": "The balance sheet and its largest refusal: Mansfield, declined in July 1916."
+    },
+    {
+      "from": "grand-juries",
+      "to": "kelly-trials",
+      "why": "The balance sheet and its one charge: Kelly, indicted — and acquitted."
+    },
+    {
+      "from": "grand-juries",
+      "to": "jones",
+      "why": "The balance sheet and its silence: Jones, heard and never indicted."
+    },
+    {
+      "from": "grand-juries",
+      "to": "kelly-confession",
+      "why": "The balance sheet and the indictment: spring 1917’s one charge, for one of the eight."
+    },
+    {
+      "from": "grand-juries",
+      "to": "detectives",
+      "why": "The juries and the advocates: the record’s answer to owned theories."
+    },
+    {
+      "from": "grand-juries",
+      "to": "red-oak",
+      "why": "The juries and their town: the county’s law sat in Red Oak."
+    },
+    {
+      "from": "series",
+      "to": "henry-lee-moore",
+      "why": "The construction and its named man: the theory is the only bridge."
+    },
+    {
+      "from": "series",
+      "to": "colorado",
+      "why": "The first entry on McClaughry’s list — the pattern’s opening verse, from which the theory was built."
+    },
+    {
+      "from": "series",
+      "to": "series-cracks",
+      "why": "The construction and its counter-case: the cracks, filed in their own point."
+    },
+    {
+      "from": "series",
+      "to": "mueller",
+      "why": "The pattern twice-built: McClaughry’s 1913 construction, and the Jameses’ 2017 rebuilding on another name."
+    },
+    {
+      "from": "series",
+      "to": "coverings",
+      "why": "The construction and its strongest stitch: covered heads, here and at Colorado Springs."
+    },
+    {
+      "from": "series",
+      "to": "billy",
+      "why": "The construction and its press name: the phantom the newspapers built from it."
+    },
+    {
+      "from": "series",
+      "to": "q-series",
+      "why": "The construction and the open question: discovery, or imposition?"
+    },
+    {
+      "from": "billy",
+      "to": "series",
+      "why": "The phantom and the pattern: the name came from the theory, not from any witness."
+    },
+    {
+      "from": "billy",
+      "to": "newspapers",
+      "why": "The phantom and its makers: sensation was the case’s second investigation."
+    },
+    {
+      "from": "billy",
+      "to": "mueller",
+      "why": "The phantom and its second face: the Jameses’ Mueller is Billy, renamed a century later."
+    },
+    {
+      "from": "colorado",
+      "to": "series",
+      "why": "The case and the list it heads: McClaughry built his pattern from this house pair."
+    },
+    {
+      "from": "colorado",
+      "to": "henry-lee-moore",
+      "why": "McClaughry laid this house, too, at Henry Lee Moore’s door — attribution only; no charge ever followed."
+    },
+    {
+      "from": "colorado",
+      "to": "monmouth",
+      "why": "A flashlight found in the Monmouth yard was inscribed with this city’s name and a September date."
+    },
+    {
+      "from": "colorado",
+      "to": "railroad",
+      "why": "A railroad and sanatorium city: strangers arrived by train and were gone the same way."
+    },
+    {
+      "from": "colorado",
+      "to": "q-series",
+      "why": "The rhyme begins here — covered faces, a household’s borrowed axe, a town on the rails."
+    },
+    {
+      "from": "monmouth",
+      "to": "series",
+      "why": "Second on McClaughry’s list, a fortnight after Colorado Springs."
+    },
+    {
+      "from": "monmouth",
+      "to": "colorado",
+      "why": "The flashlight in the Dawson yard pointed back to Colorado Springs by name."
+    },
+    {
+      "from": "monmouth",
+      "to": "mueller",
+      "why": "The Jameses count Monmouth in Mueller’s string as McClaughry counted it in Moore’s — the same houses, a different hand."
+    },
+    {
+      "from": "monmouth",
+      "to": "q-series",
+      "why": "The pipe is the pattern’s standing crack: whatever happened here, the weapon was not an axe."
+    },
+    {
+      "from": "monmouth",
+      "to": "henry-lee-moore",
+      "why": "McClaughry’s construction covers this house; the conviction the case actually produced was Knight’s, not Moore’s."
+    },
+    {
+      "from": "monmouth",
+      "to": "series-cracks",
+      "why": "The case and the counter-case: the pipe is exhibit one."
+    },
+    {
+      "from": "ellsworth",
+      "to": "series",
+      "why": "Third on McClaughry’s list; the case whose details rhyme most closely with Villisca’s own."
+    },
+    {
+      "from": "ellsworth",
+      "to": "monmouth",
+      "why": "Charles Marzyck, Ellsworth’s suspect, had worked in Monmouth — the two towns’ answers reached for the same man."
+    },
+    {
+      "from": "ellsworth",
+      "to": "colorado",
+      "why": "The Ellsworth Reporter printed the two cases side by side within the week, as near-identical."
+    },
+    {
+      "from": "ellsworth",
+      "to": "q-series",
+      "why": "The wiped axe, the covered telephone, the lamp’s chimney under a chair — the rhyme at its most exact, and still only a rhyme."
+    },
+    {
+      "from": "ellsworth",
+      "to": "q-documentary",
+      "why": "The filmmakers travelled to this house’s town, and the film screened in Ellsworth in 2004."
+    },
+    {
+      "from": "paola",
+      "to": "series",
+      "why": "Last before Villisca on McClaughry’s list — four days before, and the sheriff said so in print at the time."
+    },
+    {
+      "from": "paola",
+      "to": "mansfield",
+      "why": "Wilkerson laid Paola at William Mansfield’s door, as he laid Villisca — an attribution no charge ever followed."
+    },
+    {
+      "from": "paola",
+      "to": "wilkerson",
+      "why": "The same Burns detective’s hand in both attributions."
+    },
+    {
+      "from": "paola",
+      "to": "railroad",
+      "why": "Paola stood at the crossing of two railroads; the Longmeyer intruder and the stranger in the boater both belong to the rails’ traffic."
+    },
+    {
+      "from": "paola",
+      "to": "q-series",
+      "why": "A coal pick, not an axe, on the closest reading — the pattern’s second crack, carried like Monmouth’s pipe."
+    },
+    {
+      "from": "paola",
+      "to": "series-cracks",
+      "why": "The case and the counter-case: the coal pick is exhibit two."
+    },
+    {
+      "from": "columbia",
+      "to": "henry-lee-moore",
+      "why": "The case and the man: his convicted crime, kept as separate as the law kept it."
+    },
+    {
+      "from": "columbia",
+      "to": "moore-timeline",
+      "why": "The case and the calendar: Columbia is where the theory’s timeline ends."
+    },
+    {
+      "from": "columbia",
+      "to": "series",
+      "why": "The case and the list it closes: McClaughry’s string ends at the convicted man’s own door."
+    },
+    {
+      "from": "moore-timeline",
+      "to": "columbia",
+      "why": "The calendar and its end: Columbia, December 1912, the convicted crime."
+    },
+    {
+      "from": "moore-timeline",
+      "to": "series",
+      "why": "The calendar and the construction built on it."
+    },
+    {
+      "from": "moore-timeline",
+      "to": "series-cracks",
+      "why": "The calendar and its answer: the letters that place Moore at home, in the theory’s first month."
+    },
+    {
+      "from": "series-cracks",
+      "to": "series",
+      "why": "The counter-case and the construction: the cracks stand beside the pattern, not beneath it."
+    },
+    {
+      "from": "series-cracks",
+      "to": "monmouth",
+      "why": "Exhibit one: the pipe in the Dawson yard."
+    },
+    {
+      "from": "series-cracks",
+      "to": "paola",
+      "why": "Exhibit two: the coal pick at Paola."
+    },
+    {
+      "from": "series-cracks",
+      "to": "moore-timeline",
+      "why": "The counter-case and the calendar: the superintendent’s letters, and Blue Island after the prison gate closed."
+    },
+    {
+      "from": "series-cracks",
+      "to": "q-series",
+      "why": "The counter-case and the open question it feeds."
+    },
+    {
+      "from": "mueller",
+      "to": "series",
+      "why": "The literary theory and its ancestor: the same pattern, a different name."
+    },
+    {
+      "from": "mueller",
+      "to": "billy",
+      "why": "The literary theory and the phantom: Mueller is the second face offered for Billy."
+    },
+    {
+      "from": "mueller",
+      "to": "monmouth",
+      "why": "The literary theory and Monmouth: counted in Mueller’s string as in Moore’s."
+    },
+    {
+      "from": "mueller",
+      "to": "q-series",
+      "why": "The literary theory and the open question: one answer the series question weighs and cannot settle."
+    },
+    {
+      "from": "q-who",
+      "to": "q-motive",
+      "why": "Identity and purpose: the case cannot supply either, and the two voids face each other."
+    },
+    {
+      "from": "q-who",
+      "to": "q-number",
+      "why": "The blank and its size: the record cannot even count the hands."
+    },
+    {
+      "from": "q-who",
+      "to": "entry",
+      "why": "The blank and the door: an unforced entry is part of what any name must explain."
+    },
+    {
+      "from": "q-who",
+      "to": "kitchen",
+      "why": "The blank and its smallest object: a keychain fragment with no owner."
+    },
+    {
+      "from": "q-who",
+      "to": "sawyer",
+      "why": "The blank and its purest specimen: a stranger, an axe, and talk — weighed, and set aside."
+    },
+    {
+      "from": "q-number",
+      "to": "q-who",
+      "why": "The number and the name: two blanks inside the one blank."
+    },
+    {
+      "from": "q-number",
+      "to": "silence",
+      "why": "The number and the silence: the house’s quiet is the strongest argument each way."
+    },
+    {
+      "from": "q-number",
+      "to": "q-answer",
+      "why": "The number is on the inventory any answer must answer."
+    },
+    {
+      "from": "q-attic",
+      "to": "attic",
+      "why": "The question and the object: two cigarettes, and the waiting man built on them."
+    },
+    {
+      "from": "q-attic",
+      "to": "barn-watch",
+      "why": "The question and the second watching-place: the barn imprint asks the same thing."
+    },
+    {
+      "from": "q-attic",
+      "to": "sleeping-house",
+      "why": "The watcher and the slept-in house: the attic theory needs the family home, and asleep, beneath him."
+    },
+    {
+      "from": "q-unwaking",
+      "to": "sleeping-house",
+      "why": "The question and the map: the sleeping house’s arrangement is what the silence must be explained against."
+    },
+    {
+      "from": "q-unwaking",
+      "to": "silence",
+      "why": "The question and the centre it circles: the night’s empty middle, in its own point."
+    },
+    {
+      "from": "q-unwaking",
+      "to": "q-sedative",
+      "why": "The question and its period patch: the newspapers’ drug, examined in its own point."
+    },
+    {
+      "from": "q-sedative",
+      "to": "q-unwaking",
+      "why": "The patch and the impossibility it was laid over."
+    },
+    {
+      "from": "q-sedative",
+      "to": "forensics",
+      "why": "The patch and the frontier: no toxicology, then or ever, for this house."
+    },
+    {
+      "from": "q-sedative",
+      "to": "newspapers",
+      "why": "The patch and its authors: the sensation press as the case’s first theorists."
+    },
+    {
+      "from": "q-motive",
+      "to": "q-who",
+      "why": "Purpose and identity: the case cannot supply either."
+    },
+    {
+      "from": "q-motive",
+      "to": "jones",
+      "why": "The void and its one filling: the rivalry is the only motive ever offered, and the record weighs it in Jones’s point."
+    },
+    {
+      "from": "q-motive",
+      "to": "henry-lee-moore",
+      "why": "The void and the parallel: Columbia needed no local reason either — the resemblance the theory leans on."
+    },
+    {
+      "from": "q-bacon",
+      "to": "bacon",
+      "why": "The question and the object: beside the axe, unexplained."
+    },
+    {
+      "from": "q-bacon",
+      "to": "q-coverings",
+      "why": "The two rituals: the bacon beside the axe, the cloths over the mirrors — acts in one unknown grammar."
+    },
+    {
+      "from": "q-bacon",
+      "to": "q-answer",
+      "why": "The object on the closing list: no solution gets to leave the bacon off it."
+    },
+    {
+      "from": "q-coverings",
+      "to": "coverings",
+      "why": "The question and the acts: the coverings as found, and the meanings a century has laid over them."
+    },
+    {
+      "from": "q-coverings",
+      "to": "q-bacon",
+      "why": "The coverings and the bacon: two acts in one unrecovered grammar."
+    },
+    {
+      "from": "q-lena",
+      "to": "lena-night",
+      "why": "The question and the finding: the night point carries belief, ground, and correction together."
+    },
+    {
+      "from": "q-lena",
+      "to": "lena",
+      "why": "The question and the girl: what her found state may be asked to say is weighed against who she was."
+    },
+    {
+      "from": "q-lena",
+      "to": "q-epperly",
+      "why": "The question and the corrector: the archive’s discipline, applied to its most repeated claim."
+    },
+    {
+      "from": "q-evidence-lost",
+      "to": "crowds",
+      "why": "The cost and its cause: the crowd’s point, priced here."
+    },
+    {
+      "from": "q-evidence-lost",
+      "to": "bloodhounds",
+      "why": "The cost and its twin: the physical pursuit failed the same morning as the physical evidence."
+    },
+    {
+      "from": "q-evidence-lost",
+      "to": "inquest",
+      "why": "The cost and the inventory: the inquest recorded a scene already destroyed."
+    },
+    {
+      "from": "q-evidence-lost",
+      "to": "q-answer",
+      "why": "The cost and the inventory: what was destroyed by noon is part of what any answer must now answer without."
+    },
+    {
+      "from": "q-evidence-lost",
+      "to": "q-epperly",
+      "why": "The cost and the answer to it: what was trampled in an hour, gathered back over sixty years."
+    },
+    {
+      "from": "q-entry",
+      "to": "entry",
+      "why": "The question and the void it doubles: no forced entry established, at either end of the night."
+    },
+    {
+      "from": "q-entry",
+      "to": "q-who",
+      "why": "The question and the blank: the locked house is part of what any name must explain."
+    },
+    {
+      "from": "q-entry",
+      "to": "ross-door",
+      "why": "The question and the key that answered half of it: Ross’s copy, on the Monday morning."
+    },
+    {
+      "from": "q-series",
+      "to": "series",
+      "why": "The question and the construction: whether the pattern is discovery or imposition is McClaughry’s point, doubted."
+    },
+    {
+      "from": "q-series",
+      "to": "series-cracks",
+      "why": "The question and its evidence against: the cracks, at full strength."
+    },
+    {
+      "from": "q-series",
+      "to": "coverings",
+      "why": "The pattern and its strongest stitch: the coverings, here and at Colorado Springs, are where the series question begins."
+    },
+    {
+      "from": "q-series",
+      "to": "colorado",
+      "why": "The question and its first verse: the rhyme begins at Colorado Springs."
+    },
+    {
+      "from": "q-series",
+      "to": "mueller",
+      "why": "The question and its second answer: the Jameses’ construction, weighed and unsettled."
+    },
+    {
+      "from": "q-house",
+      "to": "house",
+      "why": "The survival and the scene: the address of 1912, kept as it was."
+    },
+    {
+      "from": "q-house",
+      "to": "cemetery",
+      "why": "The survival and the graves: the case’s two pieces of ground."
+    },
+    {
+      "from": "q-house",
+      "to": "q-town",
+      "why": "The house and the town that lives around it now."
+    },
+    {
+      "from": "q-house",
+      "to": "q-epperly",
+      "why": "The survival and the census: the house heads Epperly’s list of what remains."
+    },
+    {
+      "from": "q-house",
+      "to": "q-answer",
+      "why": "The survival and the close: the house still stands to be asked; the inventory is what it is asked."
+    },
+    {
+      "from": "q-town",
+      "to": "q-house",
+      "why": "The town and its kept house: neighbours holding the case as history."
+    },
+    {
+      "from": "q-town",
+      "to": "q-documentary",
+      "why": "The town and the film that named its condition."
+    },
+    {
+      "from": "q-town",
+      "to": "villisca-town",
+      "why": "The town then and now: two thousand then, eleven hundred now, one story throughout."
+    },
+    {
+      "from": "q-epperly",
+      "to": "cooper",
+      "why": "The archive and its first interview: a student and a country doctor, 1955."
+    },
+    {
+      "from": "q-epperly",
+      "to": "q-evidence-lost",
+      "why": "The archive as the standing answer to the first morning."
+    },
+    {
+      "from": "q-epperly",
+      "to": "q-lena",
+      "why": "The archive and its most repeated correction: the mark that was not a wound."
+    },
+    {
+      "from": "q-epperly",
+      "to": "q-documentary",
+      "why": "The archive given a voice: the film’s consultant and on-screen historian."
+    },
+    {
+      "from": "q-epperly",
+      "to": "q-house",
+      "why": "The archive and its census: what survives begins with the house."
+    },
+    {
+      "from": "q-documentary",
+      "to": "grand-juries",
+      "why": "The film and the sealed testimony: five thousand pages, opened by petition."
+    },
+    {
+      "from": "q-documentary",
+      "to": "series",
+      "why": "The film argues the series reading outright — its Villisca is one house among several."
+    },
+    {
+      "from": "q-documentary",
+      "to": "henry-lee-moore",
+      "why": "The film’s revealed candidate came out of the Kansas State Reformatory — the Moore direction of the old theory."
+    },
+    {
+      "from": "q-documentary",
+      "to": "q-house",
+      "why": "The case’s two modern doors: the museum in the house, and this film of the record."
+    },
+    {
+      "from": "q-documentary",
+      "to": "q-centennial",
+      "why": "At the centennial the Rundles previewed AXMAN, their short portrait of the film’s own historian."
+    },
+    {
+      "from": "q-documentary",
+      "to": "ellsworth",
+      "why": "The film and the other houses: it screened in Ellsworth in 2004."
+    },
+    {
+      "from": "q-centennial",
+      "to": "red-oak",
+      "why": "The centennial and its town: the county gathered where its law had sat."
+    },
+    {
+      "from": "q-centennial",
+      "to": "q-axe",
+      "why": "The centennial and its centrepiece: the axe, on loan."
+    },
+    {
+      "from": "q-centennial",
+      "to": "q-documentary",
+      "why": "The centennial and the filmmakers: AXMAN, the portrait of the historian."
+    },
+    {
+      "from": "q-axe",
+      "to": "axe",
+      "why": "The object and the instrument: the yard’s tool, and the case in the glass case."
+    },
+    {
+      "from": "q-axe",
+      "to": "red-oak",
+      "why": "The object and its keeping: Red Oak holds the weapon as Villisca holds the house."
+    },
+    {
+      "from": "q-axe",
+      "to": "q-centennial",
+      "why": "The object displayed: the centennial gathered around it."
+    },
+    {
+      "from": "q-literature",
+      "to": "series",
+      "why": "The spine and the series: Klingensmith’s map is the theory’s careful form."
+    },
+    {
+      "from": "q-literature",
+      "to": "q-epperly",
+      "why": "The spine and its last volume: the archive become a book."
+    },
+    {
+      "from": "q-literature",
+      "to": "q-record",
+      "why": "The spine and the texture it works on: a record with disagreements inside it."
+    },
+    {
+      "from": "q-record",
+      "to": "q-evidence-lost",
+      "why": "The texture and its cause: the record’s holes were made on the first morning."
+    },
+    {
+      "from": "q-record",
+      "to": "q-literature",
+      "why": "The texture and its readers: the scholarly spine is a way of handling exactly this."
+    },
+    {
+      "from": "q-record",
+      "to": "lena",
+      "why": "The texture in miniature: an age given two ways, and the Iowa figure carried with its variance flagged."
+    },
+    {
+      "from": "q-answer",
+      "to": "q-who",
+      "why": "The inventory and the blank it prices: every item is a fact in search of one grammar."
+    },
+    {
+      "from": "q-answer",
+      "to": "q-bacon",
+      "why": "The inventory and its strangest item: the bacon is on the list any solution must explain."
+    },
+    {
+      "from": "q-answer",
+      "to": "q-evidence-lost",
+      "why": "The inventory and its missing evidence: the list must now be answered without it."
+    },
+    {
+      "from": "q-answer",
+      "to": "q-house",
+      "why": "The inventory and the place that still asks it."
+    },
+    {
+      "from": "core",
+      "to": "josiah",
+      "why": "The centre: the case in one breath begins with the head of the household, killed first and struck most."
+    },
+    {
+      "from": "core",
+      "to": "villisca-town",
+      "why": "The centre and the town: the one-breath case is set in the Villisca of unlocked doors."
+    },
+    {
+      "from": "core",
+      "to": "childrens-day",
+      "why": "The centre: the last evening is the core’s opening scene — the program, then the walk home."
+    },
+    {
+      "from": "core",
+      "to": "reconstruction",
+      "why": "The centre and the night: the core’s sequence is the reconstruction, labeled as such in its ring."
+    },
+    {
+      "from": "core",
+      "to": "silence",
+      "why": "The centre: the core circles the same empty middle — eight killed, and no one heard."
+    },
+    {
+      "from": "core",
+      "to": "ross-door",
+      "why": "The centre: the discovery the core reports begins at the guest room door Ross Moore opened."
+    },
+    {
+      "from": "core",
+      "to": "kelly",
+      "why": "The centre: the only trial the case produced stands at the head of its candidacies."
+    },
+    {
+      "from": "core",
+      "to": "series",
+      "why": "The centre: the series theory is the core’s widest claim — one hand, five towns."
+    },
+    {
+      "from": "core",
+      "to": "q-who",
+      "why": "The centre: the case in one breath ends in the question this point holds open."
+    },
+    {
+      "from": "core",
+      "to": "q-answer",
+      "why": "The centre and the close: the inventory any answer must answer is the core’s list, itemized."
+    }
+  ],
+  "genesis_sha256": "9281bd6799c39390f5441605afe8e7181aaa075cb77407d7db76608d5fd6c36b",
+  "patches": []
+}
