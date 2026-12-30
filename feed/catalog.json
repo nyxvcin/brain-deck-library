@@ -46,6 +46,28 @@
    },
    "patches": [],
    "blurb": "A sphere brain on the ocean: the one connected sea that covers most of the Earth — its size and salt, its stacked depths of falling light, its currents and its weather, the floor beneath it and how that floor is made, the life in its sunlight and the stranger life in its dark, the great wanderers, the long human history of crossing and sounding it, what we now take from it and spill into it, and the questions it has not yet answered."
+  },
+  {
+   "brain_id": "9adc5dcc-ddf8-4f58-ad07-4e0bd68f0a27",
+   "title": "The Solar System",
+   "file": "the-solar-system.sbf2.brain",
+   "bytes": 153278,
+   "points": 137,
+   "synapses": 200,
+   "rings": 11,
+   "editions": 1,
+   "genesis_sha256": "a1fc411d588fc56bb708be46dc94fe970b75335afea0d4ca01b9115161fee12e",
+   "head_sha256": "a1fc411d588fc56bb708be46dc94fe970b75335afea0d4ca01b9115161fee12e",
+   "file_sha256": "08f789fdaa7597c4b7e38656a73968fb1d07c1c9b586903d6dc8376c2de48839",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "aQRBcq2WhkYAvEHyyrRsoui15WbzgxsxO+r8Zj0gek6RQACVPl3vCkpDU09bUvkBGM6pefhf9xs98/XgB6w/CQ=="
+   },
+   "patches": [],
+   "blurb": "A sphere brain on the Solar System: the star that holds nearly all of it, the cloud it was made from, the clockwork it runs on, the four rocky worlds and the four giants, the moons that turned out to be worlds, the dwarf planets and the belts of leftovers, the comets that fall out of the dark, the machines we have sent to see it all, and the questions it has not yet answered."
   }
  ]
 }
