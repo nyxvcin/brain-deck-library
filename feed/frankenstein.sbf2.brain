@@ -1,0 +1,2760 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "44686982-b3c6-4653-9302-eda1f9cdad88",
+  "title": "Frankenstein",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "parent": "SBF 1.0 parent: “FRANKENSTEIN BOOK BRAIN” — the Elsewhere book frankenstein-brain.html (with its standalone frankenstein.book.brain) in the live repository VeritasO/mystery-brains, fetched live from GitHub at build time; the local tree is stale and was not used. This 2.0 genesis is minted from it, restructured so the book’s making and documentary life carry their full weight — the summer and the maker given rings of their own, the editions and manuscripts gathered into THE TEXTS, the period’s science weighed separately at evidence weight, the novel’s people and pursuit carried from the parent, interpretation quarantined in THE READINGS, and the unclosed questions held at the rim — and refreshed against the record through December 2026.",
+    "sources": [
+      "The SBF 1.0 parent book (above), itself built from the novel and the standard Shelley record",
+      "Mary Shelley, Frankenstein; or, The Modern Prometheus — the 1818 and 1831 texts; her Introduction to the 1831 edition; her letters and journals",
+      "Charles E. Robinson, The Frankenstein Notebooks (Garland, 1996) and The Original Frankenstein (Bodleian Library, 2008) — the manuscript record and the count of Percy Shelley’s hand",
+      "The Shelley-Godwin Archive (shelleygodwinarchive.org, launched 31 October 2013) — the Frankenstein notebooks in facsimile and transcription, the Hogg and Scott correspondence",
+      "The bibliographic record — NYPL Pforzheimer catalogue (1818 price, 16s. 6d.), the Lackington account (500 printed, 459 sold), the Standard Novels record (1831, No. IX, six shillings), Christie’s New York sale of 14 September 2021",
+      "The science record — Galvani (1791), Aldini’s Account (1803) and the Newgate Calendar, Erasmus Darwin’s Zoonomia, Davy’s Discourse (1802), and the Abernethy–Lawrence controversy as surveyed in Sharon Ruston’s work on the novel’s science",
+      "The adaptation record — Presumption (1823) and Mary Shelley’s letter to Leigh Hunt of 9 September 1823; the 1931 film’s Webling–Balderston lineage and censorship history; the standard scholarship of the readings (Moers 1976; Gilbert and Gubar 1979; Sedgwick 1985; Spivak 1985; Malchow 1993); the reference record (en.wikipedia.org/wiki/Frankenstein and linked articles, retrieved December 2026), used as corroboration and refresh, never as sole carrier"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the book, its maker, and its afterlife. The documented record — dates, editions, print runs, prices, letters, manuscripts — is filed settled; the science of the period is weighed at evidence weight, with parallels labelled as parallels and never promoted to causes; the waking dream is carried as Mary Shelley’s own account, in her 1831 Introduction, and labelled as such, with the scholarly audit filed beside it as contested; interpretation is quarantined in THE READINGS, every point there labelled a reading and filed contested, with rival readings stated in the same breath; the closing ring holds the questions the record does not close. Quotations are brief and exact; the novel and all its documents are long out of copyright. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "aTWC1OghUysKvUk+MFL7FxLzEkvDjdtvZsSoESGvdqOJdJjJqeMq8rx7Bz65NCFEY3a5Ivx0L74HqVSRL4osBg=="
+  },
+  "preamble": "A sphere brain on Frankenstein — Mary Shelley’s novel, its making, and its two-century afterlife, with the book and the legend kept apart. (It gives away the plot, ending included; the book is two hundred years old and belongs to everyone.) Here is the summer: a volcano’s ash, a villa on Lake Geneva, five young people reading ghost stories in the rain, and an eighteen-year-old’s waking dream — carried as her own account, from the Introduction she wrote fifteen years later, with the scholars’ doubts filed beside it. Here is the maker: Wollstonecraft’s and Godwin’s daughter, born at the cost of her mother’s life, writing among the dead. Here are the texts: the draft notebooks and her husband’s pencil in them — four to five thousand words of Percy’s in a novel of seventy-two thousand, the count now checkable by anyone in the Shelley-Godwin Archive — the anonymous five hundred copies of 1818 at sixteen shillings and sixpence, the named edition of 1823, and the revised Frankenstein of 1831, which is a different book in ways that change where the blame sits. Here is the science in the air, weighed at evidence weight: Galvani’s frogs, Aldini’s opened eye, Darwin’s vermicelli, and the vitalism fight her own doctor was ruined in. Here are Victor, the creature, the creation, and the pursuit — the eloquent made man, his hearing on the glacier, his one request, and the wedding night. And here is the afterlife: the stage that struck him mute in 1823, the film face of 1931 that replaced Shelley’s, the surname that slid from maker to made, and the readings — feminist, abolitionist, parental, industrial — argued as readings and never as facts, because with this book the argument is half the inheritance.",
+  "core": {
+    "id": "core",
+    "title": "THE NOVEL — one breath",
+    "text": "A maker abandons what he made — and the made thing asks why. In the late eighteenth century, Victor Frankenstein, a Genevan student of natural philosophy, assembles a creature from the parts of the dead and gives it life in a workshop in Ingolstadt — then, horrified by the face he has made, he runs. The creature, born eloquent in everything but experience, teaches himself language by watching a family through a crack in a wall, and asks his maker for the one thing that would make him harmless: a companion. Victor refuses, then half-consents, then destroys the unfinished bride — and the creature keeps his own promise instead: “I shall be with you on your wedding-night.” William, Justine, Clerval, and Elizabeth die in sequence; the father dies of grief; and maker and made chase each other onto the Arctic ice, where a ship captain named Walton picks up the story and carries it home in letters. Everything in this brain hangs on the sentence at its centre."
+  },
+  "rings": [
+    {
+      "id": "summer",
+      "name": "THE SUMMER"
+    },
+    {
+      "id": "maker",
+      "name": "THE MAKER"
+    },
+    {
+      "id": "texts",
+      "name": "THE TEXTS"
+    },
+    {
+      "id": "victor",
+      "name": "VICTOR"
+    },
+    {
+      "id": "creature",
+      "name": "THE CREATURE"
+    },
+    {
+      "id": "creation",
+      "name": "THE CREATION"
+    },
+    {
+      "id": "pursuit",
+      "name": "THE PURSUIT"
+    },
+    {
+      "id": "science",
+      "name": "THE SCIENCE IN THE AIR"
+    },
+    {
+      "id": "readings",
+      "name": "THE READINGS"
+    },
+    {
+      "id": "afterlife",
+      "name": "THE AFTERLIFE"
+    },
+    {
+      "id": "open",
+      "name": "THE OPEN QUESTIONS"
+    }
+  ],
+  "memories": [
+    {
+      "id": "sum-tambora",
+      "ring": "summer",
+      "title": "1816 — the Year Without a Summer",
+      "text": "In April 1815, Mount Tambora in Indonesia produced the largest volcanic eruption in recorded history, and its ash veil cooled the whole planet. The summer of 1816 brought frost in July, failed harvests, and ceaseless rain across Europe — the weather that penned a party of young writers indoors at Lake Geneva and, indirectly, started this book. The novel’s storm-haunted, ice-locked atmosphere begins in a real sky.",
+      "status": "settled",
+      "sources": [
+        "The standard Tambora record (the eruption of 10 April 1815, VEI-7); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "sum-villa",
+      "ring": "summer",
+      "title": "Villa Diodati — the haunted house party",
+      "text": "Lord Byron rented the Villa Diodati at Cologny, on Lake Geneva; down the hill at the Maison Chapuis stayed Percy Bysshe Shelley and Mary Godwin — eighteen, not yet married, travelling with her stepsister Claire Clairmont — and Byron’s physician, John Polidori, completed the party. For days of rain they read Fantasmagoriana, a French collection of German ghost tales, aloud to one another. It is the most consequential house party in English literature.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record of the Geneva summer; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "sum-company",
+      "ring": "summer",
+      "title": "The company — five people in the rain",
+      "text": "Take them one by one. George Gordon, Lord Byron, twenty-eight, exiled from England by scandal, the most famous poet in Europe, renting the villa. Percy Bysshe Shelley, twenty-three, poet, expelled from Oxford for atheism, who had run off with Mary two years before. Mary Godwin, eighteen, daughter of two famous radical writers, travelling under a name not yet hers in law. Claire Clairmont, eighteen, Mary’s stepsister, who had engineered the acquaintance with Byron and was pregnant by him — the pregnancy the summer’s unspoken weather indoors. And John William Polidori, twenty, Byron’s travelling physician, clever, ambitious, and already miserable in the great man’s service. Two of the five would be dead within six years; a third within five. The ghost-story contest was played by people with more at stake in one another than in ghosts.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record (Miranda Seymour, Mary Shelley, 2000; Fiona Sampson, In Search of Mary Shelley, 2018)"
+      ]
+    },
+    {
+      "id": "sum-fantasmagoriana",
+      "ring": "summer",
+      "title": "Fantasmagoriana — the book they read aloud",
+      "text": "The party’s bedtime reading survives and can be named. Fantasmagoriana (1812) was a French translation of German ghost tales — stories from Apel and Laun’s Gespensterbuch and others — and in the villa’s wet June the company read it aloud in the evenings: tales of spectral brides, bleeding nuns’ cousins, and the dead returning to claim the living. Mary’s 1831 Introduction remembers the reading as the contest’s immediate fuel: Byron proposed the ghost stories after nights of these tales. The point matters for method: the most original ghost story ever written began as an exercise inside a shared book, in translation, read aloud in company — not in solitude, and not from nothing.",
+      "status": "settled",
+      "sources": [
+        "Mary Shelley, Introduction to the 1831 edition; the bibliographic record of Fantasmagoriana (Paris, 1812)"
+      ]
+    },
+    {
+      "id": "sum-contest",
+      "ring": "summer",
+      "title": "Byron’s challenge — “We will each write a ghost story”",
+      "text": "Byron proposed that each of them write a ghost story. Byron produced a fragment about an undying traveller; Polidori eventually turned it into The Vampyre (1819), the seed of the aristocratic literary vampire; Percy wrote desultorily. Mary was asked every morning whether she had thought of a story, and, in her own words, each morning she was forced to reply with a mortifying negative. The pressure of that question is part of the book’s machinery.",
+      "status": "settled",
+      "sources": [
+        "Mary Shelley, Introduction to the 1831 edition — her own account of the contest; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "sum-talks",
+      "ring": "summer",
+      "title": "The talks — the principle of life, after midnight",
+      "text": "Among the party’s late-night topics, Mary later wrote, were the nature of the principle of life and whether it might ever be discovered and communicated: they talked of Erasmus Darwin’s reported experiments and of galvanism — the electrical twitching of dead tissue that Luigi Galvani had shown in frogs’ legs and Giovanni Aldini had lately demonstrated on an executed man’s corpse in London. The ghost-story contest had a laboratory wing. Her story would need no ghost; it would need a spark. This is her account of the conversations, given in the 1831 Introduction; what the science itself can bear is weighed on the science ring, at evidence weight.",
+      "status": "settled",
+      "sources": [
+        "Mary Shelley, Introduction to the 1831 edition; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "sum-dream",
+      "ring": "summer",
+      "title": "The waking dream — “I saw the dull yellow eye” (her account)",
+      "text": "Unable to sleep, Mary had the experience she described fifteen years later, in the Introduction she wrote for the 1831 edition: she saw the pale student of unhallowed arts kneeling beside the thing he had put together, and the hideous phantasm of a man stretched out, and then, on the working of some powerful engine, showing signs of life — “I saw the dull yellow eye of the creature open.” She woke in terror and understood she had her story: what terrified her would terrify others, and she need only describe the spectre which had haunted her midnight pillow. This brain carries the dream exactly as that: her account, in her words, written in 1831 about a night in 1816 — the only source for it there is, or needs to be, provided it is labelled as what it is.",
+      "status": "settled",
+      "sources": [
+        "Mary Shelley, Introduction to the 1831 edition — the sole source, quoted briefly and exactly"
+      ]
+    },
+    {
+      "id": "sum-dream-doubt",
+      "ring": "summer",
+      "title": "The dream, questioned — an origin story told late",
+      "text": "READING THE RECORD: the waking dream is also an argument, and scholars treat it as one. It was written down fifteen years after the night it describes, by a widow reshaping her most famous book for a new edition, in an introduction whose business was partly to establish the book as hers. Her journal for the Geneva weeks is lost or was never kept in surviving form, so no contemporary document confirms the dream, its date (conventionally the night of 16 June 1816), or the morning questionings; and the tale she says she began at once — a few pages, which Percy urged her to expand — survives only as the novel’s opening movement. None of this makes the account false: the villa, the contest, and the talks are independently documented, and something happened that June that produced the story. But the dream as narrated is a shaped origin story, told by its heroine, and this brain files the fact of the account as settled and its literal truth as argued — which is where the scholarship leaves it.",
+      "status": "contested",
+      "sources": [
+        "The scholarly discussion of the 1831 Introduction as retrospective self-fashioning (the standard biographies and editions); the surviving journal record"
+      ]
+    },
+    {
+      "id": "sum-writing",
+      "ring": "summer",
+      "title": "From tale to novel — the year of writing",
+      "text": "The dream gave her a scene; the novel took a year. Mary began the story at Geneva in June 1816 — by her account a tale of a few pages — and Percy, seeing its promise, urged her to develop it at greater length. She worked through the autumn at Bath, the winter and spring at Marlow, expanding the tale into the three-volume novel: the letters of Walton, the creature’s long testimony, the De Lacey education, the bride demanded and destroyed. The draft was finished in May 1817, when she was nineteen; the fair copy followed, with Percy’s pencil moving through it. The expansion is the book: everything the world remembers — the eloquence, the hearing on the glacier, the wedding night — belongs to the enlargement, not to the ghost story. The contest asked for a tale to frighten a fireside. She delivered a novel that put its monster on the witness stand.",
+      "status": "settled",
+      "sources": [
+        "The standard accounts of the composition (Robinson, The Frankenstein Notebooks, 1996; the Shelley-Godwin Archive chronology)"
+      ]
+    },
+    {
+      "id": "sum-polidori",
+      "ring": "summer",
+      "title": "The other fruit — Polidori and The Vampyre",
+      "text": "The ghost-story contest bore two fruits, and this is the other one. John William Polidori was Byron’s travelling physician — twenty years old, clever, and miserable in the great man’s service. Byron abandoned his own story after a few pages: a fragment about Augustus Darvell, a traveller who dies in Greece under a vow of secrecy. Polidori took the groundwork — by his later account, at a lady’s challenge, in two idle mornings — and developed it into The Vampyre: Lord Ruthven, cold, courteous, and dead-eyed, the folkloric peasant revenant remade as an aristocratic predator moving through drawing rooms. Dismissed by Byron that September, Polidori had his revenge inside the portrait. The tale appeared on 1 April 1819 in The New Monthly Magazine as “A Tale by Lord Byron”; Polidori protested in print — “though the groundwork is certainly Lord Byron’s, its development is mine” — and later editions simply removed Byron’s name without adding his own. He died in 1821, aged twenty-five. The Vampyre is the seed of the literary vampire: Ruthven stands at the head of the line that ends at Dracula.",
+      "status": "settled",
+      "sources": [
+        "The standard Polidori record (his diary and letters; The Vampyre, New Monthly Magazine, 1 April 1819); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "sum-byron-fragment",
+      "ring": "summer",
+      "title": "The fragments — what the famous men left unfinished",
+      "text": "For the record of the contest, the famous men’s entries were fragments. Byron wrote the opening of a tale: Augustus Darvell, a traveller weakening mysteriously on a journey east, dies in a Turkish cemetery under an oath of secrecy — and there Byron stopped; he published the fragment in 1819, appended to Mazeppa, where it sat for two centuries as the most consequential unfinished story in English. Percy began a ghost story too, on a folk motif, and abandoned it within pages; his contribution to the summer’s fiction was made instead with a pencil, in someone else’s manuscript. Claire Clairmont, by the usual account, attempted nothing that survives. The scoreboard of the world’s most famous writing contest is therefore: the poet laureate of Europe, a fragment; the second poet, a fragment; the doctor, a tale he had to fight to own; and the eighteen-year-old, the novel of the century.",
+      "status": "settled",
+      "sources": [
+        "Byron, “A Fragment of a Novel” (published with Mazeppa, 1819); the standard accounts of the contest"
+      ]
+    },
+    {
+      "id": "mak-parents",
+      "ring": "maker",
+      "title": "The parents — Wollstonecraft and Godwin",
+      "text": "Mary Godwin was born into the first family of English radicalism. Her mother, Mary Wollstonecraft, wrote A Vindication of the Rights of Woman (1792), the founding text of modern feminism, and travel letters and novels besides. Her father, William Godwin, wrote An Enquiry Concerning Political Justice (1793), the era’s great argument that institutions, not natures, make men what they are — and the novel Caleb Williams (1794), a tale of persecution and a master haunted by his servant’s knowledge. The daughter grew up in her father’s house, educated largely by his library and his visitors — Coleridge read The Ancient Mariner aloud to her as she listened, by family tradition, hidden behind a sofa. Frankenstein’s furniture is inherited: Godwin’s doctrine that circumstances form the character is the creature’s whole case, and Wollstonecraft’s argument that the degraded are made, not born, is its moral engine. The novel is dedicated to Godwin. It is also, in the deepest sense, by both of them.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record; Godwin, Political Justice (1793); Wollstonecraft, A Vindication of the Rights of Woman (1792)"
+      ]
+    },
+    {
+      "id": "mak-birth",
+      "ring": "maker",
+      "title": "Born 30 August 1797 — her mother’s eleven days",
+      "text": "Mary Wollstonecraft Godwin was born on 30 August 1797 in Somers Town, London. The birth injured her mother; the placenta was retained, infection followed, and Mary Wollstonecraft died of puerperal fever on 10 September 1797, eleven days after her daughter’s birth. The girl grew up motherless in a house where the dead woman’s portrait hung and her books stood open in every sense — Godwin’s Memoirs of his wife, published within months, had made Wollstonecraft’s life, loves, and earlier suicide attempts public property, and the scandal shadowed the daughter’s name before she could read. Biographers have never had to strain to connect the facts to the fiction: Frankenstein is a book about a creation whose making kills the maker’s household, written by a young woman whose own making killed her mother, and who by 1816 had herself buried an infant daughter. This brain states the dates and lets the resonance stand as resonance — the connection is the standard biographical observation, offered as context, not as diagnosis.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record (Seymour; Sampson; the Godwin Memoirs of 1798)"
+      ]
+    },
+    {
+      "id": "mak-elopement",
+      "ring": "maker",
+      "title": "1814 — the elopement",
+      "text": "In May 1814, Percy Bysshe Shelley — twenty-one, married, a poet of one scandalous reputation — began visiting Godwin’s house as a disciple, and met the daughter, sixteen, at her mother’s grave in St Pancras churchyard, where she used to read. On 28 July 1814 the two ran away to the Continent together, taking Claire Clairmont with them, leaving Percy’s pregnant wife Harriet behind. They walked and boated through a France still scarred by war, nearly penniless, keeping a joint journal. Godwin, the philosopher of free love and the abolition of marriage, refused to speak to them for years — doctrine proving easier in print than at the door. They married at last on 30 December 1816, a fortnight after Harriet Shelley’s body was taken from the Serpentine. Every part of this was notorious, and Mary carried the notoriety into the Villa Diodati summer and onto the anonymous title page: the woman who wrote Frankenstein was already, in the newspapers’ sense, a scandal.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record; the Shelleys’ joint journal of 1814"
+      ]
+    },
+    {
+      "id": "mak-losses",
+      "ring": "maker",
+      "title": "The losses — a book written among the dead",
+      "text": "Count the dead around the writing. In March 1815 Mary’s first child, a daughter born prematurely, died at a few days old, unnamed; her journal records the dreams of the dead baby that followed. In October 1816 her half-sister Fanny Imlay, Wollstonecraft’s elder daughter, took laudanum in a Swansea inn and died, leaving a note asking to end a life of wretchedness. In December 1816 Harriet Shelley, Percy’s abandoned wife, drowned herself in the Serpentine, pregnant by another man. In September 1818 the Shelleys’ daughter Clara died in Venice, not yet a year old; in June 1819 their son William — the novel’s murdered child shares his name — died in Rome at three. The novel was conceived between the first of these deaths and the last, and revised for 1831 by a woman who had also buried its dedicatee’s world entire: Percy, Byron, her father’s circle. Grief is not the novel’s hidden key — the book is too argumentative for keys — but it is the book’s weather, and the record of the weather is fact.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record; Mary Shelley’s journals"
+      ]
+    },
+    {
+      "id": "mak-widow",
+      "ring": "maker",
+      "title": "1822 — the widow",
+      "text": "On 8 July 1822 Percy Bysshe Shelley drowned in the Gulf of Spezia when his boat, the Don Juan — called Ariel by its crew — went down in a squall on the return from Livorno; his body came ashore at Viareggio ten days later and was burned on the beach, Byron and Leigh Hunt attending. Mary, twenty-four, was left with one surviving child, Percy Florence, and a father-in-law, Sir Timothy Shelley, who paid an allowance on condition the boy be raised out of her sole hands and the Shelley name kept out of print biography. She returned to England in the summer of 1823 — arriving in time to see Presumption and to find herself famous — and made her living by the pen for the remaining twenty-nine years: novels, stories, travel writing, biographical essays by the hundred, and the editing of Percy’s poems, which she prepared for the press in 1824 (in a form his father’s threats mutilated) and definitively in 1839. The 1831 Frankenstein — revised, introduced, and re-launched under her own name — is a widow’s professional act as much as a literary one: her most valuable property, reclaimed.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record; the Shelley correspondence"
+      ]
+    },
+    {
+      "id": "mak-later-works",
+      "ring": "maker",
+      "title": "The other books — a working writer’s shelf",
+      "text": "Frankenstein is her first novel, not her only one, and the shelf behind it is a working writer’s. Valperga (1823), a historical novel of fourteenth-century Italy. The Last Man (1826) — a plague empties the world and leaves one man alive in Rome; now read as the second great invention of her career, the ancestor of every last-man narrative since, and the book in which Byron and Percy walk thinly veiled to their early graves. Mathilda, a novella of a father’s incestuous desire and a daughter’s ruin, written in 1819 and judged unpublishable by Godwin, who kept the manuscript; it waited until 1959 to be printed. Perkin Warbeck (1830), Lodore (1835), Falkner (1837); the Rambles in Germany and Italy (1844); and the lives of literary men she wrote by the dozen for Lardner’s Cabinet Cyclopaedia, which paid the rent of the 1830s. The record matters to this brain for one reason: the culture treated her for a century as the girl who had one dream. She was a professional author for thirty-four years, and Frankenstein was the book she wrote at eighteen.",
+      "status": "settled",
+      "sources": [
+        "The standard bibliography of Mary Shelley’s works"
+      ]
+    },
+    {
+      "id": "mak-death",
+      "ring": "maker",
+      "title": "1851 — the death, and the papers",
+      "text": "Mary Shelley died on 1 February 1851 at Chester Square, London, aged fifty-three, probably of a brain tumour; her last years were clouded by illness, headaches, and episodes of paralysis. She was buried, as she wished, in St Peter’s churchyard, Bournemouth, in the grave where her parents’ remains were reinterred beside her — Wollstonecraft and Godwin brought south to lie with the daughter their books had raised. Her son Percy Florence and his wife Jane preserved her papers with a devotion that bordered on relic-keeping: the journals, letters, and manuscripts they kept — bowdlerised in places, guarded always — became the Abinger deposit, and in time the Bodleian’s Shelley collection, the archive from which the Frankenstein notebooks, the Percy question, and this brain’s documentary ring are all drawn. The maker’s last creation was the record itself: without the family’s hoarding, there would be far less to argue about.",
+      "status": "settled",
+      "sources": [
+        "The standard biographical record; the Bodleian Library’s Shelley papers history"
+      ]
+    },
+    {
+      "id": "mak-name",
+      "ring": "maker",
+      "title": "Her name — the long way onto the title page",
+      "text": "The arc of her public name is the book’s publication history told as biography. 1818: no name at all — “by the author of” nothing, a preface by her husband, a dedication to her father, and the literary world assuming the poet had written it. 1819: The Vampyre’s misattribution showed the same machinery from the other side — in that circle, work floated upward to the famous man. 1823: “Mary Wollstonecraft Shelley” on a title page at last, arranged by her father while she was still abroad. 1831: her name, her introduction, her account of the book’s birth — the author presenting herself. Thereafter the name sank again under “Mrs. Shelley,” the poet’s widow, for a century; the restoration of “Mary Shelley” as a major author in her own right is a work of the last fifty years, and it is not finished. The creature asked to be heard for two hundred years. So, in the end, did his maker — and the parallel is hers before it is ours: she ended her Introduction by doing for her book what Victor would not do for his creature, owning it in public.",
+      "status": "settled",
+      "sources": [
+        "The publication record; the standard accounts of her reputation’s history"
+      ]
+    },
+    {
+      "id": "txt-notebooks",
+      "ring": "texts",
+      "title": "The notebooks — the draft survives",
+      "text": "Frankenstein is one of the few canonical novels whose making can be watched page by page. The draft of 1816–17 survives in two notebooks — disbound, their leaves scattered and partly reconstructed by the Bodleian’s Bruce Barker-Benfield, who read torn edges, ink blots, pinholes, and watermarks to restore the order Mary wrote in — together with portions of the fair copy, the clean manuscript prepared for the printer. The draft shows the novel being built: chapters reordered, the creature’s tale expanded, names changed, and two hands at work, Mary’s upright script carrying the text and Percy’s hand entering in the margins and between the lines. The notebooks passed down through her son’s family into the Abinger papers and reached the Bodleian Library in 2004; Charles E. Robinson’s facsimile edition, The Frankenstein Notebooks (1996), first made them generally legible, and the Shelley-Godwin Archive put them online in 2013. Every argument in this ring about who wrote what is, in principle, checkable against these pages — which is exactly what makes the Percy question a scholarly argument instead of a legend.",
+      "status": "settled",
+      "sources": [
+        "The Bodleian Library’s Frankenstein manuscripts; Robinson, The Frankenstein Notebooks (Garland, 1996); the Shelley-Godwin Archive"
+      ]
+    },
+    {
+      "id": "txt-percy-pencil",
+      "ring": "texts",
+      "title": "Percy’s hand — preface and pencil",
+      "text": "Percy Shelley wrote the 1818 preface, and he worked through the manuscript in pencil, making thousands of small edits — some sharpening, some smoothing Mary’s plainer prose into his more Latinate music. The count, since Robinson’s manuscript work, can be stated: Percy contributed at least four to five thousand words to a novel of about seventy-two thousand — some three thousand of them identified in the draft, the rest in changes made toward publication — including a half-dozen passages of substance in his own hand, and deletions of Mary’s words throughout. He also urged the book’s expansion from tale to novel and saw it through the press while its author was away from London. How much of the book is his has been argued ever since; the manuscripts show a collaborator’s hand on an author’s book — Robinson’s own verdict is that the novel was conceived and mainly written by Mary Shelley. The novel is Mary’s. The pencil is part of its history, and the argument about it is part of its afterlife.",
+      "status": "settled",
+      "sources": [
+        "Charles E. Robinson, The Original Frankenstein (Bodleian Library, 2008) — introduction and texts; The Frankenstein Notebooks (1996); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "txt-preface",
+      "ring": "texts",
+      "title": "The Preface — Percy, writing as the author",
+      "text": "The 1818 volume opens with a preface Percy Shelley wrote in the person of the author — dated from Marlow, September 1817, and unsigned, so that the book’s first voice is the husband ventriloquising the wife. It does three pieces of work. It frames the premise as respectable science: the event on which the fiction is founded, it says, “has been supposed, by Dr. Darwin, and some of the physiological writers of Germany, as not of impossible occurrence.” It disclaims the supernatural — no ghost machinery, the novelty lying in the human feelings. And it plants the ghost-story origin, in print, for the first time: the tale began, it says, as a “series of imaginary incidents” undertaken in a spirit of entertainment among friends. The preface is a small masterpiece of protective colouring: it borrows a famous poet’s authority to present an anonymous woman’s dangerous book as a philosophical amusement. That it worked — reviewers treated the book as Percy’s — is the anonymity point’s story.",
+      "status": "settled",
+      "sources": [
+        "The 1818 Preface (text in the first edition and in Robinson’s editions)"
+      ]
+    },
+    {
+      "id": "txt-1818",
+      "ring": "texts",
+      "title": "1 January 1818 — published without a name",
+      "text": "Frankenstein; or, The Modern Prometheus appeared in London from the small house of Lackington, Hughes, Harding, Mavor & Jones: three volumes, five hundred copies, printed by Macdonald and Son, no author’s name, advertised at sixteen shillings and sixpence in boards, and a dedication to the radical philosopher William Godwin — Mary’s father. The house’s account records four hundred and fifty-nine copies sold; the author’s share, under the agreement Percy negotiated — the book having been declined elsewhere, John Murray among the refusers — was a third of the net profits. Because Percy Shelley had written the preface and was known to be involved, many early readers assumed the novel was his. The title page carried an epigraph from Paradise Lost, Adam’s reproach to God: “Did I request thee, Maker, from my clay / To mould me man? Did I solicit thee / From darkness to promote me?”",
+      "status": "settled",
+      "sources": [
+        "The bibliographic record (NYPL Pforzheimer catalogue: price 16s. 6d. in boards; the Lackington account of 500 printed, 459 sold); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "txt-prometheus",
+      "ring": "texts",
+      "title": "The subtitle — The Modern Prometheus",
+      "text": "Prometheus stole fire from heaven for mankind and was chained to a rock for it, an eagle at his liver, forever. Victor is his modern heir: he steals the fire of life itself and is punished not by gods but by his own creation, in an agony renewed daily. But the myth cuts both ways, and Shelley keeps both edges sharp — Prometheus is also the benefactor, the forethinker, the one who suffered for giving; and in the older telling, in Ovid, Prometheus is also a maker, who moulded man from clay — the very clay of the epigraph’s reproach. Whether Victor is thief, benefactor, maker, or all three is the question the subtitle refuses to settle. Percy would take the same Titan for his own Prometheus Unbound two years later, and unbind him; Mary’s Prometheus stays on the rock, and the eagle is his own work.",
+      "status": "settled",
+      "sources": [
+        "The classical sources (Hesiod; Aeschylus; Ovid, Metamorphoses I); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "txt-anonymity",
+      "ring": "texts",
+      "title": "The secret — “written by Mrs Shelley”",
+      "text": "The anonymity was real, and it leaked exactly as fast as literary London could carry it. Percy sent presentation copies to Sir Walter Scott on 2 January 1818, writing that his own share “consists simply in having superintended them through the press during the Author’s absence” — a disclaimer that named no author and convinced its recipient of the wrong one. By 25 February, Thomas Jefferson Hogg was writing to a friend who had guessed: when you guess the author is Shelley you guess rightly, he said, but prefix Percy Bysshe and you miss — “in plain terms Frankenstein is written by Mrs Shelley. This is a profound secret & no more to be divulged without dread.” The clues were in the book for anyone reading closely: the dedication to Godwin, the preface’s Marlow date, the Godwinian furniture of the argument. But print culture ran on the assumption that a book this learned and this violent was a man’s, and Percy — Oxford, a baronet’s heir, a published poet — was standing right there. The misattribution was not an accident that befell the book. It was the default setting of its world.",
+      "status": "settled",
+      "sources": [
+        "Percy Shelley to Walter Scott, 2 January 1818; Thomas Jefferson Hogg to John Frank Newton, 25 February 1818 (both in the Shelley-Godwin Archive record)"
+      ]
+    },
+    {
+      "id": "txt-reviews",
+      "ring": "texts",
+      "title": "The first reviews — Scott’s praise, Croker’s disgust",
+      "text": "The reviews divided, and the division is documented. In Blackwood’s Edinburgh Magazine for March 1818, Walter Scott — who believed he was reviewing Percy Shelley’s work — praised “an extraordinary tale, in which the author seems to us to disclose uncommon powers of poetic imagination,” while doubting the machinery by which the creature learns language. In the Quarterly Review, John Wilson Croker, conceding that “the author has powers, both of conception and language,” dismissed the book as “a tissue of horrible and disgusting absurdity” — the Tory quarterly smelling Godwinian radicalism in the dedication and answering accordingly. The British Critic attacked the novel’s morals on the same political scent. La Belle Assemblée, a ladies’ magazine, was kinder. The pattern set in 1818 never quite left the book: admired as imagination, suspected as doctrine, and read throughout its first life as the product of a circle — Godwin’s, Percy’s, Byron’s — rather than of the twenty-year-old who wrote it.",
+      "status": "settled",
+      "sources": [
+        "Blackwood’s Edinburgh Magazine, March 1818 (Scott); Quarterly Review, January 1818 (Croker); the contemporary review record"
+      ]
+    },
+    {
+      "id": "txt-1823",
+      "ring": "texts",
+      "title": "1823 — her name on the book",
+      "text": "Five years after the anonymous first edition, Frankenstein returned — and this time it carried its author’s name. The trigger was theatrical: Peake’s Presumption had filled the English Opera House that July, and on 11 August 1823 G. and W. B. Whittaker issued the novel in two volumes, arranged by William Godwin while his daughter was still abroad, with “Mary Wollstonecraft Shelley” on the title page — the first English edition to name her (a French translation, Jules Saladin’s, had named her as early as 1821). Godwin’s arrangement included emendations of his own, a father’s pencil joining the husband’s in the book’s layered authorship. The text was the 1818 text reset, gathering small variants of its own; the Shelley-Godwin Archive identifies this edition as the setting copy from which Mary would revise in 1831. The middle edition is easy to skip and wrong to skip: it is where the book stopped being an anonymous curiosity that readers attributed to Percy, and became, in print, a woman’s work.",
+      "status": "settled",
+      "sources": [
+        "The bibliographic record (Whittaker, 11 August 1823); the Shelley-Godwin Archive’s edition history; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "txt-1831",
+      "ring": "texts",
+      "title": "1831 — the revised edition",
+      "text": "Thirteen years on, for Colburn and Bentley’s Standard Novels series — the novel appeared as No. IX of the series, in a single volume at six shillings, in an edition of some three and a half thousand copies, bound with the first part of Schiller’s Ghost-Seer — Mary Shelley revised the novel heavily: the text most readers still meet. She had sold the copyright to the publishers and wrote, for the edition, the famous Introduction. In the revision Victor becomes more fatalistic, more acted-upon than choosing; Elizabeth, in 1818 his cousin, becomes an adopted Italian foundling, removing the consanguinity; whole passages shift the weight from choice toward destiny. Which Frankenstein one has read — 1818’s or 1831’s — quietly changes where the blame sits, and scholars still argue the two texts against each other.",
+      "status": "settled",
+      "sources": [
+        "The bibliographic record (Colburn and Bentley, 31 October 1831; Standard Novels No. IX, six shillings); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "txt-intro",
+      "ring": "texts",
+      "title": "The 1831 Introduction — “my hideous progeny”",
+      "text": "The 1831 edition carried her new Introduction: the famous account of the book’s conception — the villa, the contest, the conversations on the principle of life, the waking dream — told in her own words and under her own name. It also carries a small, checkable understatement: she writes that in revising she had “changed no portion of the story, nor introduced any new ideas or sentiments,” the alterations being “confined to such parts as are mere adjuncts to the story” — a claim the collation on this ring shows to be, at best, a courtesy to her younger self. The Introduction closes with the author’s blessing on her creation: “I bid my hideous progeny go forth and prosper.” The parallel is deliberate and a little sly. She does for her book the opposite of what Victor does for his creature: she acknowledges it, and sends it into the world with her name on it.",
+      "status": "settled",
+      "sources": [
+        "Mary Shelley, Introduction to the 1831 edition — quoted briefly and exactly; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "txt-changes",
+      "ring": "texts",
+      "title": "Two Frankensteins — the changes, documented",
+      "text": "The revision is an event elsewhere on this ring; this point is its collation — what the revising hand actually did, passage by passage, as editors have since documented it. Elizabeth: in 1818 the daughter of Alphonse’s sister, Victor’s cousin; in 1831 an unrelated Milanese foundling taken in by Caroline. The blasted oak: in 1818 Alphonse demonstrates electricity with a machine and a kite; in 1831 a visiting natural philosopher discourses on galvanism, and the scene darkens into a road not taken. The first chapter is split in two. The Paradise Lost epigraph — Adam’s reproach, the creature’s whole case in two lines — is dropped. Passages of destiny are worked through the narrative until Victor reads less as an agent than as fate’s instrument, and several judgments against him are sharpened, the widow answering the conservative critics who had damned the young radical’s book. Scholarship keeps both texts in play: Rieger’s 1974 edition restored 1818, Robinson printed the versions in parallel, and the Frankenstein Variorum now collates five states of the text, draft to 1831, line by line. Which Frankenstein you have read is a bibliographical fact with moral consequences.",
+      "status": "settled",
+      "sources": [
+        "The editorial record (Rieger’s 1818-text edition, 1974; Robinson, The Original Frankenstein, 2008; the Frankenstein Variorum); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "txt-frontispiece",
+      "ring": "texts",
+      "title": "The first face — von Holst’s frontispiece",
+      "text": "The 1831 edition gave the creature his first picture. Bentley’s Standard Novels volumes carried a frontispiece as a mark of quality, and the publishers hired Theodor von Holst — twenty-one years old, a protégé of Fuseli — to design it; William Chevalier engraved it on steel. It shows the animation itself: the creature half-risen among bones and an open book on the workshop floor, muscular, long-haired, his face nearer shock than menace, while Victor, at the door, is already in flight. Beneath the image runs the novel’s own caption: “By the glimmer of the half-extinguished light I saw the dull yellow eye of the creature open.” Stage playbills had pictured a monster before, but this is the first image bound into the book — the visual tradition of Frankenstein begins not in a cinema but on the page facing the title, a full century before Karloff. And it already argues with the text it illustrates: Shelley’s creature is eight feet of beautiful parts in horrid contrast; von Holst drew a man.",
+      "status": "settled",
+      "sources": [
+        "The 1831 edition’s frontispiece (von Holst, engraved by W. Chevalier); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "txt-archive",
+      "ring": "texts",
+      "title": "The Shelley-Godwin Archive — the manuscripts, public",
+      "text": "On 31 October 2013 — Halloween, chosen on purpose — the Shelley-Godwin Archive opened online: a partnership of the New York Public Library, the Bodleian Libraries, and the Maryland Institute for Technology in the Humanities, reuniting in digital form the manuscripts of Mary Wollstonecraft, William Godwin, Percy Shelley, and Mary Shelley, whose papers the two libraries between them hold some ninety per cent of. Its first release was the Frankenstein notebooks: page images with full transcriptions, Mary’s hand and Percy’s distinguished, free to anyone with a browser. The effect on the old arguments is structural. For two centuries the Percy question ran on testimony and temperament; it now runs on documents any reader can open — the pencil is visible, the count can be checked, and the debate this brain files as open is open in the honourable sense: the evidence is public and the verdict is still argued. The archive is the afterlife’s most Shelleyan event: the record, like the creature, finally given its hearing in full.",
+      "status": "settled",
+      "sources": [
+        "The Shelley-Godwin Archive (launched 31 October 2013; NEH, NYPL, Bodleian Libraries, MITH)"
+      ]
+    },
+    {
+      "id": "txt-auction",
+      "ring": "texts",
+      "title": "2021 — the five hundred copies, priced",
+      "text": "A coda for the first edition’s arithmetic. Of the five hundred copies Lackington printed in 1818, the survivors in original boards are among the great rarities of English literature. On 14 September 2021 Christie’s New York sold a set in its original bluish-grey boards for one million, one hundred and seventy thousand dollars — at the time the highest price ever paid at auction for a printed work by a woman. The figures belong in this ring because they complete the edition’s own numbers: five hundred copies, sixteen shillings and sixpence, four hundred and fifty-nine sold, a third of the profits to an anonymous author the publisher’s readers mostly took for her husband — and, two centuries later, the same object priced beyond any book of Percy’s. The market is not a critic. But as a footnote to the anonymity point, it has its eloquence.",
+      "status": "settled",
+      "sources": [
+        "Christie’s New York, sale of 14 September 2021 (the Manney copy); the Smithsonian Magazine report of the record"
+      ]
+    },
+    {
+      "id": "vic-geneva",
+      "ring": "victor",
+      "title": "Geneva — the beloved son",
+      "text": "Victor Frankenstein is born in Naples to Alphonse and Caroline Frankenstein, of one of Geneva’s most distinguished families, and raised at Belrive on the lake in a household of conspicuous tenderness. Into this idyll comes Elizabeth Lavenza — in the 1831 text an orphaned Italian foundling the family adopts — presented to the boy as a gift: Victor calls her “my more than sister,” the future wife chosen for him in childhood. The novel begins in a home so loved that its destruction will take the whole book.",
+      "status": "settled",
+      "sources": [
+        "The novel (1818 and 1831 texts); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "vic-alchemists",
+      "ring": "victor",
+      "title": "The boy philosopher — Agrippa and the secret of life",
+      "text": "At thirteen, on a family excursion, Victor finds a volume of Cornelius Agrippa and reads it with ardour; his father, glancing at the title page, tells him it is sad trash and not to waste his time on it — and, fatally, explains nothing. Victor reads on through Paracelsus and Albertus Magnus, the old seekers after the philosopher’s stone and the elixir of life, and forms the ambition that will run the novel: “The world was to me a secret which I desired to divine.” A dismissed book, an unexplained dismissal: his education in concealment begins at home.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "vic-lightning",
+      "ring": "victor",
+      "title": "The blasted oak — lightning at fifteen",
+      "text": "At fifteen, from the house at Belrive, Victor watches a thunderstorm of uncommon violence destroy an old oak: nothing remains but a blasted stump, the tree utterly reduced to thin ribbons of wood. A man of science in the company explains electricity and galvanism, and the demonstration ends Victor’s alchemy — he turns to mathematics and the moderns. But note what survives the conversion: not the method, the object. The spark that unmade the oak is the element in which his creature will wake.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "vic-caroline",
+      "ring": "victor",
+      "title": "Caroline’s death — the joined hands",
+      "text": "Elizabeth falls ill with scarlet fever; Caroline, warned of the danger, cannot be kept from nursing her, and catches the fever herself. On her deathbed she joins Victor’s and Elizabeth’s hands — her firmest hopes of future happiness, she tells them, are placed in their union — and dies with a composure the novel treats as the family’s moral centre extinguishing itself. Victor leaves for university carrying a marriage arranged by love and death alike, and a grief that ambition will shortly offer to answer.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "vic-ingolstadt",
+      "ring": "victor",
+      "title": "Ingolstadt — Krempe’s contempt, Waldman’s torch",
+      "text": "At seventeen Victor goes to the university at Ingolstadt. Professor Krempe, hearing of his alchemists, is withering: the student has wasted his time on exploded systems. But Professor Waldman’s lecture on modern chemistry — the new philosophers who penetrate into the recesses of nature and can command the thunders of heaven — relights everything, and Waldman’s kindness makes him a mentor. Victor leaves resolved to find the principle of life itself. The university gives him both the wound and the weapon in a single week.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "vic-twoyears",
+      "ring": "victor",
+      "title": "Two years among the dead",
+      "text": "Victor spends two years in near-total seclusion: dissecting, haunting vaults and charnel houses, studying how the fine form of man was degraded and wasted, until his own eyes start from their sockets with study. He stops writing home; the family hears nothing while the work advances. Then, in his own phrase, a sudden light breaks in upon him — he has found the cause of generation and life, the capacity to bestow animation on lifeless matter. He keeps the discovery entirely to himself. It is the novel’s first great refusal, and it is made in triumph, not fear.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "vic-silence",
+      "ring": "victor",
+      "title": "The silence — withheld truth as a weapon",
+      "text": "Follow Victor’s choices rather than his feelings and the novel becomes a ledger of unsaid things. He tells no one what woke in his workshop; he lets Justine Moritz go to trial and to the scaffold for a murder he could at least have complicated by speaking; he conceals the creature’s wedding-night threat so completely that Elizabeth is left unguarded. Each silence protects his reputation as a promising young man of science. The creature kills with his hands; Victor kills by keeping his mouth shut — and the novel asks us to weigh the two.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "vic-bride",
+      "ring": "victor",
+      "title": "The torn bride — the Orkneys",
+      "text": "Having promised the creature a mate, Victor retreats to a wretched hut in the Orkney Islands and begins a second creation — then, imagining a race of devils propagated upon the earth, and seeing the creature’s face watching at the window, he tears the unfinished female to pieces. The creature’s answer is quiet and exact: “Beware; for I am fearless, and therefore powerful.” Victor rows out at night and drops the remains in the sea. It is the one moment he might have ended the story by trust, and he chooses the other thing.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "vic-ireland",
+      "ring": "victor",
+      "title": "Ireland — the wrong man, again",
+      "text": "Landing in Ireland after dumping the remains, Victor is arrested on the spot: a man has been found strangled on the shore — Henry Clerval, his dearest friend, the marks of fingers on his neck. Victor collapses, raves, and spends two months in prison and fever before his father arrives and the evidence clears him. The machinery of justice has now seized the wrong person for the creature’s murders twice — Justine hanged, Victor merely ruined. He is acquitted, and it changes nothing: he knows the acquittal is a technicality.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "vic-death",
+      "ring": "victor",
+      "title": "Death on the ice — “yet another may succeed”",
+      "text": "Victor pursues his creature across Europe and Russia and onto the Arctic ice, until Walton’s ship takes him aboard, dying. His last counsel is the novel’s most double sentence: “Seek happiness in tranquillity, and avoid ambition” — and then, almost in the same breath, the retraction: “Yet why do I say this? I have myself been blasted in these hopes, yet another may succeed.” He dies unrepentant in the one way that matters: he still believes the work was worth it. Walton, listening, is the only person in the novel who profits from the story he hears.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-senses",
+      "ring": "creature",
+      "title": "First sensations — a giant newborn",
+      "text": "The creature narrates his own beginning, and it is an infant’s: “A strange multiplicity of sensations seized me, and I saw, felt, heard, and smelt at the same time.” Light presses on his nerves; he covers his eyes; hunger, thirst, cold, and the moon’s slow silver entrance into his notice follow. He is eight feet tall and utterly newborn, abandoned within hours of waking, learning the world in a forest outside Ingolstadt with no hand to hold. The novel’s boldest stroke is this: the monster’s tale is a childhood.",
+      "status": "settled",
+      "sources": [
+        "The novel (the creature’s narrative); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-fire",
+      "ring": "creature",
+      "title": "Fire — blessing and burn in one",
+      "text": "He finds a fire left by wandering beggars and is overcome with delight at its warmth — then plunges his hand into the embers and pulls it out with a howl. It is the creaturely twin of Victor’s warning about the acquirement of knowledge: knowledge arriving as gift and injury in the same instant. He learns to feed the fire, to keep it alive with wood, to roast nuts and roots on it. It is his first technology and his first lesson in the novel’s physics: everything that warms can also burn.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-delacey",
+      "ring": "creature",
+      "title": "The hovel — the De Laceys through a crack",
+      "text": "Fleeing a village that stones him, the creature finds a lean-to hovel attached to a cottage and discovers a chink in the boarded wall through which he can watch the family inside: the blind old De Lacey, his son Felix, his daughter Agatha — gentle, poor, and kind to one another. For months he is their invisible benefactor, clearing their snow, leaving firewood at night, refraining from stealing their food once he sees their hunger. He loves them before he knows the word. The hovel is his school, his church, and his one window on the human — literally.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-language",
+      "ring": "creature",
+      "title": "Language — learned by eavesdropping on love",
+      "text": "When the Arabian Safie arrives to join the exiled family, Felix teaches her French from Volney’s Ruins of Empires — and the creature, listening through the wall, learns language alongside her. The lessons double as a history of the world: empires, property, rank, immense wealth and squalid poverty, the strange system by which a man without possessions is called a vagabond and a slave. He acquires words in the order the novel cares about: first the vocabulary of affection, then the vocabulary of injustice. He weeps over the fate of the first Americans. He is, by any measure the book offers, educable and feeling — and he has no name to be called by.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-books",
+      "ring": "creature",
+      "title": "The three books — Werther, Plutarch, Paradise Lost",
+      "text": "In the woods he finds a leather portmanteau containing three books, and they become his canon. The Sorrows of Young Werther teaches him feeling and its suicide; Plutarch’s Lives, the public virtues of founders and lawgivers; and Paradise Lost — which he reads, not knowing better, as a true history — gives him his theology: a Maker, a creation, a fall. He casts about for his part in it and finds two candidates. “I ought to be thy Adam,” he will tell Victor; what the world makes of him instead is Satan, the fallen angel, envying the happy.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-journal",
+      "ring": "creature",
+      "title": "Victor’s journal — the record of his own making",
+      "text": "In the pocket of the garment he took from Victor’s workshop on the night he fled, the creature finds his maker’s laboratory journal — the months of the creation recorded in disgusted detail, his own origin described as a series of loathsome circumstances. “Hateful day when I received life!” he cries. “Accursed creator!” It is the cruelest document in the novel: a birth certificate written as a revulsion. Everything he does afterward is done by a being who has read exactly what his maker thinks of him.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-approach",
+      "ring": "creature",
+      "title": "The approach — the blind man believes him",
+      "text": "Choosing his moment when the young people are out, the creature enters the cottage and speaks to the blind De Lacey, who cannot see the face the world judges him by. The old man listens, believes him, promises protection — the eloquence is working; for one scene, the creature is heard. Then Felix returns, tears him from the old man’s knees, and beats him to the ground with a stick while Agatha faints and Safie flees. The creature could have torn Felix limb from limb, and does not. He flees; the family abandons the cottage; later he returns and burns it. The novel’s whole argument is in this scene: judged by ear, he is a man; judged by eye, a monster.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-glacier",
+      "ring": "creature",
+      "title": "The glacier — “I ought to be thy Adam”",
+      "text": "On the ice of Montanvert, above Chamonix, the creature outruns his maker up the glacier and makes the novel’s great speech. “I am thy creature,” he says; “I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed.” He demands not vengeance but a hearing — listen to my tale — and grounds his claim in the maker’s duty: the epigraph’s question, Adam’s question, now asked in person. Victor, who came to fight, finds himself listening. It is the only fair trial anyone in the novel receives.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-demand",
+      "ring": "creature",
+      "title": "The demand — “a creature of another sex”",
+      "text": "His single request is modest and total: “You must create a female for me, with whom I can live in the interchange of those sympathies necessary for my being.” She must be as deformed and horrible as himself, so that she will not repeat the world’s rejection; together they will exile themselves to the wilds of South America and live on acorns and berries, troubling mankind no more. He is asking for a population of two — one relationship, outside humanity, forever. Victor’s eventual refusal of this, after consenting to it, is the hinge on which the wedding night turns.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-vow",
+      "ring": "creature",
+      "title": "The confession — “misery made me a fiend”",
+      "text": "After the De Laceys, the pattern completes itself: he rescues a young girl from drowning in a river and is shot in the shoulder by her companion for his trouble. This, he says, was the reward of his benevolence — he had saved a human being from destruction, and as a recompense writhed under the pain of a wound. His summary of himself is the novel’s thesis stated by its victim: “I was benevolent and good; misery made me a fiend.” What he asks of Victor follows directly: “Make me happy, and I shall again be virtuous.”",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-safie",
+      "ring": "creature",
+      "title": "Safie — the stranger at the cottage door",
+      "text": "She enters the creature’s story asking at the cottage for the De Laceys, and she is the hinge of his education. Safie is the daughter of a Turkish merchant, betrayed by a man he had rescued and condemned in Paris on a political charge; she helped engineer his escape, then refused the return to Turkey he had promised her — her dead mother, a Christian Arab, had taught her to aspire to a standing her father’s faith and country denied to women — and travelled alone across Europe to rejoin the exiled family whose son she loved, bringing letters, money, and jewels. The merchant’s trial and the De Laceys’ ruin are the buried history beneath the cottage’s poverty. For the watcher in the hovel she is something else as well: living proof that a stranger can arrive penniless and foreign and be taken in — that arrival can end in welcome. He remembers the lesson when he makes his own approach, and asks for the same terms.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-volney",
+      "ring": "creature",
+      "title": "The history lesson — Volney’s Ruins",
+      "text": "Felix’s textbook for Safie is a history of the world: Volney’s Ruins of Empires, read aloud in the cottage in the evenings — and the creature, learning the language from the same lessons, takes an education in empire along with the grammar. Through Volney he learns of the division of property, of ranks, religions, and governments, and the slaughters they licensed; he asks the book’s question in his own voice — was man, indeed, at once so powerful, so virtuous and magnificent, yet so vicious and base? — and he weeps, he says, with Safie over the fate of America’s first inhabitants. It is the making of his politics. Werther taught him feeling, Plutarch public virtue, Milton his place in creation; Volney teaches him that the world’s arrangements are neither natural nor just but made — and that what men have made can be answered with argument. The indictment he later reads to Victor on the glacier has footnotes. This is where he found them.",
+      "status": "settled",
+      "sources": [
+        "The novel; Volney, Les Ruines (1791); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "cre-name",
+      "ring": "creature",
+      "title": "The name he never gets",
+      "text": "The novel’s central person has no name. Victor calls him, in rotation: creature, fiend, daemon, wretch, monster, devil, “my own vampire, my own spirit let loose from the grave.” Others call him ogre, demon, the shape. He calls himself, at the height of his hope, Adam — “I ought to be thy Adam” — and, at the depth of his fall, “the fallen angel.” No one ever names him as one names a person, which is itself one of the novel’s facts: naming is the first act of admission into the human family, and it is the one act nobody performs. The afterlife noticed the vacancy and filled it wrongly, with his maker’s surname; the stage filled it with a row of dashes; the films filled it with a question mark. The vacancy is the point. He is the most famous unnamed character in literature, and the unnamedness is not an accident of the text — it is the text’s subject, walking around in eight feet of evidence.",
+      "status": "settled",
+      "sources": [
+        "The novel (the epithets are Victor’s, passim); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-workshop",
+      "ring": "creation",
+      "title": "The workshop of filthy creation",
+      "text": "At the top of his Ingolstadt lodging, in a solitary chamber, Victor keeps what he calls “my workshop of filthy creation.” His materials come from dissecting rooms, charnel houses, and slaughterhouses; his eyes are insensible to the charms of nature, his whole frame consumed by the work. Shelley is famously — deliberately — silent about the method: no apparatus is described, no procedure given. The horror is located precisely, in the supply chain and in the man: what a person must visit, handle, and stop feeling, in order to make a person.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-eightfeet",
+      "ring": "creation",
+      "title": "Eight feet tall — built at the wrong scale",
+      "text": "The minuteness of the parts, Victor explains, formed a great hindrance to his speed, so he resolved, contrary to his first intention, to make the being of a gigantic stature — about eight feet in height, and proportionably large. It is an engineer’s shortcut with a tragedy’s consequences: the creature’s size alone guarantees that no human being will ever give him the hearing his voice deserves. The first design decision of the creation is the one that makes its rejection certain. Victor built the obstacle he would later cite as the horror.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-november",
+      "ring": "creation",
+      "title": "A dreary night of November",
+      "text": "The animation scene, in full, is almost bare: “It was on a dreary night of November that I beheld the accomplishment of my toils.” With an anxiety that almost amounted to agony, he collects the instruments of life around him; he sees the dull yellow eye of the creature open; it breathes hard, and a convulsive motion agitates its limbs. Rain pattering, candle guttering, one in the morning. There is no lightning strike, no shout, no machinery described — the spark is never specified, in the novel that invented the mad-scientist scene. Everything the films added is the afterlife’s embroidery on this restraint.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-face",
+      "ring": "creation",
+      "title": "The face — beautiful parts, unbearable whole",
+      "text": "Victor had selected his creature’s features as beautiful, and the description is the novel’s most famous paragraph: his limbs were in proportion, his hair of a lustrous black and flowing, his teeth of a pearly whiteness — but these luxuriances only formed a more horrid contrast with his watery eyes, his shrivelled complexion, and his straight black lips, the yellow skin scarcely covering the work of muscles and arteries beneath. The failure is aesthetic before it is moral: Victor cannot bear the sight of his own work, and the sight is all the reason he ever gives.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-abandon",
+      "ring": "creation",
+      "title": "The abandonment — the founding act",
+      "text": "Disgusted, Victor rushes from the workshop and tries to sleep; the creature comes to his bedchamber, holds up the curtain, stands over him with fixed eyes, his jaws opening in a grin and one hand stretched out — and Victor escapes, spending the rest of the night pacing the courtyard, listening for the approach of the being he calls a demoniacal corpse. Read the scene again slowly: the newborn has followed his maker to bed, as a child does, and reached for him. The founding catastrophe of the novel is not an experiment. It is a parent leaving the room, and never coming back.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-firsthours",
+      "ring": "creation",
+      "title": "The first hours — told from the other side",
+      "text": "Only in the creature’s own narration, a third of the novel later, do we learn what the animation looked like from inside it: the confused senses, the cold, the search for covering and food, the moon rising, the first fire. Victor’s account gives the creature perhaps a page; the creature’s account gives his infancy chapters. The delay is the novel’s structure making its argument: the maker’s version comes first and is believed first, exactly as the world believes faces before voices. By the time the made thing testifies, the verdict is already in.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-fever",
+      "ring": "creation",
+      "title": "Brain fever — the body’s invoice",
+      "text": "When Clerval arrives in Ingolstadt, Victor takes one look at his friend’s kindness and collapses — laughing wildly, then falling into a nervous fever that lasts for months, during which he raves about the creature and must be kept from visitors. Clerval nurses him back to life through the winter. The pattern is set: Victor’s body pays for what his conscience will not process, and other people’s love — Clerval’s, his father’s, Elizabeth’s — does the paying’s labour. He recovers. Nothing in him has been repaired.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-secret",
+      "ring": "creation",
+      "title": "The secret kept — the second creation",
+      "text": "What Victor makes, in the months after the workshop, is a story of nothing: no creature exists, nothing happened, he was merely ill. He maintains it to Clerval, to his father, to the magistrates of Geneva — maintains it, eventually, at the price of Justine’s life. The novel treats the secret as a second act of making, as deliberate as the first: the creature was abandoned in fact in November; he is abandoned in testimony every day after. When Victor finally does confess, to a magistrate near the end, it is precisely too late to be believed.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-letter",
+      "ring": "creation",
+      "title": "The letter — “William is murdered”",
+      "text": "Convalescent and planning his return home, Victor receives his father’s letter: William, the youngest child of the house, has been found strangled in the woods at Plainpalais, and the family’s peace is destroyed. Victor hurries to Geneva — and on the night road, in a storm of lightning, sees the gigantic figure of the creature scaling the heights of Mont Salève, and knows instantly who the murderer is. Knowledge arrives, as it always does for Victor, complete and unusable: he cannot speak it without confessing himself.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "gen-second",
+      "ring": "creation",
+      "title": "The second making — creation repeated, responsibility refused",
+      "text": "In the Orkneys, Victor performs the whole creation a second time — the same charnel materials, the same labour, now with loathing where the ardour was — and stops at the threshold of the spark, tearing the unfinished female apart. The symmetry is the point: making life was never beyond him; he does it twice. What he cannot do, either time, is the unglamorous sequel the creature is actually asking for — to stay, to answer, to be responsible for what exists because he willed it. The novel’s creation story is really a story about the morning after.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-william",
+      "ring": "pursuit",
+      "title": "William — the child at Plainpalais",
+      "text": "William Frankenstein, the baby of the family, is found strangled in the woods at Plainpalais outside Geneva, the portrait miniature of his mother that he wore gone from his breast. The creature’s own account, given later, is the novel’s darkest turn: he seized the boy meaning to educate him as a companion, believing a child might be free of prejudice — until the child screamed and named his father, and the creature’s hands closed. The first murder is a kidnapping that failed.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-locket",
+      "ring": "pursuit",
+      "title": "The locket — cruelty learned from the world",
+      "text": "Finding the sleeping Justine Moritz in a barn that night, the creature takes the miniature he had torn from William’s body and slips it into a fold of her dress: she shall atone, he reasons, for all that he has been robbed of. It is his first fully deliberate act of injustice — and its form is borrowed. The world framed him a monster on sight; he answers by framing an innocent woman with evidence. Injustice, the novel observes, is a transferable skill.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-justine",
+      "ring": "pursuit",
+      "title": "Justine — hanged for the creature’s crime",
+      "text": "Justine Moritz, taken into the Frankenstein household as a girl and beloved in it, is tried for William’s murder on the strength of the locket. The family believes her innocent; the town does not; her confessor bullies her into a false confession with threats of excommunication, and she is hanged. On the eve of execution she tells Elizabeth she is innocent, and goes calmly. Victor, who knows everything, holds his peace to protect his name — and afterward calls himself, accurately, the true author of her death. The novel’s courtroom is where its maker’s silence becomes a weapon with a body count.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-montanvert",
+      "ring": "pursuit",
+      "title": "Montanvert — the pursuit pauses for a hearing",
+      "text": "Grieving and raging, Victor climbs to the glacier of Montanvert, hoping the sublime will anesthetize him — and the creature crosses the ice toward him with superhuman speed. Victor raises curses and the threat of combat; the creature raises an argument, and wins the scene: they withdraw to a hut on the mountain, and the accused tells his story at length while the accuser listens. Structurally, this is the novel’s centre of gravity: the chase stops, and for the length of a tale, the pursued thing turns out to have been the one pursued all along.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-threat",
+      "ring": "pursuit",
+      "title": "“I shall be with you on your wedding-night”",
+      "text": "When Victor destroys the unfinished bride, the creature appears at the window and delivers the novel’s most famous threat — aimed, Victor assumes, at Victor. “I shall be with you on your wedding-night.” Victor therefore spends his wedding night armed, searching corridors, posting himself between danger and the door — having sent Elizabeth to wait alone in their chamber, exactly where the danger was always going to go. The threat was a sentence with its object unstated, and Victor’s lifelong habit of thinking himself the centre of the story does the creature’s aiming for him.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-clerval",
+      "ring": "pursuit",
+      "title": "Clerval — the friend on the Irish shore",
+      "text": "Henry Clerval — the schoolfriend who dreamed of heroism, nursed Victor through his fever, and travelled with him through England — is found strangled on the shore in Ireland where Victor has just landed, the marks of the creature’s fingers on his neck. The creature kills in ascending order of intimacy: a brother, a friend, and then the bride. Clerval is also the novel’s proof of what Victor might have been — all warmth, loyalty, and appetite for life — which is why his death, and no other, is the one Victor is arrested for.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-elizabeth",
+      "ring": "pursuit",
+      "title": "Elizabeth — the wedding night at Évian",
+      "text": "Victor and Elizabeth marry at last and travel toward Évian on Lake Geneva for their wedding night. Victor, armed with pistols, searches the inn while Elizabeth retires; then comes a shrill and dreadful scream — he finds her lifeless across the bed, the murderous mark of the fiend’s grasp upon her neck, and through the window, pointing at the corpse, the creature’s face. The threat is fulfilled to the letter, against the person Victor’s self-absorption left unguarded. With Elizabeth dies the joined-hands promise of Caroline’s deathbed: the home the novel began in is now entirely extinguished.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-alphonse",
+      "ring": "pursuit",
+      "title": "Alphonse — killed by the sequence",
+      "text": "Alphonse Frankenstein survives his youngest son, his servant, his son’s dearest friend, and his daughter-in-law by a matter of days: brought back to Geneva with the news of Elizabeth, the old man sinks under the accumulation and dies in Victor’s arms. No hand of the creature touches him; grief does the work unassisted. The novel counts him among the creature’s victims anyway — the pursuit’s casualties include everyone the violence merely passed through. Victor is left the last Frankenstein, which is to say the creature’s work is nearly finished.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-magistrate",
+      "ring": "pursuit",
+      "title": "The magistrate — a confession that arrives too late",
+      "text": "At last Victor does the thing: he goes to a Genevan magistrate and tells the entire story, demanding the law’s help to hunt the creature down. The magistrate listens with attention and horror — and declines: the being described is beyond the law’s power, and the tale itself strains belief past action. It is the novel’s bleakest institutional verdict: the truth, told completely and by the right person, is operationally worthless because it comes after every deadline that mattered. Victor takes the hunt private, and the novel moves to the ice.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-ice",
+      "ring": "pursuit",
+      "title": "The ice — the chase changes hands",
+      "text": "Victor follows the creature across the steppes of Russia and onto the Arctic Ocean by dog-sledge, sustained by rage — and by the creature, who leaves food and taunting messages carved on rocks and trees for his pursuer: his reign is not yet over; Victor must prepare for death. The hunter is being husbanded by the hunted. When the ice breaks up, Victor is rescued, dying, by Walton’s ship; after his death the creature boards it and mourns over the body with genuine desolation, then departs into the darkness on an ice-raft to build his own funeral pile at the pole. The pursuit ends with the pursued performing the grief the maker never performed for him.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "pur-walton",
+      "ring": "pursuit",
+      "title": "Walton — the one who turned back",
+      "text": "Every word of the novel arrives in his handwriting, and he is its one unambiguous success. Robert Walton, captain and would-be Arctic discoverer, writes to his sister Margaret Saville of his hunger for the pole — the undiscovered country, the secret of the magnet — and takes Victor Frankenstein off the ice as a warning made flesh: another ambitious man, further down the same road, close enough to touch. Walton hears the whole tale, believes it, and writes it down — and then does the one thing Victor never managed. When his crew, icebound and afraid, exact the promise of return should the ship break free, Walton consents. He rages at the necessity, counts it his defeat, and turns the ship south anyway, carrying the story home instead of a corpse. The frame is not packaging. The novel opens with a man setting out and closes with the same man coming back, educated — the ambition experiment run a second time, on the narrator himself, with the opposite result.",
+      "status": "settled",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "sci-galvani",
+      "ring": "science",
+      "title": "Galvani’s frogs — animal electricity",
+      "text": "The documented beginning: in the 1780s Luigi Galvani, professor of anatomy at Bologna, found that the legs of dead frogs kicked when touched by metal under electrical influence, and in 1791 published his conclusion that animals carry an intrinsic electricity — a fluid of life, stored in the body, discharged through the nerves. Alessandro Volta answered that the current came from the metals, not the frog, and built the voltaic pile in 1800 to prove his side; the quarrel between the two men is the founding argument of electrophysiology. What matters for this brain is the state of public knowledge in 1816: that dead muscle could be made to move by electricity was demonstrated science, famous across Europe, and the distance between a twitching frog’s leg and a reanimated man was exactly the distance a ghost story needed. Shelley’s party talked of galvanism by name — that much is her own testimony. What she made of it is the novel, which never names the method at all.",
+      "status": "settled",
+      "sources": [
+        "Galvani, De viribus electricitatis in motu musculari (1791); the standard history of the Galvani–Volta controversy"
+      ]
+    },
+    {
+      "id": "sci-aldini",
+      "ring": "science",
+      "title": "Aldini at Newgate — the eye that opened",
+      "text": "Galvani’s nephew Giovanni Aldini turned the science into spectacle, touring Europe with batteries and dead animals, and in January 1803, at the Royal College of Surgeons in London, he was given the body of George Forster, hanged at Newgate that month for the drowning of his wife and child. The Newgate Calendar’s report is the era’s own words: on the first application of the process to the face, “the jaws of the deceased criminal began to quiver, and the adjoining muscles were horribly contorted, and one eye was actually opened”; later the right hand rose and clenched and the legs moved, and it appeared to many bystanders “as if the wretched man was on the eve of being restored to life.” Aldini himself denied any intention of reanimation — his object, he wrote, was resuscitation of the apparently drowned, not resurrection — but the image escaped his disclaimer and entered the culture: a dead eye opening under the wires, thirteen years before an eighteen-year-old at Lake Geneva dreamed of a dull yellow eye opening in a workshop. The parallel is documented on both ends. That it caused the dream is not documented anywhere, and this brain does not claim it.",
+      "status": "settled",
+      "sources": [
+        "The Newgate Calendar’s account of the Forster experiment (January 1803), quoted briefly; Aldini, An Account of the Late Improvements in Galvanism (1803)"
+      ]
+    },
+    {
+      "id": "sci-darwin",
+      "ring": "science",
+      "title": "Erasmus Darwin — and the vermicelli",
+      "text": "Erasmus Darwin of Lichfield — physician, inventor, evolution’s grandfather in both senses — speculated in his Zoonomia (1794–96) about the generation of life from living filaments and the slow transformation of species, and became, in the Shelleys’ circle, shorthand for science at its boldest. He enters the book twice, both times at second hand, and this brain keeps him at exactly that weight. Percy’s 1818 preface invokes him as authority: the fiction’s founding event “has been supposed, by Dr. Darwin… as not of impossible occurrence.” Mary’s 1831 Introduction remembers the villa talk of his experiments — “who preserved a piece of vermicelli in a glass case, till by some extraordinary means it began to move with voluntary motion” — and immediately hedges, in her own sentence: she speaks “not of what actually did happen, but of what was said to have happened.” No such experiment appears in Darwin’s works; the vermicelli is parlour Darwin, the great man as the young people retailed him. The point is worth its place because it shows the novel’s science arriving as conversation — brilliant, garbled, and generative — which is how the book itself says it arrived.",
+      "status": "settled",
+      "sources": [
+        "Erasmus Darwin, Zoonomia (1794–96); Percy Shelley, Preface (1818); Mary Shelley, Introduction (1831) — quoted briefly and exactly"
+      ]
+    },
+    {
+      "id": "sci-davy",
+      "ring": "science",
+      "title": "Davy’s chemistry — Waldman’s real voice",
+      "text": "Professor Waldman’s lecture — the speech that converts Victor to modern chemistry, with its new masters who “penetrate into the recesses of nature” and acquire “almost unlimited powers” — has a documented model. Scholars have long noted its close kinship with Humphry Davy’s A Discourse, Introductory to a Course of Lectures on Chemistry (1802), the young Davy’s manifesto for the science: the same cadence of conquest, the same promise that chemistry would command the elements and interrogate nature’s hidden operations. Davy was the age’s celebrity of the laboratory — Royal Institution lectures, laughing gas, the miners’ lamp — and his vision of the chemist as a being of almost creative power is the air Waldman breathes. The kinship is filed as what it is: a scholarly identification, resting on parallel language any reader can compare, not on a confession of Shelley’s. She confessed to no sources for Waldman. She did not need to; she had written the era’s own lecture back to it.",
+      "status": "settled",
+      "sources": [
+        "Humphry Davy, A Discourse, Introductory to a Course of Lectures on Chemistry (1802); the scholarly literature on the parallel (the standard annotated editions)"
+      ]
+    },
+    {
+      "id": "sci-vitalism",
+      "ring": "science",
+      "title": "The vitalism fight — Abernethy against Lawrence",
+      "text": "While the novel was being conceived, London’s surgeons were fighting in public over the exact question the villa talked about at midnight: is life a thing, added to matter, or only what organised matter does? John Abernethy, president of the Royal College of Surgeons, lectured from 1814 for a vital principle “superadded” to the body, analogous to electricity, heir to John Hunter’s doctrine. His former pupil William Lawrence answered in lectures from 1816: life is the working of the organs, nothing superadded — and since Lawrence was the Shelleys’ own physician and friend, and Percy had read Abernethy and attended to the quarrel, the debate was not background reading but household news. It cost Lawrence dearly: his published lectures were denounced as materialist poison, he withdrew the book, resigned his hospital post, and recovered his career only by recanting. Marilyn Butler’s influential edition argues the ghost story began as a satire on Abernethy’s position — filed here as a scholar’s reading, attached to a documented fight. Either way, the novel’s premise was the decade’s live controversy, argued by named men in a named hall, and one of the men was her doctor.",
+      "status": "settled",
+      "sources": [
+        "The Abernethy–Lawrence controversy record (lectures of 1814–19); Sharon Ruston’s survey of the science of life and death in Frankenstein; Marilyn Butler’s edition of the 1818 text (the satire claim is hers, and labelled)"
+      ]
+    },
+    {
+      "id": "sci-silence",
+      "ring": "science",
+      "title": "The locked door — the method the novel refuses",
+      "text": "For all the science in the air, the novel itself specifies nothing. Victor, narrating, stops at the threshold: he will not tell Walton the secret of animation, lest it lead him to destruction and infallible misery; the “instruments of life” are collected, a spark is imparted — the 1818 text’s own phrase is “a spark of life” — and no mechanism, fluid, or apparatus is ever named. Galvanism, the word the culture supplied, appears in the oak-tree scene’s talk of electricity, never as the recipe. This refusal is usually read as craft, and it is; but it is also the book’s epistemology in miniature. The knowledge exists, is transferable, and is withheld — by the author from the reader exactly as by Victor from Walton and by Victor from everyone. Shelley, who had watched the vital principle become a scandal that ruined a doctor’s career, built her novel around a locked door and let two centuries of readers press their ears to it. The films, unable to bear the silence, filled the room with lightning machines. The book leaves the room dark.",
+      "status": "settled",
+      "sources": [
+        "The novel (Victor’s refusal to Walton; the animation passage); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "sci-dippel",
+      "ring": "science",
+      "title": "Frankenstein Castle — the name, and the alchemist who may not matter",
+      "text": "A claim often retailed as the name’s origin, filed here at its true weight. In September 1814 the eloping party travelled up the Rhine and stopped at Gernsheim, some seventeen kilometres from Burg Frankenstein, the castle above Darmstadt where Johann Konrad Dippel was born in 1673 — alchemist, seeker of the elixir, and subject of local legends about stolen corpses and experiments on the dead. The itinerary is documented; everything after it is mist. There is no evidence Mary visited the castle, heard of Dippel, or took the name from either: Frankenstein is an ordinary German place-name and surname, the novel never explains Victor’s, and scholars who have chased the Dippel connection — it surfaces in print only in the twentieth century — divide between a delicious possibility and a coincidence improved by retelling. This brain carries the castle as the creature’s other rumoured birthplace: attested geography, unattested influence, and a standing lesson in how Frankenstein attracts origin stories the way its maker attracted attributions.",
+      "status": "contested",
+      "sources": [
+        "The 1814 journal itinerary; the Dippel literature and its critics (the connection’s twentieth-century print history)"
+      ]
+    },
+    {
+      "id": "rdg-responsibility",
+      "ring": "readings",
+      "title": "READING — creation and responsibility: the maker’s debt",
+      "text": "READING. The novel’s central moral machinery, as its readers have standardly taken it, is a debt. To make a conscious being is to acquire obligations that cannot be resigned, transferred, or outlived — and Victor’s catastrophe, on this reading, is not that he creates but that he treats creation as an event rather than a relationship. The creature states the contract plainly on the glacier: do your duty towards me, and I will do mine towards you and the rest of mankind. Every death in the book can be traced to a refused installment of that duty. The rival reading — that the novel condemns the creation itself, the Promethean act as such — is the afterlife’s favourite and the stage’s printed moral; the responsibility reading answers that the text gives the creature the argument, the eloquence, and the terms, and gives Victor no defence but disgust. Filed as the standard reading, contested by the prohibition reading, and held by this brain as the interpretation the glacier scene was built to carry.",
+      "status": "contested",
+      "sources": [
+        "The novel (the glacier speech); the SBF 1.0 parent book, where this reading stood as a theme"
+      ]
+    },
+    {
+      "id": "rdg-abandonment",
+      "ring": "readings",
+      "title": "READING — abandonment: the pattern at every scale",
+      "text": "READING. Count the desertions and the novel becomes a fugue on one act. Victor abandons the creature at birth; the villagers drive him off; the De Laceys, his secret benefactors’ family, beat and abandon him; the creature in turn abandons his own better nature; Walton’s crew nearly abandons their captain’s enterprise, and Walton nearly abandons his crew to the ice. Behind them all stands the book’s theological furniture — a God who, in the creature’s reading of Paradise Lost, at least stayed to argue with Adam. Victor’s innovation is to leave. On this reading the novel asks what any maker — parent, artist, engineer, god — owes the thing that wakes up asking why; and its bleakness is that the question is asked by the abandoned, in the hearing of the abandoner, and answered with a chase. Filed as a reading: the pattern is in the text, the fugue is the critic’s way of hearing it.",
+      "status": "contested",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-knowledge",
+      "ring": "readings",
+      "title": "READING — “How dangerous is the acquirement of knowledge”",
+      "text": "READING. Victor’s warning to Walton is the book’s frame and apparent thesis: “Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge, and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow.” But the novel, on the standard counter-reading, refuses the simple moral it hands its narrator. The creature’s self-education — language, history, Werther, Plutarch, Milton — is its most humane thread: knowledge damns the maker who will not answer for it and dignifies the made thing who uses it to plead. The variable is never knowledge. It is responsibility. Filed contested between the warning as stated and the warning as ironised — the two readings between which most classroom arguments about this book are fought.",
+      "status": "contested",
+      "sources": [
+        "The novel (Victor’s warning, quoted briefly and exactly); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-nurture",
+      "ring": "readings",
+      "title": "READING — nature and nurture: the experiment run honestly",
+      "text": "READING. Shelley gives her creature the Enlightenment’s blank slate and then, on this reading, runs the experiment without cheating. He begins benevolent: he gathers firewood for strangers, refrains from stealing food from the hungry, saves a drowning girl, asks for exactly one companion. Every cruelty he learns is taught — by the stick, the gunshot, the locked door, the journal in his pocket. “I was benevolent and good; misery made me a fiend” is not an excuse but a result, and the novel stands behind it: monstrosity in Frankenstein is manufactured socially, by everyone who meets him. Nature made him eight feet tall. Nurture made him a murderer. The reading has Godwin’s Political Justice behind it — circumstances form the character — and its rivals are the readings that find the creature’s violence innate, Miltonic, a fallen nature confirming itself. Filed contested; the experiment’s design, though, is the author’s, and she rigged it for nurture.",
+      "status": "contested",
+      "sources": [
+        "The novel; Godwin, Political Justice (1793); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-double",
+      "ring": "readings",
+      "title": "READING — the double: maker and made as one person",
+      "text": "READING. Victor and the creature keep describing each other in the first person. Both are eloquent, solitary, obsessive, exiled; both lose everything; both die on the ice within days of each other. Victor calls the creature his own vampire, his own spirit let loose from the grave; the creature, mourning over the corpse, reckons his own crimes and his maker’s in the same breath. The chase across the Arctic is, on this reading, a man pursuing the part of himself he externalised and refused to feed — the novel as psychology before it is horror: the double is what the self creates when it will not integrate what it has made. The reading is a nineteenth-century inheritance (the Doppelgänger was the era’s property) sharpened by psychoanalytic criticism; its rival is the social reading, for which the creature is not Victor’s self but his victim, and merging them is the final injustice — the murderer absorbed into the murdered’s identity. Filed contested, with the rivalry stated, because the choice between these two is the choice between two different novels.",
+      "status": "contested",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-nature",
+      "ring": "readings",
+      "title": "READING — nature: the sublime offers no verdict",
+      "text": "READING. The novel’s scenery is the Romantic sublime at full power — Mont Blanc, the Mer de Glace, the Rhine, the Orkneys, the Arctic ice — and Victor keeps going to it as to a physician. It works briefly: the mountains lift his spirits for a day; then it stops working, and nature simply continues, indifferent, while men and creatures destroy each other in front of it. Percy Shelley wrote his poem “Mont Blanc” the same summer, out of the same valley. In Mary’s novel, on this reading, the sublime is a witness that never testifies: the world’s beauty is not an argument, and the ice at the end is just ice. Filed as a reading — the scenery is fact, the indifference is interpretation, and the husband’s poem is the standing counter-exhibit of a sublime that meant something.",
+      "status": "contested",
+      "sources": [
+        "The novel; Percy Shelley, “Mont Blanc” (1816); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-justice",
+      "ring": "readings",
+      "title": "READING — justice: the novel of the unheard defendant",
+      "text": "READING. Frankenstein, on this reading, is a courtroom novel wearing a horror novel’s coat. Justine is convicted on planted evidence and a confession her confessor extorted; Victor is arrested for Clerval’s murder; the creature is beaten mid-sentence by Felix and condemned by every eye that sees him. The pattern is exact: judgment in this book is a function of faces, and of who is permitted to finish a speech. The one full hearing in the novel — the creature’s tale on Montanvert — is granted by the one man with every reason to refuse it, and it changes that man’s mind, briefly, which is more than any court achieves. Victor’s own verdict on himself is the book’s: he counts himself the murderer of Justine, William, and Clerval alike. Filed as a reading: the trials are in the text; the claim that the text is about them is the critic’s — though the critic, here, has the epigraph’s courtroom question on the title page for support.",
+      "status": "contested",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-voice",
+      "ring": "readings",
+      "title": "READING — voice: the tale inside the tale inside the tale",
+      "text": "READING. The story reaches the reader through four thicknesses of narration: Walton’s letters to his sister Margaret Saville carry Victor’s spoken account, which carries the creature’s tale, which carries the De Laceys’ history and Safie’s letters. The architecture, on this reading, is the argument. The voice at the greatest narrative depth — the supposed monster, three frames in — is given the novel’s longest, most reasoned, most moving speech, while the outermost voices frame it and doubt it. Who gets believed in Frankenstein is decided before anyone speaks: by position, by face, by frame. The novel builds its own evidence and then cross-examines it. Filed as a reading — narratology’s, and the one the afterlife keeps confirming every time an adaptation removes the frames and, with them, the hearing.",
+      "status": "contested",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-domestic",
+      "ring": "readings",
+      "title": "READING — the domestic affections: the home as the lost good",
+      "text": "READING. Against every charnel house the novel sets a hearth, described at a length its horrors never get: the Frankenstein household at Belrive, the De Lacey cottage with its music and its garden, the married future Victor keeps deferring. The book’s heaven, on this reading, is not glory but ordinary reciprocal love — the domestic affections Victor himself names as the source of every virtue he fails to practise. The creature asks for nothing grander than admission to this economy: one cottage, one companion. The tragedy’s unit of measurement is the home, and the body count is taken in hearths extinguished. Filed as a reading, with its feminist counter-reading attached: the same domestic ideal that the novel mourns is the sphere Wollstonecraft’s daughter had watched confine the women of her mother’s generation — a tension the next reading takes up.",
+      "status": "contested",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-ambition",
+      "ring": "readings",
+      "title": "READING — ambition, and the one man who listens",
+      "text": "READING. The frame narrative exists, on this reading, so that the warning can land somewhere. Robert Walton — Arctic entrepreneur, seeker after a country of eternal light, another young man certain that glory justifies the risk to everyone aboard — takes Victor’s tale aboard his icebound ship and does the one thing no one else in the novel manages: he hears a story and changes course. Facing mutiny and the ice, Walton turns south. He does not renounce ambition; he survives it, which the novel presents as the available victory. Victor’s tale fails with everyone who could have used it in time. It works, once, on a stranger, at the top of the world. Filed as a reading: Walton’s turn is in the text; the claim that the whole frame exists to stage it is the critic’s architecture — though the novel’s first and last letters are Walton’s, and the critic is only counting.",
+      "status": "contested",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "rdg-birth",
+      "ring": "readings",
+      "title": "READING — the feminist reading: a birth myth",
+      "text": "READING — scholarship, filed as scholarship. In 1976 Ellen Moers, in Literary Women, named Frankenstein “a birth myth”: the story of a man usurping the female power of creation and producing a monster, written by a young woman for whom birth was surrounded by death — her mother killed by her own birth, her first baby dead in days, the novel drafted in the shadow of both. Sandra Gilbert and Susan Gubar’s The Madwoman in the Attic (1979) deepened the claim: the creature as Eve and as the female monster within Milton’s patriarchy, the novel as a woman writer’s confrontation with Paradise Lost itself. The reading reorganised the field — it is the usual landmark of the author’s restoration — and it has its critics: that it biologises a philosophical novel, that it reads the author’s body where the text argues about duty, that Godwin’s rationalism explains the creature’s case without obstetrics. This brain files the reading as the most consequential ever made of the book, and as a reading: the dates and deaths it builds on are on the maker ring, where they are facts; what they mean is here, where meanings are argued.",
+      "status": "contested",
+      "sources": [
+        "Ellen Moers, Literary Women (1976); Sandra M. Gilbert and Susan Gubar, The Madwoman in the Attic (1979)"
+      ]
+    },
+    {
+      "id": "rdg-slave",
+      "ring": "readings",
+      "title": "READING — the abolitionist reading: the creature as slave",
+      "text": "READING — scholarship, filed as scholarship. The novel was written in the decade after Britain abolished the slave trade (1807) and a generation before emancipation in its colonies (1833), in a circle — Godwin’s, the Shelleys’ — where abolition was a living cause; and readers since the late twentieth century have heard the creature’s case in the era’s other great idiom of the unpersoned. He is made property and chattel of his maker’s reputation; he is judged by his body before he is heard; he petitions for the one right the enslaved were denied in law, the right to a family; his yellow skin has been read, notably by H. L. Malchow, against the period’s racial science and its imagery of the African and the “mulatto.” The reading’s strength is the novel’s own vocabulary — the creature learns from Volney that a man without property “was called a vagabond and a slave.” Its weakness, as its critics state it, is that the creature is also an eight-foot assembled European who quotes Milton, and the analogy can flatten both histories. Filed contested, as the scholarship files it: an argument about resonance, not an allegory with a key.",
+      "status": "contested",
+      "sources": [
+        "H. L. Malchow, “Frankenstein’s Monster and Medusa’s Mirror” (1993) and the abolition-era scholarship; the novel (the Volney lessons)"
+      ]
+    },
+    {
+      "id": "rdg-child",
+      "ring": "readings",
+      "title": "READING — the creature as child: the parenting reading",
+      "text": "READING — scholarship and common use, filed as such. On this reading the novel is literature’s great case study of failed parenthood: a child brought into the world by an act of will, rejected at first sight for his face, given no name, no instruction, no advocate, and left to educate himself from books and a crack in a wall — who then presents his parent with the bill. The reading is the one the professions have adopted: Frankenstein is assigned in medical, nursing, and research-ethics teaching as the parable of the unparented creation, and in developmental terms the creature’s story is a neglect case narrated by the neglected. Its rivals object that the child frame sentimentalises a being who murders four people and frames a fifth — that the creature is an adult moral agent whose choices the novel itself judges, however it pities them. The novel, characteristically, supports the quarrel: it gives the child’s testimony in full and then has him strangle a child. Filed contested, as the book’s most used reading and one of its most arguable.",
+      "status": "contested",
+      "sources": [
+        "The novel; the novel’s documented use in ethics and professional curricula (the Frankenstein200 teaching record)"
+      ]
+    },
+    {
+      "id": "rdg-industrial",
+      "ring": "readings",
+      "title": "READING — the industrial reading: the made thing as machine-age parable",
+      "text": "READING — scholarship, filed as scholarship. The novel was drafted in the aftermath of the Luddite risings (1811–16), when English workers smashed the frames that were unmaking their trade, and in the decade the factory system assembled human beings into processes; on this reading, the creature — a person manufactured from parts, by a process his maker will not describe, who turns on the manufacturer — is the industrial revolution dreaming about itself, and Victor the engineer-capitalist who owns the means of animation and disowns the product. Marxist criticism developed the claim; the creature has been read as the proletariat assembled and abandoned, his demand for a mate as the demand for a life outside production. The counter-reading notes the dates and the setting: the novel’s world is artisanal and pre-industrial, its maker a lone scholar in a garret, its horror domestic rather than economic — the machine-age meaning may be the nineteenth century’s gift to the book rather than the book’s to the century. Filed contested: a reading with a real context and an unprovable intention.",
+      "status": "contested",
+      "sources": [
+        "The Luddite-era context (1811–16); the Marxist critical tradition on the novel"
+      ]
+    },
+    {
+      "id": "rdg-queer",
+      "ring": "readings",
+      "title": "READING — the queer reading: creation without women",
+      "text": "READING — scholarship, filed as scholarship. Eve Kosofsky Sedgwick’s Between Men (1985) placed Frankenstein in the literature of male homosocial desire: a novel in which a man labours to reproduce without a woman, in a locked room, and is then pursued by his male creation across a world from which women are successively removed — mother dead before the action, bride destroyed unfinished on the bench, wife murdered on the wedding night the two males have been contesting. On this reading the novel’s erotics are its structure: creation as a transaction between men, the female body as the thing the plot keeps eliminating. The reading has been extended, qualified, and resisted — resisted most plainly on the ground that the novel’s women, Elizabeth and Justine and Safie, carry its moral weight precisely as victims of that structure, which the text may be exposing rather than enacting. Filed contested, as the scholarship holds it: a lens that shows real pattern, argued over what the pattern means.",
+      "status": "contested",
+      "sources": [
+        "Eve Kosofsky Sedgwick, Between Men: English Literature and Male Homosocial Desire (1985)"
+      ]
+    },
+    {
+      "id": "rdg-postcolonial",
+      "ring": "readings",
+      "title": "READING — the postcolonial reading: the frame and the empire",
+      "text": "READING — scholarship, filed as scholarship. Gayatri Chakravorty Spivak’s “Three Women’s Texts and a Critique of Imperialism” (1985) read Frankenstein against the empire its frame quietly assumes: Walton’s voyage is an imperial venture toward a passage and a pole; the creature’s education runs through Volney’s history of empires and weeps over the destruction of the first Americans; Safie — the novel’s “Arabian,” daughter of a Turk and a Christian Arab — is the one figure who crosses the world’s borders by choice, and her letters sit at the narrative’s innermost depth, where the imperial text keeps what it cannot assimilate. On this reading the novel both inhabits and exposes the nineteenth-century world-system being built around it. Its critics answer that the reading makes a frame into a thesis and a minor character into a key the text does not turn. Filed contested — the outermost ring of the readings, and the one that most changed what later readers looked for in the book’s margins.",
+      "status": "contested",
+      "sources": [
+        "Gayatri Chakravorty Spivak, “Three Women’s Texts and a Critique of Imperialism,” Critical Inquiry (1985)"
+      ]
+    },
+    {
+      "id": "aft-presumption",
+      "ring": "afterlife",
+      "title": "1823 — Presumption: the stage invents the mute monster",
+      "text": "Five years after publication, Richard Brinsley Peake’s melodrama Presumption; or, the Fate of Frankenstein opened at the English Opera House in London on 28 July 1823, and ran for thirty-seven performances that season. T. P. Cooke played the creature — billed in the playbill simply as “⸻”, the namelessness itself become a theatrical effect, which Mary Shelley, who attended with her father on 29 August, called “this nameless mode of naming the unnameable,” adding in her letter to Leigh Hunt: “But lo and behold! I found myself famous!” The play invented durable furniture the novel never had: the servant Fritz, first of the assistants, and the cry “It lives!” from the workshop stairs. Cooke would play the creature more than three hundred and fifty times in his career, in blue-tinged makeup, in pantomime — for the stage made the fateful edit: the creature, who in the novel talks for chapters, was played mute. At least fifteen Frankenstein dramas followed by 1826. The afterlife’s first act was to take away his testimony.",
+      "status": "settled",
+      "sources": [
+        "The Presumption record (English Opera House, opened 28 July 1823; 37 performances in the season); Mary Shelley to Leigh Hunt, 9 September 1823, quoted briefly and exactly; Steven Earl Forry’s count of the early dramas"
+      ]
+    },
+    {
+      "id": "aft-name",
+      "ring": "afterlife",
+      "title": "The name migrates — “Frankenstein” becomes the creature",
+      "text": "The novel’s creature has no name: Victor calls him creature, fiend, daemon, wretch, monster; he calls himself, at his most hopeful, his maker’s Adam. Yet within a generation the maker’s surname had slid across onto the made thing, where it has stuck for two centuries — the most durable misnomer in literature. The slide began on stage bills and was fixed by film: Edison’s first Frankenstein short appeared in 1910, with Charles Ogle as the creature. The error is also a reading: the culture decided, not unreasonably, that maker and made were the same person — the novel’s own theme, arrived at by mislabeling.",
+      "status": "settled",
+      "sources": [
+        "The novel; the Edison Frankenstein (1910); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-karloff",
+      "ring": "afterlife",
+      "title": "1931 — Universal, Karloff, and the face the world knows",
+      "text": "James Whale’s Frankenstein for Universal Pictures reached the novel down a chain of stages: Peggy Webling’s 1927 London play, adapted by John L. Balderston, is the film’s direct source — which is why its creator is renamed Henry and its plot is a melodrama’s. It gave the story its permanent iconography: Colin Clive as the creator, Boris Karloff as the creature — billed in the opening credits as “?”, the playbill’s dashes become a question mark — Jack Pierce’s makeup (the flat head, the heavy lids, the neck bolts), a laboratory of crackling electrical apparatus built around Kenneth Strickfaden’s machines, a hunchbacked assistant, an “abnormal brain” stolen from a jar, and Clive’s cry of “It’s alive!” — a line the stage had coined in 1823. State censors cut the sequel to the cry — “Now I know what it feels like to be God!” — and the drowning of the little girl Maria; both were restored to the film only decades later. Almost none of the iconography is in the novel. All of it is now what the word Frankenstein pictures. The film is a great work. It is also a different book.",
+      "status": "settled",
+      "sources": [
+        "The film record (Universal, 1931; Webling 1927 via Balderston; the censorship history of the 1938 reissue); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-bride",
+      "ring": "afterlife",
+      "title": "1935 — The Bride of Frankenstein builds what Victor tore",
+      "text": "Whale’s sequel performs the afterlife’s neatest trick: it completes the act the novel’s Victor refused, building the female creature on screen — played by Elsa Lanchester, who also plays Mary Shelley herself in the film’s prologue, as if the author had been summoned to supervise. The bride takes one look at Karloff’s creature and screams, and the laboratory goes up in fire: even the afterlife cannot make the world’s welcome work. The sequel is routinely ranked above the original, and its premise is a footnote to a scene Shelley wrote as a destruction.",
+      "status": "settled",
+      "sources": [
+        "The Bride of Frankenstein (Universal, 1935); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-mute",
+      "ring": "afterlife",
+      "title": "The mute creature — what the adaptations took away",
+      "text": "Track the creature across the popular versions and one loss recurs: the voice. Shelley’s creature argues from Milton, weeps over Plutarch, and cross-examines his maker for chapters; the famous creature grunts, reaches, and is pitied. The adaptation history repeats the novel’s central injustice with documentary fidelity — a being judged entirely by his face, his testimony unheard — except that the novel knew it was an injustice and the tradition mostly didn’t notice. Every modern adaptation that restores his eloquence — the 2011 National Theatre production, whose two leads alternated as Victor and the creature nightly, among them — discovers the same shock: the monster has the best lines.",
+      "status": "settled",
+      "sources": [
+        "The adaptation record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-word",
+      "ring": "afterlife",
+      "title": "“Frankenstein” — the word for made things that turn",
+      "text": "The dictionaries now carry the surname as a common noun: a creation that destroys its creator; something monstrously mismatched from assembled parts. As a prefix it does daily work — “Frankenfoods,” coined in a 1992 letter to the New York Times about genetically engineered produce, is only the most durable of hundreds. No other novel supplies the standing metaphor for biotechnology, artificial intelligence, and every Promethean technology argument of the last half-century. When a culture needs to say “we made it and now it frightens us,” it reaches, without thinking, for an eighteen-year-old’s ghost story.",
+      "status": "settled",
+      "sources": [
+        "The dictionary record; Paul Lewis’s letter to the New York Times, 16 June 1992; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-erasure",
+      "ring": "afterlife",
+      "title": "The author erased — and restored",
+      "text": "For a century and a half the book’s authorship was a rumor against itself: published anonymously, prefaced by her famous husband, long treated as a curiosity by “Mrs. Shelley” when it was not quietly reassigned to Percy. The restoration came with twentieth-century feminist scholarship — Ellen Moers’s 1976 reading of the novel as a birth myth, in Literary Women, is the usual landmark — and with the publication of Mary’s manuscripts and journals. She is now credited not merely with a classic but with a genre. The creature asked to be heard for two hundred years. So, in the end, did his maker.",
+      "status": "settled",
+      "sources": [
+        "Ellen Moers, Literary Women (1976); the manuscript publication record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-scifi",
+      "ring": "afterlife",
+      "title": "The first science fiction novel — the claim and the argument",
+      "text": "In Billion Year Spree (1973), Brian Aldiss named Frankenstein the founding work of science fiction: a story whose premise is a scientific act, whose engine is its consequences, and whose monster is an argument. The claim has been contested ever since — there are earlier voyages to the moon and utopias to reckon with, Lucian’s True History and Kepler’s Somnium and Margaret Cavendish’s Blazing World among them — but the definition Aldiss built on Shelley has largely held: science fiction begins when a made thing asks its maker a question. That the genre’s founding text was written by a teenager during a rained-in holiday remains the afterlife’s favourite fact. Filed with its status stated: the claim is a critical verdict, widely held and permanently arguable, not a bibliographical fact.",
+      "status": "contested",
+      "sources": [
+        "Brian Aldiss, Billion Year Spree (1973); the counter-claims of the earlier speculative canon"
+      ]
+    },
+    {
+      "id": "aft-2018",
+      "ring": "afterlife",
+      "title": "2018 — Frankenstein at two hundred",
+      "text": "The bicentenary turned the novel into a curriculum. The Frankenreads project staged hundreds of public readings worldwide on Halloween 2018; Arizona State University’s Frankenstein200 project built teaching tools around it; MIT Press issued Frankenstein annotated for scientists, engineers, and creators of all kinds. The book is now assigned in research-ethics courses to the very professions Victor belonged to — the maker’s tale used as a vaccination for makers. Two centuries on, the novel’s readership includes, as a matter of policy, its own cautionary audience.",
+      "status": "settled",
+      "sources": [
+        "The Frankenreads and Frankenstein200 records (2018); Frankenstein: Annotated for Scientists, Engineers, and Creators of All Kinds (MIT Press, 2017); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-icon",
+      "ring": "afterlife",
+      "title": "The green face — Halloween’s most famous citizen",
+      "text": "Jack Pierce’s 1931 makeup design — flat head, neck bolts, green-grey skin, heavy boots — detached from its film and became one of the most reproduced faces on earth: Halloween costumes, cartoons, advertisements, a breakfast cereal (Franken Berry, 1971). The creature petitioned the whole novel for one thing — to be looked at without horror — and the afterlife granted it in the strangest available form: he is looked at constantly, fondly, by children, in a face he never chose and a name that isn’t his. It is not the ending he asked for. It is not nothing.",
+      "status": "settled",
+      "sources": [
+        "The 1931 design’s reproduction history; Franken Berry (General Mills, 1971); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-young",
+      "ring": "afterlife",
+      "title": "1974 — Young Frankenstein: the parody that loved its source",
+      "text": "Mel Brooks and Gene Wilder’s comedy is the afterlife’s act of devotion disguised as mockery. Wilder plays Frederick Frankenstein — “Fronkensteen,” he insists — who inherits the castle, scoffs at the work, and repeats it. Brooks shot in black-and-white against studio preference and borrowed Kenneth Strickfaden’s original 1931 laboratory equipment, so the sparks fly from the very machines Karloff woke beneath. Peter Boyle’s creature is given a top hat and performs “Puttin’ on the Ritz” — the mute monster granted not speech but showmanship — and the film finds its pathos exactly there, when the crowd turns anyway. Routinely ranked among the greatest of film comedies, it did the novel an unlikely service: a generation met the story first as a joke that plainly adored its original, and went looking for the book. The Broadway musical of 2007 only confirms it — by then the parody had grown an afterlife of its own.",
+      "status": "settled",
+      "sources": [
+        "Young Frankenstein (1974); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-branagh",
+      "ring": "afterlife",
+      "title": "1994 — Mary Shelley’s Frankenstein: fidelity at full volume",
+      "text": "The possessive in the title is the argument: Kenneth Branagh’s film announced itself as the novel’s own, against a century of drift. Branagh directs and plays Victor; Robert De Niro plays the creature — and the creature speaks, at length, in something like Shelley’s cadences, the eloquence restored to the centre of a major studio film. Much is genuinely from the book: the Arctic frame, the education at the cottage wall, the demand for a bride. And then the fidelity film commits the boldest invention of any version: after Elizabeth’s murder, Victor reanimates her — the second making the novel’s Victor refused, staged in full — and she, recognising what she has been made into, destroys herself. Critics were divided, and often unkind. The film stands as the afterlife’s most instructive near-miss: restoring the words is not the same as keeping the faith, and every generation’s “faithful” Frankenstein turns out to be a portrait of its own moment.",
+      "status": "settled",
+      "sources": [
+        "Mary Shelley’s Frankenstein (TriStar, 1994); the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-national",
+      "ring": "afterlife",
+      "title": "2011 — the National Theatre: maker and made, exchanged nightly",
+      "text": "Danny Boyle’s production of Nick Dear’s adaptation, at the National Theatre in February 2011, rebuilt the novel from the creature’s side of the wall. It opens with the birth — a figure convulsing out of a membrane into a bewildering world, under Bruno Poet’s ceiling of thousands of filament bulbs — and gives the creature the play’s first movement: learning to stand, to walk, to speak, before Victor’s account is allowed to compete with his. Benedict Cumberbatch and Jonny Lee Miller alternated as Victor and the creature, night by night — the double made literal, two bodies exchanging maker and made — and the judges ratified the device: the two men shared the Olivier Award for Best Actor, an honour the alternation made indivisible. Filmed in both configurations for NT Live that March, the production refused to stay in its theatre: encore screenings for years, and a lockdown streaming in 2020 that carried it around the world. The stage had invented the mute monster in 1823. In 2011, the stage gave him back his voice — and his case.",
+      "status": "settled",
+      "sources": [
+        "Frankenstein, National Theatre (2011), adapted by Nick Dear, directed by Danny Boyle; the Olivier Awards record; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "aft-hammer",
+      "ring": "afterlife",
+      "title": "1957 — Hammer: the creature in colour, the face redesigned",
+      "text": "When Hammer Film Productions made The Curse of Frankenstein in 1957 — Terence Fisher directing, Peter Cushing as a cold, patrician Baron, Christopher Lee as the creature — it restarted the afterlife in colour and founded the modern horror film’s second dynasty. One detail belongs to this brain’s long argument about faces: Universal’s Jack Pierce makeup was a protected design, so Hammer’s Phil Leakey had to invent a different creature — a scarred, stitched, road-accident face, more corpse than statue. The law, not the novel, dictated the new look; Shelley’s paragraph of beautiful parts in horrid contrast was available to both studios and used by neither. The film was reviled by the critics of the day and adored by the public, and its success made Frankenstein a franchise property for two more decades — the maker, in Cushing’s elegant cruelty, finally more monstrous than the made, which readers of the novel could have told the reviewers was the point.",
+      "status": "settled",
+      "sources": [
+        "The Curse of Frankenstein (Hammer, 1957); the production record on the makeup redesign"
+      ]
+    },
+    {
+      "id": "opn-monster",
+      "ring": "open",
+      "title": "Who is the monster?",
+      "text": "OPEN. The question the whole book is engineered to leave standing. By acts, the creature: he murders a child, frames a servant, strangles a friend and a bride. By causation, Victor: every one of those deaths is downstream of a refusal he chose, and the creature’s violence is the curriculum of his rejection, taught by everyone he met. By the title page’s arithmetic, the culture has already voted — it calls the creature by the maker’s name, as if the two were one defendant. The novel itself declines to rule: it gives the creature the last speech over the maker’s corpse, and in it he condemns himself more completely than Victor ever managed, and asks pardon of the dead man he has just finished ruining. A book that wanted a verdict would not end with its murderer begging its victim’s forgiveness and its victim past giving it. Left open, deliberately.",
+      "status": "open",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "opn-percy",
+      "ring": "open",
+      "title": "How much of it is Percy’s?",
+      "text": "OPEN. The manuscripts bound the question without closing it. The count is documented: at least four to five thousand of the novel’s seventy-two thousand words are Percy’s, the preface is his entire, and his pencil touched thousands of passages — while the conception, the draft, and the overwhelming body of the prose are Mary’s, as the notebooks’ editor concluded. What the count cannot settle is the weight of the touches: a smoothed sentence here, a sharpened ending there, the encouragement that turned a tale into a novel, the preface that framed it as philosophy. Literary history has swung between the poles the evidence permits — Percy as near-co-author (a claim the 2008 edition’s publicity flirted with) and Percy as copy-editor with a famous name — and the swinging continues in print, now with the documents public in the Shelley-Godwin Archive for any reader to audit. This brain files the facts on the texts ring and the verdict here, open: the hands are visible; what they made, together, is still being argued.",
+      "status": "open",
+      "sources": [
+        "Robinson, The Original Frankenstein (2008) and The Frankenstein Notebooks (1996); the Shelley-Godwin Archive"
+      ]
+    },
+    {
+      "id": "opn-text",
+      "ring": "open",
+      "title": "1818 or 1831 — which is the novel?",
+      "text": "OPEN. Two authorised texts stand under one title, and they distribute the blame differently: the 1818 Victor chooses, errs, and might have chosen otherwise; the 1831 Victor is overtaken by destiny, in a book whose Elizabeth is a foundling and whose epigraph — the creature’s best argument — has been removed. Editors have chosen sides for fifty years: Rieger’s 1818 restoration, Robinson’s parallel texts, classrooms split between the radical original and the standard revision most readers inherit. Behind the textual question sits a biographical one no document closes: was 1831 the widow’s second thought, her commercial accommodation to a conservative market, her answer to the critics of 1818 — or simply what thirteen years and four dead children did to the eighteen-year-old’s certainty that choices, not fates, make monsters? The collation is on the texts ring. The choice is the reader’s, permanently.",
+      "status": "open",
+      "sources": [
+        "The two texts and the editorial record (Rieger 1974; Robinson 2008; the Variorum)"
+      ]
+    },
+    {
+      "id": "opn-dream",
+      "ring": "open",
+      "title": "Did the waking dream happen as she told it?",
+      "text": "OPEN. The only witness is the dreamer, writing fifteen years later, in an introduction with a book to sell and an authorship to establish; the contemporary journal that might confirm the night of 16 June 1816 does not survive; and the account has the polished shape of a foundation myth — the mortifying negatives, the midnight vision, the spectre on the pillow. Against the doubt stands the corroborated furniture: the villa, the contest, the talks, the tale begun and expanded, all independently documented, and no rival account of the book’s conception from anyone present. Scholars divide between taking the Introduction as memory with varnish and as myth with a memory inside it. This brain carries the dream on the summer ring as her account, labelled; carries the audit beside it, contested; and files the literal question here, where unresolvable questions about this book belong — open.",
+      "status": "open",
+      "sources": [
+        "Mary Shelley, Introduction (1831); the surviving journal record; the scholarly discussion"
+      ]
+    },
+    {
+      "id": "opn-name",
+      "ring": "open",
+      "title": "What should he be called?",
+      "text": "OPEN. The novel never names its central person, and two centuries of readers have had to call him something. The candidates are all defective. “The creature” is accurate and cold. “The monster” adopts the verdict the book cross-examines. “Frankenstein” is the famous error — or, on the double reading, the famous insight. “Adam” is his own claim, which no one in the book grants him. Criticism has tried “the Being,” “the daemon,” “the wretch,” each importing a judgment. Mary Shelley, asked by the playbill in effect, approved the row of dashes: “this nameless mode of naming the unnameable is rather good.” This brain calls him the creature, as the least verdict-laden of the available words, and files the question open — because the book’s deepest subject may be exactly this: a person to whom the first courtesy of personhood, a name, was never extended.",
+      "status": "open",
+      "sources": [
+        "The novel; Mary Shelley to Leigh Hunt, 9 September 1823"
+      ]
+    },
+    {
+      "id": "opn-bride",
+      "ring": "open",
+      "title": "What would the bride have been?",
+      "text": "OPEN. The novel’s most consequential person never exists. The female creature — torn apart unfinished on an Orkney workbench, her remains sunk in the sea — is the only character in the book killed before she lived, for crimes Victor imagines her descendants committing. Everything about her is speculation, including Victor’s: she might have refused the bargain made in her name (the novel is careful to note she never consented to the exile promised for her), might have wanted the world instead of the wilds of South America, might have been, as Victor fears in his ugliest sentence, ten thousand times more malignant — or might have been the one being who could have heard the creature without horror. The afterlife keeps trying to build her: Whale built her and she screamed; Branagh built Elizabeth instead and she chose the fire. The book leaves the bench empty. Filed open, as the book leaves it.",
+      "status": "open",
+      "sources": [
+        "The novel; the SBF 1.0 parent book"
+      ]
+    },
+    {
+      "id": "opn-ending",
+      "ring": "open",
+      "title": "Did he die? — the ending no one witnesses",
+      "text": "OPEN. The novel’s last movement is a departure, not a death. The creature, having mourned over Victor’s body aboard Walton’s ship — having reckoned his crimes, his remorse, and his expectation of extinction in the book’s final speech — springs from the cabin window onto his ice-raft and is “borne away by the waves, and lost in darkness and distance.” His funeral pile at the pole — where he has promised to ascend triumphantly and “exult in the agony of the torturing flames,” his ashes afterward swept into the sea by the winds — is announced, never witnessed. No character sees him die; no narrator confirms it; Walton, our only witness, watches him vanish. Two centuries of sequels, from the stage’s avalanche to the films’ fires, have rushed to close what Shelley left open on the ice. The text does not close it. Neither does this brain.",
+      "status": "open",
+      "sources": [
+        "The novel (the creature’s farewell and departure, quoted briefly)"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "sum-tambora",
+      "to": "sum-villa",
+      "why": "Cause: Tambora’s ash made the summer that penned the party indoors at Lake Geneva."
+    },
+    {
+      "from": "sum-tambora",
+      "to": "rdg-nature",
+      "why": "The sublime’s first cause: Tambora’s ash wrote the weather that wrote the book."
+    },
+    {
+      "from": "sum-villa",
+      "to": "sum-contest",
+      "why": "Setting to spark: the ghost tales read aloud at the villa provoked Byron’s challenge."
+    },
+    {
+      "from": "sum-villa",
+      "to": "sum-company",
+      "why": "The house and its household: this point names the party; the company point takes them one by one."
+    },
+    {
+      "from": "sum-villa",
+      "to": "aft-presumption",
+      "why": "The villa’s second haunting: five years after publication the story walks the London stage."
+    },
+    {
+      "from": "sum-company",
+      "to": "sum-villa",
+      "why": "The household itemised: the villa point names the party; this is who they were to one another."
+    },
+    {
+      "from": "sum-company",
+      "to": "sum-polidori",
+      "why": "The physician at the villa’s edge — hired for the journey, dismissed before its end, and revenged on his employer in print."
+    },
+    {
+      "from": "sum-company",
+      "to": "mak-elopement",
+      "why": "Two of the five had form: Mary and Percy’s 1814 elopement is the maker ring’s account of how they came to be there."
+    },
+    {
+      "from": "sum-fantasmagoriana",
+      "to": "sum-contest",
+      "why": "The reading and the wager: Byron’s challenge followed the tales directly."
+    },
+    {
+      "from": "sum-fantasmagoriana",
+      "to": "sum-dream",
+      "why": "Fuel for the vision: the tales supplied the atmosphere in which the waking dream arrived."
+    },
+    {
+      "from": "sum-contest",
+      "to": "sum-talks",
+      "why": "The contest’s other fuel: the party’s talk of galvanism and the principle of life gave the ghost story its laboratory."
+    },
+    {
+      "from": "sum-contest",
+      "to": "aft-bride",
+      "why": "The contest restaged: the 1935 film opens with Mary herself telling the tale to Byron and Shelley — the house party as prologue."
+    },
+    {
+      "from": "sum-contest",
+      "to": "sum-polidori",
+      "why": "Born in the same room, from the same challenge: Byron’s abandoned fragment is the groundwork Polidori worked up into a tale."
+    },
+    {
+      "from": "sum-talks",
+      "to": "sum-dream",
+      "why": "From talk to vision: the principle-of-life conversations furnished the waking dream’s pale student and his engine."
+    },
+    {
+      "from": "sum-talks",
+      "to": "sci-darwin",
+      "why": "Her named exhibit: the Darwin of the villa talks is the science ring’s vermicelli point."
+    },
+    {
+      "from": "sum-talks",
+      "to": "sci-galvani",
+      "why": "The science behind the talk: Galvani’s frogs and Aldini’s corpse are the talks’ documented background."
+    },
+    {
+      "from": "sum-dream",
+      "to": "txt-intro",
+      "why": "Source: the waking dream is known to us only because the 1831 Introduction tells it — the dream’s text is the Introduction."
+    },
+    {
+      "from": "sum-dream",
+      "to": "gen-november",
+      "why": "Dream and scene: Mary’s waking vision of the pale student is this chapter, written by the dreamer about her dream."
+    },
+    {
+      "from": "sum-dream",
+      "to": "sum-writing",
+      "why": "Vision to labour: the dream gave a scene, not a novel; the writing point carries the year of work that followed."
+    },
+    {
+      "from": "sum-dream-doubt",
+      "to": "sum-dream",
+      "why": "The account and its audit: this point weighs the dream narrative the previous point carries."
+    },
+    {
+      "from": "sum-dream-doubt",
+      "to": "opn-dream",
+      "why": "Filed open at the close: whether the dream happened as told is one of the questions this brain refuses to settle."
+    },
+    {
+      "from": "sum-writing",
+      "to": "txt-notebooks",
+      "why": "The labour’s remains: the draft notebooks are where this year of writing can still be inspected."
+    },
+    {
+      "from": "sum-writing",
+      "to": "cre-glacier",
+      "why": "The expansion’s centre: the creature’s great speech belongs to the novel Percy urged her to write at length."
+    },
+    {
+      "from": "sum-polidori",
+      "to": "sum-contest",
+      "why": "Same room, same challenge: the contest point is the seed of both books."
+    },
+    {
+      "from": "sum-polidori",
+      "to": "sum-villa",
+      "why": "The physician at the villa’s edge: this is the company point’s saddest member, given his own."
+    },
+    {
+      "from": "sum-polidori",
+      "to": "txt-1818",
+      "why": "The contest’s two books reached print a year apart, and both were misattributed upward: Frankenstein to Percy by rumour, The Vampyre to Byron by title page."
+    },
+    {
+      "from": "sum-polidori",
+      "to": "txt-percy-pencil",
+      "why": "Two men whose work was absorbed into a greater name’s orbit — Percy’s pencil into Mary’s book by argument, Polidori’s tale into Byron’s by print."
+    },
+    {
+      "from": "sum-byron-fragment",
+      "to": "sum-contest",
+      "why": "The fragments against the challenge: Byron’s proposal produced one finished book, and not from Byron."
+    },
+    {
+      "from": "sum-byron-fragment",
+      "to": "sum-polidori",
+      "why": "The fragment’s second life: Darvell’s groundwork is what Polidori built Ruthven on."
+    },
+    {
+      "from": "mak-parents",
+      "to": "mak-birth",
+      "why": "The inheritance and its price: the mother who wrote the Vindication did not live to raise its author."
+    },
+    {
+      "from": "mak-parents",
+      "to": "rdg-nurture",
+      "why": "The doctrine inherited: circumstances make the character — the parents’ philosophy is the nurture reading’s foundation."
+    },
+    {
+      "from": "mak-parents",
+      "to": "txt-1818",
+      "why": "The dedication: the anonymous novel’s one named person was her father."
+    },
+    {
+      "from": "mak-birth",
+      "to": "mak-parents",
+      "why": "The mother she never knew: Wollstonecraft’s books were the presence the portrait stood for."
+    },
+    {
+      "from": "mak-birth",
+      "to": "mak-losses",
+      "why": "The pattern repeats: by the time she wrote the novel she had her own dead child to count."
+    },
+    {
+      "from": "mak-birth",
+      "to": "rdg-birth",
+      "why": "The reading built on these facts: Moers’s birth-myth argument begins exactly here, and is filed as a reading."
+    },
+    {
+      "from": "mak-elopement",
+      "to": "sum-company",
+      "why": "The elopement explains the villa’s seating plan: wife in all but law, stepsister, discarded disciple."
+    },
+    {
+      "from": "mak-elopement",
+      "to": "mak-losses",
+      "why": "The elopement’s shadow ledger: Harriet and Fanny are in the losses point, where they belong."
+    },
+    {
+      "from": "mak-losses",
+      "to": "mak-birth",
+      "why": "The first loss was her mother: the losses point is that eleven-days fact, compounded."
+    },
+    {
+      "from": "mak-losses",
+      "to": "pur-william",
+      "why": "The name on the page: the novel’s murdered child is called William; so was the son she buried in 1819 — the fact is stated, the use she made of it is not ours to settle."
+    },
+    {
+      "from": "mak-losses",
+      "to": "mak-widow",
+      "why": "The last and largest loss: Percy’s drowning closes the sequence and opens the widowhood."
+    },
+    {
+      "from": "mak-widow",
+      "to": "txt-1831",
+      "why": "The widow’s property: the 1831 revision is this point’s professional act, in the texts ring."
+    },
+    {
+      "from": "mak-widow",
+      "to": "aft-presumption",
+      "why": "Her return and her fame arrived together: the play she saw that August is the afterlife’s first point."
+    },
+    {
+      "from": "mak-widow",
+      "to": "mak-later-works",
+      "why": "The living she made: the works point counts what the widow wrote besides Frankenstein."
+    },
+    {
+      "from": "mak-later-works",
+      "to": "mak-widow",
+      "why": "The shelf is the widowhood’s economy: writing was the income."
+    },
+    {
+      "from": "mak-later-works",
+      "to": "aft-erasure",
+      "why": "The one-dream story is the erasure’s mechanism: this shelf is the standing refutation."
+    },
+    {
+      "from": "mak-death",
+      "to": "txt-notebooks",
+      "why": "The papers’ destination: the notebooks she drafted in are the archive point’s subject."
+    },
+    {
+      "from": "mak-death",
+      "to": "mak-parents",
+      "why": "The grave completes the parents point: she lies between the two writers who made her."
+    },
+    {
+      "from": "mak-name",
+      "to": "txt-anonymity",
+      "why": "The name’s absence, documented: the anonymity point carries the Hogg letter and the guessing game."
+    },
+    {
+      "from": "mak-name",
+      "to": "txt-intro",
+      "why": "The name asserted: the 1831 Introduction is where she signs the book in prose."
+    },
+    {
+      "from": "mak-name",
+      "to": "aft-erasure",
+      "why": "The name submerged and raised: the afterlife ring tells the reputation’s long version."
+    },
+    {
+      "from": "txt-notebooks",
+      "to": "txt-percy-pencil",
+      "why": "The two hands: what Percy’s entries amount to is the next point’s count."
+    },
+    {
+      "from": "txt-notebooks",
+      "to": "sum-writing",
+      "why": "The notebooks are the year of writing, preserved: the summer ring’s labour has a paper trail."
+    },
+    {
+      "from": "txt-notebooks",
+      "to": "txt-archive",
+      "why": "The notebooks online: the archive point carries the 2013 opening of these pages to everyone."
+    },
+    {
+      "from": "txt-percy-pencil",
+      "to": "txt-preface",
+      "why": "The preface is the pencil’s public face: Percy’s one signed-in-effect contribution stands at the book’s door."
+    },
+    {
+      "from": "txt-percy-pencil",
+      "to": "txt-1831",
+      "why": "The hand withdraws: by 1831 the book is hers alone to revise — Percy nine years dead, the pencil hers now."
+    },
+    {
+      "from": "txt-percy-pencil",
+      "to": "opn-percy",
+      "why": "The count is settled; the meaning of the count is filed open at the close."
+    },
+    {
+      "from": "txt-percy-pencil",
+      "to": "sum-polidori",
+      "why": "Absorbed upward, twice: Polidori’s tale went to Byron by print as Percy’s words went into Mary’s book by argument."
+    },
+    {
+      "from": "txt-preface",
+      "to": "txt-1818",
+      "why": "The preface rode in the volume: the publication point carries the book it introduced."
+    },
+    {
+      "from": "txt-preface",
+      "to": "sci-darwin",
+      "why": "The preface’s exhibit: Darwin is named here, in print, before the 1831 Introduction repeats him."
+    },
+    {
+      "from": "txt-preface",
+      "to": "txt-anonymity",
+      "why": "The ventriloquism’s effect: a preface in Percy’s voice taught the reviewers whose book to praise."
+    },
+    {
+      "from": "txt-1818",
+      "to": "txt-percy-pencil",
+      "why": "The published book’s open secret: the anonymous novel’s preface and polish were her husband’s, and everyone wondered how much else."
+    },
+    {
+      "from": "txt-1818",
+      "to": "txt-reviews",
+      "why": "The book meets its judges: the reviews point carries Scott and Croker."
+    },
+    {
+      "from": "txt-1818",
+      "to": "aft-erasure",
+      "why": "Anonymity’s long shadow: a nameless title page made it easy for a century to give the book to anyone but its author."
+    },
+    {
+      "from": "txt-1818",
+      "to": "txt-prometheus",
+      "why": "The title page’s argument: the epigraph and the subtitle are the book’s thesis stated before page one."
+    },
+    {
+      "from": "txt-prometheus",
+      "to": "cre-glacier",
+      "why": "The epigraph enacted: Adam’s complaint to his Maker, printed on the title page, is spoken aloud by the creature on Montanvert."
+    },
+    {
+      "from": "txt-prometheus",
+      "to": "txt-1818",
+      "why": "The subtitle’s first appearance: it stood on the anonymous title page of 1818."
+    },
+    {
+      "from": "txt-anonymity",
+      "to": "txt-reviews",
+      "why": "The secret’s consequence: the reviews judged the book as the work of Godwin’s disciple — or of Godwin’s son-in-law."
+    },
+    {
+      "from": "txt-anonymity",
+      "to": "mak-name",
+      "why": "The absence biographically: the maker ring tells the name’s whole arc."
+    },
+    {
+      "from": "txt-reviews",
+      "to": "txt-1818",
+      "why": "The judges received the anonymous book: the publication point is the reviews’ occasion."
+    },
+    {
+      "from": "txt-reviews",
+      "to": "aft-erasure",
+      "why": "Read as a circle’s product: the reviews’ habit is the erasure’s first form."
+    },
+    {
+      "from": "txt-1823",
+      "to": "txt-1818",
+      "why": "The anonymous book, five years on: the same text reset in two volumes, and one thing changed on the title page — a name."
+    },
+    {
+      "from": "txt-1823",
+      "to": "aft-presumption",
+      "why": "The edition exists because the play filled a theatre: Presumption’s July triumph made the novel a property worth reissuing within the month."
+    },
+    {
+      "from": "txt-1823",
+      "to": "txt-1831",
+      "why": "Godwin’s 1823 text became the setting copy from which Mary revised in 1831 — the standard Frankenstein was built on the middle edition."
+    },
+    {
+      "from": "txt-1823",
+      "to": "aft-erasure",
+      "why": "The restoration of the author began here, in print, in 1823 — a century and a half before feminist scholarship completed it."
+    },
+    {
+      "from": "txt-1831",
+      "to": "txt-intro",
+      "why": "The revision’s companion: the same edition that altered the text added the Introduction that fixed its origin story."
+    },
+    {
+      "from": "txt-1831",
+      "to": "txt-changes",
+      "why": "The revision is an event on this ring; the collation point is what, passage by passage, the revision did."
+    },
+    {
+      "from": "txt-1831",
+      "to": "txt-percy-pencil",
+      "why": "A solo revision: no second hand moves in the 1831 pages — the contrast with the pencilled draft is the Percy point."
+    },
+    {
+      "from": "txt-1831",
+      "to": "mak-widow",
+      "why": "The widow’s property reclaimed: the maker ring carries the professional circumstances of 1831."
+    },
+    {
+      "from": "txt-intro",
+      "to": "sum-dream",
+      "why": "The Introduction is the dream’s only source: the summer ring carries the account it tells."
+    },
+    {
+      "from": "txt-intro",
+      "to": "txt-changes",
+      "why": "Her claim against the collation: “mere adjuncts” is the sentence the changes point tests."
+    },
+    {
+      "from": "txt-intro",
+      "to": "aft-erasure",
+      "why": "Her own reclamation predates the scholars’: the 1831 Introduction had already put her name and her account on the book."
+    },
+    {
+      "from": "txt-changes",
+      "to": "txt-1831",
+      "why": "The edition point records that she revised; this point is the collation — what, passage by passage, the revision did."
+    },
+    {
+      "from": "txt-changes",
+      "to": "vic-lightning",
+      "why": "The collation’s cleanest exhibit: 1818’s father demonstrating with a machine becomes 1831’s visiting philosopher discoursing on galvanism."
+    },
+    {
+      "from": "txt-changes",
+      "to": "vic-geneva",
+      "why": "The change is visible in the childhood chapters themselves: the cousin who arrives in 1818 arrives in 1831 as an unrelated foundling."
+    },
+    {
+      "from": "txt-changes",
+      "to": "txt-1818",
+      "why": "Two texts under one title: the variorum now collates them line by line, and every reader still has to choose which Frankenstein to meet."
+    },
+    {
+      "from": "txt-changes",
+      "to": "opn-text",
+      "why": "The collation’s question, filed open: which of the two texts is the novel?"
+    },
+    {
+      "from": "txt-frontispiece",
+      "to": "txt-1831",
+      "why": "The image rode into the world inside this edition — the Standard Novels volume was the first Frankenstein a reader could see."
+    },
+    {
+      "from": "txt-frontispiece",
+      "to": "gen-november",
+      "why": "The plate illustrates this exact moment, and quotes it beneath the engraving: the dull yellow eye, the convulsive motion, the maker already rushing out."
+    },
+    {
+      "from": "txt-frontispiece",
+      "to": "gen-face",
+      "why": "Shelley’s face for him was beautiful parts in horrid contrast; von Holst drew a man — the first image already argues with the text."
+    },
+    {
+      "from": "txt-frontispiece",
+      "to": "aft-karloff",
+      "why": "A century before Karloff’s makeup fixed the creature’s face, von Holst’s engraving fixed the first one — in a book, not a film."
+    },
+    {
+      "from": "txt-archive",
+      "to": "txt-notebooks",
+      "why": "The archive’s first release was these notebooks: the paper originals are the previous point."
+    },
+    {
+      "from": "txt-archive",
+      "to": "opn-percy",
+      "why": "Public evidence, argued verdict: the archive is why the Percy question can now be filed as an honest open point."
+    },
+    {
+      "from": "txt-auction",
+      "to": "txt-1818",
+      "why": "The arithmetic completed: this point is the first edition’s price history, finished."
+    },
+    {
+      "from": "txt-auction",
+      "to": "mak-name",
+      "why": "The footnote to the name: the anonymous book outsells the famous husband’s — the name arc, priced."
+    },
+    {
+      "from": "vic-geneva",
+      "to": "vic-alchemists",
+      "why": "The idyll arms itself: the beloved son’s secret reading is the first crack in the beloved home."
+    },
+    {
+      "from": "vic-geneva",
+      "to": "txt-1831",
+      "why": "The revision reaches the story: the 1831 text makes Elizabeth an adopted foundling, changing the family Victor is born into."
+    },
+    {
+      "from": "vic-geneva",
+      "to": "rdg-domestic",
+      "why": "The hearth he keeps leaving: Victor’s story is measured against the domestic affections he praises and abandons."
+    },
+    {
+      "from": "vic-alchemists",
+      "to": "vic-lightning",
+      "why": "The conversion: the blasted oak retires the alchemists but keeps their object — the secret of life, now with electricity attached."
+    },
+    {
+      "from": "vic-alchemists",
+      "to": "rdg-knowledge",
+      "why": "The boy’s library is the man’s warning: the secret he desired to divine becomes the knowledge he begs Walton to fear."
+    },
+    {
+      "from": "vic-lightning",
+      "to": "vic-caroline",
+      "why": "Grief succeeds wonder: his mother’s death gives the ambition its emotional engine — a house that has learned what loss is."
+    },
+    {
+      "from": "vic-lightning",
+      "to": "txt-changes",
+      "why": "The scene is the collation’s exhibit: the two editions stage this conversion differently."
+    },
+    {
+      "from": "vic-caroline",
+      "to": "vic-ingolstadt",
+      "why": "The joined hands send him out: he leaves for university under a deathbed betrothal and a fresh grave."
+    },
+    {
+      "from": "vic-caroline",
+      "to": "pur-elizabeth",
+      "why": "The deathbed promise collected: the hands joined over Caroline’s body are parted forever on the wedding night."
+    },
+    {
+      "from": "vic-ingolstadt",
+      "to": "vic-twoyears",
+      "why": "Waldman’s torch lights the seclusion: the lecture’s promise becomes two years among the charnel houses."
+    },
+    {
+      "from": "vic-ingolstadt",
+      "to": "gen-workshop",
+      "why": "Mentor to workshop: Waldman’s “command the thunders of heaven” becomes the solitary chamber at the top of the house."
+    },
+    {
+      "from": "vic-ingolstadt",
+      "to": "sci-davy",
+      "why": "The lecture’s real echo: Waldman’s speech is modelled on Davy’s, as the science ring documents."
+    },
+    {
+      "from": "vic-twoyears",
+      "to": "vic-silence",
+      "why": "The discovery’s first use is concealment: having found the secret of life, Victor’s next creation is the secret itself."
+    },
+    {
+      "from": "vic-twoyears",
+      "to": "gen-eightfeet",
+      "why": "The two years’ specification: seclusion’s product is a being built, for speed, at eight feet — the tragedy’s first dimension."
+    },
+    {
+      "from": "vic-silence",
+      "to": "vic-bride",
+      "why": "Silence ripens into refusal: the man who would not speak also cannot trust — the bride is destroyed by the same withholding."
+    },
+    {
+      "from": "vic-silence",
+      "to": "pur-justine",
+      "why": "The silence’s body count: Victor’s withheld truth is the rope’s other half at Justine’s execution."
+    },
+    {
+      "from": "vic-bride",
+      "to": "vic-ireland",
+      "why": "The sea-road home: from the Orkneys’ wreckage Victor sails to an arrest for his friend’s murder."
+    },
+    {
+      "from": "vic-bride",
+      "to": "pur-threat",
+      "why": "Act and answer: the torn bride in the Orkneys draws the wedding-night sentence within the hour."
+    },
+    {
+      "from": "vic-ireland",
+      "to": "vic-death",
+      "why": "Acquitted and emptied: the Ireland cell is the last room before the ice, where the pursuit consumes him."
+    },
+    {
+      "from": "vic-death",
+      "to": "pur-ice",
+      "why": "One ending, two rings: Victor’s death aboard the ship is the ice chase’s terminus, told from the bunk instead of the sledge."
+    },
+    {
+      "from": "vic-death",
+      "to": "rdg-ambition",
+      "why": "The warning framed: Victor’s deathbed double counsel is the lesson Walton, alone in the novel, manages to hear."
+    },
+    {
+      "from": "vic-death",
+      "to": "pur-walton",
+      "why": "He is the deathbed’s only audience — Victor’s double-edged counsel on ambition is addressed, in the event, to him."
+    },
+    {
+      "from": "cre-senses",
+      "to": "cre-fire",
+      "why": "Infancy’s curriculum: first the senses, then the fire — the world arriving as sensation, then as technology."
+    },
+    {
+      "from": "cre-senses",
+      "to": "gen-firsthours",
+      "why": "The same night, the other witness: the creature’s infancy is the creation scene told from inside the created body."
+    },
+    {
+      "from": "cre-senses",
+      "to": "aft-national",
+      "why": "Dear’s play opens where the creature’s own account begins — the first sensations — and stays on his side of the wall for its first movement."
+    },
+    {
+      "from": "cre-fire",
+      "to": "cre-delacey",
+      "why": "From fire to family: driven from one hearth by stones, he finds another to watch through a crack in the wall."
+    },
+    {
+      "from": "cre-fire",
+      "to": "rdg-nurture",
+      "why": "Blessing and burn: his first lesson is the nurture thesis in miniature — experience, not essence, teaches him what things are."
+    },
+    {
+      "from": "cre-delacey",
+      "to": "cre-language",
+      "why": "The school opens: Safie’s arrival turns the watched cottage into a language lesson he attends unseen."
+    },
+    {
+      "from": "cre-delacey",
+      "to": "rdg-domestic",
+      "why": "The watched heaven: the De Lacey cottage is the novel’s domestic ideal, seen by the one being locked out of it."
+    },
+    {
+      "from": "cre-delacey",
+      "to": "cre-safie",
+      "why": "She comes to the cottage this ring watches: the family’s ruin, her father’s trial, and her arrival are one buried story."
+    },
+    {
+      "from": "cre-language",
+      "to": "cre-books",
+      "why": "Words to books: the portmanteau’s three volumes give his new language its scriptures."
+    },
+    {
+      "from": "cre-language",
+      "to": "cre-glacier",
+      "why": "The education arms the argument: the words learned through the cottage wall become the eloquence of Montanvert."
+    },
+    {
+      "from": "cre-language",
+      "to": "cre-safie",
+      "why": "Her lessons are his lessons — Felix teaches Safie the language, and the creature, through the crack in the wall, learns it beside her."
+    },
+    {
+      "from": "cre-books",
+      "to": "cre-journal",
+      "why": "Canon to case file: after Milton and Plutarch he reads the one text about himself — his maker’s disgusted journal."
+    },
+    {
+      "from": "cre-books",
+      "to": "txt-prometheus",
+      "why": "His scripture: Paradise Lost gives him Adam and Satan to try on — the subtitle’s myth, read by its creature."
+    },
+    {
+      "from": "cre-journal",
+      "to": "cre-approach",
+      "why": "Knowledge steeled into action: having read what his maker thinks of him, he stakes everything on the one man who cannot see him."
+    },
+    {
+      "from": "cre-journal",
+      "to": "gen-workshop",
+      "why": "The workshop’s paper trail: the journal he carries away is the creation’s own record, kept by the created as evidence."
+    },
+    {
+      "from": "cre-approach",
+      "to": "cre-glacier",
+      "why": "The beating sends him to the mountain: refused a hearing by the blind man’s family, he demands one from his maker on the ice."
+    },
+    {
+      "from": "cre-approach",
+      "to": "cre-vow",
+      "why": "The making of the fiend: the stick, the fainting, the flight — the approach’s answer is the vow’s evidence."
+    },
+    {
+      "from": "cre-glacier",
+      "to": "cre-demand",
+      "why": "The hearing produces its petition: the great speech narrows to a single request — a companion."
+    },
+    {
+      "from": "cre-glacier",
+      "to": "pur-montanvert",
+      "why": "The same ice, two rings: the pursuit’s central scene is the creature’s great speech — the chase and the plea are one event."
+    },
+    {
+      "from": "cre-glacier",
+      "to": "rdg-voice",
+      "why": "The centre voice: the novel’s deepest frame holds the creature’s speech — the architecture delivers him to the glacier."
+    },
+    {
+      "from": "cre-demand",
+      "to": "cre-vow",
+      "why": "The petition’s premise: the demand is made by a being whose confession is that misery, not nature, made him a fiend."
+    },
+    {
+      "from": "cre-demand",
+      "to": "gen-second",
+      "why": "The demand causes the second making: his request is the only reason the workshop of filthy creation ever reopens."
+    },
+    {
+      "from": "cre-demand",
+      "to": "pur-threat",
+      "why": "Refusal answered: the demand denied becomes the threat delivered — petition and sentence are the same speech act at two temperatures."
+    },
+    {
+      "from": "cre-demand",
+      "to": "pur-montanvert",
+      "why": "The hearing’s product: the mountain meeting ends with the demand on the table — the pursuit’s hinge is a petition."
+    },
+    {
+      "from": "cre-vow",
+      "to": "pur-william",
+      "why": "The first murder stands behind the confession: William’s death is what “misery made me a fiend” must answer for — and does, by indicting its teachers."
+    },
+    {
+      "from": "cre-safie",
+      "to": "cre-volney",
+      "why": "The book Felix reads to teach her becomes the creature’s university: her curriculum is his political education."
+    },
+    {
+      "from": "cre-safie",
+      "to": "rdg-voice",
+      "why": "Her letters sit at the deepest level of the novel’s nesting — a tale inside the creature’s tale inside Victor’s inside Walton’s."
+    },
+    {
+      "from": "cre-volney",
+      "to": "cre-books",
+      "why": "The fourth book — not found in a portmanteau but heard through a wall: Volney completes the canon that Werther, Plutarch, and Milton began."
+    },
+    {
+      "from": "cre-volney",
+      "to": "cre-language",
+      "why": "Felix reads Volney aloud as a language text; the creature takes in the words and the world-picture in the same draught."
+    },
+    {
+      "from": "cre-volney",
+      "to": "rdg-justice",
+      "why": "Volney teaches him that empires are built on injustice — the syllabus for the charge he will bring against his maker and mankind."
+    },
+    {
+      "from": "cre-volney",
+      "to": "cre-glacier",
+      "why": "The question Volney planted — was man so virtuous and so vicious at once? — is the question he carries onto the ice to put to Victor."
+    },
+    {
+      "from": "cre-name",
+      "to": "aft-name",
+      "why": "The vacancy filled wrong: the name-migration point is this fact’s two-century consequence."
+    },
+    {
+      "from": "cre-name",
+      "to": "aft-presumption",
+      "why": "The vacancy staged: Peake’s playbill printed the namelessness itself, and Mary Shelley called it rather good."
+    },
+    {
+      "from": "cre-name",
+      "to": "opn-name",
+      "why": "Filed open at the close: what he should be called is a question the book seems designed to leave standing."
+    },
+    {
+      "from": "gen-workshop",
+      "to": "gen-eightfeet",
+      "why": "The workshop’s specification: in that chamber of dead matter the fatal dimension — eight feet — is decided."
+    },
+    {
+      "from": "gen-workshop",
+      "to": "vic-ingolstadt",
+      "why": "Mentor to workshop: the chamber is where Waldman’s lecture ended up."
+    },
+    {
+      "from": "gen-workshop",
+      "to": "rdg-knowledge",
+      "why": "The warning’s address: the dangerous knowledge Victor names was acquired in one room, at the top of a house in Ingolstadt."
+    },
+    {
+      "from": "gen-workshop",
+      "to": "sci-silence",
+      "why": "The method withheld is this room’s furnishing: the science ring weighs the locked door."
+    },
+    {
+      "from": "gen-eightfeet",
+      "to": "gen-november",
+      "why": "Scale to spark: the giant frame is what the November night animates."
+    },
+    {
+      "from": "gen-november",
+      "to": "gen-face",
+      "why": "The eye opens on the face: the animation’s next sentence is the description Victor cannot bear."
+    },
+    {
+      "from": "gen-november",
+      "to": "sum-dream",
+      "why": "Dream and scene: Mary’s waking vision is this chapter, dreamed before it was written."
+    },
+    {
+      "from": "gen-november",
+      "to": "aft-karloff",
+      "why": "The film restages the scene: Whale’s crackling laboratory is the November night with the restraint removed."
+    },
+    {
+      "from": "gen-november",
+      "to": "sci-aldini",
+      "why": "The science in the air reaches the page: galvanism’s twitching limbs stand behind the convulsive motion — unnamed, as Shelley kept it."
+    },
+    {
+      "from": "gen-face",
+      "to": "gen-abandon",
+      "why": "The sight decides: disgust at the face is the whole stated reason for the flight that founds the tragedy."
+    },
+    {
+      "from": "gen-face",
+      "to": "aft-karloff",
+      "why": "Two faces: Shelley’s yellow-skinned, black-lipped original against Pierce’s flat-headed icon that replaced it in the world’s eye."
+    },
+    {
+      "from": "gen-face",
+      "to": "aft-icon",
+      "why": "The icon’s raw material refused: the world’s favourite face descends from Pierce, not from Shelley’s paragraph of beautiful parts."
+    },
+    {
+      "from": "gen-face",
+      "to": "txt-frontispiece",
+      "why": "The first illustrator faced the same paragraph: von Holst drew a man, and the argument began."
+    },
+    {
+      "from": "gen-abandon",
+      "to": "gen-firsthours",
+      "why": "Two accounts of one night: the flight as Victor tells it, and as the fled-from infant lived it."
+    },
+    {
+      "from": "gen-abandon",
+      "to": "rdg-abandonment",
+      "why": "The pattern’s first instance: every later desertion in the novel is this bedroom doorway, repeated."
+    },
+    {
+      "from": "gen-abandon",
+      "to": "rdg-responsibility",
+      "why": "The debt’s first default: the obligation the readings define was refused in a bedroom doorway in November 1796."
+    },
+    {
+      "from": "gen-firsthours",
+      "to": "gen-fever",
+      "why": "The invoice follows the infant: while the creature learns fire in the forest, the maker burns with fever in Ingolstadt."
+    },
+    {
+      "from": "gen-fever",
+      "to": "gen-secret",
+      "why": "Convalescence hardens into cover-up: the recovered man’s first project is the story that nothing happened."
+    },
+    {
+      "from": "gen-secret",
+      "to": "gen-letter",
+      "why": "The secret meets its test: William’s murder is the event the silence was built, too late, to survive."
+    },
+    {
+      "from": "gen-secret",
+      "to": "sci-silence",
+      "why": "The withheld method and the withheld existence are one habit: Victor locks both doors."
+    },
+    {
+      "from": "gen-letter",
+      "to": "gen-second",
+      "why": "From the letter to the second workshop: the road from William’s grave runs through the demand to the Orkneys."
+    },
+    {
+      "from": "gen-letter",
+      "to": "pur-william",
+      "why": "The letter is the pursuit’s starting gun: Alphonse’s news converts the creation’s secret into the chase’s first corpse."
+    },
+    {
+      "from": "gen-second",
+      "to": "vic-bride",
+      "why": "One event, two rings: the second making is the Orkney destruction seen from the workbench instead of the window."
+    },
+    {
+      "from": "gen-second",
+      "to": "aft-bride",
+      "why": "The film completes the manuscript’s refusal: Whale builds the female Victor tore apart, and she screams — the afterlife ratifying the creature’s rejection."
+    },
+    {
+      "from": "gen-second",
+      "to": "aft-branagh",
+      "why": "Its boldest stroke is an invention, not a restoration: the reanimated Elizabeth is the second making the novel’s Victor refused, staged at last."
+    },
+    {
+      "from": "gen-second",
+      "to": "opn-bride",
+      "why": "The unwritten person: what the bride would have been is filed open at the close."
+    },
+    {
+      "from": "pur-william",
+      "to": "pur-locket",
+      "why": "The murder’s sequel in the same night: the portrait torn from the child is planted on the sleeping servant."
+    },
+    {
+      "from": "pur-william",
+      "to": "mak-losses",
+      "why": "The name shared with the maker’s grief: her son William died the year after publication — stated as record, not as key."
+    },
+    {
+      "from": "pur-locket",
+      "to": "pur-justine",
+      "why": "Planted evidence does its work: the locket in her dress is the trial’s whole case."
+    },
+    {
+      "from": "pur-locket",
+      "to": "rdg-justice",
+      "why": "Exhibit A: the locket is the justice theme in object form — evidence manufactured, verdict pre-decided."
+    },
+    {
+      "from": "pur-justine",
+      "to": "pur-montanvert",
+      "why": "The scaffold sends him to the mountain: Victor climbs Montanvert carrying Justine’s death, and meets her murderer on the ice."
+    },
+    {
+      "from": "pur-montanvert",
+      "to": "pur-threat",
+      "why": "The hearing’s long fuse: the glacier meeting grants the demand, and the demand’s destruction draws the threat."
+    },
+    {
+      "from": "pur-montanvert",
+      "to": "cre-glacier",
+      "why": "The hearing from the other side: what the pursuit pauses for is the creature’s speech, told on his own ring."
+    },
+    {
+      "from": "pur-threat",
+      "to": "pur-clerval",
+      "why": "The threat’s penultimate installment: before the wedding night, the friend falls on the Irish shore."
+    },
+    {
+      "from": "pur-clerval",
+      "to": "pur-elizabeth",
+      "why": "Ascending intimacy: brother, servant, friend — the wedding night is the sequence’s appointed end."
+    },
+    {
+      "from": "pur-elizabeth",
+      "to": "pur-alphonse",
+      "why": "The sequence reaches the father: Elizabeth’s murder is the news that finishes Alphonse without a hand laid on him."
+    },
+    {
+      "from": "pur-alphonse",
+      "to": "pur-magistrate",
+      "why": "The last Frankenstein speaks: with the family extinguished, Victor finally confesses everything to the law."
+    },
+    {
+      "from": "pur-alphonse",
+      "to": "rdg-domestic",
+      "why": "The hearth extinguished: Alphonse’s death by grief is the domestic theme’s closing entry."
+    },
+    {
+      "from": "pur-magistrate",
+      "to": "pur-ice",
+      "why": "The law declines; the ice accepts: refused by the magistrate, the hunt removes to the top of the world."
+    },
+    {
+      "from": "pur-magistrate",
+      "to": "vic-silence",
+      "why": "The silence ends where it began — in an office, unheard: the confession refused is the withheld truth’s final form."
+    },
+    {
+      "from": "pur-ice",
+      "to": "rdg-double",
+      "why": "The chase as mirror: on the ice the hunter is fed by the hunted, and the double theme completes itself."
+    },
+    {
+      "from": "pur-ice",
+      "to": "opn-ending",
+      "why": "The departure, unwitnessed: what happened after the ice-raft is the open ring’s last question."
+    },
+    {
+      "from": "pur-walton",
+      "to": "pur-ice",
+      "why": "His ship is where the chase ends: the ice that stops Walton’s ambition receives Victor’s body and hears the creature’s farewell."
+    },
+    {
+      "from": "pur-walton",
+      "to": "rdg-ambition",
+      "why": "The theme’s living proof: Walton hears the whole warning and does the one thing Victor never could — he turns back."
+    },
+    {
+      "from": "pur-walton",
+      "to": "rdg-voice",
+      "why": "Every word of the novel passes through his pen: the letters to Margaret Saville are the frame the entire tale hangs in."
+    },
+    {
+      "from": "sci-galvani",
+      "to": "sci-aldini",
+      "why": "The nephew takes the show on the road: Aldini’s corpse demonstrations are galvanism’s public theatre."
+    },
+    {
+      "from": "sci-galvani",
+      "to": "sum-talks",
+      "why": "The villa talked of this by name: the talks point is the conversation; this is its subject."
+    },
+    {
+      "from": "sci-aldini",
+      "to": "sci-galvani",
+      "why": "The uncle’s science, the nephew’s theatre: Aldini was demonstrating Galvani’s fluid."
+    },
+    {
+      "from": "sci-aldini",
+      "to": "sum-dream",
+      "why": "The eye that opened, twice: the documented parallel with her dream’s first image — filed as parallel, not as cause."
+    },
+    {
+      "from": "sci-darwin",
+      "to": "txt-preface",
+      "why": "Darwin in print: the preface’s invocation is this point’s documentary anchor."
+    },
+    {
+      "from": "sci-darwin",
+      "to": "sum-talks",
+      "why": "Darwin in conversation: the talks point is where the vermicelli was retailed."
+    },
+    {
+      "from": "sci-davy",
+      "to": "vic-ingolstadt",
+      "why": "The lecture in the novel: Waldman’s speech is the conversion scene on the Victor ring."
+    },
+    {
+      "from": "sci-vitalism",
+      "to": "sum-talks",
+      "why": "The household version: the villa’s principle-of-life talk is this fight, at one remove and after dinner."
+    },
+    {
+      "from": "sci-vitalism",
+      "to": "sci-silence",
+      "why": "The fight explains the silence: with the principle of life a public scandal, a novel could invoke it and prudently decline to specify it."
+    },
+    {
+      "from": "sci-silence",
+      "to": "gen-workshop",
+      "why": "The workshop’s silence: the creation ring states the same refusal from inside the room."
+    },
+    {
+      "from": "sci-silence",
+      "to": "gen-secret",
+      "why": "Two locked doors, one habit: the method withheld from Walton, the creature withheld from Geneva."
+    },
+    {
+      "from": "sci-silence",
+      "to": "aft-karloff",
+      "why": "The silence filled: Whale’s apparatus is the afterlife’s answer to the locked door."
+    },
+    {
+      "from": "sci-dippel",
+      "to": "mak-elopement",
+      "why": "The journey that passed the castle: the elopement tour of 1814 is the itinerary in question."
+    },
+    {
+      "from": "sci-dippel",
+      "to": "sum-dream-doubt",
+      "why": "Origin stories attract this book: the dream’s audit and the castle’s are the same scholarly reflex."
+    },
+    {
+      "from": "rdg-responsibility",
+      "to": "rdg-abandonment",
+      "why": "Debt and default: the maker’s obligation is defined by the act that refuses it."
+    },
+    {
+      "from": "rdg-responsibility",
+      "to": "gen-abandon",
+      "why": "The default that founds the ledger: the bedroom doorway, November 1796."
+    },
+    {
+      "from": "rdg-responsibility",
+      "to": "aft-2018",
+      "why": "The debt enters the syllabus: ethics courses assign the maker’s unpaid obligation to the professions that make things now."
+    },
+    {
+      "from": "rdg-abandonment",
+      "to": "rdg-knowledge",
+      "why": "What fills the vacuum: where makers leave, knowledge — the creature’s self-schooling — rushes in."
+    },
+    {
+      "from": "rdg-knowledge",
+      "to": "rdg-nurture",
+      "why": "The warning tested: knowledge damns the maker and dignifies the made — the difference is what each was given, which is nurture."
+    },
+    {
+      "from": "rdg-knowledge",
+      "to": "aft-word",
+      "why": "The noun as warning label: “a Frankenstein” is now how the culture files Victor’s lesson about dangerous knowledge."
+    },
+    {
+      "from": "rdg-nurture",
+      "to": "rdg-double",
+      "why": "The experiment’s subjects are one: nurtured apart, maker and made grow into each other’s mirror."
+    },
+    {
+      "from": "rdg-nurture",
+      "to": "mak-parents",
+      "why": "The doctrine is inherited: the parents point carries Godwin’s sentence into the novel."
+    },
+    {
+      "from": "rdg-double",
+      "to": "rdg-nature",
+      "why": "The mirror under the sky: the double plays out its chase against a sublime that reflects neither of them."
+    },
+    {
+      "from": "rdg-double",
+      "to": "aft-national",
+      "why": "The alternation is the theme staged: two actors exchanged maker and made nightly until the Olivier judges could only honour them jointly."
+    },
+    {
+      "from": "rdg-double",
+      "to": "aft-name",
+      "why": "The culture’s version of the double: maker and made merged into one surname by mislabeling."
+    },
+    {
+      "from": "rdg-nature",
+      "to": "rdg-justice",
+      "why": "No verdict from the mountains; all verdicts from men: nature’s silence throws the novel’s judgments back on its courts and mobs."
+    },
+    {
+      "from": "rdg-nature",
+      "to": "sum-tambora",
+      "why": "The sublime’s weather was real: the summer ring’s eruption is this reading’s sky."
+    },
+    {
+      "from": "rdg-justice",
+      "to": "rdg-voice",
+      "why": "Judgment follows voice: who is convicted in this novel is decided by who is permitted to finish speaking."
+    },
+    {
+      "from": "rdg-justice",
+      "to": "pur-locket",
+      "why": "Exhibit A in the reading’s case: the locket is manufactured evidence, and the court convicts on it."
+    },
+    {
+      "from": "rdg-voice",
+      "to": "rdg-domestic",
+      "why": "The innermost tale is a cottage: the frames nest down to the De Laceys’ hearth, the book’s smallest and warmest room."
+    },
+    {
+      "from": "rdg-voice",
+      "to": "aft-mute",
+      "why": "The tradition repeats the injustice: the novel built frames so the creature could be heard; the films removed the frames and the hearing."
+    },
+    {
+      "from": "rdg-domestic",
+      "to": "rdg-ambition",
+      "why": "Home against glory: the domestic affections are the standing alternative to the ambition that empties every house in the book."
+    },
+    {
+      "from": "rdg-domestic",
+      "to": "rdg-birth",
+      "why": "The counter-reading: the hearth as the woman’s assigned sphere is the feminist argument’s ground."
+    },
+    {
+      "from": "rdg-ambition",
+      "to": "pur-walton",
+      "why": "The reading’s exhibit: Walton’s own point carries the turn south."
+    },
+    {
+      "from": "rdg-birth",
+      "to": "mak-birth",
+      "why": "The reading’s factual ground: the eleven days and the dead baby are the maker ring’s record."
+    },
+    {
+      "from": "rdg-birth",
+      "to": "aft-erasure",
+      "why": "The reading as restoration: Moers’s essay is the erasure point’s landmark."
+    },
+    {
+      "from": "rdg-slave",
+      "to": "cre-volney",
+      "why": "The reading’s textual anchor: the creature learns the word slave from Volney, in the cottage, as curriculum."
+    },
+    {
+      "from": "rdg-slave",
+      "to": "rdg-justice",
+      "why": "Adjacent reading: the unheard defendant and the unpersoned plaintiff are neighbouring figures in the criticism."
+    },
+    {
+      "from": "rdg-child",
+      "to": "cre-senses",
+      "why": "The reading’s first exhibit: the infancy chapters are written as a newborn’s phenomenology."
+    },
+    {
+      "from": "rdg-child",
+      "to": "rdg-responsibility",
+      "why": "The parent reading and the debt reading are cousins: both make the maker’s duty the book’s centre."
+    },
+    {
+      "from": "rdg-industrial",
+      "to": "gen-workshop",
+      "why": "The reading’s room: a solitary chamber, not a factory — the counter-reading’s exhibit is the same point."
+    },
+    {
+      "from": "rdg-queer",
+      "to": "gen-second",
+      "why": "The reading’s central exhibit: the female creature destroyed on the bench is the elimination at the plot’s hinge."
+    },
+    {
+      "from": "rdg-queer",
+      "to": "rdg-birth",
+      "why": "Neighbouring lens, opposite valence: the birth reading and the queer reading divide the same scenes between them."
+    },
+    {
+      "from": "rdg-postcolonial",
+      "to": "cre-safie",
+      "why": "The reading’s centre of gravity: Safie’s point on the creature ring is the figure this argument builds on."
+    },
+    {
+      "from": "rdg-postcolonial",
+      "to": "cre-volney",
+      "why": "The curriculum of empire: Volney’s Ruins is the postcolonial reading’s textbook too."
+    },
+    {
+      "from": "aft-presumption",
+      "to": "aft-name",
+      "why": "The stage starts the slide: playbills that billed the creature as a row of dashes soon found it easier to borrow the maker’s name."
+    },
+    {
+      "from": "aft-presumption",
+      "to": "txt-1823",
+      "why": "The play caused the edition: the named second edition rode Presumption’s success within a fortnight."
+    },
+    {
+      "from": "aft-presumption",
+      "to": "mak-name",
+      "why": "The fame was hers and she knew it: the maker ring’s name arc passes through this theatre."
+    },
+    {
+      "from": "aft-name",
+      "to": "aft-karloff",
+      "why": "The misnomer gets its face: Universal’s film fixed “Frankenstein” the creature in Pierce’s makeup for good."
+    },
+    {
+      "from": "aft-name",
+      "to": "cre-name",
+      "why": "The vacancy the slide filled: the creature ring’s name point is the fact; this is its consequence."
+    },
+    {
+      "from": "aft-karloff",
+      "to": "aft-bride",
+      "why": "The icon demands a mate: the sequel builds on screen the bride the novel destroyed unfinished in the Orkneys."
+    },
+    {
+      "from": "aft-karloff",
+      "to": "gen-november",
+      "why": "The film restages the scene: Whale’s laboratory is Shelley’s bare November night with the restraint removed."
+    },
+    {
+      "from": "aft-karloff",
+      "to": "aft-presumption",
+      "why": "The chain of stages: the 1931 film descends from Peake’s melodrama tradition through Webling’s play, not from the page directly."
+    },
+    {
+      "from": "aft-bride",
+      "to": "aft-mute",
+      "why": "Even with a bride, no voice: the sequel’s creature learns a few words, but the tradition’s creature stays essentially mute."
+    },
+    {
+      "from": "aft-bride",
+      "to": "gen-second",
+      "why": "The bench, revisited by cinema: the Orkney destruction is the scene this film exists to reverse."
+    },
+    {
+      "from": "aft-bride",
+      "to": "sum-contest",
+      "why": "The contest restaged: the film’s prologue returns to the villa, with Lanchester as Mary telling the tale."
+    },
+    {
+      "from": "aft-mute",
+      "to": "aft-word",
+      "why": "Silenced on screen, loud in the language: the creature who lost his testimony gained a dictionary entry instead."
+    },
+    {
+      "from": "aft-mute",
+      "to": "rdg-voice",
+      "why": "The frames removed: the voice reading explains what the adaptations dismantled when they silenced him."
+    },
+    {
+      "from": "aft-mute",
+      "to": "aft-national",
+      "why": "The production that point cites, given its own: the eloquence restored not on film but on a stage, nightly, in the creature’s own body."
+    },
+    {
+      "from": "aft-mute",
+      "to": "aft-branagh",
+      "why": "The fidelity attempt restores what the tradition took away: De Niro’s creature speaks and argues — the eloquence back at the centre of a major film."
+    },
+    {
+      "from": "aft-word",
+      "to": "aft-erasure",
+      "why": "The word outgrew the author: while “Frankenstein” became everyone’s noun, Mary Shelley’s name was still being argued back onto her book."
+    },
+    {
+      "from": "aft-erasure",
+      "to": "aft-scifi",
+      "why": "Restoration brings the genre claim: with the author re-established, Aldiss could name her book the founding text of science fiction."
+    },
+    {
+      "from": "aft-erasure",
+      "to": "txt-intro",
+      "why": "She began the restoration herself: the Introduction of 1831 is the author reclaiming the book in her own voice."
+    },
+    {
+      "from": "aft-erasure",
+      "to": "mak-later-works",
+      "why": "The erasure’s refutation stands on the maker ring: a professional author of thirty-four years, not a girl with one dream."
+    },
+    {
+      "from": "aft-scifi",
+      "to": "aft-2018",
+      "why": "The founding text turns two hundred: the genre’s parent is celebrated as a curriculum for the makers it warned."
+    },
+    {
+      "from": "aft-2018",
+      "to": "aft-icon",
+      "why": "Bicentenary to breakfast cereal: the same culture assigns the novel in ethics courses and prints its creature on a cereal box."
+    },
+    {
+      "from": "aft-2018",
+      "to": "rdg-responsibility",
+      "why": "The syllabus is the responsibility reading institutionalised: the debt, taught to makers."
+    },
+    {
+      "from": "aft-icon",
+      "to": "gen-face",
+      "why": "The icon against the paragraph: Shelley’s beautiful parts in horrid contrast, replaced by Pierce’s silhouette."
+    },
+    {
+      "from": "aft-young",
+      "to": "aft-karloff",
+      "why": "The parody is an act of scholarship: shot in black-and-white, with Strickfaden’s original 1931 laboratory machines borrowed for the sparks."
+    },
+    {
+      "from": "aft-young",
+      "to": "aft-bride",
+      "why": "Whale’s bride gets her answer: Madeline Kahn’s hair rises in the same silhouette, and the joke only lands because the original is loved exactly."
+    },
+    {
+      "from": "aft-young",
+      "to": "aft-word",
+      "why": "“Frankenstein” the word at its most affectionate: by 1974 the name could carry a comedy outright and still mean the made thing that turns."
+    },
+    {
+      "from": "aft-young",
+      "to": "aft-mute",
+      "why": "The creature sings and dances — and the film’s tenderness is that performance replaces speech: the voice still withheld, played for pathos and laughs at once."
+    },
+    {
+      "from": "aft-branagh",
+      "to": "txt-prometheus",
+      "why": "The title asserts the claim — Mary Shelley’s Frankenstein, possessive, the book’s own name over the door; whether it delivered is the argument."
+    },
+    {
+      "from": "aft-branagh",
+      "to": "aft-karloff",
+      "why": "Against Whale’s iconography point by point: no flat head, no grunting — a deliberate unmaking of 1931, attempted in 1994."
+    },
+    {
+      "from": "aft-national",
+      "to": "aft-2018",
+      "why": "The bicentenary era’s loudest Frankenstein was this production’s recording: NT Live encores and the 2020 lockdown stream carried a stage play around the world."
+    },
+    {
+      "from": "aft-hammer",
+      "to": "aft-karloff",
+      "why": "The face redesigned by law: Hammer’s creature is what happened when Pierce’s icon could not legally be copied."
+    },
+    {
+      "from": "aft-hammer",
+      "to": "aft-icon",
+      "why": "The icon’s rival: Lee’s stitched face is the other silhouette the century kept."
+    },
+    {
+      "from": "opn-monster",
+      "to": "rdg-double",
+      "why": "The question’s strongest form: if maker and made are one person, the verdict is a mirror."
+    },
+    {
+      "from": "opn-monster",
+      "to": "rdg-justice",
+      "why": "The courtroom reading is this question with procedure attached."
+    },
+    {
+      "from": "opn-percy",
+      "to": "txt-percy-pencil",
+      "why": "The open question’s evidence: the pencil point carries the count this question argues over."
+    },
+    {
+      "from": "opn-percy",
+      "to": "txt-archive",
+      "why": "The audit is public: the archive point is why this question can stay honestly open."
+    },
+    {
+      "from": "opn-text",
+      "to": "txt-changes",
+      "why": "The open question’s evidence: the collation point lists what the choice is between."
+    },
+    {
+      "from": "opn-dream",
+      "to": "sum-dream-doubt",
+      "why": "The audit this question rests on: the dream-questioned point weighs the account."
+    },
+    {
+      "from": "opn-name",
+      "to": "cre-name",
+      "why": "The open question’s evidence: the epithets and the vacancy are the creature ring’s name point."
+    },
+    {
+      "from": "opn-bride",
+      "to": "gen-second",
+      "why": "The empty bench: the second making point is where she almost was."
+    },
+    {
+      "from": "opn-bride",
+      "to": "aft-bride",
+      "why": "The afterlife’s answer, nightly refused: Whale’s bride screams, and the question reopens."
+    },
+    {
+      "from": "opn-ending",
+      "to": "pur-ice",
+      "why": "The witnessed part: the ice point carries the chase to the ship; this question begins at the cabin window."
+    },
+    {
+      "from": "core",
+      "to": "sum-dream",
+      "why": "The seed: everything in the novel unfolds from an eighteen-year-old’s waking dream of a student kneeling beside his work."
+    },
+    {
+      "from": "core",
+      "to": "gen-abandon",
+      "why": "The founding act: the centre sentence happens here, in a bedroom doorway, in the novel’s first movement."
+    },
+    {
+      "from": "core",
+      "to": "cre-glacier",
+      "why": "The question asked in person: the made thing puts the centre sentence to its maker on the ice, as an argument."
+    },
+    {
+      "from": "core",
+      "to": "vic-silence",
+      "why": "The mechanism: the centre’s tragedy runs not on the creature’s hands but on the maker’s withheld truth."
+    },
+    {
+      "from": "core",
+      "to": "rdg-responsibility",
+      "why": "The reading the centre states: creation is a debt, and the novel is the ledger of its non-payment."
+    },
+    {
+      "from": "core",
+      "to": "pur-elizabeth",
+      "why": "The costliest consequence: the abandonment’s final invoice is delivered on the wedding night."
+    },
+    {
+      "from": "core",
+      "to": "aft-name",
+      "why": "The afterlife of the centre: the culture merged maker and made into one name — the centre sentence, misread as identity."
+    },
+    {
+      "from": "core",
+      "to": "txt-1818",
+      "why": "The centre in print: five hundred anonymous copies, and the two centuries begin."
+    },
+    {
+      "from": "core",
+      "to": "mak-birth",
+      "why": "The centre’s ground: the maker’s own making cost her mother’s life — the fact under the fiction."
+    },
+    {
+      "from": "core",
+      "to": "sci-aldini",
+      "why": "The centre’s weather: a dead eye opened in London in 1803, thirteen years before the dream."
+    },
+    {
+      "from": "core",
+      "to": "opn-monster",
+      "why": "The centre’s question, left standing: the book ends without ruling on its own title’s worth."
+    }
+  ],
+  "genesis_sha256": "bdbda3627aba1e39d10d2f00d9d8ce0d09b657f82c9671a45dea1ae60703849e",
+  "patches": []
+}
