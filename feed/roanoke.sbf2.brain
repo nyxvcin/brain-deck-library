@@ -1,0 +1,2200 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "c4984a12-d7b2-434a-afee-a4d7a11d87b9",
+  "title": "Roanoke",
+  "preamble": "In the summer of 1587, about 115 English men, women, and children — a town in embryo, not a garrison — were set down on Roanoke Island in the Carolina sounds, in the middle of the worst drought the region’s trees remember in eight centuries, among nations with their own politics, grievances, and corn to protect. Their governor sailed home for supplies. War with Spain kept him three years. He returned in August 1590 to an empty, dismantled town, a palisade standing, and one word carved on a post: CROATOAN — the name of their allies’ island, fifty miles south. Then a storm drove his ships out to sea, and no English search ever reached the people the word pointed to. This brain tells the story as the record tells it: the people first, named as the record names them; the voyages and the town; the parting and the return; the reports that came back through Jamestown; the theories at their evidence weights — assimilation, massacre, starvation, the sea — with the Dare Stones carried as the near-certain forgeries they are and the one contested stone argued both ways; and the ground itself, where the newest claims are filed as claims, with their critics standing in the same ring. No ending is presented as solved, because none is.",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "Roanoke — the SBF 1.0 parent brain (Elsewhere journal line), fetched live from github.com/VeritasO/mystery-brains on 2026-12-30",
+      "White’s narrative of the 1587 colony and 1590 return, in Hakluyt’s Principal Navigations (1600)",
+      "Lane’s Discourse of the 1585–86 colony; Harriot, A Briefe and True Report (1588); Barlowe’s narrative (1584)",
+      "The colonist roll of the Citie of Ralegh, printed by Hakluyt",
+      "Smith, Generall Historie (1624) and the 1608 map letter; Strachey, Historie of Travaile (c. 1612); Lawson, A New Voyage to Carolina (1709)",
+      "Quinn, The Roanoke Voyages (Hakluyt Society, 1955) and Quinn’s audit of the roll",
+      "Stahle et al., ‘The Lost Colony and Jamestown Droughts,’ Science 280 (1998) 564–567",
+      "National Park Service, Fort Raleigh National Historic Site handbook",
+      "First Colony Foundation reports (Site X, 2011–2019; the 2026 announcements); Croatoan Archaeological Society / University of Bristol reports (Cape Creek; the 2025 hammerscale announcement; the 2026 deer-jaw presentation, WHQR, June 2026)",
+      "NCpedia, ‘The Dare Stones’; the Lumbee recognition record (Act of 1956; Lumbee Fairness Act, 18 December 2025)"
+    ],
+    "method": "Genesis minted from the live SBF 1.0 parent: all 79 parent points carried and restructured from seven rings to nine, 20 points added, 10 carried texts refreshed in full and 7 patched where the record is more exact or has moved. Documented fact is filed settled; disputed readings are filed contested with claimant and disputant named; theories are labeled THEORY in their texts; excavators’ claims are labeled as claims with their critics carried in the same ring; announced-but-unpublished finds are filed at exactly that value. No personal material of any kind."
+  },
+  "rings": [
+    {
+      "id": "the-people",
+      "name": "THE PEOPLE"
+    },
+    {
+      "id": "the-voyages",
+      "name": "THE VOYAGES"
+    },
+    {
+      "id": "the-colony",
+      "name": "THE COLONY"
+    },
+    {
+      "id": "the-parting",
+      "name": "THE PARTING"
+    },
+    {
+      "id": "the-return",
+      "name": "THE RETURN"
+    },
+    {
+      "id": "the-reports",
+      "name": "THE REPORTS"
+    },
+    {
+      "id": "theories",
+      "name": "THEORIES"
+    },
+    {
+      "id": "the-ground",
+      "name": "THE GROUND"
+    },
+    {
+      "id": "the-open-questions",
+      "name": "THE OPEN QUESTIONS"
+    }
+  ],
+  "core": {
+    "id": "core",
+    "title": "THE CASE — one breath",
+    "text": "In July 1587, about 115 English men, women, and children — the Governor and Assistants of the Citie of Ralegh, under John White — were put ashore on Roanoke Island, in the country of the Secotan and Croatoan peoples, meaning to plant the first English town in America. They rebuilt an abandoned fort, sealed an alliance with Manteo of Croatoan, and on 18 August 1587 christened Virginia Dare, the first English child born in the Americas. Nine days later, short of food in the worst drought in eight hundred years, they sent their governor home to England for relief — agreeing that if they moved, they would carve their destination on a post, with a cross above it if they left in distress. War with Spain kept White away three years. He returned in August 1590 to find the houses taken down, the palisade standing, no cross anywhere — and one word carved in fair capital letters: CROATOAN, the name of Manteo's island and people. A storm that night broke his ships' cables and ended the search before it began. No grave, no wreck, no document has ever said where the 115 went. This brain holds what the record holds — beginning, as it should, with the people themselves."
+  },
+  "memories": [
+    {
+      "id": "p-white",
+      "ring": "the-people",
+      "title": "John White — the governor who was sent home",
+      "text": "John White was an artist before he was a governor: he had sailed with the 1585 colony and made the watercolours of Algonquian life that remain the finest visual record of that world — images drawn in respect as much as in study. In 1587 he governed the Citie of Ralegh, and in August of that year his own colonists sent him home to England to fetch the relief their survival depended on. He spent three years fighting embargoes, privateers, and indifference to keep that promise, and he made the return in 1590 as a passenger on other men's ships, without command of a single boat. Everything this case knows of its ending, it knows through his narrative — the case's indispensable witness and its most interested one, a distinction this brain keeps in view at every point his words carry.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-eleanor",
+      "ring": "the-people",
+      "title": "Eleanor Dare — the governor's daughter",
+      "text": "Eleanor White Dare crossed the Atlantic in 1587 in the early months of pregnancy, one of seventeen women of the company, with her husband Ananias, an assistant of the colony. On 18 August 1587 she gave birth to the colony's most famous citizen and her own only recorded child. Of Eleanor herself the record holds almost nothing beyond her marriage, the voyage, and the birth — a silence typical of the record's treatment of its women, and one the later fraud of the Dare Stones would exploit by putting long speeches in her mouth (see THE REPORTS). She is carried here as the record leaves her: a young woman who crossed an ocean to plant a town, and whose father sailed away nine days after her daughter was born, meaning to be back by spring.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-ananias",
+      "ring": "the-people",
+      "title": "Ananias Dare — the assistant",
+      "text": "Ananias Dare, a London tiler and bricklayer by trade, was one of the twelve assistants of the Citie of Ralegh — a craftsman-governor of the new town, and John White's son-in-law. His trade matters to the record: the colony was to be built, literally, by such men, and the dismantled houses of 1590 were taken down by hands like his. Nothing of his own writing survives. His name endures in the lists, in his daughter's fame, and in the forged inscription of the first Dare Stone, which made him die in 1591 in a voice he never wrote in — a use of the dead this brain records and refuses.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-virginia",
+      "ring": "the-people",
+      "title": "Virginia Dare — the first child",
+      "text": "Virginia Dare was born on Roanoke Island on 18 August 1587 and christened with the name of the country and its virgin queen — the first English child born in the Americas of whom the record knows. She was three years old, almost to the day, when her grandfather returned and found the carved post. Nothing else is known of her: not a word, not a grave, not a fate. She became, in the centuries after, the colony's emblem — painted, dramatised, and sentimentalised beyond anything the record supports. This brain keeps her at the record's size: one birth, one name, and a silence that belongs to her, not to the legend built on it.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-manteo",
+      "ring": "the-people",
+      "title": "Manteo — the Croatoan ally",
+      "text": "Manteo was a Croatoan man of Hatteras Island who was brought to England in 1584 and there learned English, taught Harriot his own language, and chose — deliberately, and for the rest of the record — the English alliance. He guided, interpreted, and vouched; in 1586 his warning and his kinship networks stood between the Lane colony and the consequences of its violence, and in 1587 the new colony landed under his protection. On 13 August 1587 he was baptised and invested as Lord of Roanoke and Dasamonqueponke, the first recorded Protestant baptism in English America. When White's colonists vanished, they carved the name of Manteo's people on their palisade. Whatever else is uncertain in this case, the direction of that word is not: they went, or meant to go, toward their friend.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-wanchese",
+      "ring": "the-people",
+      "title": "Wanchese — the man who read England and refused it",
+      "text": "Wanchese travelled to England in 1584 in the same ships as Manteo, saw the same London, the same ships and guns and numbers — and drew the opposite conclusion. He returned to Roanoke an opponent of the English presence, and in the Secotan councils he argued what Manteo argued against: that these guests would become masters. The English record, written by the men he opposed, treats him as treacherous; read from his own shore, his conduct is a coherent defence of his country by a man who had seen the alternative. This brain carries him as the record's evidence allows and his actions argue: the alliance's clearest-eyed critic, whose warnings the next three years did much to vindicate.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-wingina",
+      "ring": "the-people",
+      "title": "Wingina, called Pemisapan — the Secotan werowance",
+      "text": "Wingina was werowance of the Secotan, the nation whose country Roanoke Island was. He received the first English in 1584 through his brother Granganimeo's trade, endured the burning of Aquascogoc's corn in 1585, and watched a foreign garrison settle into dependence on his people's food while its demands grew. As his policy hardened he took the name Pemisapan — in Lane's rendering, 'he who watches.' Lane, believing a coalition was forming to destroy the colony, struck first, and on 1 June 1586 Pemisapan was killed and beheaded by Lane's man Edward Nugent. The killing is in the English record in the English commander's own words. Any account of the colony that begins with English loss and not with this death has started the story in the middle.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-raleigh",
+      "ring": "the-people",
+      "title": "Walter Raleigh — the proprietor who never sailed",
+      "text": "Walter Raleigh held the patent, raised the money, named the country for his queen, and never crossed the Atlantic. His Roanoke was an act of imagination and investment conducted from London: he sent artists, scientists, soldiers, and finally families, and he sustained the venture through failure after failure at real cost. He also let it starve of attention when Spain, Ireland, and Guiana called louder; the relief of 1588 that never sailed, and the three years his governor waited for a ship, are part of his record too. The colony was the Citie of Ralegh — his name on the town, his absence over everything that happened to it.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-grenville",
+      "ring": "the-people",
+      "title": "Richard Grenville — the admiral of the first attempt",
+      "text": "Sir Richard Grenville commanded the 1585 fleet: a fighting sailor of ferocious reputation, whose men burned Aquascogoc over a stolen silver cup in the colony's first summer — the act that taught the Secotan what English justice could look like. He landed Lane's garrison, sailed home taking prizes, and returned in 1586 weeks after Drake had carried the colony away, leaving fifteen men to hold the claim of a town that no longer existed. He died in 1591 at the Azores, fighting the Revenge against a Spanish fleet — the same war that had kept Roanoke's relief in port. His courage is not in question in any record; his judgment at Aquascogoc is the record's own.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-lane",
+      "ring": "the-people",
+      "title": "Ralph Lane — the soldier-governor",
+      "text": "Ralph Lane, an experienced soldier of the Irish wars, governed the military colony of 1585–86: he built the fort, explored the sounds and rivers with genuine curiosity, and wrote an account of real intelligence and candour — in which he also records, without flinching, the reasoning that led him to kill Pemisapan. His colony was a garrison that could not feed itself, planted among people it progressively alienated, and his own narrative is the primary evidence for both halves of that sentence. He brought his men home on Drake's ships in June 1586. The civilian colony of 1587 inherited his fort, his geography, and his consequences.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-fernandes",
+      "ring": "the-people",
+      "title": "Simon Fernandes — the pilot",
+      "text": "Simon Fernandes, a Portuguese pilot in English service, commanded the 1587 fleet's navigation — and in John White's narrative he is the villain of the voyage: quarrelsome, dilatory, and finally the man who refused to carry the colonists on to the Chesapeake and put them ashore at Roanoke instead, because (White says) the summer was too far spent and he meant to go privateering. Fernandes left no account of his own; every word against him is his accuser's, written after the catastrophe. What is fact is the refusal and the landing. What is motive — cowardice, greed, seamanship, or orders — is contested, and this brain labels it so. He is the case's standing lesson in one-sided testimony.",
+      "status": "contested",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-company",
+      "ring": "the-people",
+      "title": "The company of the Citie of Ralegh — the 115",
+      "text": "They survive as a list — the record’s great mercy and its limit. White’s roll, as Hakluyt printed it, names 119 people: 91 men, 17 women, 9 boys and children, and at its foot the two infants ‘borne in Virginia’ — Virginia Dare and the Harvie child. But the roll is a manifest of everyone who safely arrived, not a census of who stayed: it includes White himself, the pilot Fernandes, and men already dead, George Howe among them. David Beers Quinn’s audit of the list left 114 people standing on the island when the ships sailed — the two island-born infants and the two Native men who had come back from England, Manteo and Towaye, among them — and modern counts of those left behind run from 112 to 121 depending on who is reckoned in. ‘About 115,’ the figure this brain uses, is the honest middle of an argued count. What is not argued is their character: not soldiers — the 1585 garrison had been that, and had failed as neighbours — but a town in embryo: assistants and artisans, wives and children, the first English attempt to transplant ordinary life, whole, to America. The list means the lost colony is not a faceless company; every one of the missing has a name the record kept. What the record did not keep is a single word from any of them after 27 August 1587.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Lane’s Discourse",
+        "The colonist roll printed in Hakluyt"
+      ]
+    },
+    {
+      "id": "p-granganimeo",
+      "ring": "the-people",
+      "title": "Granganimeo — the brother who received them",
+      "text": "When the first English ships anchored in 1584, Wingina could not come to meet them: he was recovering from wounds taken in a war with the peoples to the south. In his place came his brother Granganimeo, and Barlowe’s account of that summer is, in large part, an account of Granganimeo’s statecraft — the feasts, the trade conducted in person, the careful generosity of a man introducing a dangerous novelty to his country on terms his nation could survive. The welcome of 1584, on which every English plan was built, was his work. He died in the winter of 1585–86, while Lane’s garrison wintered on his people’s corn. Lane’s own narrative marks what followed: with Granganimeo dead, Wingina took the name Pemisapan — ‘he who watches’ — and Secotan policy turned from management to resistance. The alliance had been, in part, a relationship between particular men; when the man died, the policy died with him. The 1587 colony inherited the consequences of a death it never recorded.",
+      "status": "settled",
+      "sources": [
+        "Barlowe’s narrative of the 1584 voyage (Hakluyt)",
+        "Lane’s Discourse"
+      ]
+    },
+    {
+      "id": "p-ensenore",
+      "ring": "the-people",
+      "title": "Ensenore — the elder who counselled peace",
+      "text": "Lane’s Discourse gives the peace a name and a face. Ensenore, an elder of Dasamonquepeuk, argued in the Secotan councils against destroying the English: the strangers could be endured, traded with, outlasted — and while he lived, Lane believed, his counsel held Pemisapan’s design in check. Lane records his death, of sickness, in the spring of 1586, and records what he took it to mean: the restraint was gone. Within weeks the garrison had struck at Dasemunkepeuc and killed Pemisapan, and within two months more it had gone home with Drake. Ensenore survives only in the account of the commander he counselled against fighting — a peace advocate preserved by his opponents’ paperwork, which is how most of this record’s Indigenous statesmen reach us. He is carried here at the size Lane’s own words give him: the man whose death the English commander counted a strategic event.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse"
+      ]
+    },
+    {
+      "id": "p-harriot",
+      "ring": "the-people",
+      "title": "Thomas Harriot — the scientist of the first colony",
+      "text": "Thomas Harriot (c. 1560–1621), mathematician and astronomer in Raleigh’s household, did the intellectual work that made the Roanoke venture legible to itself. In London he learned the Carolina Algonquian language from Manteo and Wanchese — the two men were, among everything else, his teachers — and in 1585 he sailed with Lane’s colony to survey, measure, and describe. His Briefe and True Report of the New Found Land of Virginia (1588) remains the expedition’s scientific monument: the country’s plants, commodities, towns, and faiths recorded with a care that still anchors the ethnohistory of the sounds. He is the reason this brain can name the nations of the sounds as nations. His later life — optics, algebra, a telescopic drawing of the Moon in 1609 — belongs to another library; here he stands as the first colony’s mind, and as the standing proof that the venture carried inquiry alongside conquest from its first sailing.",
+      "status": "settled",
+      "sources": [
+        "Harriot, A Briefe and True Report of the New Found Land of Virginia (1588)",
+        "The standard biographies"
+      ]
+    },
+    {
+      "id": "p-towaye",
+      "ring": "the-people",
+      "title": "Towaye — the name the record barely keeps",
+      "text": "The roll’s last section names the two Native men who had come back from England with the fleet: Manteo, whose story runs through this whole brain — and Towaye, of whom the record keeps almost nothing else. No nation is named for him with certainty, no word of his is quoted, no act of his is described; he crosses the Atlantic in the paperwork and vanishes from it on the Roanoke shore, one of the 114 Quinn counts as left behind. He is given his own point because the asymmetry is itself evidence: the archive that preserved the name of every English servant preserved of Towaye only a name. Whatever he made of England, and whatever became of him among the people of the sounds, happened outside the paperwork — in the keeping this brain cannot read.",
+      "status": "settled",
+      "sources": [
+        "The colonist roll printed in Hakluyt",
+        "Quinn’s audit of the roll (1955)"
+      ]
+    },
+    {
+      "id": "v-recon",
+      "ring": "the-voyages",
+      "title": "The reconnaissance of 1584",
+      "text": "In April 1584 Raleigh's two barks, under Philip Amadas and Arthur Barlowe, reached the Outer Banks and were received on Roanoke Island by the Secotan — Granganimeo coming down to trade in person, in Barlowe's account, with ceremony and generosity. Barlowe's report home was a promoter's document, all fertility and welcome, and it did its work: it made the colony imaginable in London. It also brought Manteo and Wanchese to England. Read against what followed, the report's sunshine is itself evidence — of how little the English yet understood about the country they meant to keep, and of how peacefully that country first received them.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-fleet1585",
+      "ring": "the-voyages",
+      "title": "Grenville's fleet and the landing of 1585",
+      "text": "Grenville sailed on 9 April 1585 with seven vessels and some 600 men; storms scattered the fleet, and his flagship Tiger grounded in the inlet, spoiling much of the colony's provisions in seawater before a house was built. The expedition thus began in debt to the country it had come to possess: what the sea ruined, Secotan corn would have to replace. After the Aquascogoc burning and the exploring of the sounds, Grenville sailed for England in August, leaving Lane's garrison of about 107 men to winter. The arithmetic of the first colony — too few stores, too many soldiers, too much expected of other people's harvests — was set in this voyage.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-drake",
+      "ring": "the-voyages",
+      "title": "Drake's arrival and the evacuation of 1586",
+      "text": "In June 1586 Sir Francis Drake, homeward from sacking Spanish cities in the Caribbean with a fleet of more than twenty sail, anchored off Roanoke and offered Lane a ship and supplies to continue the colony. A hurricane scattered the offered vessel with the supplies aboard; Lane's men, worn by hunger and by the war their own commander had started, asked instead to be taken home. Drake embarked the entire colony, which reached England in late July 1586. The first English colony in America thus ended not in a battle but in a rescue its garrison requested — a fact the later legend of 1587 is often allowed to blur. Roanoke had already been 'lost' once, by decision, and everyone had lived.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-fifteen",
+      "ring": "the-voyages",
+      "title": "Grenville's return and the fifteen men",
+      "text": "Grenville, returning with relief weeks after Drake's departure, found the settlement empty and — to keep the patent's claim alive on the ground — left fifteen men with two years' supplies to hold Roanoke. When White's colonists arrived in July 1587 they found the fort razed, the houses empty and overgrown, deer grazing inside the palisade, and the bones of one man. From Manteo and others White learned the fifteen had been attacked by a coalition of the mainland nations: some killed at the first assault, the rest escaping by boat toward Croatoan, never seen again. The fifteen are the mystery's first chapter — a holding party annihilated in a year, in a war the 1585 colony had made. Their fate was known to every colonist of 1587 when they chose where to sleep.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-sailing1587",
+      "ring": "the-voyages",
+      "title": "The sailing of the Citie of Ralegh, 1587",
+      "text": "The fleet gathered in London and sailed down the Channel in the spring of 1587, touching at Portsmouth and weighing for America from Plymouth on 8 May: three vessels — the Lion, flagship, with White in command and Fernandes as master and pilot; a flyboat under Edward Spicer; and a pinnace under Edward Stafford, who had served Lane in 1585. They carried the Governor and Assistants of the Citie of Ralegh: a company of planters bound, by their instructions, for the Chesapeake Bay, with a stop at Roanoke to collect Grenville’s fifteen. The voyage itself went wrong in the ways White’s narrative catalogues: the pilot Fernandes quarrelling with the governor, delays in the Caribbean, a flyboat’s company dying of a sickness contracted at a salt stop. They reached Hatteras on 22 July. What they were — families, tradesmen, children — was the experiment’s whole point, and its whole vulnerability: this colony could not march away from trouble, as Lane’s soldiers had. It had to live somewhere, among neighbours, through winters.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-ashore",
+      "ring": "the-voyages",
+      "title": "Put ashore at Roanoke — the Chesapeake refused",
+      "text": "On 26 July 1587 White's party visited Roanoke and found the fifteen gone and the fort razed. Then Fernandes, the pilot, declared the summer too far spent for the Chesapeake passage and ordered the planters landed at Roanoke — the exposed island station of a failed garrison, instead of the deep, fertile bay their patent intended. White records the colonists' protests and his own helplessness: the governor of the colony had no authority over the fleet that carried it. Whether Fernandes acted from seamanship, spite, or the privateering season's lure cannot be known from his accuser's book (see THE PEOPLE). What is certain is the consequence: the town was planted in the wrong place, in late July, with the planting season gone — a decision made by one man, at sea, that no one on shore could appeal.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-whitesails",
+      "ring": "the-voyages",
+      "title": "White sails for England — 27 August 1587",
+      "text": "The fleet that had landed them was leaving, and the colony's arithmetic was plain: too little food, a poisoned mainland, a winter coming. The colonists and assistants pressed their governor to return with the ships and bring relief by spring — the only ship-borne errand that could save them, and one only White's credit in London could run. He went reluctantly, fearing (his narrative says) that his departure would be read as desertion; he left behind his daughter, his nine-day-old granddaughter, his buried chests, and the agreement about the carved name and the cross. He sailed on 27 August 1587. No English ship reached Roanoke for three years, and no colonist was ever seen by English eyes again. The parting is examined in its own ring; the voyage home took until November.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-armada",
+      "ring": "the-voyages",
+      "title": "The Armada year and the pinnaces of 1588",
+      "text": "White reached England on 5 November 1587 to find a nation arming against Spain: in the Armada year of 1588, shipping was stayed for the realm’s defence, and Raleigh could not release the relief fleet the colony’s survival had been promised on. White did sail that spring, on 22 April, with two small pinnaces, the Brave and the Roe — whose captains promptly turned to prize-taking on the way out, and on 6 May, off Morocco, were themselves set on by French ships: some two dozen men killed, White wounded, the colony’s stores looted, and the pinnaces limping home. It was the last attempt for two years. The relief failure is sometimes told as forgetfulness; the record shows something colder — a small colony outbid, in a war year, by every larger claim on England’s ships, including its governor’s own rescuers’ greed.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-return1590",
+      "ring": "the-voyages",
+      "title": "The return — August 1590",
+      "text": "White finally returned as a passenger in the privateering fleet of Captain John Watts — the Hopewell and Moonlight under Abraham Cocke, homeward from prize-hunting with Roanoke as a courtesy call. They made the Outer Banks on 15 August 1590 in rising weather; crossing the surf to Hatteras, a boat capsized and seven men drowned, men White names in his narrative with a grief that breaks its formal surface. On the 17th his party saw smoke over Roanoke, landed with trumpet calls and English songs, and found the carved post and the empty town (see THE RETURN). The voyage that was to relieve a colony became the voyage that certified its absence — three years late, in someone else's ships, at the edge of hurricane season.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-mace",
+      "ring": "the-voyages",
+      "title": "The last searches — Mace, 1602; Jamestown, 1608–09",
+      "text": "Raleigh, from a distance, did not wholly let go: in 1602 he sent Samuel Mace on a voyage that traded along the coast for sassafras and made inquiries, reaching the Outer Banks country but bringing home no news of the colonists. After 1607 the search passed to Jamestown, whose instructions charged it with finding White's people; Smith's questioning of the nations and the parties sent south in 1608–09 found carved crosses on trees and no people (see THE REPORTS for what Jamestown reported instead). By the 1610s the searches stop appearing in the record. The sea-road that had carried three colonies' hopes carried, in the end, only questions home.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "v-gonzalez",
+      "ring": "the-voyages",
+      "title": "The enemy’s reconnaissance — González, 1588",
+      "text": "Spain looked for Roanoke before England relieved it. Philip II, whose intelligence had followed Raleigh’s venture since 1585 and whose court credited rumours of diamond mountains and a passage to the Pacific, ordered a search of the Chesapeake in 1588. Vicente González sailed the bay, found nothing there, and on his return south chanced on Port Ferdinando, the English inlet on the Outer Banks — and found it abandoned, the colony already gone or withdrawn beyond his cursory look. He left without a thorough search. Madrid believed it had located the secret English base; only the Armada’s defeat that summer prevented the attack Philip intended. The episode is the Spanish theory’s true documentary core — capability, motive, and a visit, all real — and its limit: the enemy came, looked, and sailed away from an empty shore two years before White did.",
+      "status": "settled",
+      "sources": [
+        "The Spanish archival record as published (Quinn; the standard histories)"
+      ]
+    },
+    {
+      "id": "v-jamestown",
+      "ring": "the-voyages",
+      "title": "The Jamestown searches — 1608 to 1610",
+      "text": "Jamestown made the search official: the colony’s instructions charged it with finding White’s people, and in 1608 Smith acted on the intelligence his captivity conversations had produced. He sent Nathaniel Powell and Anas Todkill to the Chesapeake shore and another party south; in the winter of 1609 Michael Sicklemore travelled to the Chowan country, to Choanoac itself, seeking the copper country and the lost company, and came back with neither. Smith’s own projected expedition to Pakrakanick died in a quarrel with the Paspahegh. In 1609 the Royal Council in London, working from the map intelligence (see THE REPORTS), drafted orders to move Jamestown itself to Ocanahonan near the Chowan’s mouth, beside the ‘rich copper mines of Ritanoc’ and the place where four of Raleigh’s men were said to be held; the orders crossed the Atlantic with Governor Gates, whose ship, the Sea Venture, wrecked on Bermuda. Gates reached a Jamestown in its Starving Time, the relocation was never attempted, and one expedition sent to the Chowan left no record of its findings. After 1610 the search fades from the paperwork — not concluded, abandoned.",
+      "status": "settled",
+      "sources": [
+        "Smith’s writings; the Virginia Council’s orders of 1609",
+        "Quinn, The Roanoke Voyages"
+      ]
+    },
+    {
+      "id": "c-island",
+      "ring": "the-colony",
+      "title": "Roanoke Island and Secotan country",
+      "text": "Roanoke Island lies inside the Outer Banks, between Albemarle and Pamlico Sounds — some eight miles of sand, marsh, and pine, and two miles wide, with poor soil and brackish water, defensible and visible but no place to feed a town. It was Secotan country: the island town of Roanoke, and across the sound the mainland towns, Dasemunkepeuc among them, under Wingina's authority; south across the water lay Croatoan, Manteo's island. The English chose the island for its harbour and its distance from Spanish Florida; the record suggests the country chose back — the colony's fate would be decided less by the sea it watched than by the corn, the water, and the neighbours of the sounds.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-garrison",
+      "ring": "the-colony",
+      "title": "Lane's garrison, 1585–86 — a colony of soldiers",
+      "text": "The first Roanoke was not a town but a garrison: about 107 soldiers and specialists under a soldier-governor, building a fort, exploring aggressively, and eating — by design — off the country. Lane's men mapped the sounds, sought copper and a passage to the South Sea, and wintered on Secotan corn obtained by a trade that slid, as stores failed, into demand and threat. The garrison's year is the necessary prologue to 1587: it used up the welcome of 1584, spent the Secotan's surplus, and ended in a pre-emptive killing. When White's families landed, they inherited a fort, a chart, and a blood debt — and knew it, for the bones of Grenville's fifteen were found the week they arrived.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-aquascogoc",
+      "ring": "the-colony",
+      "title": "Aquascogoc — the silver cup and the burned corn",
+      "text": "In July 1585, days into the first colony's life, a silver cup was missed after a visit to the village of Aquascogoc on the Pamlico shore. Grenville's response, recorded in the English accounts themselves, was to burn the village and its standing corn — the food of a community, destroyed over a cup, in a country where corn was life. The episode is small in the English narrative and was not small on the receiving shore: it announced, before any other evidence, what English displeasure cost. This brain carries it at the front of the colony's story, where chronology puts it — the first violence of the Roanoke record was English, and every later negotiation, alliance, and attack happened in its light.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-killing",
+      "ring": "the-colony",
+      "title": "The killing of Pemisapan — 1 June 1586",
+      "text": "By the spring of 1586 Lane believed — his account says on intelligence received — that Pemisapan was drawing the mainland nations into a coalition to starve and destroy the garrison. Lane struck first: a raid on Dasemunkepeuc, then, on 1 June 1586, an attack in which Pemisapan, wounded, was run down and beheaded by Lane's Irish servant Edward Nugent, who brought the head back to the fort. Lane records all of this himself, as justification. Read whole, his account shows a commander who may well have believed his intelligence — and a colony that had reached the point where its survival plan was the murder of the head of the nation feeding it. The 1587 colony's mainland relations were conducted among people who remembered this day in detail.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-fort",
+      "ring": "the-colony",
+      "title": "Fort Raleigh — the earthwork at the island's north end",
+      "text": "Lane's men threw up a fort of earth and timber at the island's north end in August 1585 — the strongpoint White's colonists reoccupied in 1587, and the ground of the modern Fort Raleigh National Historic Site. Excavations in the twentieth century recovered its earthwork trace, and in the 1990s Ivor Noël Hume's team uncovered the remains of a science workshop of the Lane era — crucibles, distilling apparatus, metallurgical debris: the material footprint of Harriot's and Joachim Gans's experiments. The fort is thus the best-documented square of the whole story. What archaeology has never found, there or anywhere, is the end of the 1587 town: no burned layer, no graves, no midden of a catastrophe — an absence that is itself among the case's central facts.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-record",
+      "ring": "the-colony",
+      "title": "Harriot and White — the record the colony made of its world",
+      "text": "The 1585 voyage carried two of the great record-keepers of the early Atlantic: Thomas Harriot, mathematician and Algonquian linguist, whose Briefe and True Report (1588) described the country's peoples, foods, and faith with a scientist's care — and John White, whose watercolours of Secotan life, dress, towns, and ceremonies remain unmatched images of that world. Their work cuts two ways in this brain: it is the reason the Algonquian nations of the sounds are persons in this record rather than scenery, and it is a reminder of what documentation cannot do — the same expedition that described everything it saw left, of its own colony's fate two years later, exactly one carved word.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-rebuilt",
+      "ring": "the-colony",
+      "title": "The town rebuilt — July and August 1587",
+      "text": "The colonists of 1587 reoccupied the Lane site: houses repaired and raised again inside the palisade, the settlement re-made as a town of families rather than a camp of soldiers. They arrived on 26 July with the planting season spent and their stores incomplete, in a drought year, among mainland nations their predecessors had made enemies — and they set about the ordinary work anyway: building, planting what could still be planted, trading where trade was open (Croatoan), and christening their children. The rebuilt town stood for three years in the record's silence; when White returned, he found its houses not burned or broken but taken down — dismantled by methodical hands, which is the single most eloquent fact the empty site offered.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-baptism",
+      "ring": "the-colony",
+      "title": "Manteo baptised — Lord of Roanoke and Dasamonqueponke",
+      "text": "On 13 August 1587, in the rebuilt settlement, Manteo of Croatoan was baptised into the Church of England and invested by White, under Raleigh's patent, as Lord of Roanoke and Dasamonqueponke — a feudal title laid over an Algonquian alliance, each side understanding the ceremony in its own grammar. It was the first recorded Protestant baptism in English America, and the alliance's public seal: the Croatoan undertook the colony's friendship formally, five days before Virginia Dare's birth and fourteen before White's sailing. When the colonists later carved CROATOAN on their palisade, they were naming the place of the man who had stood godfather, in effect, to their town. The direction of the carving was chosen in this ceremony's light.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-birth",
+      "ring": "the-colony",
+      "title": "The birth of Virginia Dare — 18 August 1587",
+      "text": "Five days after Manteo's baptism, Eleanor Dare was delivered of a daughter, christened Virginia. A second child, Harvie, was born to Margery Harvie in the same weeks; the record keeps the second birth in a single line, as it keeps most of the colony's domestic life. The birth is the colony's thesis made flesh: this was not an expedition but a transplanted town, meant to root — and a child named for the country itself was its first native. Every later telling leans on this date, because it converts the mystery from a military loss into a family's disappearance. The record gives the birth, the name, and nothing after; this brain gives them the same, in the same proportions.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-country",
+      "ring": "the-colony",
+      "title": "The nations of the sounds — Secotan, Croatoan, and the mainland",
+      "text": "The colony landed in a governed, farmed, diplomatic world. The Secotan, under Wingina, held Roanoke and the facing mainland towns; the Croatoan of Hatteras Island, Manteo's people, stood in a looser relation to the Secotan and became the English alliance; further off stood the Chowanoke on their river, the Mangoak inland, and beyond the Chesapeake the rising Powhatan paramountcy. These nations traded, feuded, adopted, and made war by their own politics, into which the English arrived as a small, hungry, well-armed novelty. The drought of 1587–89 pressed on all of them alike. Any theory of the colony's fate is a claim about these nations' actions and choices, and this brain states them as such — with the nations named, and their dead counted as dead.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-drought",
+      "ring": "the-colony",
+      "title": "The drought — 1587 to 1589, the worst in 800 years",
+      "text": "In 1998, Stahle and his colleagues published the baldcypress tree-ring record of the Tidewater (Science 280, 564–567): the years 1587–1589 were the most extreme three-year drought in the entire 800-year reconstruction — the colony arrived, precisely, in the driest planting seasons the country had known since the eighth century. The finding reframes every document in this brain. The colony's dependence on Indigenous corn met a country whose corn was failing; the Secotan's hardening and the colonists' desperation alike happened inside a famine. The drought is documented fact; how much of the ending it explains is argument, and the argument is carried in THE THEORIES with the label on it.",
+      "status": "settled",
+      "sources": [
+        "Stahle et al., ‘The Lost Colony and Jamestown Droughts,’ Science 280 (1998) 564–567"
+      ]
+    },
+    {
+      "id": "c-want",
+      "ring": "the-colony",
+      "title": "Want — the colony's supply position",
+      "text": "Add the colony's ledger as White left it: provisions spoiled in 1585's grounding and never made good; a landing six weeks after midsummer with the planting gone; no fishing fleet, no salt, no livestock to speak of; a mainland at feud and an island ally of limited surplus; and a relief promise that depended on one man's credit in a country sliding into war with Spain. Lane's garrison, with a fleet's backing and no families, had starved in a normal year. The town of 1587 faced a drought year with less. Want is not a theory of the colony's fate — it is the condition every theory must operate under, and the reason the colonists' first corporate act after Virginia Dare's birth was to send their governor home.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse",
+        "Harriot, A Briefe and True Report (1588)",
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-menatonon",
+      "ring": "the-colony",
+      "title": "Menatonon of the Chowanoke — the prisoner who priced the country",
+      "text": "In March 1586 Lane marched to Choanoac, the Chowanoke capital, on intelligence Pemisapan had fed him — intelligence Pemisapan had also, Lane learned, arranged the other side of, warning Menatonon the English were coming. Lane surprised the council anyway and captured Menatonon, the Chowanoke werowance: ‘a very grave and wise man,’ Lane wrote, lame in his legs, and the most powerful ruler of the mainland, with seven hundred fighting men. Held two days, Menatonon gave the English the geography they craved: a rich king to the northeast, on a bay island, whose people wore pearl in their beds and houses — the Powhatan world, described before Jamestown existed; a sea beyond the head of the Roanoke River; and, from his son Skiko, word of Chaunis Temoatan, a copper-rich country inland. Lane ransomed the father and kept the son: Skiko was carried to Roanoke as a hostage, where he remained when the colony sailed away. Menatonon’s intelligence — offered by a prisoner pricing his freedom in the only currency his captors wanted — shaped English dreams of this coast for a generation: the copper, the pearls, and the Chesapeake all enter the Roanoke record through his two days of captivity.",
+      "status": "settled",
+      "sources": [
+        "Lane’s Discourse"
+      ]
+    },
+    {
+      "id": "c-howe",
+      "ring": "the-colony",
+      "title": "The death of George Howe — 28 July 1587",
+      "text": "Two days after the planters came ashore, the colony buried its first dead. George Howe, one of the twelve assistants, went alone to the shore of Albemarle Sound to catch crabs, and was killed there by Secotan men — White’s narrative says sixteen arrows in his body and his head beaten in pieces with wooden swords, the manner of it reported back by those who found him. The Croatoan laid the killing on the men of Dasamonquepeuk, the mainland town whose werowance Lane had beheaded fourteen months before — the blood debt of 1586 presenting its first bill to a colony of families. Howe’s death is the hinge of the 1587 summer: everything the colonists did next — the embassy to Croatoan, the disastrous raid on Dasamonquepeuk, the baptism that repaired the alliance — was done in its shadow. The town in embryo had arrived meaning to be neighbours; within forty-eight hours it was a garrison again, with a grave.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "c-raid",
+      "ring": "the-colony",
+      "title": "The Dasamonquepeuk raid — 9 August 1587",
+      "text": "White answered Howe’s death the way Lane had taught the country to expect. On 9 August 1587 he crossed to Dasamonquepeuk with Stafford and twenty-four men and fell on the town at dawn — and found, too late, that the Secotan had withdrawn in the night, warned or fearing exactly this. The people in the town, gathering the corn and fruit of the fled fields, were Croatoan: Manteo’s kin, the colony’s only allies, come to glean what the enemy had left. The English fired before they knew; a Croatoan man was wounded; Manteo, who was with White’s party, stopped it. The Croatoan, the narrative says, forgave the English — or, as the Park Service’s handbook drily adds, pretended to. The blunder is the 1587 colony in miniature: a blow aimed at its enemies landing on its friends, repaired only by the personal credit of one Croatoan man. Five days later White baptised that man Lord of Roanoke and Dasamonquepeuk — the very town he had just attacked by mistake — and the alliance held. It is worth sitting with the sequence: the colony’s survival was negotiated, twice in one week, out of its own worst error.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "NPS, Fort Raleigh National Historic Site handbook"
+      ]
+    },
+    {
+      "id": "c-corn",
+      "ring": "the-colony",
+      "title": "Corn — the economy everything ran on",
+      "text": "Every event in this brain is denominated in corn. Harriot’s Report describes the Secotan system that fed the sounds: maize of three sorts, planted in successive rounds so the harvest staggered, with beans, squash, sunflowers, and tobacco; towns ringed by fields; a surplus in a good year that could be traded, feasted, or stored — and nothing to spare in a bad one. Into this economy the English arrived as pure consumers with one desirable currency, copper, and appetites out of all proportion to their numbers: Lane’s hundred soldiers wintered on Secotan corn; the 1587 town, arriving after the planting, faced its first winter on other people’s harvests in a drought year. Read the diplomacy through the granary and the record clarifies: Granganimeo’s welcome was a food policy; Pemisapan’s coalition aimed, in Lane’s own understanding, to starve the garrison out; the colonists’ removal inland was a move toward richer corn country; and the Croatoan alliance was, among its other meanings, a ration line. The mystery is usually told as a story of ships. It is at least as much a story of who had corn, and who did not.",
+      "status": "settled",
+      "sources": [
+        "Harriot, A Briefe and True Report (1588)",
+        "Lane’s Discourse"
+      ]
+    },
+    {
+      "id": "p-agreement",
+      "ring": "the-parting",
+      "title": "The agreement — the carved name and the cross",
+      "text": "Before White sailed, governor and colonists agreed the signal by which the future would read them (White's narrative is the source): if the colony removed from Roanoke, they would carve on a tree or post the name of the place they had gone to; and if they removed in distress or under attack, they would carve a cross — the Maltese cross — above the letters. It is the most consequential paragraph in the case. By it, the word CROATOAN found in 1590 says two things at once: where they went, and that they did not go in distress. Every theory of a violent or starving end must first explain away the missing cross; every theory of an orderly removal begins from it. The agreement is a document; the reading of it is the case.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "p-fifty",
+      "ring": "the-parting",
+      "title": "Fifty miles further up into the maine",
+      "text": "White records one more thing the colonists told him: that they intended to remove 'fifty miles further up into the maine' — inland, up Albemarle Sound and its rivers, where the country was richer and the harbourage safer. He does not fix when: the removal may have been the plan from the first winter. This single sentence is the documentary spine of the inland theory — and it acquired a strange corroboration in 2012, when a fort-shaped symbol was found hidden under a patch on White's own map at almost exactly that distance inland (see THE GROUND). One sentence in one man's book, written after the loss: the brain carries it at exactly that weight, neither inflated nor dismissed.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "p-lastevents",
+      "ring": "the-parting",
+      "title": "The last recorded days — a baptism and a birth",
+      "text": "The colony's documentary life ends in ceremonies of beginning: Manteo's baptism and investiture on 13 August, Virginia Dare's birth on the 18th and her christening in the days after, and the deliberations that chose White for the relief voyage. There is no diary of the colony's, no letter home in any colonist's hand, no manifest of the parting — the record of 115 people's inner life in their last documented week is two sacraments and a decision. What survives of their intentions survives only as White reports it: the agreement, the fifty miles, the request that he go. This thinness is not a defect of this brain; it is the true shape of the evidence, and the points do not pad it.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "p-reluctant",
+      "ring": "the-parting",
+      "title": "The reluctant governor — why White went",
+      "text": "White's narrative is careful, almost legal, on the question of why he left: the colonists, he writes, 'unanimously' requested it; his assistants urged it; he consented against his judgment, fearing his goods would be spoiled in his absence and his name damaged by the appearance of desertion. The care is understandable — he was writing, in 1590, the account of a catastrophe in which his was the most blameworthy-looking part, the governor who sailed away. Historians have generally acquitted him: the colony could not be relieved by anyone else, and staying would only have added a 116th name to the list. But the brain notes the structure honestly: our only account of the parting was written by the one man who survived it, in his own defence as much as in the record's service.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "p-silence",
+      "ring": "the-parting",
+      "title": "The three years' silence — 1587 to 1590",
+      "text": "Between White's sailing and his return, the record of the colony is a blank that other people's documents edge around: the Armada fought and won; the pinnaces of 1588 beaten home; Raleigh's interest cooling toward Guiana; no ship dispatched in 1589. On the island, the blank is total — not one dated event between the christening of Virginia Dare and the morning White's trumpets sounded unanswered. The colonists may have removed in the autumn of 1587, or lived on Roanoke through winters and moved in 1589; the carvings carry no date, and no evidence fixes the removal to any season. The silence is three years wide, and every theory must cross it on its own bridge.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "p-precedent",
+      "ring": "the-parting",
+      "title": "The precedent the colonists knew — the fifteen",
+      "text": "The colonists of 1587 made their decisions in the knowledge of what had happened to Grenville's fifteen: attacked, scattered, gone, their bones in the grass of the fort they had been left to hold. Whatever else the fifteen's fate taught, it taught that a small English party could be annihilated on that island without a survivor reaching any record. The 115 — with women and children, and no soldier's trade — were weaker in arms and stronger in numbers, and they had one asset the fifteen had not: a living alliance, sealed that August, with the nation whose name they would carve. The parting cannot be understood without the precedent: they knew exactly what staying put and friendless could mean.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "p-chests",
+      "ring": "the-parting",
+      "title": "White's buried chests — the parting's footnote",
+      "text": "Before sailing, White buried chests of his own goods in the settlement — books, maps, armour, the governor's household wealth — against his return. He would find them in 1590 dug up and spoiled (see THE RETURN). The small fact earns its point because of what it quietly proves about the parting's mood: a governor burying his library expects to come back to the same town, among the same people, in a matter of months. Nothing in August 1587 — not the drought, not the mainland feud, not the memory of the fifteen — had persuaded anyone that the separation was final. The catastrophe of Roanoke was, at the moment of parting, entirely unimagined by the people it happened to.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "p-chesapeake",
+      "ring": "the-parting",
+      "title": "The Chesapeake intention — the town that was never planted",
+      "text": "State the plan whole, because later centuries keep misplacing it. The Citie of Ralegh was never meant for Roanoke Island. Raleigh’s design, and the company’s instructions, fixed the town on Chesapeake Bay — deep water for shipping, richer country, a harbour the exposed Banks could not offer. The 1587 voyage’s own plan, as White records it, was a staging: land at Roanoke, consult Grenville’s fifteen, take aboard the colony’s goods, and sail on to the bay before the summer ended. Fernandes’s refusal killed the staging, not the intention: White’s narrative has the colonists, weeks later, still speaking of removal — ‘fifty miles further up into the maine’ as the first move. Whether the fifty miles was the destination or the road to the bay, the record does not settle; Quinn, the case’s great modern editor, argued the bay remained the goal, and it is toward the bay that the Jamestown testimony, for what it is worth, points. The intention is documentary fact. Its execution is the mystery. A colony can be lost on its way to somewhere — and this one had somewhere specific in mind.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative; Raleigh’s patent and the company’s instructions",
+        "Quinn, The Roanoke Voyages (1955)"
+      ]
+    },
+    {
+      "id": "r-arrival",
+      "ring": "the-return",
+      "title": "The morning of smoke — 17 August 1590",
+      "text": "White’s ships anchored off Croatoan on 12 August 1590 and lay there three days without — the record notes it, and later writers have wondered at it — any attempt to ask the Croatoan for news. On the 15th, at Hatteras, the crossing of the sounds began in earnest and cost lives before Roanoke was even reached: a boat capsized in the surf, and seven men drowned — Edward Spicer, who had captained the flyboat in 1587, among the names White records. On the evening of the 17th his party sighted a great fire on Roanoke’s north end and rowed toward it, but night caught them short of the shore; they anchored in their boats and sang English songs, hoping the colonists would hear and answer. None did. They landed on the morning of the 18th — Virginia Dare’s third birthday — and the smoke of the day before proved to be a place where the grass and trees had burned, empty. The return’s whole story is in those hours: every sign read hopefully, every sign empty.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-post",
+      "ring": "the-return",
+      "title": "CROATOAN — the carved post",
+      "text": "On the morning of 18 August 1590 White's party entered the palisade and found, on one of the chief posts, the bark stripped away and five feet from the ground, in fair capital letters, the word CROATOAN. White’s own sentence is the case’s most quoted: one of the chief posts ‘had the bark taken off, and five feet from the ground in fair capital letters was graven CROATOAN without any cross or sign of distress.’. It is the most famous word in early American history, and its evidentiary character deserves the fame: it was made under a pre-agreed protocol, by the people whose fate it reports, for the man who found it. It names Manteo's island and nation, a day's sail south. White read it instantly and, his narrative says, was 'greatly joyed' — his colonists were alive, removed, and not in distress, at the moment the carving was made. Everything after is the storm's work, and the centuries'.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative, verbatim (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-cro",
+      "ring": "the-return",
+      "title": "CRO — the second carving",
+      "text": "At the shore where they had landed, on a tree, White found a second carving: CRO — the word begun and not finished, or finished as an abbreviation, in bark on a tree rather than in the palisade's dressed post. The two carvings have carried theories ever since: two parties leaving two destinations; one party leaving a marker at the town and a second at the embarkation; a work interrupted. The record supports only the carvings themselves — one whole word on the post under the agreement, three letters on a tree by the water. This brain keeps both, at their sizes, and lets the split-party reading of them stand in THE THEORIES labeled as the inference it is.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-dismantled",
+      "ring": "the-return",
+      "title": "The dismantled town — houses taken down, nothing burned",
+      "text": "White's inventory of the site is a catalogue of orderliness: the houses had been taken down — dismantled for their materials, not burned or wrecked; the palisade stood new and strong, 'very fort-like'; inside, heavy things lay abandoned in the grass — bars of iron, pigs of lead, armour, shot — the freight a departing people jettisons, sorted by weight. There was no sign of attack: no burning, no breach, no graves reported, no bones. Whatever ended the colony on Roanoke Island ended it as a removal, executed with time and method. A massacre leaves a different site; a starving flight leaves a different site. The dismantled town is the strongest physical evidence in the case, and it points one way: they left, in order, meaning to live elsewhere.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-chests-found",
+      "ring": "the-return",
+      "title": "The chests dug up — White's goods spoiled",
+      "text": "Near the settlement's end White found the place where he had buried his chests in 1587 — dug open. His books lay with their covers torn and pages rotting in the wet, his maps and pictures spoiled, a suit of armour eaten with rust. He judged the digging the colonists' own work — they knew where the chests lay — whether to use the goods, to lighten them, or to search for money and tools before departing. Others since have read the same hole as plunder after a catastrophe. The record cannot date the digging, and this brain leaves it where White left it: a fact with two readings, his own preferred and stated, the alternative noted. It is the return's small mirror of the whole case — a sign, genuinely ambiguous, asked to carry more than it can.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-nocross",
+      "ring": "the-return",
+      "title": "The absent cross — reading the protocol",
+      "text": "White states the negative as carefully as the word itself: 'without any cross or sign of distress.' Under the 1587 agreement, the missing cross is testimony — the colony's own declaration, in the code it had agreed with its governor, that its removal was not a flight from attack or famine. The argument from it is strong but not absolute: the protocol was three years old when the carving was made; a removal could have begun in order and ended in disaster beyond the carving's knowledge; and a token agreed by men may bind less in a starving winter. This brain carries the absent cross at its full documentary weight — as the colonists' last message, deliberately sent — and notes the limits in the same breath, as the case's discipline requires.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-storm",
+      "ring": "the-return",
+      "title": "The storm — the search stopped on its first night",
+      "text": "White meant to sail for Croatoan the next day. That night the weather turned: the Hopewell dragged and parted her cables, losing anchors; the Moonlight was driven out to sea; the ships, short of water, victuals, and ground tackle, were in real danger on a lee shore in hurricane season. The seamen would not stay — and White, a passenger, could not make them. The Croatoan search, three years in the making and one day's sail from its object, was abandoned within sight of its goal for reasons any mariner of 1590 would have called sufficient. It remains the case's sharpest might-have-been: the answer may have stood, alive and reachable, on Hatteras Island in August 1590, and the weather closed the door.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-cocke",
+      "ring": "the-return",
+      "title": "Cocke's promise — the winter plan that dissolved",
+      "text": "Captain Abraham Cocke, to do him justice, made White a plan: the fleet would winter in the Caribbean, careen and revictual, and return to the Virginia coast in the spring of 1591 to complete the Croatoan search. White's narrative records the agreement — and then the fleet's sailing, instead, for England, where it arrived in late October 1590 with its prizes and its passenger. Whether the plan died of the captains' greed, the owners' orders, or the simple arithmetic of privateering, the record does not say. White never obtained another ship. The spring return exists in the case only as an intention — the last of the colony's relief promises, and the only one whose breaking cannot be blamed on Spain.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-neverback",
+      "ring": "the-return",
+      "title": "The governor who never returned",
+      "text": "White spent his remaining years in England and Ireland, in the orbits of Raleigh and of the geographer Richard Hakluyt, who printed his narrative in the Principal Navigations of 1600 and so preserved the case for everyone after. His last known writing is the letter of 4 February 1593, written from Ireland, in which the old governor — he had buried his own hopes with his chests — commends the fate of the colonists 'to the merciful help of the Almighty, whom I most humbly beseech to help and comfort them.' He died in Ireland, probably about 1593; the date is not certainly recorded. The letter's grammar is worth its point: by 1593 White writes of his daughter and granddaughter as people who might still be alive to be comforted.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-smoke",
+      "ring": "the-return",
+      "title": "Signals and silence — the search of the sounds",
+      "text": "The return's minor signs deserve their point, because hope read all of them: the column of smoke on the 17th (a burned place, empty); the trumpet and the songs, unanswered; footprints and the tracks of the country's people in the sand, none of them English in any way White could certify; a canoe and the ordinary traffic of the sounds going on around an emptied island. The mainland opposite and the island itself showed life — Algonquian life, continuing. No search of Croatoan was ever made by White; no search of the mainland towns is recorded at all. The return established one fact — the town was gone from Roanoke — and, by the storm's intervention, was prevented from establishing the one fact that mattered: whether it had arrived anywhere.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)"
+      ]
+    },
+    {
+      "id": "r-john-dare",
+      "ring": "the-return",
+      "title": "John Dare’s petition — declared dead in law, 1597",
+      "text": "The colony’s English afterlife includes a courtroom. Ananias Dare had left a son in England, John Dare, by an earlier marriage; in 1594 a petition was brought to have Ananias declared legally dead, so that John could inherit his father’s estate, and in 1597 the petition was granted. No one in that proceeding claimed to know anything: the law was doing what law does with seven years’ silence, converting an unrecorded fate into a usable presumption. The paper is worth its point for its date. In the same decade when White was still writing of his colonists as people to be comforted — as living, somewhere — an English court was entering the first of them as dead, not from evidence but from arithmetic. The two documents do not contradict each other. They are the two registers, hope and law, in which the case has been kept ever since.",
+      "status": "settled",
+      "sources": [
+        "The petition of 1594 and the grant of 1597, as published in the standard histories"
+      ]
+    },
+    {
+      "id": "r-notasked",
+      "ring": "the-return",
+      "title": "The question never asked — three days off Croatoan",
+      "text": "Before the drowning and the storm, there was a quieter failure. White’s ships anchored off Croatoan Island on 12 August 1590 and lay there three days, while boats crossed and re-crossed the sounds on other errands. Croatoan was the colony’s allied town — Manteo’s home, a place where English was understood, the one shore in America where the question ‘where are our people?’ could have been put to people positioned to answer it. The record shows no attempt: no landing, no boat sent in, no inquiry. The Park Service’s own handbook cannot let it pass — had White known the clue he would read six days later, it remarks, he would have asked. Why he did not is unrecorded: a passenger has no command; the privateers’ business was prizes, not errands; perhaps the smoke columns on Roanoke drew every eye north. The omission stands in the record unexplained, and it is not small: the answer to the case may have been available, for the asking, in August 1590, and the asking never happened.",
+      "status": "settled",
+      "sources": [
+        "White’s narrative (Hakluyt, 1600)",
+        "NPS, Fort Raleigh National Historic Site handbook"
+      ]
+    },
+    {
+      "id": "th-powhatan",
+      "ring": "the-reports",
+      "title": "The reported slaughter — Smith's and Strachey's testimony",
+      "text": "THEORY — resting on testimony, not remains, and labeled accordingly. John Smith’s Generall Historie (1624) reports that Wahunsenacawh — the paramount chief the English called Powhatan — told him he had been at the murder of the Roanoke colonists: that they had been living among the Chesapeake Indians at the bay’s mouth and were destroyed with them, on the prophecy of his priests that a power would arise from the Chesapeake to end his dominion. By May 1609 the same intelligence had reached the Royal Council for Virginia as report — its source unrecorded, the Jamestown colonist Machumps, Wahunsenacawh’s brother-in-law, among the suspected carriers. For the theory: Smith wrote from inside Powhatan’s world, and the colony’s own destination had been the Chesapeake. Against it: Smith published seventeen years after the conversation, in a self-advancing book; Wahunsenacawh left no record; and the second Jamestown witness, Strachey, contradicts the totality in his own pages, reporting colonists alive in the interior years after the supposed slaughter (see THE REPORTS). No grave, name, or artefact has ever corroborated either writer. Carried exactly as its sources carry it: as a report, attributed, contested.",
+      "status": "settled",
+      "sources": [
+        "The document named in the point",
+        "The standard histories"
+      ]
+    },
+    {
+      "id": "th-lawson",
+      "ring": "the-reports",
+      "title": "Lawson's Hatteras report — 1701",
+      "text": "EVIDENCE OFFERED FOR A THEORY — a document, carried as a document. John Lawson, Surveyor-General of Carolina, travelling in 1701 and publishing in 1709, met the Hatteras Indians — the Croatoan's successors on Manteo's island — and recorded that they told him several of their ancestors were white people who could 'talk in a book'; that grey eyes were found among them, as in no other nation he met; and that they held the English in particular regard for it. If true descent stands behind the report, the assimilation theory has its thread of testimony across 114 years. If the Hatteras were repeating what a century of contact had made a useful kinship, the report shows only the legend already at work in 1701. Lawson is honest, near, and twice-told; the brain carries him at that value and no higher.",
+      "status": "settled",
+      "sources": [
+        "Lawson, A New Voyage to Carolina (1709)"
+      ]
+    },
+    {
+      "id": "th-stones",
+      "ring": "the-reports",
+      "title": "The Dare Stones — set aside, as judged hoaxes",
+      "text": "SET ASIDE — by the record's own judgment. In November 1937 a stone surfaced near the Chowan River, inscribed in Eleanor Dare's voice with the colony's calamities and the deaths of Ananias and Virginia in 1591; some forty-eight stones followed, promoted by Brenau College's Haywood Pearce Jr., mapping a whole odyssey of the survivors. In 1941 the Saturday Evening Post's investigation exposed the fraud in the stones' production and sale, and the scholarly judgment since has been settled: twentieth-century forgeries, preying on the record's silence about its women. A small literature still defends the first stone; the defence is noted, and does not move the judgment. The stones are kept in this brain — labeled, in the reports ring — because a case brain that hides its famous frauds leaves its readers defenceless against them.",
+      "status": "settled",
+      "sources": [
+        "Pearce, Journal of Southern History (May 1938)",
+        "Sparkes, ‘Writ on Rocke,’ Saturday Evening Post, 26 April 1941",
+        "NCpedia, ‘The Dare Stones’"
+      ]
+    },
+    {
+      "id": "th-traditions",
+      "ring": "the-reports",
+      "title": "Later traditions of descent — carried as traditions",
+      "text": "CONTESTED — carried as traditions, not adjudicated. In the nineteenth century, descent from White's colonists was claimed for the people of Robeson County then called 'Croatan' — ancestors of today's Lumbee Tribe — a claim promoted by legislators and antiquarians, embraced by many in the community, and disputed by others; North Carolina formally recognised the ‘Croatan Indians’ in 1885 partly on its strength. The recognition road that claim opened ran for 140 years: a federal act of 1956 acknowledged the Lumbee while withholding the benefits of recognition, and full federal recognition arrived only on 18 December 2025, when the Lumbee Fairness Act was signed into law within the defence authorization act — the Lumbee Tribe becoming the 575th federally recognised tribe. Recognition is a legal fact about the present; it is not, and this brain does not use it as, evidence about 1590. Similar threads of claimed descent run through several coastal communities. This brain records that the claims exist, where they sit, and what has ridden on them — land, recognition, identity. It adjudicates no people's ancestry: the evidence that would settle descent does not exist in the record this brain is built from, and pretending otherwise would be its own kind of fraud.",
+      "status": "contested",
+      "sources": [
+        "Lawson (1709); the Hatteras tradition as published",
+        "The Lumbee recognition record: Act of 1956; Lumbee Fairness Act, signed 18 December 2025"
+      ]
+    },
+    {
+      "id": "th-strachey",
+      "ring": "the-reports",
+      "title": "Strachey’s Historie — the slaughter, and the seven who lived",
+      "text": "TESTIMONY — the second Jamestown witness, and the one who contradicts the first. William Strachey, secretary of the Virginia colony, wrote his Historie of Travaile into Virginia Britannia by 1612 (it waited until 1849 for print). In it, Wahunsenacawh’s attack on the colonists is real — but it comes after twenty years in which, Strachey says, the Roanoke people had lived peacefully with a nation beyond Powhatan’s reach, and it is not total: seven English — four men, two boys, and one woman — escaped up the Chowan River and came under the protection of a chief named Eyanoco, for whom they beat copper at a place Strachey calls Ritanoe. In another passage he describes the attack on the Chesepians, warned of by the same priestly prophecy Smith reports. For the testimony: Strachey wrote within living memory, from inside the colony that had hunted these people, with access to Machumps and the Council’s intelligence. Against it: everything is secondhand, nothing is named that can be checked, and the two halves of his account — slaughtered, and survived — have been fused or separated by later writers (Quinn fused them into one 1607 attack) to suit their reconstructions. Carried as testimony: attributed, dated, and unreconciled with Smith, because the record does not reconcile them.",
+      "status": "contested",
+      "sources": [
+        "Strachey, The Historie of Travaile into Virginia Britannia (c. 1612; Hakluyt Society, 1849)"
+      ]
+    },
+    {
+      "id": "th-zuniga",
+      "ring": "the-reports",
+      "title": "The Zúñiga map — ‘four men clothed that came from Roonock’",
+      "text": "A DOCUMENT — the strangest paper in the case. In 1608 Smith sent home to England a map and letter reporting what his Powhatan conversations had produced: a place called Ocanahonan where men wore European clothing; Anone, with walled houses; Panawicke, likewise reported. Against Pakrakanick the map itself carries a note, in the plain words that have outlived every theory: ‘Here remaineth four men clothed that came from Roonock to Ocanahawan.’ Smith’s original map is lost. It survives because Pedro de Zúñiga, Spain’s ambassador in London, obtained a copy and sent it to Philip III — England’s lost colonists, preserved in the archive of their enemy, where the copy was rediscovered in 1890. The document is fact; what it reports is testimony at two removes, and this brain files it at exactly that weight. Its consequences were real regardless: the Royal Council’s 1609 orders for Jamestown were drafted around this intelligence, copper mines and all.",
+      "status": "settled",
+      "sources": [
+        "The Zúñiga map (Archivo General de Simancas); Smith’s letter of 1608 as published",
+        "Quinn, The Roanoke Voyages"
+      ]
+    },
+    {
+      "id": "th-first-stone",
+      "ring": "the-reports",
+      "title": "The first stone — the exception that will not close",
+      "text": "CONTESTED — the one Dare Stone that is not disposed of. The Chowan River stone differs from the forty-seven that followed it in every way that matters. It arrived before any reward existed: in November 1937 a California tourist, Louis E. Hammond, carried a twenty-one-pound inscribed stone into Emory University, saying he had found it near Edenton, in the Chowan country the colonists themselves named. Emory’s scholars examined it in print in 1938 and found its spelling consistent with Elizabethan usage and its matter — the deaths of Ananias and Virginia in 1591, a message from Eleanor to her father — contradicted by nothing in the record. Hammond then vanished from every subsequent inquiry, including the Saturday Evening Post’s. No Eberhardt ever touched it; no forger has ever been tied to it; a laboratory cut taken in 2016 and later re-examinations have produced argument, not verdict, and a 2019 theory linking it to the Drake’s Plate of Brass hoax remains a theory. Against authenticity stand the weight of the company it keeps — a fraud epidemic began with it — and the mainstream judgment, which files the whole phenomenon under hoax. For it stands the file’s stubborn incompleteness: the stone that started the epidemic is the one stone nobody has proved false. This brain’s discipline is to leave the exception exactly there — argued properly, which means argued both ways, and closed neither.",
+      "status": "contested",
+      "sources": [
+        "NCpedia, ‘The Dare Stones’",
+        "Pearce, Journal of Southern History (May 1938); the Saturday Evening Post, 26 April 1941",
+        "Brenau University’s keeping of the stones"
+      ]
+    },
+    {
+      "id": "th-croatoan",
+      "ring": "theories",
+      "title": "Assimilation with the Croatoan — the carving's own reading",
+      "text": "THEORY — the oldest, and John White's own. The colony removed to Croatoan (Hatteras Island), Manteo's home, under the agreement, without distress, and was absorbed over years into the Croatoan nation — by shelter, intermarriage, and the ordinary alchemy of a small people joining a larger one. For it: the carving itself; the alliance sealed in 1587; Lawson's 1701 report of Hatteras ancestors who were white and could 'talk in a book'; the European goods woven into the Croatoan town at Cape Creek. Against it: no document between 1590 and 1701 names a colonist alive; the Cape Creek goods have trade and salvage for innocent explanations; Lawson wrote 114 years on, reporting what he was told. The theory requires no catastrophe — which is its strength, and exactly why it cannot be proved from a record of catastrophes.",
+      "status": "contested",
+      "sources": [
+        "The theory’s published statements",
+        "Its critics, as published"
+      ]
+    },
+    {
+      "id": "th-inland",
+      "ring": "theories",
+      "title": "Relocation inland — fifty miles into the maine",
+      "text": "THEORY. The colony executed its stated intention — removal some fifty miles inland, up Albemarle Sound toward the Chowan River country — and lived there, in or beside a mainland nation's town, long enough to leave Elizabethan things in the ground. For it: White's 'fifty miles further up into the maine'; the fort-shaped symbol found in 2012 beneath a patch on White's own map, at that distance; the Site X and Site Y ceramics — Surrey-Hampshire Border ware otherwise found in North America only at Roanoke and Jamestown — in Native context at Salmon Creek. Against it: the excavators themselves contend only for a small party present for a time, not the town entire; Border ware travels by trade and gift; the map symbol may mark an intention of 1585, not an event of 1590. The newest theory with documents, and the most actively dug.",
+      "status": "contested",
+      "sources": [
+        "The theory’s published statements",
+        "Its critics, as published"
+      ]
+    },
+    {
+      "id": "th-split",
+      "ring": "theories",
+      "title": "The split party — two carvings, two roads",
+      "text": "THEORY — a synthesis, offered as one. A colony of 115 with boats, kin in two directions, and enemies in a third need not have gone anywhere entire: a party to Croatoan under Manteo's protection, a party inland toward the fifty-mile country, perhaps a remnant lingering on Roanoke until the food failed. For it: the two carvings — CROATOAN whole on the post, CRO begun on the tree — read naturally as two destinations; and the archaeology then stops competing, Site X and Cape Creek both holding true traces of different parties. Against it: synthesis is not evidence; the split multiplies journeys to fit every find, and a theory that explains everything risks explaining nothing. It is carried here as the current working shape of the argument, labeled as a shape, not a document.",
+      "status": "contested",
+      "sources": [
+        "The theory’s published statements",
+        "Its critics, as published"
+      ]
+    },
+    {
+      "id": "th-starvation",
+      "ring": "theories",
+      "title": "Starvation and disease — the pressure inside every theory",
+      "text": "THEORY — a condition more than an event. The colony landed in the first year of the worst drought in eight centuries, in poor country, dependent on Indigenous corn that the drought was destroying; hunger and the diseases of hunger could have thinned it year by year wherever it went, until a community became a remnant and a remnant became a memory in another people's keeping. For it: the tree-ring record is fact, and the supply ledger (see THE COLONY) is grim arithmetic. Against it, as a standalone ending: a starving colony carves the cross of the agreement, and leaves graves; neither was found on Roanoke. This brain therefore carries starvation not as the answer but as the medium — the pressure inside every other theory, Croatoan and inland alike, that decided how many of the 115 were left to be absorbed, and how fast.",
+      "status": "contested",
+      "sources": [
+        "The theory’s published statements",
+        "Its critics, as published"
+      ]
+    },
+    {
+      "id": "th-spanish",
+      "ring": "theories",
+      "title": "Spanish action — the enemy that never claimed it",
+      "text": "THEORY. Spain knew of Roanoke from its intelligence, had destroyed France's Florida colony in 1565 for less, maintained St. Augustine a few days' sail south, and planned in these years against the English plantings; a Spanish stroke could have removed the colony and left the dismantled site a puzzle. For it: capability, motive, and precedent are all real. Against it: Spain's archives, which boast of such services elsewhere, contain no claim, order, or report of an attack on Roanoke; Spanish reconnaissance of this coast in 1588 reported finding the English already gone; and a Spanish removal would have taken prisoners whose existence no Spanish document breathes. The theory survives on the war's general weather, not on evidence — and the brain labels it at that strength.",
+      "status": "contested",
+      "sources": [
+        "The theory’s published statements",
+        "Its critics, as published"
+      ]
+    },
+    {
+      "id": "th-sea",
+      "ring": "theories",
+      "title": "Lost at sea — the voyage that left no wreck",
+      "text": "THEORY. The colonists kept the pinnace and boats; a party — or in the end the whole company — attempting Croatoan in bad weather, the Chesapeake against the season, or even the Atlantic in desperation, could have vanished entire in waters that drowned seven of White's own rescuers in a calm boat-crossing in 1590. For it: the sea off the Banks was and is a killer, and total loss at sea explains a total absence of remains. Against it: the dismantled houses and the carved post describe a deliberate removal staged from the town, not a flight to boats; and a theory whose only evidence is the absence it explains cannot be distinguished from the mystery itself. Carried for completeness, at possibility's weight.",
+      "status": "contested",
+      "sources": [
+        "The theory’s published statements",
+        "Its critics, as published"
+      ]
+    },
+    {
+      "id": "th-questions",
+      "ring": "theories",
+      "title": "What any explanation must answer",
+      "text": "The theories ring closes with the checklist every claimant must pass. Any account of the colony's fate must explain: a removal executed in order, houses dismantled, heavy goods sorted and left; a destination carved under a pre-agreed protocol, without the distress cross the protocol provided; the absence of graves, bones, burning, or battle-sign on the island; the absence, equally, of any colonist's name, voice, or certain trace in any document after August 1587; the Jamestown reports that point in two directions at once; and the Elizabethan objects in Native ground at Cape Creek and Salmon Creek. And it must say what would settle it: a burial or artefact that can only be theirs, in context — or a document not yet surfaced. Until one appears, the honest sentence is the one White carved his hope against: they went toward Croatoan, in no recorded distress, and the record stops there.",
+      "status": "open",
+      "sources": [
+        "The theory’s published statements",
+        "Its critics, as published"
+      ]
+    },
+    {
+      "id": "th-quinn",
+      "ring": "theories",
+      "title": "Quinn’s Chesapeake reading — the scholarly synthesis",
+      "text": "THEORY — a scholar’s reconstruction, labeled as such. David Beers Quinn, who edited the Roanoke voyages for the Hakluyt Society in 1955 and remains the case’s commanding modern authority, fused the Jamestown testimony into a single narrative: the colonists’ main body made for their intended destination, the Chesapeake; lived there among the Chesepians; and were destroyed with them by Wahunsenacawh, on his priests’ prophecy, in a single attack in April 1607 — weeks before Jamestown’s ships entered the bay, which would explain why the searchers of 1608 heard of clothed men but found no one. For it: it honours the colony’s documented intention, Smith’s report, and Strachey’s prophecy passage at once. Against it: Quinn himself had to merge Strachey’s two attacks into one to make it run; it rests heavily on Strachey and on Purchas, neither a witness; and his peers, while granting his authority, have kept their reservations in print. It is carried as the strongest scholarly form of the Chesapeake theory — which is to say, as an argument built by a great editor on testimony four centuries old, not as the case’s answer.",
+      "status": "contested",
+      "sources": [
+        "Quinn, The Roanoke Voyages (Hakluyt Society, 1955) and his later Roanoke writings",
+        "The peer discussion, as published"
+      ]
+    },
+    {
+      "id": "q-sitex",
+      "ring": "the-ground",
+      "title": "Site X — Elizabethan things at Salmon Creek",
+      "text": "On a four-acre parcel where Salmon Creek meets Albemarle Sound, in Bertie County — fifty miles inland from Roanoke — surveys from 2005 and First Colony Foundation excavations from 2012 recovered a scatter of sixteenth-century English material inside a Native settlement: Surrey-Hampshire Border ware in quantity (a ceramic otherwise found in North America at Roanoke and Jamestown), North Devon baluster jars of the kind used to provision sea voyages, a snaphaunce gun's priming pan, a clothing aglet, tenterhooks. No English settlement is recorded within miles before the 1650s. The Foundation's own stated position is the model of how to hold it: the finds indicate a small party of the colonists present for a time — and 'do not contend' that Site X alone was the whole colony's destination. The artefacts are fact; the attribution is the excavators' hypothesis, and is labeled so wherever this brain uses it.",
+      "status": "settled",
+      "sources": [
+        "First Colony Foundation reports on the Bertie County (Site X) excavations, 2011–2019"
+      ]
+    },
+    {
+      "id": "q-sitesy",
+      "ring": "the-ground",
+      "title": "Site Y — the second scatter",
+      "text": "Nearer the Chowan River, north of Site X, a second site — designated Site Y — yielded Surrey-Hampshire Border ware in still greater quantity than Site X itself, again in Native context, again with no recorded English presence to explain it. The excavators read the two sites together as the footprint of a small colonist presence dispersed in the inland country over some period — a party living within or beside the mainland towns, not a town of their own. Site Y matters because a single scatter can be an accident of trade; two scatters, of the same diagnostic ware, along the river system the colonists said they meant to ascend, begin to describe a geography. A geography is not a fate — but it is the first new fact the case has gained in four hundred years, and it points inland.",
+      "status": "settled",
+      "sources": [
+        "The excavators’ reports and announcements",
+        "Their critics, as published"
+      ]
+    },
+    {
+      "id": "q-patch",
+      "ring": "the-ground",
+      "title": "The patched map — Virginea Pars and the hidden fort",
+      "text": "In 2012, researchers examining John White's watercolour map 'Virginea Pars' at the British Museum found that a small paper patch — of the kind White himself used to correct his work — concealed a drawn symbol at the western end of Albemarle Sound, near Salmon Creek: a fort-shaped mark, inked and then covered, at almost exactly the 'fifty miles further up into the maine' of White's narrative. The patch and the mark are physical fact. What the mark means is argument: a fort intended in 1585 and never built; the colony's agreed destination, recorded and then discreetly hidden from Spanish eyes; a hope. The map cannot say which. But it is the reason Site X was dug where it was dug — a four-century-old correction, read by lamplight, sending archaeologists to the right creek.",
+      "status": "settled",
+      "sources": [
+        "White’s map La Virginea Pars (c. 1590), British Museum",
+        "The 2012 British Museum examination of the patch"
+      ]
+    },
+    {
+      "id": "q-capecreek",
+      "ring": "the-ground",
+      "title": "Cape Creek — English things in a Croatoan town",
+      "text": "At Cape Creek on Hatteras Island — Croatoan, the carved word’s destination — the town site of Manteo’s people has been dug since the 1980s: first by East Carolina University’s David Phelps, whose crews worked the site through the 1990s, and since 2009 by the Croatoan Archaeological Society under the University of Bristol’s Mark Horton. They have found European goods of the contact period absorbed into the town’s life: a rapier hilt fragment, a writing slate with a lead pencil — literacy’s tools in a town Lawson’s hosts said could once ‘talk in a book’ — gun parts, a Nuremberg token, copper, and trade goods across the decades. The finds prove English things lived in Croatoan’s town. Whether they arrived by trade, gift, salvage from the Banks’ many wrecks — or in the hands of colonists who came to stay — is the argument they serve, and this brain keeps the routes separate, as the excavators’ critics and champions alike must. The site’s most famous single object, the signet ring of 1998, has its own point.",
+      "status": "settled",
+      "sources": [
+        "Phelps’s Cape Creek reports, as published",
+        "Croatoan Archaeological Society / University of Bristol reports, 2009–present"
+      ]
+    },
+    {
+      "id": "q-islanddig",
+      "ring": "the-ground",
+      "title": "The island digs — what Roanoke itself has yielded",
+      "text": "Roanoke Island has been dug for a century: the Fort Raleigh earthwork recovered and reconstructed; Hume's 1990s workshop of the Lane colony identified; surveys for the 1587 townsite run across the island's north end. The yield, for the lost colony specifically, is a disciplined nothing — no 1587 graves, no catastrophe layer, no object that must be theirs and no other explanation. Negative archaeology is weak evidence, and the island is sand, water-table, and four centuries of disturbance; but the nothing is consistent, and it agrees with the dismantled houses of White's account: whatever the 1587 town's people did, they did not die on Roanoke Island in any way the ground remembers. The island's silence is why the search moved — to Hatteras, and fifty miles inland.",
+      "status": "settled",
+      "sources": [
+        "The excavators’ reports and announcements",
+        "Their critics, as published"
+      ]
+    },
+    {
+      "id": "q-sitex-seasons",
+      "ring": "the-ground",
+      "title": "Site X — the seasons of digging, 2012–2018",
+      "text": "THE DIGGING, AS A RECORD. Site X was not found in a moment; it was made, season by season. The parcel at Salmon Creek had been surveyed before the Foundation came to it, and a few English sherds of possible sixteenth-century date sat in its collected finds among later material — the Foundation's artifact experts went looking for exactly that thread, on ground the Algonquian town of Mettaquem had stood near. From 2012 the Foundation excavated under strict control: every layer and feature measured, drawn, and photographed, access to the site restricted, everything unearthed preserved for study. The public announcement came in 2015, with the assemblage the investigators' report published: twenty-seven sherds of Surrey-Hampshire Border ware from perhaps four vessels, three sherds of a North Devon baluster jar, a tenterhook, priming pans from early guns, a clothing aglet, an iron buckle fragment — and a thumb-sized lump of lead that close examination identified as a late-sixteenth-century cloth seal from Augsburg, Germany, of the kind that closed bales of traded cloth. The Foundation reads the seal as pointing to civilian colonists rather than to Lane's soldiers; the reading is theirs, and is labeled so. The seasons ran to 2018. What they produced is a scatter with a method behind it — finds, recovered in order, at the standard by which the case's inland evidence will be judged.",
+      "status": "settled",
+      "sources": [
+        "The excavators’ reports and announcements",
+        "Their critics, as published"
+      ]
+    },
+    {
+      "id": "q-sitey-dig",
+      "ring": "the-ground",
+      "title": "Site Y excavated — December 2019",
+      "text": "THE SECOND SITE, UNDER THE SPADE. Ground-penetrating radar had marked the ground two miles upstream from Site X; in December 2019 the Foundation dug it. Site Y yielded Surrey-Hampshire Border ware in greater quantity than Site X itself, with ceramics from several parts of Europe — and, in the excavators' emphasis, vessels for preparing and storing food: the equipment of people keeping house, not of a shore party or a trading visit. The Foundation reads the two sites together as the largest collection of Elizabethan artifacts yet found in America, and Site Y as the ground of three or four times Site X's small party. Those are the excavators' readings, and this brain files them as such: the ceramics are fact; their census of the dead is inference. The Foundation revisited Site Y in 2024, after the pandemic hiatus, and reported still more sixteenth-century English ceramics. A single scatter can be an accident of trade; a second, larger scatter of household ware along the river the colonists said they meant to ascend is the inland theory's strongest modern fact — and it remains, as all of this remains, an argument about objects whose owners left no names in the ground.",
+      "status": "settled",
+      "sources": [
+        "The excavators’ reports and announcements",
+        "Their critics, as published"
+      ]
+    },
+    {
+      "id": "q-dawson",
+      "ring": "the-ground",
+      "title": "The Hatteras synthesis — Dawson's book, 2020",
+      "text": "AN ARGUMENT, BETWEEN COVERS. In June 2020 Scott Dawson — Hatteras-born teacher, firefighter, and founder of the Croatoan Archaeological Society — published The Lost Colony and Hatteras Island (The History Press), gathering a decade of the Society's excavations under the University of Bristol's Mark Horton into one sustained case: the colony was never lost. On Dawson's reading, the carved word was simply an address; the colonists went to Croatoan as they said they would, were taken in, and were absorbed — and the 'lost colony' itself, the vanishing without a trace, is a twentieth-century manufacture laid over an ordinary, documented kind of survival. The book's evidence is the Cape Creek assemblage this brain carries in its own point — the signet ring, the rapier hilt, the writing slate — read as a people's belongings rather than a trade route's leavings. That reading is contested in the same breath the record gives it: every object at Cape Creek has a trade, gift, or salvage road open to it, and the First Colony Foundation's James Horn answered for the inland camp that Hatteras was a destination most historians had allowed for fifty years — but unlikely to have held them all. The synthesis is filed here as what it is: the strongest single statement of the carving's own theory, made by the man who has dug its ground longest.",
+      "status": "contested",
+      "sources": [
+        "The excavators’ reports and announcements",
+        "Their critics, as published"
+      ]
+    },
+    {
+      "id": "q-split-2020",
+      "ring": "the-ground",
+      "title": "The split reading — the two digs converge, 2020",
+      "text": "THE YEAR THE ARGUMENT NARROWED. Through the autumn of 2020, the case's two digging camps said in public what the evidence had been suggesting to both: the colony need not have gone anywhere together. James Horn of the First Colony Foundation allowed that possibly a small group went to Croatoan Island in the fall or winter of 1587, to wait for John White's return, while the remainder moved inland; Nicholas Luccketti, the Foundation's archaeologist, put some on Hatteras, others at Site X, and perhaps another group somewhere else. Horton, for Hatteras, held that the historical evidence already said where they went, and was preparing his island findings for peer review. The convergence matters because of who converged: not commentators, but the excavators of the two rival grounds, each conceding the other's site a party of the missing. The 1587 hypothesis this brain carries as the split party — two carvings, two roads — acquired in 2020 the standing of the modern record's working centre: not proven, not provable yet, but the shape both spades now dig inside.",
+      "status": "settled",
+      "sources": [
+        "The excavators’ reports and announcements",
+        "Their critics, as published"
+      ]
+    },
+    {
+      "id": "q-roanoac-village",
+      "ring": "the-ground",
+      "title": "The village of Roanoac — identified on the island, 2023–24",
+      "text": "THE OTHER TOWN. The island digs in this brain record a disciplined nothing for the English town of 1587 — but Roanoke Island held another town, and in 2023–24 the First Colony Foundation identified it. Excavating at the Elizabethan Gardens and within Fort Raleigh National Historic Site, Eric Klingelhofer's team found sixteenth-century Algonquian pottery across the ground and, in the summer of 2023, a ring of drawn copper wire; by the spring of 2024 the Foundation reported the village of Roanoac taking shape as its first English visitors had described it — a palisaded elite centre with farmsteads around it — and Archaeology Magazine carried the identification of a palisade and nine houses, matching the 'nine houses, built of cedar, and fortified round with sharp trees' that Amadas and Barlowe wrote home in 1584. In April 2024 the Foundation turned to the wooded dunes west of the theater, hunting Lane's 1585 fort. The village is not the colony, and this point claims nothing for the colonists' fate: it fixes the hosts. The people who received the first English in 1584 now have their town on the map this case is drawn on — found by digging not for the lost, but for the found.",
+      "status": "settled",
+      "sources": [
+        "The excavators’ reports and announcements",
+        "Their critics, as published"
+      ]
+    },
+    {
+      "id": "q-hammerscale",
+      "ring": "the-ground",
+      "title": "Hammerscale on Hatteras — the smith's waste, announced 2025",
+      "text": "ANNOUNCED — NOT YET PEER-REVIEWED, AND FILED AT THAT VALUE. In 2025 Scott Dawson and Mark Horton announced the find their decade on Hatteras had been building toward: two large deposits of hammerscale — the tiny flakes of iron oxide that fall from hot metal under a smith’s hammer — recovered from a pit beneath a thick shell midden at the Society’s dig sites near Buxton and Frisco, in ground that otherwise held almost no European material, with radiocarbon dates from the surrounding soil fitting the colony’s years. Hammerscale is waste: it is not traded, gifted, or carried home as a curio, and that is the whole of the presenters’ argument — someone worked iron on Croatoan, in quantity, and the Croatoan did not smith iron. ‘The hammerscale shows that English settlers lived among the Croatoans on Hatteras and were ultimately absorbed into their community,’ Horton said; the historian Kathleen DuVal answered that a move to Hatteras ‘absolutely makes sense.’ The discipline this brain keeps: the announcement was made in speeches and in the press — Live Science carried it in June 2025 — and at the time of this brain’s building no peer-reviewed publication had appeared. Charles Ewen, the case’s standing archaeological critic, answered that he wants the hearth, not just the scraps that flew off it, and that Native hands could have reworked European metal. The flakes are a find. What they prove awaits the publication the settle-point asks for.",
+      "status": "contested",
+      "sources": [
+        "Horton and Dawson, announcement as carried by Live Science (June 2025) and WHRO (2025)"
+      ]
+    },
+    {
+      "id": "q-fcf-claim",
+      "ring": "the-ground",
+      "title": "The Foundation's verdict — 'found', 2026",
+      "text": "THE EXCAVATORS' VERDICT — A CLAIM, FILED AS A CLAIM. In June 2026 the First Colony Foundation published its conclusion in its own words: 'The Lost Colony is Found.' The Foundation calls Site X 'the first Elizabethan settlement found on the American mainland', states that it has 'proven' the two Chowan River sites were part of 'a larger, dispersed settlement of farms' along that river, and presents the inland removal as the case's answer. This brain records the verdict because the verdict is part of the record — and holds it at the distance its own makers once kept: the same Foundation, publishing its first Site X report in 2015, wrote that it did 'not contend' that Site X on its own represented the relocation site for the majority of the 1587 colonists — a discipline the 2026 statement does not repeat. Between the claim and the field's proof stands the standard this brain's settle-point states: no grave, building, or structure anywhere has yet been tied certainly to the colonists, and the leading scholarly reading — dispersal and absorption, in more than one direction — is a reading, not a recovery. The excavators have earned the hearing their seasons bought. What they have announced is a conclusion; what would settle it remains what it was.",
+      "status": "contested",
+      "sources": [
+        "First Colony Foundation, ‘The Lost Colony is Found’ announcement (June 2026)"
+      ]
+    },
+    {
+      "id": "g-ring",
+      "ring": "the-ground",
+      "title": "The Cape Creek ring — gold, then brass",
+      "text": "CONTESTED — an object whose material was the argument. In 1998 David Phelps’s crew at Cape Creek recovered a signet ring from a context he read as the 1580s: gold-coloured, bearing a prancing lion, and matched by a London jeweller and by the College of Arms to the Kendall family — a Master Kendall had served with the 1585 expedition. Announced as gold, it became the case’s most reproduced artefact: a gentleman’s ring in Manteo’s town, in the right years, from the right voyage. In 2017, X-ray fluorescence analysis by Charles Ewen’s team at East Carolina University settled the metal: the ring is brass. Ewen has also noted the company it was found in — material from well into the seventeenth century, even 1670 to 1720 — so the context is mixed as well as the metal meaner than advertised. Horton’s rejoinder stands in the record too: brass signets existed, and a ring kept as an heirloom can be older than its grave. Both readings are carried. What the episode teaches is this brain’s ground discipline: an announcement is not an analysis, and a laboratory result, when it comes, outranks twenty years of press releases.",
+      "status": "contested",
+      "sources": [
+        "Phelps’s Cape Creek work, as reported",
+        "Ewen et al., X-ray fluorescence results (2017), as reported by ECU"
+      ]
+    },
+    {
+      "id": "g-deerjaw",
+      "ring": "the-ground",
+      "title": "The deer jaw — ‘the smoking gun?’, 2026",
+      "text": "ANNOUNCED 2026 — NOT YET PEER-REVIEWED, AND FILED AT THAT VALUE. The newest exhibit arrived while this brain was being built: a deer jaw, recovered from the Croatoan Archaeological Society’s ground at Buxton, with a musket ball embedded in the bone. Presented by Scott Dawson in March 2026 — the talk was titled, with a question mark its coverage kept, ‘The Smoking Gun?’ — and reported by WHQR and Public Radio East in June 2026: radiocarbon dating of the teeth, Dawson told the station, matches the 1580s, and isotope analysis of the teeth and bone was being undertaken to place where the deer had lived. The argument, stated fairly: a deer shot with European shot in the colony’s decade, on Croatoan’s island, is consistent with English hunters living alongside the Croatoan — and inconsistent with almost nothing else, since shot and powder also travelled the trade routes the critics’ point names. No laboratory, no date range, and no paper had been published when this brain was built; the claim is carried as its presenters made it and at the standing announcements earn. The jaw may be the case’s first new physical exhibit in a generation. It may also be a traded ball in a deer that outlived the colony. The record will decide; this brain waits with it open.",
+      "status": "contested",
+      "sources": [
+        "WHQR / Public Radio East, ‘The Smoking Gun?’ (June 2026) — Dawson’s statements; isotope analysis in progress at announcement"
+      ]
+    },
+    {
+      "id": "g-critics",
+      "ring": "the-ground",
+      "title": "The critics’ brief — what the ground has not yet shown",
+      "text": "THE OTHER SIDE OF THE GROUND, stated at full strength, because this brain’s discipline requires it. The Hatteras work’s standing critic is Charles Ewen of East Carolina University: ‘I have yet to see anything definitively dated to the 1580s’ — his demand is for a sealed feature, a hearth, a context with nothing later in it, and his alternatives are concrete: the Banks were a salvage economy for centuries, European goods washed up and were traded inland from wreck after wreck, and a ball, a token, or a flake of hammerscale can have arrived by routes that never involved a colonist. The oral historian Lu Ann Jones has added the memory caution: the stories of the ‘lost colony’ on Hatteras are old, sincere, and unprovable. The structural facts are not in dispute: the Site X and Hatteras claims rest substantially on foundation reports and press announcements rather than peer-reviewed publication; the contexts so far published are mixed; and the National Park Service’s own position is that nothing has yet been definitively proven about the colonists’ fate. None of this makes the excavators wrong. It sets the bar their next publication must clear — and states, for the reader of every future headline, exactly where that bar stands.",
+      "status": "settled",
+      "sources": [
+        "Ewen’s published and reported statements",
+        "Lu Ann Jones’s statements, as reported",
+        "NPS, Fort Raleigh National Historic Site"
+      ]
+    },
+    {
+      "id": "q-dna",
+      "ring": "the-open-questions",
+      "title": "No remains, no names — the evidence that does not exist",
+      "text": "State the thin places plainly, as this brain’s discipline requires. There are no identified remains of any colonist — no grave on Roanoke, none yet recognised at Croatoan or inland — so no DNA question can even be posed: genetic genealogy projects have for years collected the surnames of the company and tested volunteers who carry them, but a surname is not a sample, and without a colonist’s remains there is nothing to match a descendant against. No writing by any colonist after August 1587 exists. The Spanish archives, thoroughly searched for this case, hold reports of Roanoke’s founding and of finding it empty — and nothing of its people. Indigenous records of the event survive only as filtered through English pens (Lawson’s hosts; Smith’s Powhatan), which is the record’s deepest asymmetry: the nations who know what happened left their knowledge in keeping this archive cannot read. A case can be four centuries old and still be, in the strict sense, under-documented — this one is.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "q-names",
+      "ring": "the-open-questions",
+      "title": "The names — what the record did keep",
+      "text": "Against the silences, set the one completeness: the names. White’s roll, printed by Hakluyt, preserves the company of the Citie of Ralegh nearly entire — 119 names in its groups: 91 men, 17 women, 9 boys and children, and the two infants ‘borne in Virginia.’ The count of those actually left on the island is argued because the roll is a manifest, not a census: it carries White himself, Fernandes, and men already dead. Quinn’s audit — deducting the returned and the dead, adding the island-born and the two Native men who had come back from England — left 114; the National Park Service counts 117 in the company; modern summaries run from 112 to 121. A few names wobble in spelling across copies. But the fact stands: we know who they were. The open questions of this case are not about identity but about biography — where each of those named people went, lived, and died. A mystery with a full cast and no ending is a particular kind of unfinished; the names are why it has never been allowed to close.",
+      "status": "settled",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "q-name",
+      "ring": "the-open-questions",
+      "title": "'The Lost Colony' — a name later than the loss",
+      "text": "No one in 1590 called them lost. White expected them found — at Croatoan, within the week — and wrote of them in 1593 as people to be comforted, not mourned. The phrase 'the Lost Colony' belongs to the nineteenth century's romantic histories, and the legend was fixed for the modern world by Paul Green's outdoor drama The Lost Colony, playing at Fort Raleigh since 1937. The name does quiet argumentative work: it presumes a vanishing, a single catastrophic event, where the record shows a removal whose outcome is simply unrecorded. This brain uses the famous name because the world knows the case by it — and flags, here, that the name is a theory in disguise: 'lost' is the one thing the record never actually says they were.",
+      "status": "settled",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "q-settle",
+      "ring": "the-open-questions",
+      "title": "What would settle it",
+      "text": "The case is not short of theories; it is short of a deciding fact, and the deciding facts are specifiable. A burial of the period, in context at Hatteras or inland, whose remains or goods can only be the colonists' — that would settle place, if not manner. An artefact assemblage of town scale — 115 people's material signature, not a small party's — at either site would settle scale. A document: a Spanish report not yet surfaced, a Virginia Company paper, a kept record of the Croatoan or Chowanoke that enters the readable archive — would settle testimony. Until one of these appears, every ending offered for the colony of 1587 is a candidacy, and this brain's last discipline is to leave them standing as candidacies, in the open, where the evidence can reach them.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    },
+    {
+      "id": "q-unknown",
+      "ring": "the-open-questions",
+      "title": "The empty centre — what is not known",
+      "text": "This brain leaves the space empty on purpose. Not known: where the colony went when it took down its houses, or in what year; whether it travelled whole or in parties; whether Virginia Dare lived to adulthood, and under what name, and among what people; whether any of the 115 saw England's sails again, or wanted to. The record ends with a governor singing English songs into an empty wood, and a word carved five feet up a palisade post by hands that expected to be read. They were read. The reading is all the rescue the case has ever had — and the reason the questions in this ring remain, deliberately, questions.",
+      "status": "open",
+      "sources": [
+        "The record as carried in this brain"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "p-white",
+      "why": "Told by: the case in one breath is White's story before it is anyone's — the centre names its witness."
+    },
+    {
+      "from": "core",
+      "to": "p-company",
+      "why": "Counts: the one breath begins with the 115, whose names the record kept entire."
+    },
+    {
+      "from": "core",
+      "to": "p-agreement",
+      "why": "Decoded by: the carving means what it means only under the parting agreement — the centre hangs on it."
+    },
+    {
+      "from": "core",
+      "to": "r-post",
+      "why": "Found as: the whole case condenses into the word on this post; the centre is that word, expanded."
+    },
+    {
+      "from": "core",
+      "to": "c-drought",
+      "why": "Governed by: the drought is the centre's weather — every fact in the one breath happened inside it."
+    },
+    {
+      "from": "core",
+      "to": "q-unknown",
+      "why": "Bounded by: the centre states the case; this point states where the case stops — the brain's floor and its edge."
+    },
+    {
+      "from": "p-white",
+      "to": "p-eleanor",
+      "why": "Father and daughter: the governor who sailed was leaving his own child in the colony — the parting's personal price."
+    },
+    {
+      "from": "p-eleanor",
+      "to": "p-virginia",
+      "why": "Mother and child: the birth that made the colony a town and the case a family's story."
+    },
+    {
+      "from": "p-ananias",
+      "to": "p-eleanor",
+      "why": "Husband and wife: assistants and mothers together — the colony was built of households, not companies."
+    },
+    {
+      "from": "p-ananias",
+      "to": "c-rebuilt",
+      "why": "Built by: the tiler-assistant's hands are in the rebuilt town — and, three years on, in its dismantling."
+    },
+    {
+      "from": "p-white",
+      "to": "p-raleigh",
+      "why": "Governor and proprietor: White's three-year fight for a ship was fought in Raleigh's antechambers."
+    },
+    {
+      "from": "p-white",
+      "to": "p-fernandes",
+      "why": "Accuser and accused: everything known against the pilot comes from this man's book — the brain keeps the join visible."
+    },
+    {
+      "from": "p-manteo",
+      "to": "p-wanchese",
+      "why": "The two readings of England: same voyage, same London, opposite conclusions — the alliance and its refusal in two lives."
+    },
+    {
+      "from": "p-manteo",
+      "to": "c-baptism",
+      "why": "Sealed in: the alliance the baptism made public is the reason the carving's word is a friend's name."
+    },
+    {
+      "from": "p-wanchese",
+      "to": "p-wingina",
+      "why": "Counsellor and werowance: Wanchese's argument against the guests became Secotan policy under Pemisapan."
+    },
+    {
+      "from": "p-wingina",
+      "to": "c-killing",
+      "why": "Killed in: the werowance's death at English hands is the colony ring's central wound — his point and the act's point are one event, two sides."
+    },
+    {
+      "from": "p-grenville",
+      "to": "p-lane",
+      "why": "Admiral and governor: Grenville landed Lane's garrison and sailed away from its consequences."
+    },
+    {
+      "from": "p-grenville",
+      "to": "c-aquascogoc",
+      "why": "Ordered in: the burning of Aquascogoc was Grenville's answer to a stolen cup — the act and the man stay joined."
+    },
+    {
+      "from": "p-lane",
+      "to": "c-garrison",
+      "why": "Commander of: Lane's point is the man; this is the garrison he led and the record he wrote of it."
+    },
+    {
+      "from": "p-lane",
+      "to": "p-wingina",
+      "why": "Killer and killed: Lane's own narrative joins these two names permanently; the brain does not unjoin them."
+    },
+    {
+      "from": "p-raleigh",
+      "to": "v-recon",
+      "why": "Sent by: the patent's first instrument was this reconnaissance — Raleigh's imagination, Amadas's and Barlowe's eyes."
+    },
+    {
+      "from": "p-company",
+      "to": "c-rebuilt",
+      "why": "Housed in: the company as a list becomes the company as a town in the rebuilt settlement."
+    },
+    {
+      "from": "p-company",
+      "to": "q-names",
+      "why": "Kept as: the 115 survive in the record as this roster — the people ring and the names point hold the same fact from two ends."
+    },
+    {
+      "from": "p-virginia",
+      "to": "r-arrival",
+      "why": "Waited for: White's trumpets sounded on the eve of her third birthday — the return was timed by her life whether he said so or not."
+    },
+    {
+      "from": "p-white",
+      "to": "v-whitesails",
+      "why": "Sent on: the colony's request and White's reluctance meet in this sailing — his errand and his wound."
+    },
+    {
+      "from": "p-manteo",
+      "to": "r-post",
+      "why": "Named in: the carved word is Manteo's people's name — the ally is the destination."
+    },
+    {
+      "from": "v-recon",
+      "to": "v-fleet1585",
+      "why": "Begets: Barlowe's sunny report made Grenville's fleet imaginable in London — promotion became ships."
+    },
+    {
+      "from": "v-recon",
+      "to": "c-record",
+      "why": "Recorded by: the reconnaissance's passengers included the men whose pens and brushes would document the whole venture."
+    },
+    {
+      "from": "v-fleet1585",
+      "to": "v-drake",
+      "why": "Ended by: the garrison Grenville landed was carried home by Drake — the first colony's beginning and end in two fleets."
+    },
+    {
+      "from": "v-drake",
+      "to": "v-fifteen",
+      "why": "Mirrored by: Drake's rescue emptied the island weeks before Grenville filled it with fifteen men — the voyages' cruelest timing."
+    },
+    {
+      "from": "v-fifteen",
+      "to": "p-precedent",
+      "why": "Known as: the fifteen's fate became the precedent under which the 1587 colonists made every decision."
+    },
+    {
+      "from": "v-fifteen",
+      "to": "c-garrison",
+      "why": "Left from: Grenville's holding party was the garrison's residue — fifteen men standing in for a colony that had sailed home."
+    },
+    {
+      "from": "v-sailing1587",
+      "to": "v-ashore",
+      "why": "Decided at sea: the fleet's destination was Chesapeake until the pilot's refusal rewrote it off Roanoke."
+    },
+    {
+      "from": "v-ashore",
+      "to": "c-rebuilt",
+      "why": "Landed as: being put ashore at the wrong island made the rebuilding of Lane's town necessary — the colony begins as an improvisation."
+    },
+    {
+      "from": "v-whitesails",
+      "to": "v-armada",
+      "why": "Answered by: the relief voyage White sailed home to fetch met the Armada — the parting and the silence are one story."
+    },
+    {
+      "from": "v-armada",
+      "to": "v-return1590",
+      "why": "Delayed into: two lost years of embargo and privateering turned a spring relief into the privateer-borne return of 1590."
+    },
+    {
+      "from": "v-return1590",
+      "to": "r-arrival",
+      "why": "Arrived as: the return voyage ends where the return ring begins — smoke on the horizon, songs in the wood."
+    },
+    {
+      "from": "v-mace",
+      "to": "q-islanddig",
+      "why": "Continued by: when the sea-searches stopped, the search passed to the spade — Mace's questions are now archaeology's."
+    },
+    {
+      "from": "c-island",
+      "to": "c-country",
+      "why": "Situated in: the island's geography is unintelligible without the nations who held the sounds around it."
+    },
+    {
+      "from": "c-garrison",
+      "to": "c-aquascogoc",
+      "why": "Preceded by: the garrison's year began with Grenville's burning of a village's corn — dependence and violence from the first month."
+    },
+    {
+      "from": "c-aquascogoc",
+      "to": "c-killing",
+      "why": "Runs to: the road from a burned cornfield to a beheaded werowance took eleven months; these points mark its ends."
+    },
+    {
+      "from": "c-killing",
+      "to": "c-country",
+      "why": "Remembered by: the killing is an event in this brain and a memory in the mainland towns — the colony of 1587 negotiated inside that memory."
+    },
+    {
+      "from": "c-fort",
+      "to": "c-rebuilt",
+      "why": "Reoccupied as: Lane's earthwork became White's townsite — the fort is the physical join between the two colonies."
+    },
+    {
+      "from": "c-record",
+      "to": "c-country",
+      "why": "Describes: Harriot's and White's record is the reason the nations of the sounds stand in this brain as peoples, with towns and faiths and politics."
+    },
+    {
+      "from": "c-rebuilt",
+      "to": "c-baptism",
+      "why": "Consecrated in: the rebuilt town's first public act was the alliance's baptism — building and diplomacy in the same fortnight."
+    },
+    {
+      "from": "c-baptism",
+      "to": "c-birth",
+      "why": "Followed by: five days separate the alliance's sealing and the colony's first birth — the town's two beginnings, side by side."
+    },
+    {
+      "from": "c-birth",
+      "to": "p-lastevents",
+      "why": "Kept among: the birth is one of the last recorded events — the colony ring's fact becomes the parting ring's farewell."
+    },
+    {
+      "from": "c-drought",
+      "to": "c-want",
+      "why": "Multiplies: the drought turned a thin supply ledger into an impossible one — want is the drought, itemised."
+    },
+    {
+      "from": "c-want",
+      "to": "v-whitesails",
+      "why": "Compelled: the colony's want is the reason its governor is on a ship in this point — supply is the parting's cause."
+    },
+    {
+      "from": "c-drought",
+      "to": "th-starvation",
+      "why": "Weighed in: the drought is documented in the colony ring and argued from in the theories — fact here, weight there."
+    },
+    {
+      "from": "p-agreement",
+      "to": "p-fifty",
+      "why": "Paired with: the agreement says how they would report a move; the fifty miles says where they meant to make it."
+    },
+    {
+      "from": "p-fifty",
+      "to": "q-patch",
+      "why": "Corroborated — or not: the hidden fort on the map sits at the fifty miles' distance; the parting's sentence and the map's patch face each other across four centuries."
+    },
+    {
+      "from": "p-lastevents",
+      "to": "p-reluctant",
+      "why": "Frames: the last recorded days end in the decision that sent White home — ceremony first, then the sailing."
+    },
+    {
+      "from": "p-reluctant",
+      "to": "v-armada",
+      "why": "Prolonged by: White's reluctant errand met the Armada year — the reluctance was justified by everything that followed."
+    },
+    {
+      "from": "p-silence",
+      "to": "v-mace",
+      "why": "Closed by: the three years' silence was never broken by news — only, eventually, by searchers finding nothing."
+    },
+    {
+      "from": "p-precedent",
+      "to": "c-fort",
+      "why": "Found at: the precedent was discovered in the fort's own grass — bones among the houses the new colonists came to rebuild."
+    },
+    {
+      "from": "p-chests",
+      "to": "r-chests-found",
+      "why": "Answered by: the buried chests of the parting are the dug-up chests of the return — one act of hope, one of weather and spoil."
+    },
+    {
+      "from": "p-agreement",
+      "to": "r-nocross",
+      "why": "Read through: the absent cross has meaning only under the agreement — protocol and observation are a single instrument."
+    },
+    {
+      "from": "r-arrival",
+      "to": "r-smoke",
+      "why": "Composed of: the morning of smoke resolves into the return's small signs — hope reading each one, each one empty."
+    },
+    {
+      "from": "r-post",
+      "to": "r-cro",
+      "why": "Accompanied by: the whole word on the post and the begun word on the tree stand together in every reading since."
+    },
+    {
+      "from": "r-post",
+      "to": "r-dismantled",
+      "why": "Corroborated by: the carving says an orderly removal; the dismantled town is the same statement in timber and iron."
+    },
+    {
+      "from": "r-dismantled",
+      "to": "r-chests-found",
+      "why": "Neighbours in: the sorted, abandoned heavy goods and the dug-up chests are the site's two inventories — one of departure, one of spoil."
+    },
+    {
+      "from": "r-nocross",
+      "to": "th-croatoan",
+      "why": "Grounds: White's own theory of his colony's fate rests on the absent cross — the return's reading becomes the theories' first entry."
+    },
+    {
+      "from": "r-storm",
+      "to": "r-cocke",
+      "why": "Followed by: the storm broke the search; Cocke's winter plan was the promise made in its wreckage — and broken in harbour."
+    },
+    {
+      "from": "r-cocke",
+      "to": "r-neverback",
+      "why": "Ends in: the dissolved plan is why the governor never returned — a privateering decision becomes a family's ending."
+    },
+    {
+      "from": "r-neverback",
+      "to": "q-name",
+      "why": "Misnamed after: White's 1593 letter hopes for the living; the 'Lost Colony' name came centuries later, over his hope."
+    },
+    {
+      "from": "r-smoke",
+      "to": "v-mace",
+      "why": "Repeated by: smoke, signs, and silence were the Jamestown searchers' portion too — the return's pattern, twenty years on."
+    },
+    {
+      "from": "r-arrival",
+      "to": "p-virginia",
+      "why": "Timed by: the return's morning fell on the eve of Virginia Dare's third birthday — the people ring's child measures the return ring's grief."
+    },
+    {
+      "from": "th-croatoan",
+      "to": "th-lawson",
+      "why": "Supported by: Lawson's Hatteras report is the assimilation theory's thread of testimony — document here, argument there."
+    },
+    {
+      "from": "th-croatoan",
+      "to": "q-capecreek",
+      "why": "Dug at: Cape Creek is where the Croatoan theory meets the ground — English things in Manteo's town."
+    },
+    {
+      "from": "th-inland",
+      "to": "q-sitex",
+      "why": "Dug at: Site X is the inland theory's evidence — ceramics in Native ground at the fifty miles' mark."
+    },
+    {
+      "from": "th-inland",
+      "to": "q-sitesy",
+      "why": "Extended by: Site Y turns one scatter into a geography — the inland theory's second fact."
+    },
+    {
+      "from": "th-split",
+      "to": "th-croatoan",
+      "why": "Contains: the split party keeps the Croatoan road whole — as one of its two roads."
+    },
+    {
+      "from": "th-split",
+      "to": "th-inland",
+      "why": "Contains: the inland road likewise survives inside the synthesis — which is the synthesis's method and its weakness."
+    },
+    {
+      "from": "th-split",
+      "to": "r-cro",
+      "why": "Reads: the begun word CRO is the split theory's favourite document — three letters asked to carry a second destination."
+    },
+    {
+      "from": "th-starvation",
+      "to": "c-drought",
+      "why": "Rests on: the starvation reading is the drought's biography — the theories ring arguing from the colony ring's fact."
+    },
+    {
+      "from": "th-powhatan",
+      "to": "th-spanish",
+      "why": "Rivals: the two violent theories divide the agency — Powhatan's paramountcy or Spain's fleet; the record convicts neither."
+    },
+    {
+      "from": "th-powhatan",
+      "to": "c-country",
+      "why": "Concerns: the reported slaughter is a claim about the Powhatan paramountcy's actions — the nations point keeps the actor named and the claim attributed."
+    },
+    {
+      "from": "th-spanish",
+      "to": "v-armada",
+      "why": "Belongs to: the Spanish theory lives in the Armada's weather — the same war that stopped the relief is asked to explain the loss."
+    },
+    {
+      "from": "th-sea",
+      "to": "r-storm",
+      "why": "Priced by: the 1590 boat drowning and the storm that scattered White's fleet are the sea theory's measure of these waters."
+    },
+    {
+      "from": "th-stones",
+      "to": "p-eleanor",
+      "why": "Exploits: the forged stones put speeches in Eleanor Dare's mouth — the fraud is filed against the woman it impersonated."
+    },
+    {
+      "from": "th-traditions",
+      "to": "th-lawson",
+      "why": "Descends from: the later descent traditions grow from the same root as Lawson's report — Hatteras testimony, extended and contested."
+    },
+    {
+      "from": "th-questions",
+      "to": "q-settle",
+      "why": "Answered by: the checklist of what theories must explain meets its pair — what evidence would end the argument."
+    },
+    {
+      "from": "th-questions",
+      "to": "r-dismantled",
+      "why": "Begins from: the first item any theory must explain is the dismantled town — the checklist opens where the return's evidence is strongest."
+    },
+    {
+      "from": "q-sitex",
+      "to": "q-patch",
+      "why": "Sent by: the patched map chose the creek — Site X was dug because a hidden fort symbol said dig here."
+    },
+    {
+      "from": "q-sitesy",
+      "to": "q-sitex",
+      "why": "Companions: two scatters of the same ware along one river system — each site is the other's context."
+    },
+    {
+      "from": "q-capecreek",
+      "to": "th-lawson",
+      "why": "Rhymes with: slate, pencil, and ring in a Croatoan town, three centuries before Lawson's hosts spoke of ancestors who could read."
+    },
+    {
+      "from": "q-islanddig",
+      "to": "c-fort",
+      "why": "Digs at: the island digs work the fort's ground — the colony ring's place, interrogated by the questions ring's method."
+    },
+    {
+      "from": "q-islanddig",
+      "to": "q-sitex",
+      "why": "Displaced by: the island's disciplined nothing is why the digging moved inland — absence at Roanoke, presence at Salmon Creek."
+    },
+    {
+      "from": "q-dna",
+      "to": "q-settle",
+      "why": "Defines: the missing remains and missing documents are exactly the settling evidence, stated from the side of their absence."
+    },
+    {
+      "from": "q-names",
+      "to": "p-company",
+      "why": "Mirrors: the roster and the company are one list read twice — who they were is known; everything else is the open question."
+    },
+    {
+      "from": "q-name",
+      "to": "th-questions",
+      "why": "Warns: the famous name smuggles a verdict — 'lost' presumes the catastrophe the checklist refuses to presume."
+    },
+    {
+      "from": "q-unknown",
+      "to": "r-post",
+      "why": "Faces: the empty centre of the case and the carved word are the same fact — a message received, an outcome unknown."
+    },
+    {
+      "from": "q-settle",
+      "to": "q-unknown",
+      "why": "Bounds: what would settle it is finite and statable; until it appears, the unknown stands — the two points are the brain's honesty, stated twice."
+    },
+    {
+      "from": "p-manteo",
+      "to": "v-recon",
+      "why": "Brought by: the reconnaissance carried Manteo to England — the alliance begins as a passenger list."
+    },
+    {
+      "from": "p-wanchese",
+      "to": "v-recon",
+      "why": "Brought by: the same ships carried the alliance's future critic home with his eyes open."
+    },
+    {
+      "from": "p-fernandes",
+      "to": "v-ashore",
+      "why": "Decided in: the pilot's one documented act is this refusal — man and moment are inseparable in the record."
+    },
+    {
+      "from": "p-eleanor",
+      "to": "c-birth",
+      "why": "Bears in: Eleanor's point is the woman; the colony ring keeps the birth as the town's founding event."
+    },
+    {
+      "from": "p-virginia",
+      "to": "q-names",
+      "why": "Named in: the roster's most famous line is an infant's — the names point and her point are one entry, two weights."
+    },
+    {
+      "from": "p-raleigh",
+      "to": "v-armada",
+      "why": "Distracted in: the Armada year consumed the proprietor's ships and attention — the relief died in his in-tray."
+    },
+    {
+      "from": "p-grenville",
+      "to": "v-fleet1585",
+      "why": "Commanded: the admiral and his fleet are one point of pride and one of judgment — the cup was burned on his orders."
+    },
+    {
+      "from": "p-lane",
+      "to": "v-drake",
+      "why": "Rescued by: Lane's governorship ends on Drake's deck — the soldier's colony evacuated by the sea-rover."
+    },
+    {
+      "from": "p-white",
+      "to": "c-record",
+      "why": "Half of: White the governor cannot be separated from White the artist — the record the colony made is partly his own hand."
+    },
+    {
+      "from": "c-record",
+      "to": "v-recon",
+      "why": "Made from: Harriot's linguistics and White's painting began with the reconnaissance's two passengers."
+    },
+    {
+      "from": "c-island",
+      "to": "c-fort",
+      "why": "Holds: the fort stands on the island's north end — place and strongpoint, geography and act."
+    },
+    {
+      "from": "c-garrison",
+      "to": "c-fort",
+      "why": "Built: the garrison's one permanent work is the earthwork the next colony inherited."
+    },
+    {
+      "from": "c-want",
+      "to": "c-rebuilt",
+      "why": "Haunts: the rebuilt town's cheerfulness was staged over an emptying storehouse — want underlies the building."
+    },
+    {
+      "from": "c-country",
+      "to": "th-croatoan",
+      "why": "Chooses in: the assimilation theory is a claim about Croatoan choices — the nations point keeps the choosers in view."
+    },
+    {
+      "from": "p-fifty",
+      "to": "th-inland",
+      "why": "Spoken into: the fifty-miles sentence is the inland theory's founding document — parting's record, theory's charter."
+    },
+    {
+      "from": "p-silence",
+      "to": "r-arrival",
+      "why": "Broken at: three years of silence end in trumpet calls — the parting's blank is the return's first sound."
+    },
+    {
+      "from": "r-post",
+      "to": "th-split",
+      "why": "Split in: the whole word on the post is half the split theory's evidence — the other half is three letters on a tree."
+    },
+    {
+      "from": "r-dismantled",
+      "to": "th-starvation",
+      "why": "Argues against: a starving flight does not dismantle houses and sort its iron — the site resists the simplest hunger ending."
+    },
+    {
+      "from": "r-storm",
+      "to": "v-return1590",
+      "why": "Belongs to: the storm is the return voyage's final act — the sea gave White his morning and took his search."
+    },
+    {
+      "from": "th-powhatan",
+      "to": "v-mace",
+      "why": "Reported after: Smith's testimony belongs to the Jamestown searches' world — the last voyages produced the darkest theory."
+    },
+    {
+      "from": "th-stones",
+      "to": "q-dna",
+      "why": "Excluded by: the stones tried to fill exactly the silence the missing-remains point states — fraud grows in evidentiary vacuum."
+    },
+    {
+      "from": "q-patch",
+      "to": "p-fifty",
+      "why": "Answers: the map's hidden fort is the fifty-miles sentence drawn instead of written — two of White's artefacts, one intention."
+    },
+    {
+      "from": "q-capecreek",
+      "to": "c-baptism",
+      "why": "Rooted in: the Cape Creek finds matter because the baptism made Croatoan kin — the town's goods may be an alliance's archaeology."
+    },
+    {
+      "from": "q-unknown",
+      "to": "th-questions",
+      "why": "Guarded by: the checklist is the unknown's fence — every theory must climb it before entering the empty centre."
+    },
+    {
+      "from": "q-sitex-seasons",
+      "to": "q-sitex",
+      "why": "Excavates: the summary point's ground, season by season — the scatter was not found in a day but dug, sieved, and argued over for six years."
+    },
+    {
+      "from": "q-sitex-seasons",
+      "to": "q-patch",
+      "why": "Sent by: the patched map chose the creek; the seasons were the hidden fort's argument tested with a spade."
+    },
+    {
+      "from": "q-sitex-seasons",
+      "to": "q-sitey-dig",
+      "why": "Extended by: the seasons' method — radar first, then the spade — walked two miles upstream and found Site Y."
+    },
+    {
+      "from": "q-sitex-seasons",
+      "to": "q-fcf-claim",
+      "why": "Hardened into: this assemblage, and Site Y's, is what the Foundation's 2026 verdict of 'found' rests on."
+    },
+    {
+      "from": "q-sitey-dig",
+      "to": "q-sitesy",
+      "why": "Excavates: the second scatter under the spade — the summary point's December 2019 season."
+    },
+    {
+      "from": "q-sitey-dig",
+      "to": "th-inland",
+      "why": "Feeds: cooking and storage vessels in quantity are the inland theory's strongest new fact — as the excavators read them, residents, not visitors."
+    },
+    {
+      "from": "q-sitey-dig",
+      "to": "q-sitex-seasons",
+      "why": "Follows: found by radar walking out from Site X — the second site is the first site's method, repeated upstream."
+    },
+    {
+      "from": "q-sitey-dig",
+      "to": "q-fcf-claim",
+      "why": "Rests on: the verdict of 2026 stands half on this season's ceramics."
+    },
+    {
+      "from": "q-dawson",
+      "to": "q-capecreek",
+      "why": "Gathers: the book is Cape Creek's decade of digging between covers — the ring, the rapier, the slate, given one argument."
+    },
+    {
+      "from": "q-dawson",
+      "to": "th-croatoan",
+      "why": "Argues: the synthesis is the carving's own theory with a spade behind it — they went where the post said."
+    },
+    {
+      "from": "q-dawson",
+      "to": "th-lawson",
+      "why": "Descends from: Dawson's continuity case leans on the same Hatteras thread Lawson recorded in 1701 — ancestors who could 'talk in a book'."
+    },
+    {
+      "from": "q-dawson",
+      "to": "q-hammerscale",
+      "why": "Continued by: five years on, the hammerscale announcement returned to make the book's argument with a new kind of evidence."
+    },
+    {
+      "from": "q-split-2020",
+      "to": "th-split",
+      "why": "Converges on: the 1587 split-party hypothesis is where the two rival digs publicly met in 2020."
+    },
+    {
+      "from": "q-split-2020",
+      "to": "q-dawson",
+      "why": "Replies to: months after Dawson's book claimed the whole colony for Hatteras, the inland camp's answer conceded him a party — and kept the rest."
+    },
+    {
+      "from": "q-split-2020",
+      "to": "q-sitex",
+      "why": "Weighs: Site X's small scatter is the split reading's inland half — a party, not a town."
+    },
+    {
+      "from": "q-split-2020",
+      "to": "q-capecreek",
+      "why": "Weighs: Cape Creek's absorbed English goods are the split reading's island half — a party waiting, or absorbed."
+    },
+    {
+      "from": "q-roanoac-village",
+      "to": "v-recon",
+      "why": "Answers: the palisade and nine houses answer the 1584 description — Amadas and Barlowe's 'nine houses, built of cedar', found in the ground."
+    },
+    {
+      "from": "q-roanoac-village",
+      "to": "c-island",
+      "why": "Digs at: the town stood in the island's own ground — the colony ring's place, holding its first hosts."
+    },
+    {
+      "from": "q-roanoac-village",
+      "to": "q-islanddig",
+      "why": "Revises: the island digs' disciplined nothing was the English town's absence; the Native town was there to be identified all along."
+    },
+    {
+      "from": "q-roanoac-village",
+      "to": "c-country",
+      "why": "Names: Roanoac gives the sounds' nations a fixed address — the village that received the first English in 1584."
+    },
+    {
+      "from": "q-hammerscale",
+      "to": "q-capecreek",
+      "why": "Extends: found beyond Cape Creek, in the wider town ground toward Buxton and Frisco — the Hatteras evidence grows a second kind."
+    },
+    {
+      "from": "q-hammerscale",
+      "to": "th-croatoan",
+      "why": "Offered for: hammerscale is presented by its finders as the assimilation theory's physical proof — waste that could not travel by trade; filed as their claim."
+    },
+    {
+      "from": "q-hammerscale",
+      "to": "q-dawson",
+      "why": "Follows from: the announcement is Dawson's 2020 synthesis returning with the evidence it said it needed."
+    },
+    {
+      "from": "q-hammerscale",
+      "to": "q-settle",
+      "why": "Tests: a dated, published, peer-reviewed account of the smith's waste is exactly what the settle-point asks for — and has not yet had."
+    },
+    {
+      "from": "q-fcf-claim",
+      "to": "q-sitex",
+      "why": "Claims: the verdict gathers Site X's scatter and calls it a settlement found."
+    },
+    {
+      "from": "q-fcf-claim",
+      "to": "q-settle",
+      "why": "Measured by: the settle-point's standard — a structure or grave certainly the colonists' — is the distance between the Foundation's claim and the field's proof."
+    },
+    {
+      "from": "q-fcf-claim",
+      "to": "q-unknown",
+      "why": "Held against: the empty centre stands until the claim is carried by more than its makers' confidence."
+    },
+    {
+      "from": "q-fcf-claim",
+      "to": "q-sitey-dig",
+      "why": "Rests on: the December 2019 Site Y season is the verdict's second leg."
+    },
+    {
+      "from": "p-granganimeo",
+      "to": "p-wingina",
+      "why": "His brother’s death is the hinge of Wingina’s own point."
+    },
+    {
+      "from": "p-granganimeo",
+      "to": "v-recon",
+      "why": "The welcome he conducted is the 1584 voyage’s substance."
+    },
+    {
+      "from": "p-granganimeo",
+      "to": "c-killing",
+      "why": "The policy that replaced his ended at Dasemunkepeuc in June 1586."
+    },
+    {
+      "from": "p-ensenore",
+      "to": "p-wingina",
+      "why": "His counsel was the counterweight to Pemisapan’s policy."
+    },
+    {
+      "from": "p-ensenore",
+      "to": "c-killing",
+      "why": "The killing his death unchained stands in THE COLONY."
+    },
+    {
+      "from": "p-ensenore",
+      "to": "c-garrison",
+      "why": "The garrison he counselled enduring is the colony ring’s subject."
+    },
+    {
+      "from": "p-harriot",
+      "to": "c-record",
+      "why": "His Report is half of the record point’s subject."
+    },
+    {
+      "from": "p-harriot",
+      "to": "p-manteo",
+      "why": "His language teachers were Manteo and Wanchese."
+    },
+    {
+      "from": "p-harriot",
+      "to": "v-fleet1585",
+      "why": "He sailed with the fleet this point describes."
+    },
+    {
+      "from": "p-towaye",
+      "to": "p-manteo",
+      "why": "The other Native man on the roll, whose record is full where Towaye’s is empty."
+    },
+    {
+      "from": "p-towaye",
+      "to": "q-names",
+      "why": "The roll that names him is the names point’s subject."
+    },
+    {
+      "from": "p-towaye",
+      "to": "p-company",
+      "why": "Quinn’s count of the company includes him."
+    },
+    {
+      "from": "v-gonzalez",
+      "to": "th-spanish",
+      "why": "The theory this visit feeds stands in THEORIES."
+    },
+    {
+      "from": "v-gonzalez",
+      "to": "v-armada",
+      "why": "The Armada that prevented the attack is the relief point’s subject."
+    },
+    {
+      "from": "v-gonzalez",
+      "to": "p-silence",
+      "why": "His empty shore is one of the silence’s few dated edges."
+    },
+    {
+      "from": "v-jamestown",
+      "to": "v-mace",
+      "why": "The last searches before Jamestown stand in the Mace point."
+    },
+    {
+      "from": "v-jamestown",
+      "to": "th-zuniga",
+      "why": "The map intelligence behind the 1609 orders stands in THE REPORTS."
+    },
+    {
+      "from": "v-jamestown",
+      "to": "th-strachey",
+      "why": "The testimony the searches chased stands in THE REPORTS."
+    },
+    {
+      "from": "c-menatonon",
+      "to": "c-garrison",
+      "why": "The garrison that captured him is this ring’s subject."
+    },
+    {
+      "from": "c-menatonon",
+      "to": "p-chesapeake",
+      "why": "The Chesapeake enters the English imagination partly through his testimony."
+    },
+    {
+      "from": "c-menatonon",
+      "to": "v-jamestown",
+      "why": "Jamestown’s copper intelligence descends from his."
+    },
+    {
+      "from": "c-howe",
+      "to": "c-raid",
+      "why": "The raid his death provoked stands next in this ring."
+    },
+    {
+      "from": "c-howe",
+      "to": "c-killing",
+      "why": "The blood debt that billed him was contracted in June 1586."
+    },
+    {
+      "from": "c-howe",
+      "to": "v-ashore",
+      "why": "He died two days after the landing this point describes."
+    },
+    {
+      "from": "c-raid",
+      "to": "c-howe",
+      "why": "The death it answered stands in this ring."
+    },
+    {
+      "from": "c-raid",
+      "to": "c-baptism",
+      "why": "The baptism that repaired the alliance followed five days later."
+    },
+    {
+      "from": "c-raid",
+      "to": "p-manteo",
+      "why": "The man who stopped the firing is carried in THE PEOPLE."
+    },
+    {
+      "from": "c-corn",
+      "to": "c-drought",
+      "why": "The drought struck this economy at its root."
+    },
+    {
+      "from": "c-corn",
+      "to": "c-want",
+      "why": "The colony’s supply ledger is this economy seen from the hungry side."
+    },
+    {
+      "from": "c-corn",
+      "to": "c-country",
+      "why": "The nations who ran this economy are named in the country point."
+    },
+    {
+      "from": "p-chesapeake",
+      "to": "v-ashore",
+      "why": "The refusal that stranded the intention stands in THE VOYAGES."
+    },
+    {
+      "from": "p-chesapeake",
+      "to": "p-fifty",
+      "why": "The fifty miles are the intention’s surviving sentence."
+    },
+    {
+      "from": "p-chesapeake",
+      "to": "th-quinn",
+      "why": "Quinn’s reading of the intention stands in THEORIES."
+    },
+    {
+      "from": "p-chesapeake",
+      "to": "q-patch",
+      "why": "The hidden fort on White’s map stands at the inland end of this intention."
+    },
+    {
+      "from": "r-john-dare",
+      "to": "p-ananias",
+      "why": "The father the court declared dead is carried in THE PEOPLE."
+    },
+    {
+      "from": "r-john-dare",
+      "to": "r-neverback",
+      "why": "The governor’s hope, in the other register, stands in this ring."
+    },
+    {
+      "from": "r-notasked",
+      "to": "v-return1590",
+      "why": "The voyage that anchored there stands in THE VOYAGES."
+    },
+    {
+      "from": "r-notasked",
+      "to": "r-storm",
+      "why": "The storm that ended the search followed within days."
+    },
+    {
+      "from": "r-notasked",
+      "to": "p-manteo",
+      "why": "The people who could have been asked were Manteo’s."
+    },
+    {
+      "from": "th-strachey",
+      "to": "th-powhatan",
+      "why": "The first witness, whose totality this one contradicts."
+    },
+    {
+      "from": "th-strachey",
+      "to": "th-zuniga",
+      "why": "The map intelligence of the same years stands in this ring."
+    },
+    {
+      "from": "th-strachey",
+      "to": "th-quinn",
+      "why": "Quinn’s synthesis fuses this testimony with Smith’s."
+    },
+    {
+      "from": "th-zuniga",
+      "to": "th-strachey",
+      "why": "The written testimony of the same intelligence stands beside it."
+    },
+    {
+      "from": "th-zuniga",
+      "to": "v-jamestown",
+      "why": "The searches this map directed stand in THE VOYAGES."
+    },
+    {
+      "from": "th-zuniga",
+      "to": "th-powhatan",
+      "why": "The report behind the map is Smith’s, carried in this ring."
+    },
+    {
+      "from": "th-first-stone",
+      "to": "th-stones",
+      "why": "The set it is excepted from stands in this ring."
+    },
+    {
+      "from": "th-first-stone",
+      "to": "p-eleanor",
+      "why": "The woman in whose voice it speaks is carried in THE PEOPLE."
+    },
+    {
+      "from": "th-quinn",
+      "to": "th-powhatan",
+      "why": "Smith’s report is one of its two pillars."
+    },
+    {
+      "from": "th-quinn",
+      "to": "th-strachey",
+      "why": "Strachey’s testimony is the other."
+    },
+    {
+      "from": "th-quinn",
+      "to": "p-chesapeake",
+      "why": "The documented intention it builds on stands in THE PARTING."
+    },
+    {
+      "from": "g-ring",
+      "to": "q-capecreek",
+      "why": "The town site it came from stands in this ring."
+    },
+    {
+      "from": "g-ring",
+      "to": "g-critics",
+      "why": "The critic whose team analysed it stands in this ring."
+    },
+    {
+      "from": "g-deerjaw",
+      "to": "q-hammerscale",
+      "why": "The announcement before it, awaiting the same publication, stands in this ring."
+    },
+    {
+      "from": "g-deerjaw",
+      "to": "g-critics",
+      "why": "The standards the claim must meet stand in this ring."
+    },
+    {
+      "from": "g-critics",
+      "to": "q-fcf-claim",
+      "why": "The claim this brief answers stands in this ring."
+    },
+    {
+      "from": "g-critics",
+      "to": "q-hammerscale",
+      "why": "The exhibit the bar is set for stands in this ring."
+    },
+    {
+      "from": "g-critics",
+      "to": "q-dawson",
+      "why": "The digger whose work it judges stands in this ring."
+    },
+    {
+      "from": "th-stones",
+      "to": "th-first-stone",
+      "why": "The exception to the set stands in this ring."
+    },
+    {
+      "from": "q-capecreek",
+      "to": "g-ring",
+      "why": "The ring recovered at this town has its own point."
+    },
+    {
+      "from": "q-hammerscale",
+      "to": "g-deerjaw",
+      "why": "The next announced exhibit followed within the year."
+    },
+    {
+      "from": "q-fcf-claim",
+      "to": "g-critics",
+      "why": "The critics’ brief stands against every claim in this ring."
+    },
+    {
+      "from": "th-powhatan",
+      "to": "th-strachey",
+      "why": "The second Jamestown witness contradicts this one’s totality."
+    }
+  ],
+  "patches": [],
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "m47UvH/g3HLLdhZ91uxzTg0FnZ/Ki4Ra59zsBYPiOBdmsmFs8v+Am1vENBepv12TLdH1gavcko2caJDntaphAw=="
+  },
+  "genesis_sha256": "91e8986cc00a32070c895fbf2ef7481ffef01747e611e5d8809f62f99893d337"
+}
