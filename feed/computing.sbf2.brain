@@ -1,0 +1,2421 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "5caa8b41-8a70-42da-bb60-053f2db95bc0",
+  "title": "Computing: Abacus to AI",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "Museum and archive anchors named point by point: the Computer History Museum, the Science Museum (London), The National Museum of Computing (Bletchley Park), the Smithsonian, Bell Labs and IBM archives, the Doug Engelbart Institute",
+      "Primary texts and records named per point: Lovelace’s Notes (1843); Turing (1936, 1950); von Neumann’s EDVAC First Draft (1945); the Honeywell v. Sperry Rand judgment (1973); Cerf & Kahn (1974); Berners-Lee’s CERN proposal (1989); the original AI papers from Rosenblatt (1958) to Vaswani et al. (2017)",
+      "Standard scholarship named per point: Copeland on Colossus; Swade and Lindgren on the engines; Abbate on the internet; Ceruzzi and Campbell-Kelly as general histories; Haigh, Priestley & Rope on ENIAC; Nilsson and Russell & Norvig on AI"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the subject: museum catalogues, primary papers and judgments, and the standard scholarly literature named per point, with Wikipedia used only as corroboration, never as sole support. This field is dense with folklore, so priority and \"first\" claims are handled by a standing rule: a first is stated only with its definition attached, and where the record is genuinely divided — Lovelace’s program, the stored program’s authorship, the integrated circuit, packet switching, backpropagation, the first commercial and personal computers — the point is filed contested with the rival cases and their evidence named. No private or personal material. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "zau2ASgwbWCcRTfKNB9opZ2PXyWfbgsABwpXJY2V48ZueZvc9OYHW3TogEZtu/KD1a+8ZnnC7dcPjPQ/Z14YDA=="
+  },
+  "preamble": "For most of human history, the word \"computer\" named a person — someone paid to calculate, with a tally stick, a bead frame, or a room full of colleagues. This brain follows what happened to that person’s job: how counting aids became brass calculators, how a loom’s punched cards taught a machine to follow instructions, how war built electronic giants in secret and a disputed report taught them to store their programs inside themselves, how the transistor and the printed chip shrank the room-sized machine onto a desk and then into a pocket, how the machines learned to talk to each other and became a medium, and how the oldest ambition of all — a machine that learns — rose, froze, and rose again until it could beat the world champion at Go and hold a conversation. It is a story with very few lone geniuses and a great many arguments about credit, and this brain keeps the arguments in, labelled, because they are part of the record. Start anywhere; every path leads from a bead on a wire to the machine you are reading this on.",
+  "core": {
+    "id": "core",
+    "title": "The computer was not invented once; it was assembled, argued over, and rebuilt for a century",
+    "text": "There is no single inventor of the computer, and this brain’s core claim is that the search for one is the field’s founding error. Computing arrived in pieces, each piece invented where a need pressed: counting aids where trade outgrew fingers; mechanical calculators where taxes and tables outgrew clerks; a general-purpose design — store, mill, punched-card control — complete on paper by the eighteen-forties, waiting a century for its materials; the mathematics of computability in the nineteen-thirties, before any machine could test it; electronic speed under the pressure of war, in three countries at once, in secret; the stored program, which turned instructions into data and made one machine every machine; the transistor and the printed circuit, which made the machine cheap; the network, which made it a medium; and the learning machine, which is remaking it now. At every joint of that assembly the credit is contested — because records burn, because secrecy hides, because the name on the document beats the room where the idea was had — and this sphere files those contests openly rather than awarding crowns. What is not contested is the direction: each generation moved memory, then labour, then judgement itself out of the skull and into the artefact, and the story is still moving."
+  },
+  "rings": [
+    {
+      "id": "count",
+      "name": "COUNTING BEFORE MACHINES",
+      "note": "Before there were machines there were methods: tallies, boards, bead frames, and the people whose job was computing. This ring gathers the aids — and one geared marvel — that carried calculation for five thousand years."
+    },
+    {
+      "id": "mechanical",
+      "name": "MECHANICAL CALCULATORS",
+      "note": "Three centuries of brass: the struggle to make a machine carry the one, from a clock that burned to the office industry that armed the world with arithmetic."
+    },
+    {
+      "id": "engines",
+      "name": "BABBAGE AND LOVELACE",
+      "note": "Babbage designed the computer a century before it could be built; Lovelace explained it to the world; and the argument over who programmed first has never closed. All of it is here, including the open file."
+    },
+    {
+      "id": "cards",
+      "name": "PUNCHED CARDS AND DATA",
+      "note": "For a hundred and fifty years, instructions and data travelled as holes in card: from the silk loom to the census to the program deck. The medium’s history inside the machine’s."
+    },
+    {
+      "id": "theory",
+      "name": "THE IDEA OF COMPUTABILITY",
+      "note": "In the nineteen-thirties, on paper, mathematicians defined what a machine could compute and proved what none ever could. Every later ring is engineering inside these boundaries."
+    },
+    {
+      "id": "war",
+      "name": "WAR MACHINES",
+      "note": "War paid for the first electronic computers and then classified them. This ring restores the hidden first chapters — Colossus, the Z3, the ABC — and the disputes secrecy left behind."
+    },
+    {
+      "id": "stored",
+      "name": "THE STORED PROGRAM",
+      "note": "The program moves inside the machine and becomes data. From a disputed 1945 report to the Manchester Baby’s fifty-two minutes of patience, this is the idea everything since runs on."
+    },
+    {
+      "id": "silicon",
+      "name": "TRANSISTORS AND CHIPS",
+      "note": "The transistor replaced the tube; the integrated circuit replaced the wiring. Two escapes from the tyranny of numbers, and the curve — Moore’s law — that they set running."
+    },
+    {
+      "id": "desks",
+      "name": "MAINFRAMES TO DESKTOPS",
+      "note": "Out of the glass house: the mainframe standard, the departmental mini, the hobbyist kit, and the two machines of the nineteen-eighties that decided what a personal computer looks like."
+    },
+    {
+      "id": "network",
+      "name": "THE NETWORK",
+      "note": "Packets, a treaty protocol, a name system, and a physicist’s side project that was given away: how separate computers became one medium — and how the web is not the internet."
+    },
+    {
+      "id": "software",
+      "name": "SOFTWARE AND OPEN SOURCE",
+      "note": "The instructions become a thing with a name, a price, a crisis, and finally a commons. Compilers, Unix, the open letter, and the movement that rebuilt the stack as free software."
+    },
+    {
+      "id": "ai",
+      "name": "THE AI LINE",
+      "note": "The tides of artificial intelligence: perceptrons and winters, bottled experts, brute force at chess, and the deep-learning flood that reached language. The promises are recorded alongside the results, deliberately."
+    }
+  ],
+  "memories": [
+    {
+      "id": "count-intro",
+      "ring": "count",
+      "title": "Computing begins with counting",
+      "text": "For most of the time covered by this brain, there were no computers — only counting. The first computational technology was the aid: the tally, the counting board, the bead frame, devices that hold a number steady while hands and minds work on it. This ring covers those aids and the people whose job title, for centuries, was simply \"computer\". The pattern the whole sphere follows is set here: every later machine automates something a person once did with an aid and a procedure, and the history of computing is as much a history of those procedures — and of who got credited for them — as of the hardware.",
+      "status": "settled",
+      "sources": [
+        "Computer History Museum, \"Timeline of Computer History\"; David Alan Grier, When Computers Were Human (2005)"
+      ]
+    },
+    {
+      "id": "tally-and-board",
+      "ring": "count",
+      "title": "Tallies and counting boards",
+      "text": "The oldest computational records are counts cut into bone and wood. The Ishango bone, from the Congo and dated to roughly twenty thousand years ago, carries grouped notches that have been read as tallies, as a lunar calendar, and as number play; the modest reading — a tally — is the only secure one. Notched tally sticks remained serious instruments into the modern era: the English Exchequer settled tax accounts with split wooden tallies until 1826, and when the obsolete sticks were burned in 1834 the fire got out of hand and destroyed the Houses of Parliament. Counting boards — surfaces with lines on which pebbles or counters were moved — served the Mediterranean and European worlds for two thousand years, and the contest between board users (\"abacists\") and pen-and-figure reckoners (\"algorists\") was a live professional rivalry into the sixteenth century.",
+      "status": "settled",
+      "sources": [
+        "Marshack (1972) on the Ishango bone and its critics; the Exchequer tally fire of 1834 is documented parliamentary history; Menninger, Number Words and Number Symbols (English ed. 1969)"
+      ]
+    },
+    {
+      "id": "abacus-origins",
+      "ring": "count",
+      "title": "The abacus, and its disputed birthplace",
+      "text": "The abacus — beads sliding on rods in a frame — is the most durable computer ever built: cheap, fast in trained hands, and still in use. Where it began is genuinely unsettled. Counting boards existed in Mesopotamia by the third millennium BCE, and a Greek marble counting table (the Salamis tablet, around 300 BCE) survives; the Roman hand abacus, with beads in grooves, is the earliest surviving portable device of the family. Whether the framed bead abacus descends from those boards in one line, or was framed independently in more than one place, the evidence does not settle, and this brain files the origin as contested while the spread is not: bead frames served China, Japan, Korea, Russia, the Islamic world, and Europe for well over a thousand years.",
+      "status": "contested",
+      "sources": [
+        "Ifrah, The Universal History of Computing (2001); the Salamis tablet and Roman hand abacus in museum collections (Epigraphical Museum, Athens; Cabinet des Médailles, Paris)"
+      ]
+    },
+    {
+      "id": "suanpan-soroban",
+      "ring": "count",
+      "title": "Suanpan and soroban: the perfected frame",
+      "text": "China reckoned with counting rods — small sticks laid out in place-value patterns — for well over a thousand years before the bead frame appears in the record: the suanpan is described in a text of about 190 CE and is commonplace by the Song dynasty. Carried to Japan by the late sixteenth century, it was streamlined there into the soroban, with one bead above the bar instead of two and one below instead of five — a leaner instrument tuned for speed. The frame’s last famous stand came in November 1946 in Tokyo, when Kiyoshi Matsuzaki, a soroban champion, raced a United States Army operator using the most advanced electric calculator of the day through a series of problems reported in the occupation newspaper Stars and Stripes. Matsuzaki won four of the five events. Within a generation, cheap electronic calculators ended the frame’s two-thousand-year career almost everywhere.",
+      "status": "settled",
+      "sources": [
+        "Xu Yue, Supplementary Notes on the Art of Figures (c. 190 CE) for the suanpan; the 1946 Tokyo contest as reported in Stars and Stripes and preserved in abacus histories (e.g., Takashi Kojima, The Japanese Abacus, 1954)"
+      ]
+    },
+    {
+      "id": "counting-rods-china",
+      "ring": "count",
+      "title": "Counting rods: place value in sticks",
+      "text": "Chinese reckoning with counting rods deserves its own point, because it was a complete computing system centuries before the frame: rods laid in a grid gave a decimal place-value notation — empty spaces for zero — in which trained reckoners added, multiplied, divided, extracted roots, and solved simultaneous equations by moving sticks through set procedures. The procedures were written down as algorithms, step by step, in texts such as the Nine Chapters on the Mathematical Art (compiled by the first century CE). When later historians ask where algorithmic thinking begins, the rod board is one of the honest answers: the machine was wood and bamboo, but the discipline — a fixed procedure that anyone can repeat and check — is the thing computing inherited.",
+      "status": "settled",
+      "sources": [
+        "The Nine Chapters on the Mathematical Art (Jiuzhang Suanshu), with Liu Hui’s commentary (263 CE); Lam Lay Yong and Ang Tian Se on Chinese rod arithmetic"
+      ]
+    },
+    {
+      "id": "napiers-bones",
+      "ring": "count",
+      "title": "Napier’s bones and the logarithm",
+      "text": "John Napier published two gifts to calculation in three years. His logarithms (1614) turned multiplication into addition — the single greatest labour-saving idea in pre-mechanical computation — and his Rabdologgiae (1617) described a set of numbered rods, \"Napier’s bones\", that mechanised the lattice method of multiplication: lay the rods for one number side by side, read partial products off the diagonals, add. The bones were a true calculating aid — a procedure frozen into wood and ivory — and they sold across Europe for a century. Napier also popularised the decimal point in the same work. The line from the bones to the slide rule is direct: both trade precision for speed by turning hard operations into easier ones.",
+      "status": "settled",
+      "sources": [
+        "Napier, Mirifici Logarithmorum Canonis Descriptio (1614) and Rabdologgiae (1617); standard histories of calculating instruments (e.g., Science Museum, London)"
+      ]
+    },
+    {
+      "id": "slide-rule",
+      "ring": "count",
+      "title": "The slide rule: three centuries in the pocket",
+      "text": "Edmund Gunter drew a logarithmic scale on a rule in 1620; William Oughtred put two such scales sliding against each other around 1622 and had the slide rule. Refined with a sliding cursor and standard scales, it became the engineer’s badge: bridges, steam engines, aircraft, and the Apollo programme were all calculated substantially with slide rules, and astronauts carried them as backups into orbit. Its limits defined an era’s numeracy — three significant figures, and the user supplies the decimal point and the judgement. The instrument died fast: when affordable electronic pocket calculators arrived in the early nineteen-seventies, a tool three and a half centuries old vanished from desks within about five years.",
+      "status": "settled",
+      "sources": [
+        "Oughtred’s Circles of Proportion (1632); Computer History Museum and Science Museum slide-rule collections; NASA flight records for slide rules carried on Apollo missions"
+      ]
+    },
+    {
+      "id": "antikythera",
+      "ring": "count",
+      "title": "The Antikythera mechanism: gears that predict the sky",
+      "text": "In 1901, divers recovering a Roman-era shipwreck off the Greek island of Antikythera brought up a corroded lump that proved to contain more than thirty meshing bronze gears. The Antikythera mechanism, built in the second or first century BCE — most studies place it between about 150 and 100 BCE, though earlier dates have been argued — is an astronomical calculator: turn a crank and dials show the day, the cycles of the Moon, the positions of the Sun and planets, and predictions of eclipses, with a dial tracking the four-year cycle of the Greek games. Nothing of comparable mechanical sophistication survives from the next thousand years. It is often called the oldest known analogue computer; the label is a modern judgement about an ancient object, and this brain keeps it — with the date carried as approximate, because the dating rests on lettering, context, and the astronomical cycles it encodes, and scholars still argue over decades.",
+      "status": "contested",
+      "sources": [
+        "Freeth et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism\", Nature (2006); Freeth et al., \"A Model of the Cosmos in the ancient Greek Antikythera Mechanism\", Scientific Reports (2021); the Antikythera Mechanism Research Project"
+      ]
+    },
+    {
+      "id": "human-computers",
+      "ring": "count",
+      "title": "When \"computer\" was a job title",
+      "text": "From the seventeenth century into the twentieth, a computer was a person: someone employed to calculate — ephemerides for navigators, tables for gunners, orbits for astronomers. The work was organised like a factory. In the seventeen-nineties Gaspard de Prony ran France’s great table-making project on Adam Smith’s pin-factory principle, splitting calculation into simple repeated steps done by dozens of workers, many of them hairdressers idled by the Revolution; Charles Babbage read de Prony’s example and asked why a machine could not do the lowest tier’s work. Observatories and laboratories hired women in large numbers for the job — the \"Harvard computers\" at the Harvard College Observatory, paid less than factory wages, produced stellar classifications and Henrietta Swan Leavitt’s period–luminosity law, the yardstick that sized the universe. When electronic machines arrived, they were measured against these rooms of people, and the first programmers were very often recruited from them.",
+      "status": "settled",
+      "sources": [
+        "Grier, When Computers Were Human (2005); Dava Sobel, The Glass Universe (2016) on the Harvard computers; Babbage, On the Economy of Machinery and Manufactures (1832) on de Prony"
+      ]
+    },
+    {
+      "id": "analog-road",
+      "ring": "count",
+      "title": "The analogue road: tides, integrators, and the path not taken",
+      "text": "Not all early computing was counting. Analogue machines compute by analogy — a physical system arranged so its behaviour mirrors the mathematics. William Thomson (later Lord Kelvin) built a tide-predicting machine in 1872–73 that summed the tidal harmonics with pulleys and gears and drew the year’s tide curve for a port in hours; such machines served navies into the electronic age. Vannevar Bush’s differential analyser (1931, at MIT) solved differential equations with rotating shafts and disc integrators and was copied in several countries. Analogue machines are fast and elegant within their problem, but every new problem is a rebuild, and precision is capped by workmanship. Digital computing won not because analogue failed but because stored programs made one machine serve every problem. The analogue line did not wholly die: it survives wherever physics itself does the computing, a point this sphere’s last ring meets again.",
+      "status": "settled",
+      "sources": [
+        "Thomson’s tide predictor, Science Museum, London; Bush, \"The Differential Analyzer\", Journal of the Franklin Institute (1931); Small, The Analogue Alternative (2001)"
+      ]
+    },
+    {
+      "id": "mech-intro",
+      "ring": "mechanical",
+      "title": "Machines that carry the one",
+      "text": "The hard part of mechanical calculation is not adding — it is the carry: when a column overflows, the next column must advance by one, reliably, thousands of times. This ring is the three-century struggle with that single problem, from Pascal’s spring-loaded carry to the mass-produced office machines that finally made mechanical arithmetic cheap. The winners were not always the cleverest designs; they were the designs that factories could build and offices could afford.",
+      "status": "settled",
+      "sources": [
+        "Computer History Museum, \"Calculating Machines\" exhibits; Science Museum, London, calculating-machine collection"
+      ]
+    },
+    {
+      "id": "schickard-clock",
+      "ring": "mechanical",
+      "title": "Schickard’s calculating clock (1623)",
+      "text": "The first known design for a mechanical calculator is not Pascal’s. In 1623 the Tübingen professor Wilhelm Schickard wrote to Johannes Kepler describing a \"calculating clock\" he had built: Napier-style rods for multiplication combined with a six-digit adding mechanism with automatic carry. A fire destroyed the machine being built for Kepler, and Schickard’s letters then slept in archives until the twentieth century. Whether his carry worked across all six digits at once is doubted — reconstructions suggest it would have jammed on the worst cascades — and this brain files the clock as a real design, honestly contested in its working order: first on paper, unproven in brass, and unknown to everyone who reinvented the field after him.",
+      "status": "contested",
+      "sources": [
+        "Schickard’s letters to Kepler (1623–24), recovered and published by Franz Hammer (1957); Bruno von Freytag Löringhoff’s reconstructions and the doubts about the carry"
+      ]
+    },
+    {
+      "id": "pascaline",
+      "ring": "mechanical",
+      "title": "The Pascaline (1642)",
+      "text": "Blaise Pascal, aged nineteen, watched his father — a tax official in Rouen — drown in arithmetic, and built him a machine. The Pascaline (1642) is a brass box of spoked dials: enter numbers by turning, and a weighted lever called the sautoir (\"jumper\") stores each overflow and flips the next wheel when its turn comes — the first automatic carry that worked in a sold machine. About fifty were built over the following decade; nine survive. It added and subtracted (subtraction by complements), and no more, and it was expensive, delicate, and a commercial disappointment — Pascal’s machinist could not make the parts true enough, cheaply enough. But the Pascaline proved the central point of this ring: calculation could be delegated to mechanism, and the machine’s fame made it the reference every later builder answered.",
+      "status": "settled",
+      "sources": [
+        "Pascal’s 1645 dedication letter and privilege (1649); surviving Pascalines in the Musée des Arts et Métiers, Paris, and other collections"
+      ]
+    },
+    {
+      "id": "leibniz-reckoner",
+      "ring": "mechanical",
+      "title": "Leibniz: the stepped drum, and binary",
+      "text": "Gottfried Wilhelm Leibniz saw a Pascaline in Paris and judged it half a machine: it could not multiply directly. His answer, presented to the Royal Society in 1673 and completed in working form by 1694, was the stepped drum — a cylinder with nine teeth of increasing length whose engagement with a gear sets a digit in one turn. The stepped reckoner could multiply and divide by repeated shifting, and its drum became the heart of calculators for two centuries. Leibniz’s second gift to computing was separate and stranger: his 1703 paper on binary arithmetic, counting in ones and zeros. He found confirmation — after the fact — in the hexagrams of the Chinese I Ching, shown to him by the missionary Joachim Bouvet; the binary paper was drafted before that correspondence bore fruit, and the honest order is: invention first, cosmic encouragement second.",
+      "status": "settled",
+      "sources": [
+        "Leibniz, \"Explication de l’arithmétique binaire\", Mémoires de l’Académie des Sciences (1703); the surviving stepped reckoner, Gottfried Wilhelm Leibniz Library, Hanover"
+      ]
+    },
+    {
+      "id": "arithmometer",
+      "ring": "mechanical",
+      "title": "The arithmometer: calculation becomes an industry",
+      "text": "Charles Xavier Thomas of Colmar patented his arithmometer in 1820 — a refined Leibniz drum in a sturdy box — and, crucially, he manufactured it. Production in earnest began around 1851; by the end of the century thousands had been sold, and Thomas’s firm made them into the nineteen-twenties. The arithmometer is conventionally called the first commercially successful mechanical calculator, and the claim survives scrutiny: earlier machines were commissions and curiosities; this one was a product, bought by banks, insurers, observatories, and railway offices because it paid for itself in clerks’ hours. With it, the calculator stops being a philosopher’s instrument and becomes office equipment — the world the punched-card machines and then the electronic ones would inherit.",
+      "status": "settled",
+      "sources": [
+        "Thomas de Colmar’s 1820 French patent; production records summarised in the Arithmometer literature (e.g., Jean Marguin, Histoire des instruments et machines à calculer, 1994)"
+      ]
+    },
+    {
+      "id": "pinwheel-office",
+      "ring": "mechanical",
+      "title": "Pinwheels, keys, and the office machine age",
+      "text": "In 1873 the Swedish engineer Willgodt T. Odhner, working in St Petersburg, replaced the stepped drum with the pinwheel: a disc whose protruding pins can be set from zero to nine, doing the drum’s job in a fraction of the space and cost. Cloned across Europe (lawfully or not), pinwheel machines — Brunsviga, Thales, Original Odhner — filled offices by the hundreds of thousands. America answered with key-driven machines: Dorr Felt’s Comptometer (1887), on which a trained operator’s fingers outran any crank, and William Seward Burroughs’s adding-and-listing machine (patented 1888), which printed the tape that auditors demanded. By 1900 the calculating-machine industry was mature, international, and entirely mechanical — and its firms (Burroughs above all) were positioned to become computer companies when the electronics arrived.",
+      "status": "settled",
+      "sources": [
+        "Odhner’s 1873 Russian patent and the Brunsviga production record; Felt and Burroughs patents (US 371,496 of 1887; US 399,515 filed 1888); company histories"
+      ]
+    },
+    {
+      "id": "engines-intro",
+      "ring": "engines",
+      "title": "The engines that were designed before they could be built",
+      "text": "Charles Babbage designed two machines in this ring: one that was nearly built and one that was never built at all. Between them they contain almost the whole idea of the computer — a store, a mill, punched-card control, conditional branching — a century before the electronics existed to run it. The ring also holds the field’s first credit dispute, over who wrote the first program, and it is carried here the way the record supports: in the open.",
+      "status": "settled",
+      "sources": [
+        "Doron Swade, The Difference Engine (2001); the Babbage Papers, Science Museum Group archive"
+      ]
+    },
+    {
+      "id": "difference-engine",
+      "ring": "engines",
+      "title": "The Difference Engine: tables without tears",
+      "text": "Mathematical tables — logarithms, navigation, artillery — were infrastructure, and they were full of errors, because human computers made them and human typesetters set them. Babbage’s Difference Engine (designed from 1822) mechanised the method of finite differences: a polynomial table can be built by repeated addition alone, so a machine that only adds, correctly and tirelessly, can compute and — Babbage insisted — print its own results, removing the typesetter’s errors too. The British government funded it from 1823; the engineer Joseph Clement built to Babbage’s exacting tolerances and the two quarrelled over bills, tools, and ownership; work stopped in 1833 with a beautiful demonstration piece finished and the engine unbuilt, and the government formally abandoned it in 1842 after spending more than seventeen thousand pounds — battleship money for the day. Babbage had by then moved on to a far greater design, which is why this ring continues.",
+      "status": "settled",
+      "sources": [
+        "Swade, The Difference Engine (2001); UK Treasury and Royal Society correspondence on the 1823–42 funding; the 1832 demonstration piece, Science Museum, London"
+      ]
+    },
+    {
+      "id": "scheutz-engines",
+      "ring": "engines",
+      "title": "The Scheutz engines: the ones that got built",
+      "text": "Georg Scheutz, a Stockholm printer, read a magazine article about Babbage’s engine and, with his son Edvard, built one. Working in a workshop rather than a government programme, the Scheutzes completed a small difference engine in 1843 and a full one in 1853; the Swedish government funded it, it won a gold medal at the Paris Exhibition of 1855, and one was sold to the Dudley Observatory in Albany, New York, while a copy made in London served the Registrar General computing life tables. The Scheutz engines are the corrective this ring needs: the difference engine was buildable in the eighteen-fifties — by a small team, at modest cost, with a fixed design. What defeated Babbage was not the century’s machining but the scale of his demands and the moving target of his designs.",
+      "status": "settled",
+      "sources": [
+        "Michael Lindgren, Glory and Failure: The Difference Engines of Johann Müller, Charles Babbage and Georg and Edvard Scheutz (1990); the Scheutz engine at the Smithsonian and the London copy at the Science Museum"
+      ]
+    },
+    {
+      "id": "analytical-engine",
+      "ring": "engines",
+      "title": "The Analytical Engine: the computer, on paper",
+      "text": "From 1834 Babbage designed a machine of a different order. The Analytical Engine separates a \"store\" (memory, planned at a thousand numbers of fifty digits) from a \"mill\" (the processor); it reads two streams of punched cards — operation cards and variable cards, borrowed from the Jacquard loom — and it can branch: choosing its next step according to a result, and looping. That is, in architecture, a general-purpose computer: not a calculator for one formula but a machine whose behaviour is set by its cards. Babbage refined the plans for the rest of his life and built only fragments. The design’s completeness is the point historians keep returning to: when electronic computers were finally built in the nineteen-forties, their makers — mostly unaware of the detail of Babbage’s work — re-derived a strikingly similar architecture, and the archive was there to prove the idea had been whole a century earlier.",
+      "status": "settled",
+      "sources": [
+        "The Analytical Engine plans and notations, Science Museum Group (Babbage Papers); Allan Bromley’s analyses of the plans; Swade, The Cogwheel Brain (2000)"
+      ]
+    },
+    {
+      "id": "lovelace-notes",
+      "ring": "engines",
+      "title": "Lovelace’s Notes: the explanation that outlived the machine",
+      "text": "In 1842 the Italian engineer Luigi Menabrea published a French account of the Analytical Engine from Babbage’s Turin lectures. Ada Lovelace — mathematician, daughter of Lord Byron, Babbage’s friend and correspondent — translated it into English and, at Babbage’s suggestion, added seven notes, A to G, three times the length of the paper itself (1843). The Notes are the first clear public account of what a general-purpose computer is: they explain the store and the mill, the cards, the loops, and they insist the engine manipulates symbols according to rules, not numbers only — it might, she wrote, compose music if the relations of pitched sounds could be so expressed. Her famous image: the engine \"weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves\". And she set the limit that Alan Turing would answer a century later: the engine \"has no pretensions whatever to originate anything\" — Lady Lovelace’s Objection, as he called it.",
+      "status": "settled",
+      "sources": [
+        "Lovelace, \"Notes by the Translator\" to Menabrea, Scientific Memoirs, vol. 3 (1843); the text is widely reprinted (e.g., Fourmilab’s transcription)"
+      ]
+    },
+    {
+      "id": "first-programmer",
+      "ring": "engines",
+      "title": "Who wrote the first program? An open file",
+      "text": "Note G of Lovelace’s Notes contains a complete table of operations by which the Analytical Engine would compute the Bernoulli numbers — often called the first computer program, and Lovelace the first programmer. The record supports a narrower and a wider claim, and they point at different people. Narrower: Note G is the first program published in full worked detail for a general-purpose machine — but Menabrea’s 1842 paper had already printed operation tables, supplied by Babbage. Wider: Babbage’s own archive holds dozens of program \"traces\" — step-by-step notations for the engine — dated 1836 to 1840, years before the Notes; historians Allan Bromley and Doron Swade conclude the worked examples in the Notes were largely prepared by Babbage earlier, and even the Bernoulli working was, by Babbage’s own memoir, his, offered to save her trouble — she returned it having caught a serious error in it. Thomas Misa and other scholars answer that the letters show Lovelace transforming the formula into the algorithm herself, and that the published synthesis — the explanation of what programming is — is hers alone. This brain files the matter contested: Babbage wrote programs first; Lovelace published the first complete one and explained programming to the world; the engine never ran either’s.",
+      "status": "contested",
+      "sources": [
+        "Bromley on the Babbage Papers program traces (1836–40); Swade, \"Pre-electronic computing\" (2011); Misa, \"Charles Babbage, Ada Lovelace, and the Bernoulli Numbers\", in Ada’s Legacy (ACM, 2016); Babbage, Passages from the Life of a Philosopher (1864); the survey in Communications of the ACM, \"Was Ada Lovelace Actually the First Programmer?\" (2022)"
+      ]
+    },
+    {
+      "id": "engines-built-later",
+      "ring": "engines",
+      "title": "Building Babbage, a century and a half late",
+      "text": "In 1991 the Science Museum, London, completed Babbage’s Difference Engine No. 2 — designed 1847–49, never built in his lifetime — working strictly from his drawings and only with techniques available to his century, under Doron Swade’s direction. It worked: thirty-one digits, tonnes of brass and steel, calculating and printing tables as intended; the printer followed in 2000. The build settled an old sneer — that Babbage’s designs were unbuildable fantasies — in the designs’ favour, while confirming the Scheutz lesson that the obstacle had been project, not possibility. The Analytical Engine is the remaining test: a volunteer effort (Plan 28, founded by John Graham-Cumming in 2010) aims to build it from the most complete plan set. That work continues, and whether the great machine can be completed and run is, at the time of writing, an honestly open question.",
+      "status": "open",
+      "sources": [
+        "Science Museum, London: Difference Engine No. 2 build record (1989–91) and printer (2000); Swade, The Cogwheel Brain (2000); Plan 28 project records"
+      ]
+    },
+    {
+      "id": "cards-intro",
+      "ring": "cards",
+      "title": "Cards: instructions and data you can hold",
+      "text": "A punched card is a program you can drop on the floor — and, if the order matters, ruin. For a hundred and fifty years cards were how instructions and data physically moved: from the loom’s chain of cards, through the census tabulator, to the program decks of the electronic age. The ring’s lesson is that computing has always been two histories — the machine’s, and the medium’s.",
+      "status": "settled",
+      "sources": [
+        "James Essinger, Jacquard’s Web (2004); Computer History Museum punched-card collections"
+      ]
+    },
+    {
+      "id": "jacquard-loom",
+      "ring": "cards",
+      "title": "The Jacquard loom: the pattern leaves the weaver",
+      "text": "Weaving figured cloth once needed a draw-boy perched above the loom, lifting warp threads by hand from a pattern. A line of French inventors mechanised the selection: Basile Bouchon used a perforated paper roll in 1725, Jean-Baptiste Falcon a chain of punched cards in 1728, Jacques de Vaucanson a perforated cylinder in 1745. Joseph-Marie Jacquard combined and perfected the line in 1804–05: a head that reads a chain of punched cards, each card commanding one pass of the shuttle, hooks and needles translating holes into lifted threads. The pattern now lived outside the weaver, in a deck that could be stored, copied, sold, and replayed — software, in card. The looms spread fast (more than ten thousand in France by 1812), silk-weavers rioted against them, and the idea travelled: Babbage owned a Jacquard-woven portrait of Jacquard himself, in silk, from twenty-four thousand cards — and borrowed the cards for his engine.",
+      "status": "settled",
+      "sources": [
+        "Essinger, Jacquard’s Web (2004); the silk portrait of Jacquard (1839) after Bonnefond; Science Museum and Musée des Tissus (Lyon) loom records"
+      ]
+    },
+    {
+      "id": "hollerith",
+      "ring": "cards",
+      "title": "Hollerith and the 1890 census: data processing is born",
+      "text": "The United States Constitution requires a census every ten years; by 1880 the count took most of the decade to tabulate by hand, and the 1890 count threatened to outrun the next census. Herman Hollerith — who had worked on the 1880 census and, by his own later account, was advised by a mentor to mechanise it — patented an electric tabulating system in 1889: each person’s facts punched as holes in a card, the card read by spring pins dipping into mercury cups to complete circuits, counters advancing, a sorter’s lids popping open for the right bin. The 1890 census counted its sixty-three million people in a fraction of the hand time and made Hollerith’s fortune; railroads and insurers followed the Census Bureau as customers. In 1896 he founded the Tabulating Machine Company — a seed of what, through mergers and a 1924 renaming, became IBM. With Hollerith, \"data processing\" separates from calculation: the machine does not solve equations; it counts, sorts, and summarises records — the workload that would dominate computing’s first commercial century.",
+      "status": "settled",
+      "sources": [
+        "Hollerith’s US patents (filed 1884, granted 1889); Geoffrey Austrian, Herman Hollerith: Forgotten Giant of Information Processing (1982); US Census Bureau histories of the 1890 count"
+      ]
+    },
+    {
+      "id": "unit-record",
+      "ring": "cards",
+      "title": "The unit-record era: one card per fact",
+      "text": "Through the first two-thirds of the twentieth century, business data lived on cards: one card per employee, invoice, policy, or part — the \"unit record\" — endlessly sorted, collated, reproduced, and tabulated by fleets of specialised machines, the tabulating equipment that was IBM’s bread and butter before computers. IBM’s eighty-column card (1928) became the standard object: a rectangle of stiff paper holding eighty characters, so ubiquitous that its proportions echoed in computer terminals (eighty characters per line) long after the cards were gone. When electronic computers arrived they were fed cards first — programs arrived as decks, data as drawers of cards — and the card-handling crafts (keypunch operator, verifier, sorter) employed armies, again disproportionately women, whose work the new machines absorbed. \"Do not fold, spindle, or mutilate\" — printed on cheques and cards as a handling instruction — became the sixties’ shorthand for the citizen’s relationship with the data machine.",
+      "status": "settled",
+      "sources": [
+        "IBM archives on the 1928 eighty-column card; JoAnne Yates, Structuring the Information Age (2005); the phrase’s migration documented in Free Speech Movement histories (Berkeley, 1964)"
+      ]
+    },
+    {
+      "id": "theory-intro",
+      "ring": "theory",
+      "title": "Before the machines, the mathematics",
+      "text": "In the nineteen-thirties, before any general-purpose electronic computer existed, mathematicians settled what such a machine could and could not do — by inventing imaginary machines on paper. This ring is short and load-bearing: everything after it is engineering, economics, and surprise, but the boundaries of the possible were drawn here, and drawn mostly by people answering a question about the foundations of mathematics, not about machinery.",
+      "status": "settled",
+      "sources": [
+        "Martin Davis, The Universal Computer (2000); the original papers named per point"
+      ]
+    },
+    {
+      "id": "hilbert-godel",
+      "ring": "theory",
+      "title": "Hilbert’s question and Gödel’s answer",
+      "text": "In 1928 David Hilbert, the era’s leading mathematician, posed the Entscheidungsproblem — the decision problem: is there a definite procedure, a mechanical method, that can decide the truth of any mathematical statement? In 1931 Kurt Gödel’s incompleteness theorems showed that any consistent formal system rich enough for arithmetic contains truths it cannot prove, and cannot prove its own consistency. The ground was prepared for a harder lesson: to answer Hilbert’s question, someone would first have to define \"definite procedure\" precisely — to say, mathematically, what a computation is. Two men did it at once, from different directions, in 1936.",
+      "status": "settled",
+      "sources": [
+        "Hilbert & Ackermann, Grundzüge der theoretischen Logik (1928); Gödel, \"Über formal unentscheidbare Sätze…\" (1931)"
+      ]
+    },
+    {
+      "id": "church-lambda",
+      "ring": "theory",
+      "title": "Church and the lambda calculus",
+      "text": "Alonzo Church, at Princeton, defined computation as the lambda calculus: a notation in which everything is a function, and calculating is the rule-bound rewriting of expressions. In 1936 Church used it to prove the decision problem unsolvable — no lambda expression can decide every case. His student Alan Turing arrived at the same verdict by a different road the same year; the two definitions were quickly shown equivalent, and the joint claim — that these formal systems capture everything \"effectively calculable\" — is the Church–Turing thesis. The lambda calculus went on to a second life as the seed of the programming language LISP and of functional programming generally: Church’s notation for pure reasoning became a way to write real programs.",
+      "status": "settled",
+      "sources": [
+        "Church, \"An Unsolvable Problem of Elementary Number Theory\" (1936); Turing’s appendix proving equivalence of the two notions (1936)"
+      ]
+    },
+    {
+      "id": "turing-1936",
+      "ring": "theory",
+      "title": "Turing 1936: the universal machine",
+      "text": "Alan Turing’s \"On Computable Numbers\" (published 1936–37) imagines a human \"computer\" — the job title again — working through a procedure: reading and writing symbols on a tape divided into squares, following a table of instructions, in a finite set of states. Turing shows some numbers no such machine can compute, settling the decision problem: no. Then, almost in passing, he describes a universal machine: one whose table encodes the description of any other machine, so that a single device can imitate any procedure whatsoever. Every general-purpose computer since is that paragraph, built. Turing also proved the halting result that shadows all software: no program can infallibly predict, for every program and input, whether it will finish or run forever. The paper founded computer science before computers — and its author then went to war.",
+      "status": "settled",
+      "sources": [
+        "Turing, \"On Computable Numbers, with an Application to the Entscheidungsproblem\", Proceedings of the London Mathematical Society (1936–37)"
+      ]
+    },
+    {
+      "id": "turing-test",
+      "ring": "theory",
+      "title": "The Turing test, and Lovelace’s Objection answered",
+      "text": "In 1950, in the philosophy journal Mind, Turing asked \"Can machines think?\" — and replaced the question with a game: an interrogator, exchanging typed messages, tries to tell a machine from a human; if the machine fools them often enough, we should grant it the word. \"Computing Machinery and Intelligence\" is as much a rebuttal sheet as a proposal: Turing takes nine objections in turn, including Lovelace’s — that a machine can never originate anything, only do what it is told — and answers that machines following rules routinely surprise their makers, as any programmer learns. He predicted that by about the year 2000 a machine might play the game well enough that an average interrogator would have no better than a seventy per cent chance of identifying it after five minutes. Whether today’s chatbots pass, cheat, or dissolve the test is argued in this sphere’s last ring; the 1950 paper remains the frame the argument happens in.",
+      "status": "settled",
+      "sources": [
+        "Turing, \"Computing Machinery and Intelligence\", Mind (1950)"
+      ]
+    },
+    {
+      "id": "turing-ace",
+      "ring": "theory",
+      "title": "Turing after the war: ACE, and the end",
+      "text": "Turing spent 1945 at the National Physical Laboratory designing the ACE — the Automatic Computing Engine — a stored-program computer of characteristic originality, with his own detailed plans for its programming. Bureaucracy and delay stalled it; Turing left in 1948 for Manchester, where the Baby had just run, and worked on early software and, increasingly, on mathematical biology — his 1952 paper on morphogenesis founded a field. The ACE’s reduced descendant, the Pilot ACE, ran its first program in May 1950 and was among the fastest machines of its moment. In 1952 Turing was convicted of gross indecency for homosexuality — then a crime in Britain — and subjected to hormone treatment; he died in 1954, aged forty-one, of cyanide poisoning, an inquest recording suicide. The British state apologised in 2009; a royal pardon followed in 2013, and a general law pardoning men convicted under the abolished offences is nicknamed for him. This brain records the facts plainly: the founder of the field was prosecuted by the country he had helped to save, within a decade of saving it.",
+      "status": "settled",
+      "sources": [
+        "Turing, \"Proposed Electronic Calculator\" (ACE report, 1945–46); Copeland (ed.), The Essential Turing (2004); UK government apology (2009) and royal pardon (2013) records"
+      ]
+    },
+    {
+      "id": "war-intro",
+      "ring": "war",
+      "title": "War: secrecy, urgency, and the first electronic machines",
+      "text": "The Second World War built the first electronic computers — and hid them. Codebreaking demanded counting at inhuman speed; ballistics demanded arithmetic at inhuman volume; and the states that paid for the machines classified them, so that the public history of computing was written for decades with its first chapters missing. This ring restores them, including the priority disputes that secrecy created and that courts and memoirs later fought over.",
+      "status": "settled",
+      "sources": [
+        "B. Jack Copeland, Colossus: The Secrets of Bletchley Park’s Codebreaking Computers (2006); Paul Ceruzzi, Reckoners Before Computers? and A History of Modern Computing (2003)"
+      ]
+    },
+    {
+      "id": "polish-first",
+      "ring": "war",
+      "title": "The Poles break Enigma first",
+      "text": "The Enigma story properly begins in Poland. In 1932 the Polish Cipher Bureau recruited three young mathematicians — Marian Rejewski, Jerzy Różycki, and Henryk Zygalski — to attack the German military Enigma. Rejewski, applying permutation theory and exploiting a German operating error (the doubled message key), reconstructed the machine’s secret wiring mathematically; by 1933 the Poles were reading Enigma traffic, and by 1938 they had built the bomba, an electromechanical device that tested wheel positions at speed. As war closed in, in July 1939, Poland gave its entire result — methods, and replica Enigmas — to France and Britain at a meeting outside Warsaw. Bletchley Park’s famous work stands on that gift. The three mathematicians’ priority was itself a casualty of secrecy and of the war’s politics, acknowledged in the West only decades later.",
+      "status": "settled",
+      "sources": [
+        "Rejewski’s postwar accounts; Władysław Kozaczuk, Enigma (English ed. 1984); the 1939 Pyry meeting record; Polish Cipher Bureau histories"
+      ]
+    },
+    {
+      "id": "bombe-colossus-war",
+      "ring": "war",
+      "title": "The Bombe: Turing and Welchman industrialise the break",
+      "text": "When Germany tightened its procedures, the Polish method failed, and Turing designed a new machine around a different weakness: the Bombe (1939–40), which tested Enigma settings by hunting for logical contradictions in a guessed fragment of plaintext. Gordon Welchman’s diagonal board made it far more powerful, and the design — electromechanical, not electronic; a search engine, not a computer — was built in hundreds in Britain and the United States and run largely by Wrens of the Women’s Royal Naval Service. The Bombe is in this brain as a boundary marker: the war’s machines shade from special-purpose search devices (Bombe) through special-purpose electronic computers (Colossus) to the general-purpose ENIAC, and most arguments about \"the first computer\" are really arguments about where on that slope the word starts to apply.",
+      "status": "settled",
+      "sources": [
+        "Copeland, Colossus (2006); Welchman, The Hut Six Story (1982); Bletchley Park Trust records"
+      ]
+    },
+    {
+      "id": "colossus",
+      "ring": "war",
+      "title": "Colossus: the electronic computer that did not exist",
+      "text": "The Lorenz cipher — \"Tunny\" at Bletchley — protected German high-command teleprinter traffic and was too fast and too deep for electromechanical attack. Max Newman’s section defined a statistical method; the Post Office engineer Tommy Flowers proposed doing it with thermionic valves — some fifteen hundred of them, at a time when experts held that so many valves could never run reliably together — and built it at the Dollis Hill research station, partly at his own expense, against official scepticism. Colossus Mark 1 was working at Dollis Hill in December 1943 and attacked its first message at Bletchley Park on 5 February 1944; the faster Mark 2 (about twenty-four hundred valves) entered service on 1 June 1944, days before D-Day. Ten machines were running by the war’s end, operated mainly by Wrens, reading paper tape at five thousand characters a second. Colossus was programmable only within its task — set by switches and plugs, with no stored program — and then it vanished: eight machines were dismantled, two served GCHQ in secret into the nineteen-fifties, the drawings were burned, and Flowers could not speak of his life’s central work until the nineteen-seventies. A rebuilt Mark 2, reconstructed from fragments and photographs, runs today at the National Museum of Computing.",
+      "status": "settled",
+      "sources": [
+        "Copeland, Colossus (2006); Flowers’ own accounts (IEEE Annals interviews); The National Museum of Computing, Bletchley Park: Colossus rebuild record (working 2007)"
+      ]
+    },
+    {
+      "id": "zuse-z3",
+      "ring": "war",
+      "title": "Zuse’s Z3: the computer built alone",
+      "text": "In Berlin, working in his parents’ living room and then a small workshop, Konrad Zuse built a line of machines in near-total isolation from the British and American work. His Z3, completed in May 1941, was a binary, floating-point, fully automatic programmable computer built from some two thousand six hundred telephone relays, programmed by punched film stock; it was destroyed in an air raid in December 1943, and Zuse’s wartime company records with it. Between 1942 and 1945 he also drafted the Plankalkül, a remarkably advanced programming language design that went unpublished for decades. Priority claims for Zuse are pressed hard in Germany and handled carefully elsewhere: the Z3 was programmable and automatic before Colossus or ENIAC, but electromechanical rather than electronic, unknown abroad, and without the conditional branching a strict reading of \"Turing-complete\" requires — a qualification Zuse himself addressed by noting the tape could be glued into a loop. This brain files the Z3 as what it demonstrably was: the first working programmable, fully automatic digital computer, built by a man who had to invent the field alone because the war had cut him off from it.",
+      "status": "contested",
+      "sources": [
+        "Zuse’s memoir, The Computer — My Life (English ed. 1993); Horst Zuse’s technical reconstructions; the Z3 replica, Deutsches Museum, Munich; Rojas on the Z3’s universality qualification (1998)"
+      ]
+    },
+    {
+      "id": "abc-atanasoff",
+      "ring": "war",
+      "title": "The Atanasoff–Berry Computer: first in law",
+      "text": "At Iowa State College, the physicist John Vincent Atanasoff concluded in 1937 that a machine for solving simultaneous linear equations — the grinding arithmetic of physics — should be electronic, binary, and digital. With graduate student Clifford Berry he built the ABC: demonstrated in prototype in 1939, substantially complete by 1942, with some three hundred valves, binary arithmetic, and a rotating drum of capacitors for memory — the first use of electronic tubes for digital calculation. It was special-purpose, it never ran dependably enough for production work, and it was dismantled during the war. Its fame is posthumous and legal: in June 1941 John Mauchly, ENIAC’s co-designer, visited Atanasoff for five days and saw the machine. Thirty years later a federal court, in the ENIAC patent trial, found that Mauchly had derived the electronic digital computer from Atanasoff. The ABC is therefore \"the first electronic digital computer\" in the eyes of an American court — a verdict about invention and derivation, delivered in a patent case, which historians cite carefully and argue about still.",
+      "status": "contested",
+      "sources": [
+        "Honeywell Inc. v. Sperry Rand Corp., findings (US District Court, Minnesota, 1973); Alice and Arthur Burks, The First Electronic Computer: The Atanasoff Story (1988); Iowa State University ABC reconstruction (1997)"
+      ]
+    },
+    {
+      "id": "harvard-mark1",
+      "ring": "war",
+      "title": "The Harvard Mark I, and the moth",
+      "text": "The American giant of the relay age was the Harvard Mark I (IBM’s Automatic Sequence Controlled Calculator), designed by Howard Aiken, built by IBM, and delivered to Harvard in 1944: fifty-one feet of shafts, relays, and some three-quarters of a million components, executing instructions from punched paper tape, run for the Navy by a crew that included Lieutenant Grace Hopper — who wrote its five-hundred-page manual and became one of the first programmers anywhere. The Mark I is also the scene of computing’s most repeated anecdote: in September 1947 operators on the successor Mark II found a moth trapped in a relay and taped it into the logbook — the logbook survives, moth and all, at the Smithsonian. The anecdote is true; the moral usually drawn is not. \"Bug\" for a technical fault is older (Edison used it in the eighteen-seventies), and \"debugging\" was in engineering use before 1947. The moth did not coin the term; it merely gave the term a mascot.",
+      "status": "settled",
+      "sources": [
+        "Aiken & Hopper, the Mark I Manual (1946); the Mark II logbook page, Smithsonian National Museum of American History; Edison’s 1878 letter using \"bug\" for a fault"
+      ]
+    },
+    {
+      "id": "eniac",
+      "ring": "war",
+      "title": "ENIAC: the machine the world was allowed to see",
+      "text": "ENIAC — Electronic Numerical Integrator and Computer — was contracted by the US Army in 1943 to compute artillery firing tables at the University of Pennsylvania’s Moore School, designed by John Mauchly and built under chief engineer J. Presper Eckert. It held more than seventeen thousand vacuum tubes, weighed some thirty tons, and computed roughly a thousand times faster than the relay machines: a trajectory that took a human computer twenty hours took ENIAC thirty seconds. Completed in the autumn of 1945, its first real task — run in secret before any public announcement — was a calculation for the Los Alamos weapons laboratory. Unveiled in February 1946 to headlines about a \"giant brain\", ENIAC was general-purpose but not stored-program: setting a new problem meant days of replugging cables and resetting switches, the work of the six programmers next door in this ring. It served, much rebuilt, until 1955. Because Colossus was secret and the ABC forgotten, ENIAC stood for a generation as simply \"the first computer\" — a title this brain distributes more carefully, while granting ENIAC the thing it indisputably was: the machine that convinced the world electronic computing worked.",
+      "status": "settled",
+      "sources": [
+        "Goldstine, The Computer from Pascal to von Neumann (1972); ENIAC records, University of Pennsylvania and the Smithsonian; Haigh, Priestley & Rope, ENIAC in Action (2016)"
+      ]
+    },
+    {
+      "id": "eniac-six",
+      "ring": "war",
+      "title": "The ENIAC six: the first programmers of the electronic age",
+      "text": "ENIAC had no manual, no programming language, and no precedent. The Army chose six of its human computers — the women who had been computing firing tables by hand at the Moore School — to work out how to make it calculate: Kay McNulty, Betty Jennings, Betty Snyder, Marlyn Wescoff, Fran Bilas, and Ruth Lichterman. Working from wiring diagrams, they taught themselves the machine’s logic, designed the cable-and-switch configurations that were its programs, built flow diagrams and debugging methods as they went — inventing, in the act, much of the discipline of programming — and prepared the ballistics demonstration that made the 1946 unveiling a success. The press photographs of ENIAC show them at the machine, unnamed; the unveiling dinner did not include them; programming was classed as clerical work, an adjunct to the real engineering of hardware. Their names and roles were recovered by historians from the nineteen-eighties (notably through the ENIAC Programmers Project), and in 1997 all six were inducted into the Women in Technology International Hall of Fame. The point is not only restorative: the \"software crisis\" of later decades begins here, in a field that misclassified its own central new skill.",
+      "status": "settled",
+      "sources": [
+        "The ENIAC Programmers Project (Kathy Kleiman, from 1986; documentary \"The Computers\", 2014); Bartik’s memoir, Pioneer Programmer (2013); Women in Technology International Hall of Fame induction (1997)"
+      ]
+    },
+    {
+      "id": "eniac-patent",
+      "ring": "war",
+      "title": "The 1973 trial: a court settles \"who invented the computer\"",
+      "text": "Eckert and Mauchly filed for a patent on ENIAC in 1947; granted in 1964 and held by Sperry Rand, it promised royalties from the entire computer industry. Honeywell refused and sued. Honeywell v. Sperry Rand — among the longest federal trials of its era — ended on 19 October 1973 with Judge Earl Larson’s ruling: the ENIAC patent was invalid, on several grounds, among them that Eckert and Mauchly \"did not themselves first invent\" the automatic electronic digital computer but derived it from John Vincent Atanasoff, whose machine Mauchly had examined in 1941. The ruling put the electronic computer’s invention into the public domain and reshaped the industry’s economics. What it did not do — though headlines then and since have said otherwise — is settle the history. A patent verdict answers a legal question (who may claim the invention, under patent law’s rules of derivation and disclosure) with the evidence a lawsuit marshals; the historical question — who built what, first, and what it could do — has several true answers, as this ring shows. This brain files the trial as a settled legal event with a contested historical meaning.",
+      "status": "contested",
+      "sources": [
+        "Honeywell Inc. v. Sperry Rand Corp., 180 USPQ 673 (D. Minn. 1973); the judgment text; contemporary and retrospective coverage in IEEE Annals of the History of Computing"
+      ]
+    },
+    {
+      "id": "stored-intro",
+      "ring": "stored",
+      "title": "Instructions become data",
+      "text": "One idea reorganised everything: keep the program inside the machine, in the same memory as the numbers, as numbers. Then the machine can read its orders at electronic speed, and — the deep consequence — programs can treat programs as data: load them, write them, eventually improve them. This ring follows the idea from a disputed report in 1945 to the working machines of 1948–51, and to the first fights over who thought of it.",
+      "status": "settled",
+      "sources": [
+        "Aspray, John von Neumann and the Origins of Modern Computing (1990); Copeland (ed.), The Essential Turing (2004)"
+      ]
+    },
+    {
+      "id": "edvac-report",
+      "ring": "stored",
+      "title": "The EDVAC report and the name on the cover",
+      "text": "In June 1945 the Moore School circulated the First Draft of a Report on the EDVAC — the first full written description of a stored-program computer. It carried one name: John von Neumann, the great mathematician who had joined the ENIAC project as a consultant in 1944. The ideas in it had grown from the Moore School team’s discussions — Eckert had written a memo sketching stored instructions in a shared memory in January 1944 — and Herman Goldstine’s wide distribution of the draft, under von Neumann’s name alone, attached that name to the architecture permanently: \"von Neumann architecture\" is what the textbooks call it still. Eckert and Mauchly contested the credit for the rest of their lives; the draft’s circulation also counted legally as publication, which later helped void their ENIAC patent claims. Historians now generally treat the stored-program concept as a group product of the Moore School circle, formalised by von Neumann with unmatched clarity. The episode is this sphere’s clearest case of a law the reader will meet again: in computing, the name on the document beats the room where the idea was had.",
+      "status": "contested",
+      "sources": [
+        "Von Neumann, First Draft of a Report on the EDVAC (30 June 1945), with Aspray’s introduction to the 1993 reprint; Eckert’s January 1944 memo as cited in IEEE Annals histories"
+      ]
+    },
+    {
+      "id": "manchester-baby",
+      "ring": "stored",
+      "title": "The Manchester Baby: the first stored program runs",
+      "text": "At Manchester, Frederic Williams and Tom Kilburn had built a memory from a cathode-ray tube — bits stored as charges on a screen — and to test it they built the smallest possible computer around it: the Small-Scale Experimental Machine, the \"Baby\", with thirty-two words of store. On 21 June 1948 it ran the first program ever executed from electronic memory: a routine by Kilburn that found the highest proper factor of 2^18 by trying divisors downward — seventeen digits of patience, some three and a half million operations over fifty-two minutes, ending with the right answer. The Baby was a test rig, not a useful computer; its descendants (the Manchester Mark 1, and Ferranti’s commercial version) were. But the date stands: 21 June 1948 is when the stored program — the idea on which all subsequent computing runs — first physically happened. Newman, of Colossus, held the Manchester chair and backed the project; Turing arrived that autumn to work on its software.",
+      "status": "settled",
+      "sources": [
+        "Kilburn’s and Williams’s reports; the Baby replica and records, Museum of Science and Industry, Manchester; Copeland, Colossus (2006) on the personnel line from Bletchley"
+      ]
+    },
+    {
+      "id": "edsac",
+      "ring": "stored",
+      "title": "EDSAC: the first useful service",
+      "text": "Maurice Wilkes at Cambridge read the EDVAC draft, attended the Moore School lectures of 1946, and went home determined to build not an experiment but a service. EDSAC ran its first program on 6 May 1949 and from then offered a regular computing service to the university — the first stored-program computer in routine practical use. Its deeper legacy is software practice: the Cambridge group invented the working culture of programming — subroutines kept in a library and linked in, debugging by inspecting memory, and the first textbook of programming (Wilkes, Wheeler, and Gill, 1951). David Wheeler’s contributions include the subroutine jump and, in legend polished by repetition, the first apology for a bug: the team’s habits, more than the machine’s tubes, are what modern programmers descend from.",
+      "status": "settled",
+      "sources": [
+        "Wilkes, Memoirs of a Computer Pioneer (1985); Wilkes, Wheeler & Gill, The Preparation of Programs for an Electronic Digital Computer (1951); Cambridge Computer Laboratory records"
+      ]
+    },
+    {
+      "id": "first-commercial",
+      "ring": "stored",
+      "title": "First commercial computer: a three-way tie",
+      "text": "Ask which computer was first sold and the answer depends on what \"sold\" and \"computer\" are doing in the sentence. The Ferranti Mark 1, delivered to Manchester University in February 1951, is generally counted the first commercially available general-purpose electronic computer. UNIVAC I, delivered to the US Census Bureau in June 1951, was the first American commercial machine and the first built in a production run for business and government data processing. LEO I — built by the British catering firm J. Lyons & Co., of teashops and Swiss rolls, because its managers had seen EDSAC and wanted one for the business — ran the first routine office job (bakery valuations) in November 1951, making it the first computer used for commercial work by its owner. Each claim is defended by a museum. This brain records all three and declines the crown: \"first commercial computer\" is a title with three legitimate holders, one per definition.",
+      "status": "contested",
+      "sources": [
+        "Ferranti Mark 1 delivery records (1951); UNIVAC acceptance by the Census Bureau (June 1951); Ferry, A Computer Called LEO (2003) and the LEO Computers Society on the November 1951 bakery valuations run"
+      ]
+    },
+    {
+      "id": "ias-clones",
+      "ring": "stored",
+      "title": "The IAS machine and its worldwide family",
+      "text": "Von Neumann’s own build, at the Institute for Advanced Study in Princeton (operational 1952), mattered less as a machine than as a blueprint: the IAS reports were circulated freely, and laboratories on four continents built near-copies — MANIAC at Los Alamos, ILLIAC at Illinois, JOHNNIAC at RAND, BESK in Stockholm, WEIZAC in Rehovot, the first Soviet machines’ designers reading the same reports. The \"von Neumann architecture\" became the world’s default not by decree but by documentation: a design published in full, in a form others could copy, at the moment everyone needed one. It is the stored-program story repeating the EDVAC lesson — circulation is a technology of its own.",
+      "status": "settled",
+      "sources": [
+        "The IAS Electronic Computer Project reports (1946–52); Aspray (1990); national museum records of the clone machines"
+      ]
+    },
+    {
+      "id": "silicon-intro",
+      "ring": "silicon",
+      "title": "The tyranny of numbers, and its end",
+      "text": "By the mid-nineteen-fifties the tube computer had hit a wall of its own wiring: tens of thousands of components, each hand-soldered, each a chance of failure — the \"tyranny of numbers\", as one engineer named it. This ring is the two-step escape: the transistor, which replaced the tube with a speck of crystal; and the integrated circuit, which replaced the wiring with printing. Everything since — the personal computer, the phone, the AI boom — is those two escapes compounding.",
+      "status": "settled",
+      "sources": [
+        "Riordan & Hoddeson, Crystal Fire (1997); Computer History Museum, semiconductor exhibits"
+      ]
+    },
+    {
+      "id": "transistor",
+      "ring": "silicon",
+      "title": "The transistor: Bell Labs, December 1947",
+      "text": "AT&T’s Bell Laboratories wanted a solid-state replacement for the vacuum tube and the electromechanical relay in the telephone network, and funded the search properly. In December 1947, John Bardeen and Walter Brattain, in William Shockley’s semiconductor group, got a point-contact device of germanium and gold foil to amplify a signal — demonstrated to Bell executives on 23 December 1947. Shockley, stung at being outside the first success, worked out the superior junction transistor within weeks (January 1948), the design that could actually be manufactured. The three shared the 1956 Nobel Prize in Physics. The transistor’s virtues compounded: no filament to burn, no warm-up, a fraction of the power, and — decisive for everything after — it could be made very small and, eventually, printed in crowds. Bell licensed it widely (twenty-five thousand dollars a licence), and the first consumer product, the Regency TR-1 radio, reached shops for Christmas 1954.",
+      "status": "settled",
+      "sources": [
+        "Riordan & Hoddeson, Crystal Fire (1997); Bell Labs archival records of the December 1947 demonstrations; Nobel Prize records (1956)"
+      ]
+    },
+    {
+      "id": "traitorous-eight",
+      "ring": "silicon",
+      "title": "The traitorous eight and the seeding of Silicon Valley",
+      "text": "Shockley left Bell in 1955 to found Shockley Semiconductor in Mountain View, California, and recruited a brilliant young staff — then managed them so autocratically, with such suspicion, that in September 1957 eight of them resigned together to found their own firm: Julius Blank, Victor Grinich, Jean Hoerni, Eugene Kleiner, Jay Last, Gordon Moore, Robert Noyce, and Sheldon Roberts. Shockley called them the \"traitorous eight\"; the name stuck as a badge. Financed by Fairchild Camera and Instrument, Fairchild Semiconductor became the valley’s seed crystal: its planar process made silicon practical, and its alumni — Noyce and Moore founding Intel, Kleiner co-founding the venture firm Kleiner Perkins, and dozens more — founded the industry in successive generations (\"Fairchildren\"). The geography of modern computing was set by a management failure: had Shockley been tolerable, the industry might have grown around his laboratory instead of against it.",
+      "status": "settled",
+      "sources": [
+        "Berlin, The Man Behind the Microchip (2005) on Noyce and Fairchild; Computer History Museum, \"Fairchildren\" records; Shockley’s own usage of \"traitorous eight\" in interviews"
+      ]
+    },
+    {
+      "id": "kilby-chip",
+      "ring": "silicon",
+      "title": "Kilby’s chip: everything from one material",
+      "text": "Jack Kilby joined Texas Instruments in May 1958, too new to have holiday due when the Dallas labs emptied for the summer break. Alone in the quiet lab, he attacked the tyranny of numbers with a heresy: build every component — transistor, resistor, capacitor — from the same block of semiconductor, so there is nothing to wire together. On 12 September 1958 he demonstrated it to TI’s management: a sliver of germanium with gold wires bonded on, oscillating on an oscilloscope screen — the first integrated circuit. It was crude, a proof and not a product; the flying wires were hand-attached. Kilby filed his patent in February 1959, shared the story with characteristic modesty for forty years, and received the Nobel Prize in Physics in 2000 — noting, in his lecture, the co-inventor who could not share it, since Robert Noyce had died in 1990 and the prize is not given posthumously.",
+      "status": "settled",
+      "sources": [
+        "Kilby, Nobel Lecture (2000), \"Turning Potential into Realities\"; Texas Instruments archival records of the 12 September 1958 demonstration; US Patent 3,138,743 (filed 1959)"
+      ]
+    },
+    {
+      "id": "noyce-planar",
+      "ring": "silicon",
+      "title": "Noyce, Hoerni, and the patent war: co-invention",
+      "text": "At Fairchild, Jean Hoerni’s planar process (1957–59) — building transistors flat, under a protective skin of silicon oxide — changed what a chip could be. On 23 January 1959 Robert Noyce wrote in his notebook the completing idea: leave the oxide in place as insulation, and deposit the connecting metal on top of it, printed by photolithography — components and wiring made in one photographic process. Fairchild’s first monolithic chips followed in 1960–61, using Kurt Lehovec’s junction isolation. Texas Instruments sued; the patent interference between Kilby’s and Noyce’s filings ran for years, the courts splitting the claims, and the two firms settled into cross-licensing in 1966 — after which the industry at large treated the two men as co-inventors and licensed from both. The honest verdict, which the principals themselves largely accepted: Kilby first proved integration in a working device; Noyce (on Hoerni’s process) first made it a manufacture. \"Who invented the integrated circuit?\" is a question with a two-name answer and a supporting cast.",
+      "status": "contested",
+      "sources": [
+        "Noyce’s notebook entry of 23 January 1959 (Computer History Museum); US Patent 2,981,877 (Noyce, filed July 1959); the TI–Fairchild interference and 1966 cross-licence as summarised in Berlin (2005) and CHM exhibits"
+      ]
+    },
+    {
+      "id": "moores-law",
+      "ring": "silicon",
+      "title": "Moore’s law: an observation that became an instruction",
+      "text": "In April 1965, Electronics magazine asked Gordon Moore — Fairchild’s research chief — to predict a decade of semiconductors. Moore plotted the number of components per integrated circuit that had been economical each year since 1959 and noted it had doubled annually; he extended the line: by 1975, sixty-five thousand components on a chip. In 1975, with the curve holding, he revised the period to about two years. \"Moore’s law\" is not a law of nature — it is an observation that hardened into the industry’s planning metronome, a self-fulfilling roadmap that firms organised their research to keep. Its consequences are the background of the rest of this sphere: computing got cheaper by orders of magnitude per generation, which is why machines shrank from rooms to pockets and why, eventually, training a neural network on a warehouse of chips could be contemplated at all. The doubling has slowed in the twenty-first century as features approach atomic scale; the industry now stacks and packages chips to keep effective density climbing.",
+      "status": "settled",
+      "sources": [
+        "Moore, \"Cramming More Components onto Integrated Circuits\", Electronics (April 1965); Moore’s 1975 IEDM revision; IEEE and Intel retrospective records"
+      ]
+    },
+    {
+      "id": "apollo-chip",
+      "ring": "silicon",
+      "title": "Chips go to war and to the Moon",
+      "text": "The integrated circuit’s first big customers wore uniforms. The Minuteman II missile’s guidance computer was among the first designed around chips, and the Apollo Guidance Computer — designed at MIT’s Instrumentation Laboratory, built by Raytheon — was built from a single type of chip, a three-input NOR gate, some thousands per machine; by the mid-nineteen-sixties the Apollo programme was consuming a large share of all the integrated circuits made in the United States. The military and space demand did what infant industries need: it paid premium prices for early, unreliable production and thereby funded the learning curve that made chips cheap. The pattern — a state customer underwriting a technology until the market can carry it — recurs in this sphere (the census for Hollerith, the Army for ENIAC, ARPA for the network) often enough to count as one of its laws.",
+      "status": "settled",
+      "sources": [
+        "Hall, Journey to the Moon: The History of the Apollo Guidance Computer (1996); MIT Instrumentation Laboratory records; Minuteman II guidance histories"
+      ]
+    },
+    {
+      "id": "intel-4004",
+      "ring": "silicon",
+      "title": "The 4004: the processor becomes a chip",
+      "text": "In 1969 the Japanese calculator maker Busicom asked the young Intel — founded the year before by Noyce and Moore — for a set of custom chips. Intel engineer Ted Hoff proposed instead a general-purpose processor chip with the calculator’s logic moved into memory programs; Federico Faggin, with Masatoshi Shima of Busicom and Stanley Mazor, turned the proposal into silicon. The result, announced in November 1971, was the 4004: a complete four-bit central processing unit on one chip, some twenty-three hundred transistors — a processor the power of a room-sized early computer, sold as a component. Intel bought back the rights from Busicom and marketed the 4004 generally; the microprocessor — and with it the possibility of a computer cheap enough to own — dates from here. The \"first microprocessor\" title carries the usual asterisk: a classified four-chip processor for the F-14 fighter (the MP944, flown in 1970) stayed secret until 1998, and Texas Instruments’ competing claims were litigated for years. The 4004’s defensible title is the first commercially sold single-chip CPU — which, commercially, is the one that mattered.",
+      "status": "contested",
+      "sources": [
+        "Shirriff and others’ 4004 histories; Intel’s 1971 announcement in Electronic News; Faggin’s accounts; the MP944 disclosure (1998) and TI patent litigation records"
+      ]
+    },
+    {
+      "id": "desks-intro",
+      "ring": "desks",
+      "title": "From the glass house to the desktop",
+      "text": "For its first two decades the computer lived in a special room, tended by priests, and users submitted jobs and waited. This ring follows the machine out of the room: the mainframe’s standardisation, the minicomputer’s discount, time-sharing’s first taste of immediacy, and then the microprocessor’s detonation — a computer on a desk, then in a home, then beyond counting.",
+      "status": "settled",
+      "sources": [
+        "Ceruzzi, A History of Modern Computing (2003); Campbell-Kelly & Aspray, Computer: A History of the Information Machine (2014)"
+      ]
+    },
+    {
+      "id": "system-360",
+      "ring": "desks",
+      "title": "System/360: one family, one bet",
+      "text": "Before 1964, every computer model was its own world: software written for one would not run on another, and customers outgrew machines into obsolescence. On 7 April 1964 IBM announced System/360: a family of machines, small to large, sharing one architecture and one instruction set, so programs and peripherals survived upgrades. IBM bet the company on it — some five billion dollars, factories and an operating system (OS/360) whose lateness and bloat became legend through project manager Fred Brooks’s later book, The Mythical Man-Month (1975), source of Brooks’s law: adding people to a late software project makes it later. The bet won: the 360 defined the mainframe era, made \"IBM and the seven dwarfs\" the industry’s shape, and established the deepest idea in commercial computing — compatibility as a promise, an installed base as an asset. Every platform fight since, from PC clones to app stores, is fought on ground the 360 surveyed.",
+      "status": "settled",
+      "sources": [
+        "IBM archives on the 7 April 1964 announcement; Brooks, The Mythical Man-Month (1975); Pugh, Building IBM (1995)"
+      ]
+    },
+    {
+      "id": "minicomputers",
+      "ring": "desks",
+      "title": "Minicomputers: the machine leaves the glass house",
+      "text": "Digital Equipment Corporation’s PDP-8 (1965) cost under twenty thousand dollars — an order of magnitude under mainframe prices — fit in a single cabinet, and could be bought by a laboratory, a department, a school, out of a budget rather than a bond issue. DEC’s PDP-11 (1970) refined the idea into one of the most influential architectures ever shipped. The minicomputer changed who computing was for: the user and the machine were now in the same room, often the same person, and a generation of engineers learned computing interactively on minis rather than by submitting card decks to a mainframe. It also seeded the culture the next rings inherit — DEC’s machines ran the early Unix, hosted the first ARPANET nodes’ descendants, and trained the hackers (in the word’s original, admiring sense) who built the personal-computer and free-software worlds.",
+      "status": "settled",
+      "sources": [
+        "Bell, Mudge & McNamara, Computer Engineering: A DEC View of Hardware Systems Design (1978); Computer History Museum PDP records"
+      ]
+    },
+    {
+      "id": "timesharing-basic",
+      "ring": "desks",
+      "title": "Time-sharing and BASIC: computing becomes conversation",
+      "text": "Two nineteen-sixties inventions taught users to expect an answer now. Time-sharing — demonstrated in MIT’s CTSS (1961) and spread by systems like Dartmouth’s DTSS and DEC’s — let dozens of terminals share one machine, each user feeling sole possession: the batch era’s overnight wait collapsed into a dialogue. And at Dartmouth in 1964, John Kemeny and Thomas Kurtz wrote BASIC, a language designed so that students in any discipline could write a program in an afternoon — deliberately simple, forgiving, interactive. Purists (Dijkstra famously) deplored its habits; history records its effect: a first generation for whom programming was ordinary. When the microcomputer arrived a decade later, BASIC was its native tongue — the version for the Altair was the founding product of the company that became Microsoft.",
+      "status": "settled",
+      "sources": [
+        "Corbató et al. on CTSS (1962); Kemeny & Kurtz, Back to BASIC (1985); Dartmouth records of the 1 May 1964 first BASIC runs"
+      ]
+    },
+    {
+      "id": "alto-englebart",
+      "ring": "desks",
+      "title": "Engelbart’s demo and the Alto: the future, shown early",
+      "text": "On 9 December 1968, Douglas Engelbart of the Stanford Research Institute gave a ninety-minute presentation in San Francisco that the field still calls the Mother of All Demos: from his laboratory over a microwave link he demonstrated the mouse (his invention, with Bill English), windows, hypertext, collaborative editing by two people at two sites, and video conferencing — in 1968, when computing meant cards and printouts. His lab’s funding withered in the seventies, but his ideas landed at Xerox’s new Palo Alto Research Center, where the Alto (1973) embodied them: a personal computer with a bitmapped screen, a mouse, windows, and a network (Ethernet, invented there by Robert Metcalfe). Xerox built some two thousand Altos for internal use and never sold the machine — the decade’s great commercial fumble, and this sphere’s standing reminder that inventing the future and shipping it are different talents.",
+      "status": "settled",
+      "sources": [
+        "The 1968 demo film and records, SRI International and the Doug Engelbart Institute; Hiltzik, Dealers of Lightning (1999) on PARC and the Alto"
+      ]
+    },
+    {
+      "id": "altair",
+      "ring": "desks",
+      "title": "The Altair 8800: the spark of the personal computer",
+      "text": "The January 1975 cover of Popular Electronics announced the Altair 8800, a kit from Ed Roberts’s Albuquerque firm MITS: an Intel 8080 processor in a box with switches and lights, a few hundred dollars by mail order. It had no keyboard, no screen, and almost no memory; what it had was a bus (the S-100) that others could build boards for, and an audience of electronics hobbyists who ordered in thousands where MITS expected hundreds. Two young men in Boston, Bill Gates and Paul Allen, wrote it a BASIC interpreter — simulating the 8080 on a Harvard PDP-10, since they had never seen an Altair — flew out, watched it run, and founded the partnership that became Microsoft to sell it. The Altair itself was soon eclipsed; its role was ignition. Within two years the hobbyist kit had become an industry of complete machines, magazines, and the first computer shops.",
+      "status": "settled",
+      "sources": [
+        "Popular Electronics, January 1975; Freiberger & Swaine, Fire in the Valley (1984); Allen, Idea Man (2011)"
+      ]
+    },
+    {
+      "id": "trinity-1977",
+      "ring": "desks",
+      "title": "1977: three machines and a killer application",
+      "text": "In 1977 three complete, ready-to-use personal computers reached the market — the \"trinity\", in the hobby press’s word: the Apple II (designed by Steve Wozniak, a machine of unusual elegance and openness), the Commodore PET, and Radio Shack’s TRS-80. The Apple II’s colour graphics and expansion slots made it the line’s survivor, but the event that turned the personal computer from hobby to business tool came in 1979: VisiCalc, the first electronic spreadsheet, written by Dan Bricklin and Bob Frankston, running first on the Apple II. A financial model that recalculated instantly was worth the price of the machine to the businesses that bought both — the first \"killer application\", the software that sells the hardware, a pattern every platform since has prayed to repeat.",
+      "status": "settled",
+      "sources": [
+        "Freiberger & Swaine, Fire in the Valley (1984); Bricklin’s own history of VisiCalc (Software Arts records and his website essays)"
+      ]
+    },
+    {
+      "id": "first-pc-claims",
+      "ring": "desks",
+      "title": "Who made the first personal computer? Another open file",
+      "text": "The Altair is usually called the first successful personal computer, and the qualifiers do the work. Earlier claimants have real cases: the Datapoint 2200 (1970), a programmable desktop terminal whose specified processor — contracted out, delivered late — became Intel’s 8008 by a winding road; the Kenbak-1 (1971), sold as a personal computer before the microprocessor existed, built from small-scale logic, of which some forty were made; the French Micral N (1973), the first commercial microprocessor-based machine sold complete, though aimed at process control rather than desks; and Xerox’s Alto (1973), a true personal computer in every technical sense, never sold. The honest summary: the personal computer was not invented at a moment but assembled over 1970–77 from the microprocessor, cheap memory, the hobbyist market, and the appliance form — and \"first\" depends, as ever in this sphere, on which ingredient you require.",
+      "status": "contested",
+      "sources": [
+        "Computer History Museum exhibits on the Kenbak-1 (designated a CHM \"first\" with qualifications) and Micral N; Datapoint 2200 histories; Hiltzik (1999) on the Alto"
+      ]
+    },
+    {
+      "id": "ibm-pc",
+      "ring": "desks",
+      "title": "The IBM PC: the standard IBM lost",
+      "text": "IBM entered the personal market late and in a hurry: a small Boca Raton team under Don Estridge was given a year and permission to break IBM’s rules — buy parts outside, publish the specifications, sell through shops. The IBM PC launched in August 1981 with Intel’s 8088 processor and an operating system, PC DOS, supplied by the young Microsoft — which had acquired its base, 86-DOS, from Seattle Computer Products, and kept the right to license its own version (MS-DOS) to others. IBM’s name legitimised the personal computer for every boardroom on earth; the open architecture let Compaq (1983, with a clean-room copy of IBM’s BIOS) and a hundred others clone the machine legally. Within five years the standard belonged to the cloners and to the two suppliers whose parts could not be cloned away: Intel’s processors and Microsoft’s DOS and Windows — \"Wintel\". IBM had repeated the System/360 triumph of setting a standard and, this time, kept almost none of it.",
+      "status": "settled",
+      "sources": [
+        "Chposky & Leonsis, Blue Magic (1988); IBM archives on the 5150 (August 1981); Compaq’s clean-room BIOS record; Microsoft’s 86-DOS acquisition as documented in Seattle Computer Products v. Microsoft settlements"
+      ]
+    },
+    {
+      "id": "macintosh",
+      "ring": "desks",
+      "title": "The Macintosh: the interface reaches the public",
+      "text": "Apple’s Lisa (1983) carried the Alto’s graphical interface — windows, mouse, menus, icons — to market first, at a price (nearly ten thousand dollars) that kept it a curiosity. The Macintosh, launched in January 1984 with a famous Super Bowl advertisement and a price a third of the Lisa’s, made the interface a mass product: designed under Jef Raskin’s original conception and Steve Jobs’s relentless revision, built by a team that treated the machine as an appliance and an artwork at once. The Mac’s early sales disappointed against the PC standard; its second act — desktop publishing, with Apple’s LaserWriter printer and Aldus PageMaker (1985) — created a market it owned outright. The long verdict: the GUI the Mac popularised became the universal face of computing, adopted by Microsoft’s Windows and everything since, while the document-centric, direct-manipulation style PARC invented is now simply what \"using a computer\" means.",
+      "status": "settled",
+      "sources": [
+        "Hertzfeld, Revolution in the Valley (2004); Apple records of the Lisa (1983) and Macintosh (January 1984) launches; the 1979 Xerox–Apple share arrangement in Isaacson and Levy histories"
+      ]
+    },
+    {
+      "id": "net-intro",
+      "ring": "network",
+      "title": "Machines learn to talk",
+      "text": "A computer alone is a calculator with ambitions; the network made it a medium. This ring covers the thirty years from the first packet to the public web — and keeps the distinction the headlines blur: the internet is the network of networks (packets, protocols, addresses); the World Wide Web is one service that runs on it, invented a generation later, in another country, by another logic.",
+      "status": "settled",
+      "sources": [
+        "Abbate, Inventing the Internet (1999); Hafner & Lyon, Where Wizards Stay Up Late (1996)"
+      ]
+    },
+    {
+      "id": "packet-priority",
+      "ring": "network",
+      "title": "Packet switching: Baran, Davies, and the priority argument",
+      "text": "The internet’s founding idea is chopping messages into addressed pieces that find their own way through a network and are reassembled at the far end. It was invented twice. At the RAND Corporation, Paul Baran, designing communications that could survive a nuclear attack, developed \"distributed adaptive message block switching\" in reports of 1960–64: a network with no centre, blocks routed hot-potato style around damage. At Britain’s National Physical Laboratory, Donald Davies, aiming at efficient interactive computing, arrived at the same design in 1965, named the pieces \"packets\", and built a local network to prove it. Leonard Kleinrock, at MIT and then UCLA, had meanwhile built the queueing theory that analysed such networks’ performance — foundational mathematics, published from 1961 — and in later years Kleinrock claimed a priority in the invention itself that Baran’s and Davies’s partisans, and most historians, do not accept: the theory of queues is not the design of packet switching. The ARPANET’s builders read Baran (through his reports) and met Davies (whose term they adopted). This brain files the credit thus: Baran and Davies, independent inventors; Kleinrock, the theory’s founder and the network’s measurer-in-chief — with the dispute itself preserved, because it is still argued by the principals’ schools.",
+      "status": "contested",
+      "sources": [
+        "Baran, \"On Distributed Communications\" (RAND memoranda, 1964); Davies, \"Proposal for a Digital Communication Network\" (NPL, 1966); Abbate (1999) and the Computer History Museum’s accounts, which credit Baran and Davies with the invention"
+      ]
+    },
+    {
+      "id": "arpanet-lo",
+      "ring": "network",
+      "title": "LO: the first message, 29 October 1969",
+      "text": "The ARPANET — funded by the US Defense Department’s ARPA, built by the firm BBN around refrigerator-sized Interface Message Processors that did the network’s work so the host computers did not have to — connected its first two nodes in the autumn of 1969: UCLA and the Stanford Research Institute. On the evening of 29 October, UCLA student programmer Charley Kline, supervised by Leonard Kleinrock, tried to log in to the SRI machine, with SRI’s Bill Duvall on a telephone headset at the far end. The intended word was LOGIN. Kline typed L — confirmed by phone. O — confirmed. At G, the SRI system, helpfully completing the command and echoing three characters into a buffer sized for one, crashed. The first message on the network that became the internet was therefore \"LO\" — as Kleinrock likes to add, as in \"lo and behold\". Duvall fixed the buffer; the full login succeeded about an hour later, and the UCLA log for the night records it without drama: \"Talked to SRI host to host.\" By December the net had four nodes. No camera recorded any of it.",
+      "status": "settled",
+      "sources": [
+        "The UCLA IMP log for 29 October 1969 (22:30 entry); Kline’s and Duvall’s accounts to the Computer History Museum’s fiftieth-anniversary record (2019); Kleinrock, \"The Day the Infant Internet Uttered its First Words\""
+      ]
+    },
+    {
+      "id": "email",
+      "ring": "network",
+      "title": "Email: the unplanned killer application",
+      "text": "Ray Tomlinson, a BBN engineer working on the ARPANET’s host software in 1971, bolted two programs together — one that moved messages between users on one machine, one that moved files between machines — and sent the first networked email, to himself, on a machine a few feet away. His durable decision was the address format: user@host, choosing the @ from the punctuation on his teletype because it meant \"at\" and appeared in no name. Email was nobody’s plan and no funder’s goal; within a few years it constituted the great bulk of ARPANET traffic and had reorganised how the research community talked. The pattern — the network’s defining use invented sideways by a user-engineer — is the internet’s deepest habit, and it repeats with the web.",
+      "status": "settled",
+      "sources": [
+        "Tomlinson’s own account (BBN/Raytheon pages, \"The First Network Email\"); ARPANET traffic studies cited in Abbate (1999)"
+      ]
+    },
+    {
+      "id": "tcpip",
+      "ring": "network",
+      "title": "TCP/IP: the treaty that made one network of many",
+      "text": "By the mid-seventies there were several packet networks — ARPANET, satellite and radio nets, local experiments in several countries — that could not talk to each other. Vint Cerf and Robert Kahn’s 1974 paper, \"A Protocol for Packet Network Intercommunication\", proposed the treaty: a common protocol (TCP, later split into TCP and IP) by which gateways would pass packets between unlike networks without any network needing to change internally — an internet, a network of networks, with intelligence at the edges and a deliberately dumb middle. ARPANET switched to TCP/IP on a flag day, 1 January 1983. The design’s restraint is why it scaled from four nodes to billions: no central control to capture, no permission needed to attach a new network. Cerf and Kahn are conventionally \"the fathers of the internet\"; both have spent decades pointing at the crowd behind them — the protocol was refined in open collaboration by the research community, in the RFC document series that Steve Crocker started as a graduate student in 1969, an institution as consequential as the protocol itself.",
+      "status": "settled",
+      "sources": [
+        "Cerf & Kahn, IEEE Transactions on Communications (May 1974); RFC 1 (Crocker, 1969) and the RFC series; the 1 January 1983 transition record in Abbate (1999)"
+      ]
+    },
+    {
+      "id": "dns-nsfnet",
+      "ring": "network",
+      "title": "Names, backbones, and the opening of the net",
+      "text": "Two pieces of plumbing made the internet usable by the world. The Domain Name System (Paul Mockapetris, 1983) replaced a single master file of host names — maintained by hand at SRI and already collapsing under growth — with a distributed directory: the reason anyone can remember a name instead of a number. And the US National Science Foundation’s NSFNET (from 1985) built a civilian backbone linking supercomputing centres and, through them, universities — run under an acceptable-use policy that forbade commerce. When those restrictions were dismantled in the early nineties and the NSFNET backbone was retired in 1995 in favour of commercial providers, the internet passed from a research commons to a public utility and a market in one motion — the precondition for the web boom that was, by then, already starting.",
+      "status": "settled",
+      "sources": [
+        "Mockapetris, RFCs 882/883 (1983) and 1034/1035 (1987); NSFNET records and the 1995 decommissioning; Abbate (1999)"
+      ]
+    },
+    {
+      "id": "web",
+      "ring": "network",
+      "title": "The Web: Berners-Lee gives it away",
+      "text": "At CERN, the European physics laboratory, Tim Berners-Lee kept losing track of who had written what for which machine, and in March 1989 proposed a fix: documents linked by hypertext, served across the internet, navigable by a browser. His manager, Mike Sendall, wrote on the proposal the most consequential marginal note in computing: \"Vague, but exciting.\" By late 1990 Berners-Lee had built the first server, the first browser-editor, and the first site (explaining the project itself), with the three founding technologies: the URL (an address for anything), HTTP (the fetching protocol), and HTML (the page language) — standing openly on older hypertext dreams, Engelbart’s and Ted Nelson’s among them. The decisive act was legal, not technical: on 30 April 1993 CERN released the web’s technology into the public domain, free to everyone forever — while a rival system (Minnesota’s Gopher) had just announced licence fees. The web’s inventor chose not to own it, and that is a large part of why there is one web.",
+      "status": "settled",
+      "sources": [
+        "Berners-Lee, \"Information Management: A Proposal\" (CERN, March 1989); CERN’s 30 April 1993 public-domain declaration; Berners-Lee, Weaving the Web (1999)"
+      ]
+    },
+    {
+      "id": "mosaic",
+      "ring": "network",
+      "title": "Mosaic: the web learns pictures",
+      "text": "The early web was text in grey windows, used by physicists. In 1993 two programmers at the University of Illinois’s National Center for Supercomputing Applications, Marc Andreessen and Eric Bina, released Mosaic: a browser that ran on ordinary machines, installed easily, and — the stroke that mattered — displayed images inline in the page, turning documents into magazines. Downloads spread by word of mouth through the newly opening internet; within a year the web’s population of servers was growing by orders of magnitude. Andreessen co-founded Netscape, whose Navigator browser (1994) and record-breaking stock-market debut (1995) opened the commercial internet era — and triggered Microsoft’s browser war, won by bundling Internet Explorer with Windows and later judged, in the United States v. Microsoft antitrust case, to have been fought partly by unlawful means. The browser became the universal window this sphere’s readers are looking through.",
+      "status": "settled",
+      "sources": [
+        "NCSA records of the Mosaic releases (1993); Netscape IPO records (1995); US v. Microsoft, findings of fact (1999)"
+      ]
+    },
+    {
+      "id": "software-intro",
+      "ring": "software",
+      "title": "Software: the instructions become the product",
+      "text": "Hardware gets the statues, but the computer’s behaviour is software — and software had to be invented as a thing: named, taught, sold, licensed, and eventually given away as a political act. This ring follows the instructions from their first compilers to the free-software movement, the other great tradition of the network age.",
+      "status": "settled",
+      "sources": [
+        "Campbell-Kelly, From Airline Reservations to Sonic the Hedgehog (2003); Ensmenger, The Computer Boys Take Over (2010)"
+      ]
+    },
+    {
+      "id": "word-software",
+      "ring": "software",
+      "title": "The word \"software\", and IBM’s unbundling",
+      "text": "The word itself is young: its first known print use for programs is John Tukey’s, in the American Mathematical Monthly in 1958 — the statistician who also gave computing \"bit\". For the field’s first two decades software was not a product at all: manufacturers bundled it free with the machine, and programs were shared among users (the SHARE user group, from 1955, swapped code among IBM installations as a matter of course). The business was born on 23 June 1969, when IBM — under antitrust pressure — announced \"unbundling\": software and services would be priced separately from hardware. A market sprang into the gap at once: independent software firms, packaged products, licences instead of sales. Every later argument about what software is — product, service, property, commons — starts from that administrative decision.",
+      "status": "settled",
+      "sources": [
+        "Tukey, \"The Teaching of Concrete Mathematics\", American Mathematical Monthly (1958); IBM’s 23 June 1969 unbundling announcement; Campbell-Kelly (2003) on SHARE and the software industry’s formation"
+      ]
+    },
+    {
+      "id": "hopper-compiler",
+      "ring": "software",
+      "title": "Hopper and the compiler: teaching machines English",
+      "text": "Grace Hopper — Mark I programmer, then at Eckert–Mauchly and Remington Rand — held a heretical conviction: that programs should be written in statements resembling mathematics and English, and a machine should translate them. Her A-0 system (1952) was the first working compiler in the modern sense — it assembled subroutines from a catalogue according to symbolic instructions — and her FLOW-MATIC (1955–58) was the first English-like business language, a direct parent of COBOL (1959), whose design committee drew heavily on it. The popular claim that Hopper single-handedly \"invented COBOL\" is the kind of lone-genius story this brain distrusts: COBOL was committee work (the CODASYL group), and Hopper herself credited the team — while the compiler, the idea she did pioneer against her employers’ scepticism, is the deeper contribution. She spent a famous later career (rising to rear admiral) as the field’s ambassador, handing out lengths of wire — \"nanoseconds\" — to teach executives what a billionth of a second looks like: about a foot of wire, the distance light travels.",
+      "status": "contested",
+      "sources": [
+        "Hopper’s A-0 and FLOW-MATIC papers and interviews (Smithsonian oral history); CODASYL and COBOL design records (1959–60); Beyer, Grace Hopper and the Invention of the Information Age (2009), with its committee-credit caveats"
+      ]
+    },
+    {
+      "id": "fortran-lisp",
+      "ring": "software",
+      "title": "FORTRAN and LISP: the two grandfathers",
+      "text": "Two languages of the late fifties still have living descendants and between them stake out programming’s two poles. FORTRAN (IBM, John Backus’s team, 1957) was built to make the compiler’s output as fast as hand-written code — the bet that sceptics lost — and became science and engineering’s lingua franca for half a century; Backus’s later Turing Award lecture repented of its style and praised the alternative. LISP (John McCarthy, MIT, 1958–60) grew from Church’s lambda calculus and from AI’s needs: lists, symbols, a program that is itself data (so programs can write programs), and automatic garbage collection — ideas the mainstream spent fifty years adopting one by one. FORTRAN treated the machine as a calculator to be fed efficiently; LISP treated it as a mind to be conversed with. The argument between those tempers is the history of programming languages in one line.",
+      "status": "settled",
+      "sources": [
+        "Backus, \"Can Programming Be Liberated from the von Neumann Style?\" (Turing Award lecture, 1977); McCarthy, \"Recursive Functions of Symbolic Expressions…\" (1960); the FORTRAN manual (IBM, 1956–57)"
+      ]
+    },
+    {
+      "id": "software-crisis",
+      "ring": "software",
+      "title": "The software crisis gets a name (1968)",
+      "text": "By the late sixties the machines were fast and the programs were late, over budget, and wrong — OS/360 being only the most famous patient. In October 1968 NATO convened a working conference in Garmisch, Germany, and deliberately titled it \"Software Engineering\" — a phrase chosen, as participant recollections admit, to be provocative: to claim that building software should be an engineering discipline, with the implication that at present it was not. The conference reports remain startlingly current: the \"software crisis\" they named — projects failing at scale because the craft had not grown with the machines — has been re-diagnosed every decade since, under new names. Brooks’s law came from the same wound. The field’s honest position, then and since: software is the part of computing that does not obey Moore’s law, because it is made of decisions, not transistors.",
+      "status": "settled",
+      "sources": [
+        "Naur & Randell (eds.), Software Engineering: Report on the NATO Conference, Garmisch (1969); Dijkstra’s and other participants’ retrospective accounts of the title’s provocation"
+      ]
+    },
+    {
+      "id": "dijkstra-structured",
+      "ring": "software",
+      "title": "Dijkstra and the discipline of programming",
+      "text": "In March 1968 the Communications of the ACM published a two-page letter from Edsger Dijkstra titled \"Go To Statement Considered Harmful\" (the title was the editor’s, Niklaus Wirth’s, sharpening Dijkstra’s own). Its argument — that uncontrolled jumps make a program’s dynamic behaviour impossible to reason about from its text — launched structured programming: build from sequence, selection, and loops; keep the text’s shape faithful to the execution’s shape; prove, don’t just test. Dijkstra, who had programmed the Dutch ARMAC and co-built the first ALGOL 60 compiler, spent a career insisting programming was applied mathematics and writing his manuscripts by fountain pen in a famous, numbered series (the EWDs). The structured-programming wars he started were the profession’s adolescence: the discovery that writing code that works is a different, lesser skill than writing code that can be understood.",
+      "status": "settled",
+      "sources": [
+        "Dijkstra, \"Go To Statement Considered Harmful\", Communications of the ACM (March 1968); the EWD archive, University of Texas at Austin"
+      ]
+    },
+    {
+      "id": "unix-c",
+      "ring": "software",
+      "title": "Unix and C: the operating system that escaped",
+      "text": "In 1969, in an attic corner of Bell Labs, Ken Thompson — fresh from the collapse of the over-ambitious Multics project — began a small operating system on a cast-off PDP-7, with Dennis Ritchie joining at once: Unix, a pun on Multics and a deliberate inversion of it (small tools, each doing one thing, composed by pipes; everything a file). Ritchie’s C language (1972) let them rewrite Unix in a high-level language (1973) — making the system portable, so it could escape to other machines, which it did: licensed cheaply to universities (AT&T, barred by its consent decree from the computer business, could not sell it properly), source code included, it became the research world’s common tongue and the training ground of a generation. The design’s grandchildren run the world: Linux, the BSDs, macOS, and the internet’s servers are Unix’s descendants or its re-implementations.",
+      "status": "settled",
+      "sources": [
+        "Ritchie, \"The Development of the C Language\" (1993); Thompson & Ritchie, \"The UNIX Time-Sharing System\", Communications of the ACM (1974); Salus, A Quarter Century of UNIX (1994)"
+      ]
+    },
+    {
+      "id": "packaged-software",
+      "ring": "software",
+      "title": "Software in a box: Microsoft and the hobbyist wars",
+      "text": "The personal computer made software a retail object — programs in boxes, sold in shops — and immediately split its world over copying. In February 1976 Bill Gates, aged twenty, published an \"Open Letter to Hobbyists\" in the hobby press: Altair BASIC was being copied wholesale (\"most of you steal your software\"), and if that continued, he wrote, nobody would write professional software for hobbyists at all. The letter is the founding document of commercial software’s moral economy — and the free-software movement, a decade later, is its point-by-point rebuttal. Between the poles, an industry: VisiCalc proved software could sell hardware; Lotus 1-2-3 and Microsoft’s applications built fortunes on the PC standard; and the legal system slowly decided what a program is — copyrightable (settled by the early eighties), patentable in places, a question whose edges are still litigated.",
+      "status": "settled",
+      "sources": [
+        "Gates, \"An Open Letter to Hobbyists\", Homebrew Computer Club Newsletter (February 1976); the CONTU report (1978) and the US Computer Software Copyright Act (1980)"
+      ]
+    },
+    {
+      "id": "gnu-linux",
+      "ring": "software",
+      "title": "GNU, Linux, and open source: the commons wins the servers",
+      "text": "Richard Stallman, an MIT AI Lab programmer watching his hacker commons dissolve into licences and non-disclosure, announced in 1983 a project to rebuild Unix as free software — GNU (\"GNU’s Not Unix\") — and founded the Free Software Foundation (1985) and its legal engine, the GPL (1989): copyright law turned against itself (\"copyleft\"), so that shared code stays shared. GNU built everything but a finished kernel. In 1991 a Finnish student, Linus Torvalds, posted a hobby kernel — \"just a hobby, won’t be big and professional like gnu\" — and the two halves met: the Linux kernel with GNU’s tools became a complete free operating system, improved by a worldwide volunteer-and-company collaboration that became the standard refutation of Brooks-era pessimism about distributed work. In 1998 part of the movement rebranded as \"open source\" (the term proposed by Christine Peterson) to speak to business in business’s language — a schism of rhetoric over a shared body of code. The outcome is not in dispute: the internet’s servers, the world’s supercomputers, and the phone in most pockets (Android, on the Linux kernel) run on the commons’ code.",
+      "status": "settled",
+      "sources": [
+        "Stallman’s GNU announcement (September 1983) and the GNU Manifesto (1985); Torvalds’s comp.os.minix post (25 August 1991); the Open Source Initiative’s founding records (1998); TOP500 statistics on Linux"
+      ]
+    },
+    {
+      "id": "ai-intro",
+      "ring": "ai",
+      "title": "The AI line: a field that keeps arriving",
+      "text": "Artificial intelligence is the oldest ambition in this sphere — Babbage’s circle discussed whether the engine could originate anything — and the youngest industry. Its history does not run in a line but in tides: a method breaks through, promises generalise wildly, the promises bill the field, funding freezes (\"AI winters\"), and the survivors quietly build the next breakthrough from the wreckage. This ring names the tides as tides. Hype is not an accident in this history; it is one of its mechanisms, and the honest telling keeps the claims and the outcomes in the same frame.",
+      "status": "settled",
+      "sources": [
+        "Nilsson, The Quest for Artificial Intelligence (2009); Russell & Norvig, Artificial Intelligence: A Modern Approach (1995–2021 editions) as the field’s own chronicle"
+      ]
+    },
+    {
+      "id": "dartmouth",
+      "ring": "ai",
+      "title": "Dartmouth 1956: the field is named in a grant proposal",
+      "text": "In the summer of 1955, John McCarthy (Dartmouth), Marvin Minsky, Nathaniel Rochester, and Claude Shannon circulated a proposal for a two-month summer study of \"artificial intelligence\" — McCarthy’s coinage, chosen partly to step away from the word \"cybernetics\" and its proprietor. The Rockefeller Foundation funded a fraction of the ask; the workshop ran at Dartmouth in the summer of 1956 with a shifting cast of about twenty. Its most concrete exhibit was already in hand: Allen Newell and Herbert Simon’s Logic Theorist, a program that proved theorems from Principia Mathematica — in one case more elegantly than the book — and is often called the first AI program, a title it holds with the usual qualifiers (it ran first on index cards, simulated by hand and by Simon’s family, before it ran on a machine). The workshop founded less a discipline than a founding generation: nearly everyone who built the field’s first forty years was in the room or one introduction away.",
+      "status": "settled",
+      "sources": [
+        "McCarthy, Minsky, Rochester & Shannon, \"A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence\" (1955); Newell & Simon on the Logic Theorist (1956); the workshop’s record in Nilsson (2009)"
+      ]
+    },
+    {
+      "id": "perceptron",
+      "ring": "ai",
+      "title": "The perceptron: learning machines, first tide",
+      "text": "Frank Rosenblatt, a psychologist at Cornell’s Aeronautical Laboratory, proposed the perceptron in 1957 (first paper 1958): a network of simple units with adjustable connection weights, trained by an error-correcting rule with a guarantee — if a pattern set can be separated by such a machine, the rule finds weights that do it. The Mark I Perceptron (1960) was hardware: four hundred photocells, motor-driven potentiometers for weights, built to recognise images. The Navy’s funding announcement drew press coverage promising, in the New York Times’ paraphrase of the Navy’s expectations, a machine that would one day \"walk, talk, see, write, reproduce itself and be conscious of its existence\". Rosenblatt’s own claims were more careful than his sponsors’, but not much. The perceptron is the deep-learning era’s direct ancestor — one layer deep, which turned out to be the whole problem.",
+      "status": "settled",
+      "sources": [
+        "Rosenblatt, \"The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain\", Psychological Review (1958); New York Times, 8 July 1958; the Mark I at the Smithsonian"
+      ]
+    },
+    {
+      "id": "eliza-shakey",
+      "ring": "ai",
+      "title": "ELIZA and Shakey: conversation and action, first attempts",
+      "text": "Two nineteen-sixties systems still define intuitions. ELIZA (Joseph Weizenbaum, MIT, 1966) simulated a Rogerian psychotherapist by pattern-matching and reflection — turning the user’s sentences back as questions. It understood nothing, and users confided in it anyway, asking to be left alone with it; Weizenbaum’s alarm at the response — including his own secretary’s — turned him into the field’s first great internal critic (Computer Power and Human Reason, 1976). Shakey the robot (SRI, 1966–72) was the opposite ambition: a wheeled machine that perceived a simple rooms-and-blocks world, planned with the STRIPS planner, and acted — the first mobile robot to reason about its own actions, and Life magazine’s \"first electronic person\" (1970). Between them: the discovery that humans will supply the intelligence in a conversation if the machine supplies the shape — and that acting in the physical world is brutally harder than the founders budgeted for.",
+      "status": "settled",
+      "sources": [
+        "Weizenbaum, \"ELIZA\", Communications of the ACM (1966) and Computer Power and Human Reason (1976); SRI’s Shakey project records and the 1970 Life profile"
+      ]
+    },
+    {
+      "id": "first-winter",
+      "ring": "ai",
+      "title": "The first winter: the bill for the promises",
+      "text": "In 1969 Marvin Minsky and Seymour Papert published Perceptrons, a rigorous study of what one-layer networks cannot do — the XOR problem is the famous emblem: no single layer can learn it. The book’s mathematics was sound; its effect was to help freeze neural-network funding for a decade, a verdict later historians judge partly a matter of the field’s internal politics, since the multi-layer question was left open, not closed. The wider freeze came from the funders: in Britain, the Lighthill report (1973) told the Science Research Council that AI had failed to deliver on its promises in every category; in the United States, DARPA, burned by speech-understanding projects that missed their goals, cut the field’s budget sharply in the mid-seventies. The term \"AI winter\" itself was coined later (at a 1984 meeting, by analogy with nuclear winter) — the first winter was lived before it was named. What survived the cold: the researchers who kept the unfashionable lines alive in small rooms, and the lesson, unlearned afresh each cycle, that in this field the promise is a loan taken against the result.",
+      "status": "settled",
+      "sources": [
+        "Minsky & Papert, Perceptrons (1969; expanded edition 1988 with the authors’ retrospective); Lighthill, \"Artificial Intelligence: A General Survey\" (1973); AAAI records on the 1984 \"AI winter\" coinage"
+      ]
+    },
+    {
+      "id": "expert-systems",
+      "ring": "ai",
+      "title": "Expert systems: the boom of bottled knowledge",
+      "text": "The nineteen-seventies’ working answer was to stop imitating minds and start bottling experts: interview specialists, encode their judgement as hundreds of if–then rules, and let an inference engine chain them. DENDRAL (Stanford, from 1965) inferred molecular structures from spectra at professional level; MYCIN (1972–76) diagnosed blood infections and recommended antibiotics about as well as specialists in trials — and was never used clinically, for reasons of liability and trust that remain instructive. The commercial crest was XCON (DEC, from 1980), which configured VAX computer orders and, by the company’s own estimate, saved tens of millions of dollars a year. A industry formed — Lisp machine companies, AI consultancies, Japan’s national Fifth Generation project (1982) frightening the West into matching programmes. The brittleness was structural: rules did not learn, knowledge had to be mined expert by expert (the \"knowledge acquisition bottleneck\"), and systems failed silently at the edge of their rules. The boom’s collapse is the next point.",
+      "status": "settled",
+      "sources": [
+        "Buchanan & Shortliffe, Rule-Based Expert Systems: The MYCIN Experiments (1984); McDermott on XCON (1982) and DEC’s reported savings; Japan’s ICOT/Fifth Generation records"
+      ]
+    },
+    {
+      "id": "second-winter",
+      "ring": "ai",
+      "title": "The second winter: the market finds the edge",
+      "text": "In the late nineteen-eighties the expert-systems economy collapsed with unusual speed. The specialised Lisp machine companies — Symbolics, Lisp Machines Inc., and their kin — were destroyed within a few years by ordinary workstations from Sun and by the personal computer running Lisp nearly as fast for a tenth of the price; the expert systems themselves grew unmaintainable (XCON’s rule base swelled toward ten thousand rules and resisted change), and the Fifth Generation project ended in 1992 without its promised leap. DARPA cut again. The field responded by rebranding its survivors: \"machine learning\", \"data mining\", \"intelligent systems\" — the same researchers, fundable under safer names, doing the statistical turn that the next tide would ride. The two winters together taught the field its survival skill: keep the mathematics warm under whatever name the season allows.",
+      "status": "settled",
+      "sources": [
+        "Newquist, The Brain Makers (1994) on the Lisp machine collapse; ICOT’s 1992 close-out assessments; Russell & Norvig’s periodisation of the winters"
+      ]
+    },
+    {
+      "id": "backprop",
+      "ring": "ai",
+      "title": "Backpropagation: the idea invented three times",
+      "text": "A multi-layer network can, in principle, learn what one layer cannot — if there is a way to assign blame for an error to the hidden layers’ weights. That procedure, backpropagation, is the chain rule of calculus applied systematically, and it was invented in layers of its own: Seppo Linnainmaa published the general method of automatic differentiation in 1970; Paul Werbos’s 1974 Harvard thesis applied it to networks explicitly, to near-total indifference; David Parker (1985) and Yann LeCun (1985) reached it again independently; and the 1986 Nature paper by David Rumelhart, Geoffrey Hinton, and Ronald Williams made it famous — the field’s standard citation, which the paper’s own authors framed as a rediscovery with demonstrations. Priority here is genuinely layered, and this brain files the credit as shared and sequential: Linnainmaa the method, Werbos the application, 1986 the ignition. Ignition is not arrival: backpropagation in 1986 ran on toy problems, and it took twenty-five more years — of data, of graphics processors, of stubborn groups in Toronto, Montreal, and a few laboratories — before the method ate the field.",
+      "status": "contested",
+      "sources": [
+        "Linnainmaa (1970) on automatic differentiation; Werbos, \"Beyond Regression\" (PhD thesis, Harvard, 1974); Rumelhart, Hinton & Williams, \"Learning Representations by Back-propagating Errors\", Nature (1986); Schmidhuber’s historical survey of the priority chain (2015)"
+      ]
+    },
+    {
+      "id": "deep-blue",
+      "ring": "ai",
+      "title": "Deep Blue: brute force takes the chess crown",
+      "text": "Chess had been AI’s fruit fly since Shannon’s 1950 paper. In May 1997 IBM’s Deep Blue — a purpose-built machine evaluating some two hundred million positions a second, its search guided by a hand-tuned evaluation function built with grandmaster help — beat the world champion, Garry Kasparov, in a six-game rematch, three and a half to two and a half, after Kasparov had won the 1996 first match. The event’s meaning was contested from the moment it happened: a triumph of engineering and of brute force, certainly; of intelligence, in any general sense, much less clearly — the machine could not play any other game, and its most famous moment (a move in game two that Kasparov read as deep and that the team later attributed partly to a software quirk) is a parable about projecting minds onto search. Deep Blue was retired to the Smithsonian unrematched. The pattern it set — a narrow summit taken by scale, mistaken by headlines for the whole mountain — is the one the deep-learning era would repeat at higher altitude.",
+      "status": "settled",
+      "sources": [
+        "Campbell, Hoane & Hsu, \"Deep Blue\", Artificial Intelligence (2002); Kasparov’s and the IBM team’s accounts; the game-two move discussion in Hsu, Behind Deep Blue (2002)"
+      ]
+    },
+    {
+      "id": "deep-roots",
+      "ring": "ai",
+      "title": "Deep roots: the networks that waited for their data",
+      "text": "Between backpropagation’s ignition and its triumph, a small archipelago of laboratories kept multi-layer networks alive through the second winter. Yann LeCun’s convolutional networks — architectures with the structure of vision built in, trained by backpropagation — were reading handwritten zip codes by 1989 and, as LeNet-5 (1998), were processing a substantial share of America’s bank cheques. Sepp Hochreiter and Jürgen Schmidhuber’s LSTM (1997) gave networks a working memory for sequences, later the engine of speech recognition and translation. In 2006 Geoffrey Hinton and colleagues showed that deep networks could be pre-trained layer by layer, and the rebrand — \"deep learning\" — began its run. The ingredients of 2012 were thus all old: the method of 1986, the architectures of 1989–97, plus the two things the winters could not supply — data at internet scale, and cheap parallel computation from graphics cards. The field’s history rhymes: the idea waits for its substrate, as Babbage’s waited for electronics.",
+      "status": "settled",
+      "sources": [
+        "LeCun et al., \"Backpropagation Applied to Handwritten Zip Code Recognition\" (1989) and \"Gradient-Based Learning Applied to Document Recognition\" (1998); Hochreiter & Schmidhuber, \"Long Short-Term Memory\" (1997); Hinton, Osindero & Teh (2006)"
+      ]
+    },
+    {
+      "id": "alexnet",
+      "ring": "ai",
+      "title": "AlexNet 2012: the dam breaks",
+      "text": "The ImageNet challenge asked programs to label photographs from a database of more than fourteen million labelled images (built by Fei-Fei Li’s team at Stanford — the data itself was the decade’s unglamorous breakthrough). In September 2012 a Toronto entry by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton — a deep convolutional network of the LeCun lineage, trained for days on two graphics processors — won with an error rate of about fifteen per cent against the runner-up’s twenty-six. Margins like that are not improvements; they are verdicts. Within two years essentially all of computer vision had converted to deep learning; within five, so had speech and much of language technology; the graphics-processor maker Nvidia became one of the world’s most valuable companies on the strength of it. AlexNet is the moment the third tide became undeniable — and, per this ring’s law, the moment the promises began to outrun the results again, at a higher level.",
+      "status": "settled",
+      "sources": [
+        "Krizhevsky, Sutskever & Hinton, \"ImageNet Classification with Deep Convolutional Neural Networks\", NeurIPS (2012); Deng et al., \"ImageNet: A Large-Scale Hierarchical Image Database\" (2009); the ILSVRC 2012 results"
+      ]
+    },
+    {
+      "id": "alphago",
+      "ring": "ai",
+      "title": "AlphaGo: the machine learns the intuitive game",
+      "text": "Go — with more positions than atoms in the observable universe, and a professional culture that prizes intuition over calculation — was the standing rebuttal to Deep Blue’s method. In March 2016, in Seoul, DeepMind’s AlphaGo beat Lee Sedol, one of the game’s all-time greats, four games to one. The system married deep networks (trained first on human games, then on millions of games against itself) to tree search; its most famous act, move thirty-seven of game two — a shoulder hit on the fifth line that no professional would have played — was read by commentators first as a mistake and then as genius, and Lee’s lone win in game four, provoked by his own brilliant move seventy-eight, showed the system could still be surprised. Its successor, AlphaGo Zero (2017), discarded the human games entirely, learned from self-play alone in days, and beat its parent a hundred games to nil. Whatever \"intelligence\" means, something in the neighbourhood had been automated: the evaluation of positions no one can calculate, in the game that was supposed to require being human.",
+      "status": "settled",
+      "sources": [
+        "Silver et al., \"Mastering the Game of Go with Deep Neural Networks and Tree Search\", Nature (2016), and \"…without Human Knowledge\", Nature (2017); the Seoul match record, March 2016"
+      ]
+    },
+    {
+      "id": "transformer",
+      "ring": "ai",
+      "title": "The transformer: attention is (nearly) all you need",
+      "text": "In 2017 eight researchers at Google published \"Attention Is All You Need\", proposing the transformer: a network architecture that processes sequences not word by word but by letting every element attend to every other, weighting relevance — an design that discarded recurrence and, in doing so, parallelised beautifully on the era’s hardware. Within two years transformers had taken over language technology (Google’s BERT, 2018; the GPT series from OpenAI, from 2018), and scaling them — more parameters, more data, more computation — produced systems whose fluency with language, code, and images surprised even their builders: capabilities appearing at scale that were not explicitly trained, their interpretation (understanding? statistics at depth?) argued in exactly the terms Turing and Lovelace set. The transformer is, at the time of writing, the reigning architecture of the AI industry and the engine of its largest-ever investment wave — which this ring’s law instructs the reader to note, in the same breath as its genuine achievements.",
+      "status": "settled",
+      "sources": [
+        "Vaswani et al., \"Attention Is All You Need\", NeurIPS (2017); Devlin et al., BERT (2018); Brown et al., \"Language Models are Few-Shot Learners\" (GPT-3, 2020)"
+      ]
+    },
+    {
+      "id": "ai-open",
+      "ring": "ai",
+      "title": "What would count as intelligence? (open)",
+      "text": "This brain ends its AI ring the way the field began its own: with an unsettled question. The systems of the twenty-twenties write, translate, code, prove, and converse at levels that would have settled Turing’s bet in the affirmative for most practical purposes — and the argument about whether anything is understood, intended, or experienced inside them is unresolved among the people who build them, not merely among their critics. Every previous tide in this ring was followed by a winter when the promises came due; whether the present tide is the exception — because its substrate, data, and investment are larger by orders of magnitude — or the pattern’s largest instance is a question the evidence has not yet answered, and honest people in the field hold both positions with the data available. What is not open: the machines’ capabilities are real, growing, and consequential, and the question of what they are has become a practical one — of law, labour, and trust — and not only a philosophical one. The file stays open.",
+      "status": "open",
+      "sources": [
+        "The state of the argument as represented in: Turing (1950) for the frame; Bender, Gebru et al., \"On the Dangers of Stochastic Parrots\" (2021) for the sceptical pole; the scaling literature (Kaplan et al., 2020) for the empirical pole"
+      ]
+    },
+    {
+      "id": "anita-calculators",
+      "ring": "mechanical",
+      "title": "The last calculators: Anita and the electronic desktop",
+      "text": "Mechanical calculation’s last stand was splendid: motor-driven Marchants, Fridens, and Monroes with spinning carriages filled mid-century offices, and their operators were virtuosos. The end came from an unexpected quarter — in October 1961 the British firm Sumlock demonstrated the ANITA Mk VIII, the first all-electronic desktop calculator: no gears, its arithmetic done by vacuum tubes and cold-cathode switches, silent and instant. Within a decade the transistor and then the chip collapsed the calculator from a desk of machinery to a pocket object (the first pocket electronic calculators reached market in 1970–71), and the great mechanical calculator firms — some of them a century old — were gone or absorbed. The arithmometer’s industry, born in 1820, died in about fifteen years: the fastest extinction in this sphere until the next one.",
+      "status": "settled",
+      "sources": [
+        "Science Museum, London: the ANITA Mk VIII (1961) and the mechanical calculator collections; Sumlock/Bell Punch company records"
+      ]
+    },
+    {
+      "id": "cards-as-programs",
+      "ring": "cards",
+      "title": "Cards grow up: the program deck",
+      "text": "When the stored-program machines arrived, the card did not retire — it changed jobs. For the electronic era’s first three decades, programs themselves travelled as decks of punched cards: one line of FORTRAN or COBOL per card, the deck read in by a card reader, a dropped deck (its order scrambled) a small tragedy every programmer of the era can still describe. Card shops with keypunch operators took coding sheets and returned decks; universities scheduled card readers like telescopes. The card’s eighty columns set the width of the line of code — and of the terminal screen after it — a constraint from 1928 that outlived the medium by decades. Magnetic tape and then the terminal retired the deck by the early nineteen-eighties, but the unit-record idea — one record, fixed fields, machine-readable — is the direct ancestor of every database row and every line in every log file since.",
+      "status": "settled",
+      "sources": [
+        "Computer History Museum punched-card and keypunch collections; Yates, Structuring the Information Age (2005) on the card-to-data lineage"
+      ]
+    },
+    {
+      "id": "shannon-switching",
+      "ring": "theory",
+      "title": "Shannon 1937: logic becomes circuitry",
+      "text": "The most consequential master’s thesis in engineering was written at MIT in 1937 by a twenty-one-year-old Claude Shannon: \"A Symbolic Analysis of Relay and Switching Circuits\". Shannon showed that Boolean algebra — the logic of true and false, then a quiet corner of mathematics — is exactly the algebra of switching circuits: AND, OR, and NOT as contacts in series, parallel, and inverted, so that any logical expression can be built as a circuit and any circuit analysed as logic. Telephone exchanges were the immediate application; digital design itself is the permanent one — every chip since is Shannon’s correspondence at scale. Eleven years later his \"A Mathematical Theory of Communication\" (1948) founded information theory on the same desk. Between Turing’s paper and Shannon’s thesis, 1936–37 supplied the new field with both its theory of computation and its theory of implementation.",
+      "status": "settled",
+      "sources": [
+        "Shannon, \"A Symbolic Analysis of Relay and Switching Circuits\", Transactions of the AIEE (1938, from the 1937 MIT thesis); Shannon, \"A Mathematical Theory of Communication\", Bell System Technical Journal (1948)"
+      ]
+    },
+    {
+      "id": "core-memory",
+      "ring": "stored",
+      "title": "Memory technologies: delay lines, tubes, and the core",
+      "text": "The stored program needed a memory that was fast, writable, and affordable, and the first generation improvised brilliantly. EDSAC and the American machines stored bits as sound pulses circulating in tanks of mercury (delay lines — Eckert’s invention, from radar work); Manchester used charges on a cathode-ray tube screen (the Williams tube); UNIVAC inherited the mercury. The technology that won was magnetic core memory: tiny ferrite rings, each threaded by wires, each holding one bit by its magnetisation — developed at MIT for the Whirlwind computer (Jay Forrester’s team, operational in the early nineteen-fifties) and dominant for twenty years, woven by hand, famously by women workers whose craft the industry romanticised as \"LOL memory\" (Little Old Ladies) while depending on it absolutely. Core was non-volatile — turn the machine off and the program survived — a property computing then lost for decades. The word survives in every \"core dump\": the ghost of a memory made of rings.",
+      "status": "settled",
+      "sources": [
+        "Forrester’s core-memory patents and Whirlwind records (MIT); Pugh, Memories That Shaped an Industry (1984); the delay-line and Williams-tube records at the Computer History Museum and Manchester"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "count-intro",
+      "to": "abacus-origins",
+      "why": "The bead frame is the counting aid that outlived every empire that used it."
+    },
+    {
+      "from": "count-intro",
+      "to": "human-computers",
+      "why": "Before it was a machine, \"computer\" was a job — and the job explains the machines."
+    },
+    {
+      "from": "tally-and-board",
+      "to": "abacus-origins",
+      "why": "The bead frame is the counting board made portable and permanent."
+    },
+    {
+      "from": "tally-and-board",
+      "to": "napiers-bones",
+      "why": "Napier attacked the same bottleneck — multiplication — with printed rods instead of counters."
+    },
+    {
+      "from": "abacus-origins",
+      "to": "suanpan-soroban",
+      "why": "The Chinese suanpan and Japanese soroban are the frame’s most developed forms."
+    },
+    {
+      "from": "abacus-origins",
+      "to": "tally-and-board",
+      "why": "Boards came first; the frame fixed the counters to the board so they could travel."
+    },
+    {
+      "from": "suanpan-soroban",
+      "to": "abacus-origins",
+      "why": "The soroban is the contested-origin frame brought to its final form."
+    },
+    {
+      "from": "suanpan-soroban",
+      "to": "arithmometer",
+      "why": "The arithmometer attacked the same office work from the mechanical side — and sold where the frame was free."
+    },
+    {
+      "from": "counting-rods-china",
+      "to": "count-intro",
+      "why": "The rod board is this ring’s clearest case of procedure mattering more than hardware."
+    },
+    {
+      "from": "counting-rods-china",
+      "to": "suanpan-soroban",
+      "why": "The suanpan is the rod system’s beads-and-frame successor."
+    },
+    {
+      "from": "napiers-bones",
+      "to": "slide-rule",
+      "why": "Put the logarithm on a sliding scale and you get the engineer’s instrument for three centuries."
+    },
+    {
+      "from": "napiers-bones",
+      "to": "leibniz-reckoner",
+      "why": "Leibniz tried to make the machine itself do the carrying that Napier left to the eye."
+    },
+    {
+      "from": "slide-rule",
+      "to": "napiers-bones",
+      "why": "The slide rule is Napier’s logarithm made into an instrument."
+    },
+    {
+      "from": "slide-rule",
+      "to": "transistor",
+      "why": "The electronics that killed the slide rule began with the transistor."
+    },
+    {
+      "from": "antikythera",
+      "to": "analog-road",
+      "why": "The mechanism heads a long analogue tradition that digital computing eventually displaced."
+    },
+    {
+      "from": "antikythera",
+      "to": "count-intro",
+      "why": "It is the great exception in this ring: a machine, not an aid, before machines."
+    },
+    {
+      "from": "human-computers",
+      "to": "difference-engine",
+      "why": "Babbage’s engine is de Prony’s factory with the bottom tier replaced by brass."
+    },
+    {
+      "from": "human-computers",
+      "to": "eniac-six",
+      "why": "The line runs straight to 1945: ENIAC’s first programmers were hired from the human computers."
+    },
+    {
+      "from": "analog-road",
+      "to": "antikythera",
+      "why": "The Antikythera mechanism is the analogue road’s ancient first mile."
+    },
+    {
+      "from": "analog-road",
+      "to": "stored-intro",
+      "why": "The stored program is the fork where digital pulled decisively away."
+    },
+    {
+      "from": "mech-intro",
+      "to": "pascaline",
+      "why": "Pascal’s sautoir — the little jumping carry — is where the struggle starts."
+    },
+    {
+      "from": "mech-intro",
+      "to": "arithmometer",
+      "why": "The arithmometer is where it ends: a calculator industry, not a curiosity."
+    },
+    {
+      "from": "schickard-clock",
+      "to": "pascaline",
+      "why": "Pascal, nineteen years later and in ignorance of Schickard, built the machine that survived."
+    },
+    {
+      "from": "schickard-clock",
+      "to": "mech-intro",
+      "why": "The carry is the problem; Schickard met it first, on paper."
+    },
+    {
+      "from": "pascaline",
+      "to": "schickard-clock",
+      "why": "Schickard designed first; Pascal built to last — the record favours survivors."
+    },
+    {
+      "from": "pascaline",
+      "to": "leibniz-reckoner",
+      "why": "Leibniz, who saw a Pascaline, set out to add the multiplication it lacked."
+    },
+    {
+      "from": "leibniz-reckoner",
+      "to": "pascaline",
+      "why": "The reckoner is the Pascaline completed: all four operations, one machine."
+    },
+    {
+      "from": "leibniz-reckoner",
+      "to": "arithmometer",
+      "why": "The arithmometer is Leibniz’s drum industrialised, a century and a half later."
+    },
+    {
+      "from": "leibniz-reckoner",
+      "to": "turing-1936",
+      "why": "Binary, Leibniz’s side project, became the native arithmetic of the electronic machine."
+    },
+    {
+      "from": "arithmometer",
+      "to": "leibniz-reckoner",
+      "why": "The drum is Leibniz’s; the business model is Thomas’s own."
+    },
+    {
+      "from": "arithmometer",
+      "to": "pinwheel-office",
+      "why": "The pinwheel machines undercut the arithmometer on price and took the office."
+    },
+    {
+      "from": "arithmometer",
+      "to": "suanpan-soroban",
+      "why": "In much of Asia the frame held the same offices at a fraction of the price — which is why the frame lasted."
+    },
+    {
+      "from": "pinwheel-office",
+      "to": "arithmometer",
+      "why": "The pinwheel is the arithmometer’s cheaper, smaller heir."
+    },
+    {
+      "from": "pinwheel-office",
+      "to": "hollerith",
+      "why": "Hollerith took the office in a different direction: not faster arithmetic, but faster counting of records."
+    },
+    {
+      "from": "pinwheel-office",
+      "to": "anita-calculators",
+      "why": "The office machine age ends in 1961, at the desktop, with tubes."
+    },
+    {
+      "from": "engines-intro",
+      "to": "difference-engine",
+      "why": "Start with the machine that was meant to print tables — and the money that ran out."
+    },
+    {
+      "from": "engines-intro",
+      "to": "first-programmer",
+      "why": "The dispute over Lovelace’s program is the ring’s open file."
+    },
+    {
+      "from": "difference-engine",
+      "to": "human-computers",
+      "why": "The engine automates de Prony’s lowest tier — addition by rote."
+    },
+    {
+      "from": "difference-engine",
+      "to": "scheutz-engines",
+      "why": "The Scheutzes, reading about the engine in a magazine, simply went and built one."
+    },
+    {
+      "from": "difference-engine",
+      "to": "analytical-engine",
+      "why": "Babbage abandoned the design himself before the Treasury did: the Analytical Engine superseded it."
+    },
+    {
+      "from": "scheutz-engines",
+      "to": "difference-engine",
+      "why": "Same method, opposite management: the Scheutz story prices Babbage’s failure."
+    },
+    {
+      "from": "scheutz-engines",
+      "to": "engines-built-later",
+      "why": "A century and a half later, London finally finished Babbage’s own design."
+    },
+    {
+      "from": "analytical-engine",
+      "to": "jacquard-loom",
+      "why": "The cards came from weaving: the loom taught the engine how to take instructions."
+    },
+    {
+      "from": "analytical-engine",
+      "to": "lovelace-notes",
+      "why": "It took Lovelace’s Notes to explain to the world — and to posterity — what the design meant."
+    },
+    {
+      "from": "analytical-engine",
+      "to": "stored-intro",
+      "why": "Cards became the stored program: the same separation of instruction and machine, moved inside."
+    },
+    {
+      "from": "lovelace-notes",
+      "to": "first-programmer",
+      "why": "Note G’s table is the artefact at the centre of the \"first programmer\" dispute — next point."
+    },
+    {
+      "from": "lovelace-notes",
+      "to": "turing-test",
+      "why": "Turing took her Objection seriously enough to answer it by name in 1950."
+    },
+    {
+      "from": "lovelace-notes",
+      "to": "analytical-engine",
+      "why": "The Notes annotate this design; read the design first, then her account of it."
+    },
+    {
+      "from": "first-programmer",
+      "to": "lovelace-notes",
+      "why": "The Notes themselves: what is not disputed is that they explained the machine better than anyone else did."
+    },
+    {
+      "from": "first-programmer",
+      "to": "engines-intro",
+      "why": "This dispute is the first of many in this sphere; the pattern — archive versus publication — recurs."
+    },
+    {
+      "from": "engines-built-later",
+      "to": "difference-engine",
+      "why": "The 1991 build used the later, refined design — and vindicated it."
+    },
+    {
+      "from": "engines-built-later",
+      "to": "scheutz-engines",
+      "why": "Two verdicts on buildability, 1853 and 1991, agree with each other."
+    },
+    {
+      "from": "cards-intro",
+      "to": "jacquard-loom",
+      "why": "The loom first: a pattern stored outside the machine, read at speed."
+    },
+    {
+      "from": "cards-intro",
+      "to": "hollerith",
+      "why": "Hollerith turned the same trick from patterns to records — one card per person."
+    },
+    {
+      "from": "jacquard-loom",
+      "to": "analytical-engine",
+      "why": "Babbage’s operation and variable cards are the loom’s deck, repurposed for arithmetic."
+    },
+    {
+      "from": "jacquard-loom",
+      "to": "cards-intro",
+      "why": "The card as stored pattern is this ring’s founding idea."
+    },
+    {
+      "from": "hollerith",
+      "to": "pinwheel-office",
+      "why": "The office now had two machines: one to calculate, one to process records."
+    },
+    {
+      "from": "hollerith",
+      "to": "unit-record",
+      "why": "Hollerith’s cards became an industry standard that outlived his company’s machines."
+    },
+    {
+      "from": "hollerith",
+      "to": "ibm-pc",
+      "why": "The company his merger chain produced would, ninety years on, set the personal computer standard too."
+    },
+    {
+      "from": "unit-record",
+      "to": "hollerith",
+      "why": "From one census to every payroll: the unit record generalises Hollerith’s card."
+    },
+    {
+      "from": "unit-record",
+      "to": "software-intro",
+      "why": "When the cards finally went, what remained was the data — and the instructions became software."
+    },
+    {
+      "from": "unit-record",
+      "to": "cards-as-programs",
+      "why": "The card’s second career: carrying the programs themselves."
+    },
+    {
+      "from": "theory-intro",
+      "to": "hilbert-godel",
+      "why": "Hilbert asked for certainty; Gödel’s answer opened the door Turing walked through."
+    },
+    {
+      "from": "theory-intro",
+      "to": "turing-1936",
+      "why": "The 1936 paper is the founding document of computer science."
+    },
+    {
+      "from": "hilbert-godel",
+      "to": "church-lambda",
+      "why": "Church’s answer: a calculus of functions."
+    },
+    {
+      "from": "hilbert-godel",
+      "to": "turing-1936",
+      "why": "Turing’s answer: a clerk, a tape, and a machine that reads both."
+    },
+    {
+      "from": "church-lambda",
+      "to": "turing-1936",
+      "why": "Turing’s machine, not Church’s calculus, is the one engineers recognised as their own."
+    },
+    {
+      "from": "church-lambda",
+      "to": "fortran-lisp",
+      "why": "LISP (1958) carried the lambda calculus into working software."
+    },
+    {
+      "from": "turing-1936",
+      "to": "church-lambda",
+      "why": "Two definitions, one thesis: the equivalence proof is Turing’s own appendix."
+    },
+    {
+      "from": "turing-1936",
+      "to": "analytical-engine",
+      "why": "Babbage designed the universal machine’s hardware shape; Turing proved its scope and its limits."
+    },
+    {
+      "from": "turing-1936",
+      "to": "bombe-colossus-war",
+      "why": "War turned the theorist into an engineer within three years."
+    },
+    {
+      "from": "turing-1936",
+      "to": "shannon-switching",
+      "why": "The same two years produced the theory of implementation: Shannon’s switching algebra."
+    },
+    {
+      "from": "turing-test",
+      "to": "lovelace-notes",
+      "why": "The Objection he answers is hers, from 1843."
+    },
+    {
+      "from": "turing-test",
+      "to": "ai-open",
+      "why": "The last ring inherits the question — still open."
+    },
+    {
+      "from": "turing-test",
+      "to": "dartmouth",
+      "why": "Six years later the field the paper imagined got a name and a workshop."
+    },
+    {
+      "from": "turing-ace",
+      "to": "turing-1936",
+      "why": "The ACE is the universal machine designed by its own inventor, at full scale."
+    },
+    {
+      "from": "turing-ace",
+      "to": "manchester-baby",
+      "why": "Manchester, where he ended, is where the stored program first ran."
+    },
+    {
+      "from": "war-intro",
+      "to": "polish-first",
+      "why": "The story starts in Warsaw, in 1932, with three mathematicians and a bicycle."
+    },
+    {
+      "from": "war-intro",
+      "to": "eniac",
+      "why": "And in public it started in Philadelphia in 1946 — the machine the world was allowed to see."
+    },
+    {
+      "from": "polish-first",
+      "to": "bombe-colossus-war",
+      "why": "Bletchley’s Bombe is the bomba’s heir — faster, and aimed at a changed procedure."
+    },
+    {
+      "from": "polish-first",
+      "to": "war-intro",
+      "why": "Credit delayed by secrecy is this ring’s recurring injury."
+    },
+    {
+      "from": "bombe-colossus-war",
+      "to": "polish-first",
+      "why": "The Bombe answers the procedural change that defeated the bomba."
+    },
+    {
+      "from": "bombe-colossus-war",
+      "to": "colossus",
+      "why": "For the harder cipher — the Lorenz — relays were too slow, and electronics became unavoidable."
+    },
+    {
+      "from": "bombe-colossus-war",
+      "to": "turing-1936",
+      "why": "The Bombe’s designer had defined computation itself three years before the war."
+    },
+    {
+      "from": "colossus",
+      "to": "bombe-colossus-war",
+      "why": "Colossus is what the Bombe’s problem became when the cipher outran relays."
+    },
+    {
+      "from": "colossus",
+      "to": "eniac",
+      "why": "ENIAC took the public title \"first electronic computer\" for thirty years because Colossus was classified."
+    },
+    {
+      "from": "colossus",
+      "to": "manchester-baby",
+      "why": "Bletchley’s people — Newman, Flowers’ valves, the Williams tube team — seed the Manchester machine."
+    },
+    {
+      "from": "zuse-z3",
+      "to": "colossus",
+      "why": "Two wartime firsts, unknown to each other: the pattern of parallel invention runs through this sphere."
+    },
+    {
+      "from": "zuse-z3",
+      "to": "abc-atanasoff",
+      "why": "Atanasoff, in Iowa, is the third independent start of the same years."
+    },
+    {
+      "from": "abc-atanasoff",
+      "to": "eniac-patent",
+      "why": "The 1973 judgment that made the ABC famous is this ring’s closing point."
+    },
+    {
+      "from": "abc-atanasoff",
+      "to": "zuse-z3",
+      "why": "Three independent electronic starts — Iowa, Berlin, Dollis Hill — within five years."
+    },
+    {
+      "from": "harvard-mark1",
+      "to": "hopper-compiler",
+      "why": "Hopper’s second act — the compiler — matters more than the moth."
+    },
+    {
+      "from": "harvard-mark1",
+      "to": "zuse-z3",
+      "why": "The Mark I and the Z3 are the relay age’s two monuments, on opposite sides of the war."
+    },
+    {
+      "from": "eniac",
+      "to": "eniac-six",
+      "why": "The machine’s other half: the six women who made it compute."
+    },
+    {
+      "from": "eniac",
+      "to": "eniac-patent",
+      "why": "Its patent became the most consequential in computing — and was struck down."
+    },
+    {
+      "from": "eniac",
+      "to": "colossus",
+      "why": "The classified predecessor whose absence from the record made ENIAC’s title possible."
+    },
+    {
+      "from": "eniac-six",
+      "to": "human-computers",
+      "why": "They were recruited from the human computers — the job became the machine’s first staff."
+    },
+    {
+      "from": "eniac-six",
+      "to": "eniac",
+      "why": "ENIAC’s \"programming by replugging\" is the work this point describes."
+    },
+    {
+      "from": "eniac-six",
+      "to": "hopper-compiler",
+      "why": "Betty Snyder — later Betty Holberton — went on to shape programming languages and standards for decades."
+    },
+    {
+      "from": "eniac-patent",
+      "to": "abc-atanasoff",
+      "why": "The judgment’s centre: Atanasoff’s priority in electronic digital design."
+    },
+    {
+      "from": "eniac-patent",
+      "to": "eniac",
+      "why": "ENIAC’s historical standing survived its patent — influence and invention are different ledgers."
+    },
+    {
+      "from": "stored-intro",
+      "to": "edvac-report",
+      "why": "The idea reaches paper first — under one man’s name."
+    },
+    {
+      "from": "stored-intro",
+      "to": "manchester-baby",
+      "why": "And reaches hardware first in Manchester, on a machine built to test a memory tube."
+    },
+    {
+      "from": "edvac-report",
+      "to": "eniac",
+      "why": "The report describes ENIAC’s intended successor — and was written while ENIAC was still secret."
+    },
+    {
+      "from": "edvac-report",
+      "to": "manchester-baby",
+      "why": "The draft crossed the Atlantic and directly shaped the Manchester and Cambridge machines."
+    },
+    {
+      "from": "edvac-report",
+      "to": "eniac-patent",
+      "why": "The same circulation that spread the idea helped kill the patent: disclosure starts the clock."
+    },
+    {
+      "from": "manchester-baby",
+      "to": "colossus",
+      "why": "Newman carried the wartime lesson — electronics can be trusted — from Bletchley to Manchester."
+    },
+    {
+      "from": "manchester-baby",
+      "to": "edsac",
+      "why": "Cambridge’s EDSAC, a year later, turned the experiment into a service."
+    },
+    {
+      "from": "manchester-baby",
+      "to": "turing-ace",
+      "why": "Turing joined Manchester months after the Baby ran; his own ACE was still a paper design."
+    },
+    {
+      "from": "manchester-baby",
+      "to": "core-memory",
+      "why": "The tube the Baby tested was one of three rival memory technologies of the first generation."
+    },
+    {
+      "from": "edsac",
+      "to": "manchester-baby",
+      "why": "The Baby proved the memory; EDSAC proved the institution."
+    },
+    {
+      "from": "edsac",
+      "to": "software-intro",
+      "why": "Subroutine libraries are where \"software\" begins as a shared, reusable thing."
+    },
+    {
+      "from": "first-commercial",
+      "to": "edsac",
+      "why": "LEO exists because two Lyons managers visited EDSAC and came home converted."
+    },
+    {
+      "from": "first-commercial",
+      "to": "desks-intro",
+      "why": "From these three, an industry: the next rings are about who sold computing, and to whom."
+    },
+    {
+      "from": "ias-clones",
+      "to": "edvac-report",
+      "why": "The IAS machine is the EDVAC design, built by its named author at last."
+    },
+    {
+      "from": "ias-clones",
+      "to": "software-intro",
+      "why": "The clones spread a hardware pattern; the next ring but one is about spreading the software one."
+    },
+    {
+      "from": "silicon-intro",
+      "to": "transistor",
+      "why": "Step one: the transistor, Christmas 1947."
+    },
+    {
+      "from": "silicon-intro",
+      "to": "kilby-chip",
+      "why": "Step two: Kilby’s germanium sliver, September 1958."
+    },
+    {
+      "from": "transistor",
+      "to": "slide-rule",
+      "why": "The transistor is the technology that finally retired the slide rule."
+    },
+    {
+      "from": "transistor",
+      "to": "traitorous-eight",
+      "why": "Shockley the manager then scattered the very talent the transistor needed — to California."
+    },
+    {
+      "from": "transistor",
+      "to": "apollo-chip",
+      "why": "Within fifteen years the transistor’s child, the chip, was flying to the Moon."
+    },
+    {
+      "from": "traitorous-eight",
+      "to": "transistor",
+      "why": "Shockley co-invented the transistor and then exported its industry by accident."
+    },
+    {
+      "from": "traitorous-eight",
+      "to": "noyce-planar",
+      "why": "Hoerni’s planar process, at Fairchild, is what made Noyce’s chip manufacturable."
+    },
+    {
+      "from": "traitorous-eight",
+      "to": "intel-4004",
+      "why": "Noyce and Moore’s next firm put the whole processor on one chip."
+    },
+    {
+      "from": "kilby-chip",
+      "to": "noyce-planar",
+      "why": "Noyce’s version, months later and quite independent, is the one that could be manufactured."
+    },
+    {
+      "from": "kilby-chip",
+      "to": "silicon-intro",
+      "why": "The tyranny of numbers ends here: components stop being things and become regions of a crystal."
+    },
+    {
+      "from": "noyce-planar",
+      "to": "kilby-chip",
+      "why": "Kilby’s device worked first; Noyce’s could be printed by the million."
+    },
+    {
+      "from": "noyce-planar",
+      "to": "traitorous-eight",
+      "why": "Both men’s stage was Fairchild — Noyce as co-founder, Hoerni as one of the eight."
+    },
+    {
+      "from": "noyce-planar",
+      "to": "moores-law",
+      "why": "Printing circuits made their growth a curve someone could extrapolate."
+    },
+    {
+      "from": "moores-law",
+      "to": "noyce-planar",
+      "why": "The curve starts with the planar chip: printing is what scales."
+    },
+    {
+      "from": "moores-law",
+      "to": "alexnet",
+      "why": "The curve’s far end: chips cheap enough to teach with a million pictures."
+    },
+    {
+      "from": "moores-law",
+      "to": "intel-4004",
+      "why": "Moore co-founded the firm that put the processor itself on the curve."
+    },
+    {
+      "from": "apollo-chip",
+      "to": "kilby-chip",
+      "why": "Five years from a germanium sliver to the Moon’s guidance computer."
+    },
+    {
+      "from": "apollo-chip",
+      "to": "hollerith",
+      "why": "The Census Bureau played the same underwriting role for the card in 1890."
+    },
+    {
+      "from": "intel-4004",
+      "to": "traitorous-eight",
+      "why": "Intel is the traitorous eight’s most famous descendant — founded by two of them."
+    },
+    {
+      "from": "intel-4004",
+      "to": "altair",
+      "why": "Four years on, a hobbyist kit put Intel’s 8080 at the centre of the first personal-computer boom."
+    },
+    {
+      "from": "intel-4004",
+      "to": "moores-law",
+      "why": "Twenty-three hundred transistors in 1971; the curve said where that number was going."
+    },
+    {
+      "from": "desks-intro",
+      "to": "system-360",
+      "why": "The mainframe era gets its standard in 1964."
+    },
+    {
+      "from": "desks-intro",
+      "to": "macintosh",
+      "why": "The ring ends in 1984, with the machine that made the screen friendly."
+    },
+    {
+      "from": "system-360",
+      "to": "first-commercial",
+      "why": "UNIVAC’s maker lost the industry it opened; the 360 is IBM’s consolidation of it."
+    },
+    {
+      "from": "system-360",
+      "to": "software-crisis",
+      "why": "OS/360’s troubles are Exhibit A in the software crisis named four years later."
+    },
+    {
+      "from": "system-360",
+      "to": "ibm-pc",
+      "why": "Seventeen years later IBM repeated the trick — and lost control of it."
+    },
+    {
+      "from": "minicomputers",
+      "to": "system-360",
+      "why": "The mini is the anti-360: one department’s machine, not the corporation’s altar."
+    },
+    {
+      "from": "minicomputers",
+      "to": "unix-c",
+      "why": "The PDP line is Unix’s native soil."
+    },
+    {
+      "from": "minicomputers",
+      "to": "timesharing-basic",
+      "why": "Time-sharing brought the same immediacy to the mainframe itself."
+    },
+    {
+      "from": "timesharing-basic",
+      "to": "minicomputers",
+      "why": "Time-sharing and minis together dissolve the priesthood: access becomes normal."
+    },
+    {
+      "from": "timesharing-basic",
+      "to": "altair",
+      "why": "BASIC rides the micro: Gates and Allen’s Altair BASIC, 1975."
+    },
+    {
+      "from": "timesharing-basic",
+      "to": "dijkstra-structured",
+      "why": "The backlash to the era’s habits came from inside the profession: structured programming."
+    },
+    {
+      "from": "alto-englebart",
+      "to": "arpanet-lo",
+      "why": "Engelbart’s lab was ARPANET’s second node: his augmentation research and the network grew up together."
+    },
+    {
+      "from": "alto-englebart",
+      "to": "macintosh",
+      "why": "Two visits in 1979 carried the Alto’s interface to Apple; the Macintosh carried it to market."
+    },
+    {
+      "from": "altair",
+      "to": "intel-4004",
+      "why": "The Altair’s 8080 is the 4004’s bigger brother: the microprocessor meets its market."
+    },
+    {
+      "from": "altair",
+      "to": "trinity-1977",
+      "why": "The kit becomes a product: 1977’s three complete machines."
+    },
+    {
+      "from": "altair",
+      "to": "packaged-software",
+      "why": "Gates’s 1976 open letter to hobbyists opens the software-piracy argument, still running."
+    },
+    {
+      "from": "trinity-1977",
+      "to": "altair",
+      "why": "From kit to appliance in two years: the trinity is the Altair’s promise kept."
+    },
+    {
+      "from": "trinity-1977",
+      "to": "ibm-pc",
+      "why": "Business adoption via spreadsheet is exactly what IBM watched before entering."
+    },
+    {
+      "from": "trinity-1977",
+      "to": "packaged-software",
+      "why": "VisiCalc is also a landmark of the packaged-software business the next ring follows."
+    },
+    {
+      "from": "first-pc-claims",
+      "to": "altair",
+      "why": "The Altair’s title is \"first successful\" — success being a market fact, not a technical one."
+    },
+    {
+      "from": "first-pc-claims",
+      "to": "alto-englebart",
+      "why": "The Alto is the strongest technical claimant and the weakest commercial one."
+    },
+    {
+      "from": "ibm-pc",
+      "to": "system-360",
+      "why": "Same company, same standard-setting genius, opposite outcome: the difference is what IBM chose to own."
+    },
+    {
+      "from": "ibm-pc",
+      "to": "trinity-1977",
+      "why": "The PC standardised the market the trinity had created — and eventually absorbed it."
+    },
+    {
+      "from": "ibm-pc",
+      "to": "gnu-linux",
+      "why": "The PC’s openness at the hardware layer is the precondition for the free operating systems of the nineties."
+    },
+    {
+      "from": "macintosh",
+      "to": "alto-englebart",
+      "why": "The Mac is the Alto’s ideas, productised by visitors who understood them instantly."
+    },
+    {
+      "from": "macintosh",
+      "to": "ibm-pc",
+      "why": "Two 1980s standards: the PC won the office count; the Mac won the argument about what a screen should look like."
+    },
+    {
+      "from": "net-intro",
+      "to": "packet-priority",
+      "why": "The founding idea — packets — has three fathers and one lawsuit-free, endless argument."
+    },
+    {
+      "from": "net-intro",
+      "to": "web",
+      "why": "The ring ends where most people’s internet begins: a CERN physicist’s side project."
+    },
+    {
+      "from": "packet-priority",
+      "to": "arpanet-lo",
+      "why": "ARPANET is where the idea became hardware — and where its first two letters were sent."
+    },
+    {
+      "from": "packet-priority",
+      "to": "net-intro",
+      "why": "Three fathers is this sphere’s usual count for a founding idea; the network is no exception."
+    },
+    {
+      "from": "arpanet-lo",
+      "to": "packet-priority",
+      "why": "The packets under the LO were Davies’s word and Baran’s design, built by BBN."
+    },
+    {
+      "from": "arpanet-lo",
+      "to": "email",
+      "why": "The network’s killer application arrived two years later, unplanned, from one of its own engineers."
+    },
+    {
+      "from": "arpanet-lo",
+      "to": "alto-englebart",
+      "why": "The SRI end of the link was Engelbart’s laboratory: node two."
+    },
+    {
+      "from": "email",
+      "to": "arpanet-lo",
+      "why": "The network built for resource-sharing found its purpose in people-sharing."
+    },
+    {
+      "from": "email",
+      "to": "web",
+      "why": "Berners-Lee’s web is email’s pattern at scale: an unplanned use that ate the plan."
+    },
+    {
+      "from": "tcpip",
+      "to": "packet-priority",
+      "why": "The treaty assumes packets; Baran’s and Davies’s invention becomes the world’s substrate."
+    },
+    {
+      "from": "tcpip",
+      "to": "dns-nsfnet",
+      "why": "Scale demanded addresses humans could read, and a backbone civilians could use."
+    },
+    {
+      "from": "dns-nsfnet",
+      "to": "tcpip",
+      "why": "DNS is the treaty’s phone book; NSFNET is its public road."
+    },
+    {
+      "from": "dns-nsfnet",
+      "to": "mosaic",
+      "why": "The web plus the opened net equals the boom: Mosaic is the spark."
+    },
+    {
+      "from": "web",
+      "to": "tcpip",
+      "why": "The web runs on the internet and is not the internet: a service on the treaty’s roads."
+    },
+    {
+      "from": "web",
+      "to": "gnu-linux",
+      "why": "The giveaway repeats the free-software movement’s founding gesture, in the same years, independently."
+    },
+    {
+      "from": "web",
+      "to": "email",
+      "why": "Like email, the web was a side project that became the main event."
+    },
+    {
+      "from": "mosaic",
+      "to": "web",
+      "why": "Mosaic is the web’s second founding: Berners-Lee invented it, Mosaic made it visible."
+    },
+    {
+      "from": "mosaic",
+      "to": "dns-nsfnet",
+      "why": "Mosaic landed in the same two years the net opened to commerce: timing is a technology too."
+    },
+    {
+      "from": "software-intro",
+      "to": "word-software",
+      "why": "First, the word — and the unbundling that made software a business."
+    },
+    {
+      "from": "software-intro",
+      "to": "gnu-linux",
+      "why": "The ring ends with the movement that made giving software away a doctrine."
+    },
+    {
+      "from": "word-software",
+      "to": "edsac",
+      "why": "The first subroutine libraries were shared by post and by hand: the commons precedes the market."
+    },
+    {
+      "from": "word-software",
+      "to": "packaged-software",
+      "why": "Unbundling at mainframe scale; the personal computer repeats it at retail."
+    },
+    {
+      "from": "hopper-compiler",
+      "to": "harvard-mark1",
+      "why": "Hopper’s first machine was the Mark I; she wrote its manual before she wrote compilers."
+    },
+    {
+      "from": "hopper-compiler",
+      "to": "fortran-lisp",
+      "why": "FORTRAN and LISP, the compiler idea’s other first fruits, took science and symbol."
+    },
+    {
+      "from": "hopper-compiler",
+      "to": "eniac-six",
+      "why": "Holberton of the ENIAC six worked in the same language-and-standards world: the women of the first hour shaped the second."
+    },
+    {
+      "from": "fortran-lisp",
+      "to": "church-lambda",
+      "why": "LISP is the lambda calculus with a machine attached."
+    },
+    {
+      "from": "fortran-lisp",
+      "to": "dartmouth",
+      "why": "LISP was built for the AI field being founded in the same years and corridors."
+    },
+    {
+      "from": "fortran-lisp",
+      "to": "unix-c",
+      "why": "C, the third grandfather, chose the machine’s side and won the operating system."
+    },
+    {
+      "from": "software-crisis",
+      "to": "system-360",
+      "why": "OS/360 is the crisis’s Exhibit A, and Brooks its coroner."
+    },
+    {
+      "from": "software-crisis",
+      "to": "dijkstra-structured",
+      "why": "Dijkstra’s answer — discipline the programmer — arrived the same year, as a letter about GOTO."
+    },
+    {
+      "from": "dijkstra-structured",
+      "to": "software-crisis",
+      "why": "The letter and the conference are 1968’s twin manifestos: discipline, from below and above."
+    },
+    {
+      "from": "dijkstra-structured",
+      "to": "timesharing-basic",
+      "why": "BASIC’s free-form style was Dijkstra’s named enemy — and the people’s doorway. The tension is permanent."
+    },
+    {
+      "from": "unix-c",
+      "to": "minicomputers",
+      "why": "Unix was born on DEC minis and spread with them into every university."
+    },
+    {
+      "from": "unix-c",
+      "to": "gnu-linux",
+      "why": "When AT&T commercialised Unix in the eighties, the free-software movement rose to rebuild it free."
+    },
+    {
+      "from": "unix-c",
+      "to": "fortran-lisp",
+      "why": "C is FORTRAN’s temper perfected: close to the machine, portable at last."
+    },
+    {
+      "from": "packaged-software",
+      "to": "altair",
+      "why": "The letter exists because Altair BASIC was good and its users would not pay for it."
+    },
+    {
+      "from": "packaged-software",
+      "to": "gnu-linux",
+      "why": "Stallman’s movement answers Gates’s letter on principle: sharing is not theft but the point."
+    },
+    {
+      "from": "packaged-software",
+      "to": "trinity-1977",
+      "why": "VisiCalc, the letter’s counterexample, showed hobbyists would pay for software that earned its price."
+    },
+    {
+      "from": "gnu-linux",
+      "to": "unix-c",
+      "why": "GNU/Linux is Unix rebuilt as a commons: the design escaped AT&T twice."
+    },
+    {
+      "from": "gnu-linux",
+      "to": "web",
+      "why": "The web’s public-domain release is the same gesture in another register — and the two commonses built each other’s infrastructure."
+    },
+    {
+      "from": "gnu-linux",
+      "to": "packaged-software",
+      "why": "The movement is the Open Letter’s rebuttal, institutionalised."
+    },
+    {
+      "from": "ai-intro",
+      "to": "dartmouth",
+      "why": "The field gets its name in a funding proposal, in 1955."
+    },
+    {
+      "from": "ai-intro",
+      "to": "ai-open",
+      "why": "The ring ends where the field still lives: not knowing what would count as success."
+    },
+    {
+      "from": "dartmouth",
+      "to": "turing-test",
+      "why": "Turing’s 1950 paper is the field’s philosophical charter, six years before it had a name."
+    },
+    {
+      "from": "dartmouth",
+      "to": "perceptron",
+      "why": "The other founding tradition — learning machines — announces itself two years later, to louder headlines."
+    },
+    {
+      "from": "dartmouth",
+      "to": "fortran-lisp",
+      "why": "McCarthy’s other 1958 product, LISP, became the field’s first native language."
+    },
+    {
+      "from": "perceptron",
+      "to": "first-winter",
+      "why": "Minsky and Papert’s 1969 book is the tide going out — mathematically, on this machine."
+    },
+    {
+      "from": "perceptron",
+      "to": "backprop",
+      "why": "The fix for one layer — train the layers beneath — took thirty years and three independent inventions."
+    },
+    {
+      "from": "perceptron",
+      "to": "dartmouth",
+      "why": "Symbolic AI (Dartmouth) and neural nets (Rosenblatt) are the field’s two founding tempers; their rivalry structured sixty years."
+    },
+    {
+      "from": "eliza-shakey",
+      "to": "ai-open",
+      "why": "ELIZA’s lesson — fluency is not understanding, and audiences can’t always tell — is the present era’s central argument, sixty years early."
+    },
+    {
+      "from": "eliza-shakey",
+      "to": "expert-systems",
+      "why": "The seventies’ answer to brittleness was to bottle experts rather than imitate minds."
+    },
+    {
+      "from": "first-winter",
+      "to": "perceptron",
+      "why": "The winter opens on the perceptron’s limits — real limits, wielded as a general verdict."
+    },
+    {
+      "from": "first-winter",
+      "to": "expert-systems",
+      "why": "The thaw came from commerce, not theory: systems that sold expertise by the rule."
+    },
+    {
+      "from": "first-winter",
+      "to": "backprop",
+      "why": "Inside the winter, the multi-layer answer was being written in a thesis nobody read."
+    },
+    {
+      "from": "expert-systems",
+      "to": "first-winter",
+      "why": "Expert systems were the winter’s thaw: useful, sellable, and narrow enough to work."
+    },
+    {
+      "from": "expert-systems",
+      "to": "second-winter",
+      "why": "Narrowness was also the trap: when the rules ran out, so did the market."
+    },
+    {
+      "from": "expert-systems",
+      "to": "eliza-shakey",
+      "why": "MYCIN’s non-deployment is ELIZA’s lesson in reverse: competence was not the obstacle to trust."
+    },
+    {
+      "from": "second-winter",
+      "to": "expert-systems",
+      "why": "The boom’s own artefacts — the rule bases — became the bust’s evidence."
+    },
+    {
+      "from": "second-winter",
+      "to": "backprop",
+      "why": "The statistical turn’s engine was already published: it needed data and machines, not belief."
+    },
+    {
+      "from": "backprop",
+      "to": "perceptron",
+      "why": "Backpropagation is the answer to Perceptrons’ 1969 challenge — delivered in instalments."
+    },
+    {
+      "from": "backprop",
+      "to": "deep-roots",
+      "why": "The groups who kept the method warm through the second winter are the next point."
+    },
+    {
+      "from": "backprop",
+      "to": "first-winter",
+      "why": "Werbos wrote in the winter and was ignored in it: timing again."
+    },
+    {
+      "from": "deep-blue",
+      "to": "eliza-shakey",
+      "why": "Kasparov’s reading of the move is ELIZA’s effect with the polarity reversed: depth projected onto mechanism."
+    },
+    {
+      "from": "deep-blue",
+      "to": "alphago",
+      "why": "Nineteen years later a machine took Go — the game brute force could not — by learning instead."
+    },
+    {
+      "from": "deep-roots",
+      "to": "backprop",
+      "why": "The roots are backpropagation’s children, grown in the cold."
+    },
+    {
+      "from": "deep-roots",
+      "to": "alexnet",
+      "why": "2012 is when the substrate arrived and the roots broke the surface."
+    },
+    {
+      "from": "deep-roots",
+      "to": "analytical-engine",
+      "why": "Babbage’s engine is the rhyme’s first verse: a design waiting a century for its materials."
+    },
+    {
+      "from": "alexnet",
+      "to": "deep-roots",
+      "why": "Every component of AlexNet was at least fifteen years old except the data and the GPUs."
+    },
+    {
+      "from": "alexnet",
+      "to": "moores-law",
+      "why": "The substrate is Moore’s law spent sideways: graphics chips, repurposed by the thousand."
+    },
+    {
+      "from": "alexnet",
+      "to": "transformer",
+      "why": "Five years later the same recipe — scale, attention, data — took language."
+    },
+    {
+      "from": "alphago",
+      "to": "deep-blue",
+      "why": "Deep Blue searched; AlphaGo learned to judge. The difference is the field’s whole twenty years."
+    },
+    {
+      "from": "alphago",
+      "to": "transformer",
+      "why": "Self-play and scale generalise: the transformer applies the same appetite to language itself."
+    },
+    {
+      "from": "transformer",
+      "to": "alexnet",
+      "why": "The transformer is AlexNet’s recipe — architecture plus scale plus data — applied to sequences."
+    },
+    {
+      "from": "transformer",
+      "to": "ai-open",
+      "why": "What the fluent machines mean is the open question the sphere ends on."
+    },
+    {
+      "from": "transformer",
+      "to": "turing-test",
+      "why": "The imitation game is no longer hypothetical; it is a product category."
+    },
+    {
+      "from": "ai-open",
+      "to": "turing-test",
+      "why": "The question was posed in 1950 in a philosophy journal; it is now posed in legislatures."
+    },
+    {
+      "from": "ai-open",
+      "to": "ai-intro",
+      "why": "The ring’s law — promises are loans — applies to the present tense most of all."
+    },
+    {
+      "from": "anita-calculators",
+      "to": "pinwheel-office",
+      "why": "The pinwheel office meets its replacement: electronics at the desktop, before the computer gets there."
+    },
+    {
+      "from": "anita-calculators",
+      "to": "transistor",
+      "why": "The ANITA still used tubes; the transistor and chip made its descendants pocket-sized within ten years."
+    },
+    {
+      "from": "cards-as-programs",
+      "to": "unit-record",
+      "why": "The program deck is the unit record turned inward: the machine’s own instructions on the office’s medium."
+    },
+    {
+      "from": "cards-as-programs",
+      "to": "fortran-lisp",
+      "why": "FORTRAN’s fixed column layout is a punched card fossilised in a language."
+    },
+    {
+      "from": "shannon-switching",
+      "to": "turing-1936",
+      "why": "The twin founding documents of 1936–37: what can be computed, and how to build the computing."
+    },
+    {
+      "from": "shannon-switching",
+      "to": "transistor",
+      "why": "The transistor is the switch Shannon’s algebra was waiting for: logic at the scale of sand."
+    },
+    {
+      "from": "core-memory",
+      "to": "manchester-baby",
+      "why": "The Baby existed to prove one of these memory technologies: the Williams tube."
+    },
+    {
+      "from": "core-memory",
+      "to": "edsac",
+      "why": "EDSAC’s mercury delay lines are the other great improvisation of the first hour."
+    },
+    {
+      "from": "core-memory",
+      "to": "silicon-intro",
+      "why": "Semiconductor memory ended core’s reign in the seventies — the chip eats its predecessor again."
+    },
+    {
+      "from": "core",
+      "to": "count-intro",
+      "why": "The core’s long view starts with the aids: computing before machines."
+    },
+    {
+      "from": "core",
+      "to": "pascaline",
+      "why": "The first calculator that survived: delegation of arithmetic to mechanism."
+    },
+    {
+      "from": "core",
+      "to": "analytical-engine",
+      "why": "The general-purpose design, complete on paper a century early."
+    },
+    {
+      "from": "core",
+      "to": "hollerith",
+      "why": "Data processing separates from calculation: the commercial road opens."
+    },
+    {
+      "from": "core",
+      "to": "turing-1936",
+      "why": "The theory of the universal machine, proved before it was built."
+    },
+    {
+      "from": "core",
+      "to": "colossus",
+      "why": "The electronic age begins in secret, at war."
+    },
+    {
+      "from": "core",
+      "to": "manchester-baby",
+      "why": "The stored program runs for the first time."
+    },
+    {
+      "from": "core",
+      "to": "transistor",
+      "why": "The crystal replaces the tube and the shrinking begins."
+    },
+    {
+      "from": "core",
+      "to": "arpanet-lo",
+      "why": "Machines begin to talk; the first word is two letters long."
+    },
+    {
+      "from": "core",
+      "to": "gnu-linux",
+      "why": "The commons rebuilds the stack: software as a shared inheritance."
+    },
+    {
+      "from": "core",
+      "to": "alexnet",
+      "why": "The deep-learning tide breaks: the core’s argument arrives at the present."
+    },
+    {
+      "from": "core",
+      "to": "ai-open",
+      "why": "The sphere ends, honestly, on the question it cannot close."
+    }
+  ],
+  "genesis_sha256": "7bff86ee01663010dba1f4b6850085561632f8fbc4dd2b57cdd68dba70b41a31",
+  "patches": []
+}
