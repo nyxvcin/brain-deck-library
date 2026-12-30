@@ -1,0 +1,3185 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "8eb5701b-c8ec-4ca9-b1e6-3494a1553fab",
+  "title": "The Ocean",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "NOAA National Ocean Service and NOAA Ocean Exploration fact pages: the ocean’s extent, depth, salinity, oxygen production, and the mid-ocean ridge",
+      "Charette & Smith, \"The volume of Earth’s ocean\", Oceanography 23 (2010), on ETOPO1 figures",
+      "Primary papers named point by point in each point’s sources: Martini & Haddock (2017) on bioluminescence; Greenaway et al. (2021) on the depth of Challenger Deep; Lebreton et al. (2018) on the Great Pacific Garbage Patch; Nielsen et al. (2016) on the Greenland shark",
+      "IPCC Sixth Assessment Report (2021), Working Group I, on ocean heat uptake and sea level; FAO, The State of World Fisheries and Aquaculture 2024, on catch, stocks, and protein",
+      "The Nippon Foundation–GEBCO Seabed 2030 figures as reported by the International Hydrographic Review (2026)",
+      "Histories of the science in the published record: the Challenger Reports and their modern scholarship; Kuitems et al., Nature (2021), on the Norse year 1021; Herodotus, Histories 4.42, for the report he himself only half believed"
+    ],
+    "method": "SBF 2.0 genesis composed from the public record of the subject: its measurements, its research literature, and its history as a science. Figures, names, and dates were checked against the papers, institutional pages, or published reviews that report them. Where specialists disagree, the positions are held as points marked contested; where nobody knows, the point is marked open. The brain describes; it gives no advice."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "1QdeeUwBB8HkYXOb4jQhKruGn2j6GVsR16UA7LkVnA5MBA/wV8WHtWog6Q8kMOy4p6dsD7U1RuJ80wztM+OFBA=="
+  },
+  "preamble": "A sphere brain on the ocean: the one connected sea that covers most of the Earth — its size and salt, its stacked depths of falling light, its currents and its weather, the floor beneath it and how that floor is made, the life in its sunlight and the stranger life in its dark, the great wanderers, the long human history of crossing and sounding it, what we now take from it and spill into it, and the questions it has not yet answered.",
+  "core": {
+    "id": "core",
+    "title": "The sea that covers the world",
+    "text": "There is one ocean. It covers about seventy-one per cent of the Earth’s surface, holds about ninety-seven per cent of its water, and averages nearly four kilometres deep. Almost everything in it was unknown until recently: its floor is younger than the dinosaurs’ world, its depths are lit by animals rather than the sun, and most of its species still have no names. It makes half the oxygen in the air, carries the planet’s heat around, and decides the weather on land. We live on its shore, briefly, and have only just learned to see it whole."
+  },
+  "rings": [
+    {
+      "id": "one-ocean",
+      "name": "THE ONE OCEAN",
+      "note": "One connected body of water: its size, its salt, and where it came from."
+    },
+    {
+      "id": "zones",
+      "name": "THE FALLING LIGHT",
+      "note": "The ocean stacked by depth: light, pressure, temperature, and sound."
+    },
+    {
+      "id": "currents",
+      "name": "THE MOVING WATER",
+      "note": "Winds, gyres, the great conveyor, waves, and the sea’s daily breathing."
+    },
+    {
+      "id": "climate",
+      "name": "THE WEATHER ENGINE",
+      "note": "Heat, rain, and storms: how the ocean runs the sky."
+    },
+    {
+      "id": "floor",
+      "name": "THE FLOOR BENEATH",
+      "note": "Shelves, ridges, trenches, vents, and the slow remaking of the Earth’s crust."
+    },
+    {
+      "id": "sunlight",
+      "name": "LIFE IN THE SUNLIGHT",
+      "note": "The lit two hundred metres where most ocean life crowds in."
+    },
+    {
+      "id": "dark",
+      "name": "LIFE IN THE DARK",
+      "note": "Living lamps, falling food, and cities built on chemistry."
+    },
+    {
+      "id": "wanderers",
+      "name": "THE GREAT WANDERERS",
+      "note": "Animals that treat whole oceans as neighbourhoods."
+    },
+    {
+      "id": "crossing",
+      "name": "CROSSING IT",
+      "note": "How the ocean was travelled, sounded, and slowly made legible."
+    },
+    {
+      "id": "human-sea",
+      "name": "THE HUMAN SEA",
+      "note": "What we take, what we carry, what we spill, and what we protect."
+    },
+    {
+      "id": "open-deep",
+      "name": "THE OPEN DEEP",
+      "note": "What the ocean has not yet told us."
+    }
+  ],
+  "memories": [
+    {
+      "id": "one-water",
+      "ring": "one-ocean",
+      "title": "One ocean, five names",
+      "text": "Earth has a single connected ocean. The five names on the map — Pacific, Atlantic, Indian, Southern, Arctic — are conventions drawn on one body of water for geography and history, not walls in the sea. A water molecule is free, in principle, to drift from any coast to any other, and given centuries, it does.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Ocean Service, \"How many oceans are there?\""
+      ]
+    },
+    {
+      "id": "the-numbers",
+      "ring": "one-ocean",
+      "title": "The measure of it",
+      "text": "The ocean covers about 361 million square kilometres, some seventy-one per cent of the Earth’s surface. It holds about 1.335 billion cubic kilometres of water — roughly ninety-seven per cent of all the water on the planet — at an average depth of 3,688 metres. By volume it is nearly the whole of the Earth’s living space.",
+      "status": "settled",
+      "sources": [
+        "Charette & Smith, \"The volume of Earth’s ocean\", Oceanography 23 (2010); NOAA ETOPO1 figures",
+        "NOAA National Ocean Service, \"How much water is in the ocean?\""
+      ]
+    },
+    {
+      "id": "pacific-half",
+      "ring": "one-ocean",
+      "title": "Half of it is Pacific",
+      "text": "The Pacific alone holds about half the ocean’s volume and covers more of the Earth than all the land put together. It is the oldest basin, ringed by the volcanoes and trenches of the Ring of Fire, and it is slowly closing as the Atlantic widens — the present arrangement of oceans is a frame from a long film, not a final state.",
+      "status": "settled",
+      "sources": [
+        "International Hydrographic Organization basin figures, via Charette & Smith (2010)"
+      ]
+    },
+    {
+      "id": "southern-ocean",
+      "ring": "one-ocean",
+      "title": "The ocean bounded by a current",
+      "text": "The Southern Ocean is the one basin defined by water rather than land: the Antarctic Circumpolar Current, flowing unimpeded around Antarctica, marks it off from the Atlantic, Pacific, and Indian oceans to its north. The International Hydrographic Organization drafted its limits in 2000; mapmakers and atlases have adopted them since.",
+      "status": "settled",
+      "sources": [
+        "International Hydrographic Organization, draft limits of the Southern Ocean (2000)",
+        "National Geographic Society, recognition of the Southern Ocean (2021)"
+      ]
+    },
+    {
+      "id": "why-salty",
+      "ring": "one-ocean",
+      "title": "Why the sea is salt",
+      "text": "Rivers dissolve a little rock on every journey to the coast and deliver the ions to the sea. Water leaves by evaporation, which carries no salt, so over hundreds of millions of years the sea accumulated its seasoning: about thirty-five grams of dissolved salt in every kilogram of seawater, sodium and chloride making up most of it. Chemists analysing the samples brought home by the Challenger expedition showed the proportions of the salts are nearly the same everywhere — only the total varies.",
+      "status": "settled",
+      "sources": [
+        "W. Dittmar, analysis of Challenger seawater samples, Challenger Reports (1884)",
+        "NOAA National Ocean Service, \"Why is the ocean salty?\""
+      ]
+    },
+    {
+      "id": "salt-steady",
+      "ring": "one-ocean",
+      "title": "No longer getting saltier",
+      "text": "The sea is not still concentrating. What rivers and volcanoes add, burial in sediments, sea spray blown onto land, and crust carried down into the mantle take away again. The saltiness of the ocean appears to have been in rough balance for a very long time — long enough for life to have tuned itself to thirty-five parts per thousand and to treat the number as a law of nature.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts in chemical oceanography, e.g. Millero, Chemical Oceanography"
+      ]
+    },
+    {
+      "id": "thin-skin",
+      "ring": "one-ocean",
+      "title": "A thin skin on a stone planet",
+      "text": "For all its extent, the ocean is a film. Its mass is about two-hundredths of one per cent of the Earth’s mass, and its average depth — under four kilometres — is nothing against the planet’s radius of 6,371 kilometres. Spread evenly over a smoothed Earth, all its water would make a layer only about two and a half kilometres deep. Everything in this brain happens in that film.",
+      "status": "settled",
+      "sources": [
+        "Figures derived from Charette & Smith (2010) and the Earth’s known mass and radius"
+      ]
+    },
+    {
+      "id": "where-water-came",
+      "ring": "one-ocean",
+      "title": "Where the water came from",
+      "text": "The water’s origin is argued over. Some was likely here from the start, released from the young Earth’s rocks as the planet cooled; some may have arrived later in icy and rocky bodies from farther out in the solar system. The hydrogen isotope signature of Earth’s water matches certain asteroids better than comets. Crystals of zircon from Jack Hills in Australia, 4.4 billion years old, carry chemical hints that liquid water already existed then — within two hundred million years of the Earth’s formation.",
+      "status": "contested",
+      "sources": [
+        "Wilde et al., \"Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago\", Nature 409 (2001)",
+        "B. Marty, \"The origins and concentrations of water, carbon, nitrogen and noble gases on Earth\", Earth and Planetary Science Letters (2012)"
+      ]
+    },
+    {
+      "id": "first-ocean",
+      "ring": "one-ocean",
+      "title": "The first ocean’s face",
+      "text": "No rock survives from the Earth’s first ocean, and its character is inferred, not known. The young planet likely wore a steam atmosphere over a magma surface; when the crust cooled enough, the steam fell as rain — perhaps for centuries — and the basins filled. Whether that first sea was hot or merely warm, how salty, and how soon it sheltered chemistry that could become life are questions the evidence has not settled.",
+      "status": "open"
+    },
+    {
+      "id": "freezing-point",
+      "ring": "one-ocean",
+      "title": "Salt changes the rules of cold",
+      "text": "Seawater freezes at about minus 1.9 degrees Celsius, not zero. And unlike fresh water, which is densest at four degrees and so freezes politely from the top, seawater grows denser all the way down to its freezing point. Polar surface water therefore sinks as it chills — a small chemical fact that powers the deepest circulation on the planet.",
+      "status": "settled",
+      "sources": [
+        "Talley et al., Descriptive Physical Oceanography (2011)"
+      ]
+    },
+    {
+      "id": "why-blue",
+      "ring": "one-ocean",
+      "title": "Why the ocean is blue",
+      "text": "The blue is the water’s own, not a borrowed reflection of the sky. Water molecules absorb the red, orange, and yellow parts of sunlight more strongly than the blue, so the light that scatters back out of a deep enough body of water is blue. A glass of water shows nothing — the path is too short. An ocean shows the sum of an immense path length. Where plankton or sediment cloud the water, the colour shifts toward green or brown, which is the exception that proves the rule.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Ocean Service, \"Why is the ocean blue?\"",
+        "Braun & Smirnov, \"Why is water blue?\", Journal of Chemical Education 70 (1993)"
+      ]
+    },
+    {
+      "id": "wetter-hemisphere",
+      "ring": "one-ocean",
+      "title": "The wetter hemisphere",
+      "text": "The ocean is not spread evenly. Four-fifths of the southern hemisphere is sea, and the Pacific basin alone faces a hemisphere of nearly unbroken water centred near New Zealand. Land is a northern-hemisphere habit. A visitor approaching Earth from the Pacific side would describe a water world with islands, some of them continent-sized.",
+      "status": "settled",
+      "sources": [
+        "ETOPO1 land–sea distribution figures"
+      ]
+    },
+    {
+      "id": "living-space",
+      "ring": "one-ocean",
+      "title": "Most of the living room",
+      "text": "By volume, the ocean provides about ninety per cent of the space on Earth where life can live. The land’s biosphere is a skin on the continents; the ocean’s extends from the sunlit surface to trenches eleven kilometres down, through every temperature from tropical warmth to near freezing. When biologists say most life is marine, they mean most of the room it lives in — and, on the best estimates, most of its variety too.",
+      "status": "settled",
+      "sources": [
+        "Census of Marine Life, summary reports (2010)"
+      ]
+    },
+    {
+      "id": "sunlight-zone",
+      "ring": "zones",
+      "title": "The sunlight zone",
+      "text": "The top two hundred metres — the epipelagic, or sunlight, zone — receive enough light for photosynthesis, and so nearly all the ocean’s plant life, and most of its familiar animals, crowd into this shallow skin. Yet it is a tiny fraction of the ocean’s volume. Below it, every meal ultimately depends on food made here, or on chemistry that needs no sun at all.",
+      "status": "settled",
+      "sources": [
+        "Standard zonation in biological oceanography, e.g. NOAA Ocean Exploration, \"Ocean zones\""
+      ]
+    },
+    {
+      "id": "twilight-zone",
+      "ring": "zones",
+      "title": "The twilight zone",
+      "text": "From two hundred to one thousand metres lies the mesopelagic: too dim for photosynthesis, but not dark. Downwelling light, all of it blue, is still enough to see by, and the animals here are built around it — enormous eyes, mirrored scales, silvery bellies that erase their silhouettes, and lanterns of their own. Most of the world’s fish, by number, probably live in this gloom.",
+      "status": "settled",
+      "sources": [
+        "NOAA Ocean Exploration, \"Ocean zones\"",
+        "Widder, \"Bioluminescence in the ocean\", Science 329 (2010)"
+      ]
+    },
+    {
+      "id": "midnight-zone",
+      "ring": "zones",
+      "title": "The midnight zone",
+      "text": "From one thousand to four thousand metres, the bathyal zone, no sunlight reaches at all. The only light is made by animals. Temperatures sit a few degrees above freezing, pressure runs to hundreds of atmospheres, and food arrives as a slow fall of debris from the bright world far above. Life here is not rare — it is everywhere — but it lives at low density and slow speed, on a starvation budget.",
+      "status": "settled",
+      "sources": [
+        "NOAA Ocean Exploration, \"Ocean zones\""
+      ]
+    },
+    {
+      "id": "abyssal-zone",
+      "ring": "zones",
+      "title": "The abyssal zone",
+      "text": "From four thousand to six thousand metres, water overlies the abyssal plains — the largest habitat on Earth. It is cold, near freezing, and almost still, and its inhabitants — sea cucumbers, brittle stars, rat-tail fish, giant single-celled foraminifera — graze the sediment for the few crumbs of surface production that complete the fall. A square metre of abyssal floor may wait years for the food a forest floor gets in a day.",
+      "status": "settled",
+      "sources": [
+        "NOAA Ocean Exploration, \"Ocean zones\"",
+        "Ramirez-Llodra et al., \"Man and the last great wilderness\", PLoS ONE 6 (2011)"
+      ]
+    },
+    {
+      "id": "hadal-zone",
+      "ring": "zones",
+      "title": "The hadal zone",
+      "text": "Below six thousand metres, the ocean exists only inside trenches — the hadal zone, named for Hades. Together the trenches make up a small share of the seafloor, but they reach the planet’s extreme: nearly eleven kilometres down. Even here there is life — amphipods, sea cucumbers, and giant single-celled xenophyophores have been found at the very bottom of the deepest trench on Earth.",
+      "status": "settled",
+      "sources": [
+        "Jamieson, The Hadal Zone (2015)",
+        "NOAA Ocean Exploration, hadal exploration records"
+      ]
+    },
+    {
+      "id": "pressure",
+      "ring": "zones",
+      "title": "A tonne on a thumbnail",
+      "text": "Pressure grows by about one atmosphere for every ten metres of depth. At the bottom of Challenger Deep it exceeds a thousand atmospheres — more than a tonne pressing on every square centimetre, enough to crush air-filled hulls not built for it. The animals are untroubled: with no air spaces inside them, there is nothing to collapse, and their proteins and membranes are built from pressure-tolerant parts. Depth is a wall to our machines, not to life.",
+      "status": "settled",
+      "sources": [
+        "Standard physical oceanography; Yancey et al., on piezolytes, PNAS 111 (2014)"
+      ]
+    },
+    {
+      "id": "red-goes-first",
+      "ring": "zones",
+      "title": "Red goes first",
+      "text": "Sunlight is dismantled in order as it sinks. Red is absorbed within roughly the first fifteen metres — which is why a bleeding cut looks green-black to a diver, and why so many shallow animals can safely wear red as camouflage. Orange and yellow follow. Blue-green light travels farthest: in the clearest ocean water, a trace of it can be detected a kilometre down. The deep sea’s animals make blue light because blue is the colour that carries.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Ocean Service, \"What is ocean color?\" and light-penetration accounts"
+      ]
+    },
+    {
+      "id": "thermocline",
+      "ring": "zones",
+      "title": "The step in the stairs",
+      "text": "In most of the ocean, warm surface water and cold deep water are separated by the thermocline — a layer, sometimes only tens of metres thick, across which temperature falls steeply. It is a ceiling on mixing: nutrients sink through it easily and return through it hard, which is why the sunlit tropics, permanently capped, are so often crystal clear and hungry. In polar seas the step is weak or absent, and the whole column can stir.",
+      "status": "settled",
+      "sources": [
+        "Talley et al., Descriptive Physical Oceanography (2011)"
+      ]
+    },
+    {
+      "id": "deep-temperature",
+      "ring": "zones",
+      "title": "A cold world, mostly",
+      "text": "Half the water in the ocean is colder than two degrees Celsius. The warm seas of holiday photographs are a veneer, metres thick, over a body of water that sits within a few degrees of freezing from pole to pole. The average temperature of the whole ocean is under four degrees. Life evolved in the cold dark of this majority and only later colonised the bright warm surface — the deep is not the exception in the ocean; the shallows are.",
+      "status": "settled",
+      "sources": [
+        "AccessScience, \"Ocean\" (Scripps Institution of Oceanography): half the ocean’s water lies between 0 and 2 °C"
+      ]
+    },
+    {
+      "id": "sofar",
+      "ring": "zones",
+      "title": "The sound channel",
+      "text": "Sound travels about 1,500 metres per second in seawater, nearly five times faster than in air, and the ocean has a built-in waveguide: at around a thousand metres deep in mid-latitudes, where sound speed is at its minimum, sound is refracted back and trapped, and can cross entire basins without touching surface or floor. Whales sing into this channel. In a 1991 test, coded sounds broadcast near Heard Island in the southern Indian Ocean were detected at listening stations as far as eighteen thousand kilometres away.",
+      "status": "settled",
+      "sources": [
+        "Munk & Forbes, \"The Heard Island Feasibility Test\", Journal of the Acoustical Society of America (1991)"
+      ]
+    },
+    {
+      "id": "the-bloop",
+      "ring": "zones",
+      "title": "The Bloop, solved",
+      "text": "In 1997, hydrophones listening for other things recorded an ultra-low-frequency sweep so powerful it was heard on sensors thousands of kilometres apart. It was nicknamed the Bloop, and because it rose in frequency like an animal call, speculation ran to a creature larger than any whale. The ocean agency NOAA later matched its acoustic signature to a different giant: the cracking and calving of Antarctic ice — an icequake. The deep sea produces wonders enough without inventing more.",
+      "status": "settled",
+      "sources": [
+        "NOAA Pacific Marine Environmental Laboratory, \"What is the Bloop?\""
+      ]
+    },
+    {
+      "id": "oxygen-minimum",
+      "ring": "zones",
+      "title": "The thin-air layers",
+      "text": "At depths of a few hundred to a thousand metres in the tropics lie layers where dissolved oxygen falls to a fraction of surface values: sinking debris decays there and consumes oxygen faster than circulation replaces it. Most animals avoid these oxygen-minimum zones; a few, like the vampire squid, are built for them. As the ocean warms and stratifies, these thin-air layers are measurably expanding.",
+      "status": "settled",
+      "sources": [
+        "Stramma et al., \"Expanding oxygen-minimum zones in the tropical oceans\", Science 320 (2008)"
+      ]
+    },
+    {
+      "id": "marine-snow",
+      "ring": "zones",
+      "title": "Snow that falls for weeks",
+      "text": "The deep sea is fed by snowfall: marine snow, a slow rain of dead plankton, shed skins, faecal pellets, and dust, aggregating into flakes that take weeks to sink a kilometre. Almost all of it is eaten on the way down — by microbes, by midwater animals, by other snow — and only a small fraction, a few per cent of what the surface produced, reaches the abyssal floor. The whole dark world below two hundred metres runs on these leavings, and on the bodies of the fallen.",
+      "status": "settled",
+      "sources": [
+        "Turner, \"Zooplankton fecal pellets, marine snow, phytodetritus and the ocean’s biological pump\", Progress in Oceanography 130 (2015)"
+      ]
+    },
+    {
+      "id": "gyres",
+      "ring": "currents",
+      "title": "Five great wheels",
+      "text": "The surface ocean turns in five great subtropical gyres — North and South Pacific, North and South Atlantic, and Indian — wound up by the trade winds and the westerlies and bent by the Earth’s rotation: clockwise in the northern hemisphere, counter-clockwise in the southern. Their centres are the calmest, emptiest water on Earth, deserts of blue where little grows — and where, in our time, drifting plastic gathers.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Ocean Service, \"What is a gyre?\""
+      ]
+    },
+    {
+      "id": "ekman",
+      "ring": "currents",
+      "title": "The current that runs sideways",
+      "text": "Fridtjof Nansen, watching ice drift during the Fram expedition, noticed it moved not with the wind but twenty to forty degrees to its right. His student V. Walfrid Ekman explained it in 1905: the surface layer moves at forty-five degrees to the wind, each deeper layer turned further, and the net transport of the whole wind-driven layer runs at ninety degrees — sideways to the wind itself. This quiet piece of mathematics drives upwelling, gyres, and much of the surface ocean’s behaviour.",
+      "status": "settled",
+      "sources": [
+        "Ekman, \"On the influence of the Earth’s rotation on ocean-currents\" (1905)",
+        "Histories of the Fram expedition (1893–96)"
+      ]
+    },
+    {
+      "id": "western-intensification",
+      "ring": "currents",
+      "title": "Fast in the west, slow in the east",
+      "text": "The currents on the western sides of ocean basins are narrow, deep, and swift — the Gulf Stream, the Kuroshio, the Brazil and Agulhas currents — while the return flows on the eastern sides are broad, shallow, and slow. The asymmetry comes from the Coriolis effect strengthening with latitude, as Henry Stommel showed in 1948. It is why the great fishing and shipping routes hug particular coasts, and why the western edges of oceans carry their heat.",
+      "status": "settled",
+      "sources": [
+        "Stommel, \"The westward intensification of wind-driven ocean currents\", Transactions, American Geophysical Union (1948)"
+      ]
+    },
+    {
+      "id": "gulf-stream",
+      "ring": "currents",
+      "title": "A river in the sea",
+      "text": "Through the Straits of Florida the Gulf Stream carries some thirty million cubic metres of warm water every second — more than a hundred times the flow of all the world’s rivers combined — and it grows several-fold downstream as it entrains recirculating water. Benjamin Franklin and his cousin Timothy Folger charted it in 1769–70 from the knowledge of Nantucket whalers, who knew the current the way farmers know roads, because whales and ships both used it.",
+      "status": "settled",
+      "sources": [
+        "Franklin & Folger, chart of the Gulf Stream (1769–70)",
+        "Florida Current transport measurements, NOAA Atlantic Oceanographic and Meteorological Laboratory"
+      ]
+    },
+    {
+      "id": "europe-warmth",
+      "ring": "currents",
+      "title": "Did the Gulf Stream warm Europe?",
+      "text": "Schoolbooks credit the Gulf Stream with Europe’s mild winters, and the current does carry tropical heat northward. But the size of its gift is disputed: a widely cited 2002 analysis argued that the Rocky Mountains’ deflection of the winds, and the ocean’s simple storage of summer heat released in winter, explain more of the transatlantic temperature contrast than the current’s heat delivery does. The current matters; the one-cause story is too simple. This brain holds the question contested.",
+      "status": "contested",
+      "sources": [
+        "Seager et al., \"Is the Gulf Stream responsible for Europe’s mild winters?\", Quarterly Journal of the Royal Meteorological Society 128 (2002)"
+      ]
+    },
+    {
+      "id": "kuroshio",
+      "ring": "currents",
+      "title": "The black stream",
+      "text": "The Kuroshio is the Pacific’s Gulf Stream: a narrow, fast, warm current flowing northeast past Taiwan and Japan. Sailors named it for the deep indigo of its water — \"black stream\" — dark because it is nearly empty of life and sediment compared with the greener coastal seas beside it. Like its Atlantic twin it carries tropical heat to the temperate zone, steers storms, and concentrates fish along its edges.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of western Pacific circulation, e.g. Japan Meteorological Agency, \"Kuroshio\""
+      ]
+    },
+    {
+      "id": "acc",
+      "ring": "currents",
+      "title": "The river with no banks",
+      "text": "The Antarctic Circumpolar Current is the mightiest flow on Earth and the only one that circles the globe: through the Drake Passage alone it carries well over a hundred million cubic metres per second, driven by the unbroken westerlies of the Southern Ocean. No continent stands in its way. By walling Antarctica off from warmer water, it helped lock the south polar continent under ice, and it still guards the cold down there.",
+      "status": "settled",
+      "sources": [
+        "Cunningham et al., \"Transport and variability of the Antarctic Circumpolar Current in Drake Passage\", Journal of Geophysical Research 108 (2003)"
+      ]
+    },
+    {
+      "id": "the-conveyor",
+      "ring": "currents",
+      "title": "A thousand years around",
+      "text": "Beneath the wind-driven surface runs a slower, grander circulation: cold, salty water sinks in the North Atlantic and around Antarctica, creeps equatorward and through the basins at depth, and rises again in distant oceans, completing a circuit on the order of a thousand years. Wallace Broecker named it the great ocean conveyor. Some deep Pacific water, when it finally returns to the surface, last breathed the air more than a thousand years ago — before the fall of Rome’s successors, it was already old.",
+      "status": "settled",
+      "sources": [
+        "Broecker, \"The great ocean conveyor\", Oceanography 4 (1991)"
+      ]
+    },
+    {
+      "id": "sinking-water",
+      "ring": "currents",
+      "title": "What makes water sink",
+      "text": "Seawater sinks when it becomes denser than what lies below, and two things make it dense: cold and salt. Winter cooling chills North Atlantic surface water until it founders; around Antarctica, freezing sea ice rejects its salt into the water beneath, making brine heavy enough to slide down the continental slope to the abyss. These two engines, at the two ends of the Earth, ventilate the whole deep ocean.",
+      "status": "settled",
+      "sources": [
+        "Talley et al., Descriptive Physical Oceanography (2011)"
+      ]
+    },
+    {
+      "id": "upwelling",
+      "ring": "currents",
+      "title": "Where the deep comes up",
+      "text": "Where winds blow surface water away from a coast or along the equator, Ekman transport pulls cold, nutrient-rich deep water up to replace it. These upwelling zones are small on the map and enormous in consequence: the Humboldt system off Peru, the Benguela off Namibia, the Canary and California currents feed a share of the world’s fish catch wildly out of proportion to their area. The Peruvian anchoveta, riding the Humboldt upwelling, is often the largest single-species fishery on Earth.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Ocean Service, \"What is upwelling?\"",
+        "FAO, The State of World Fisheries and Aquaculture (2024), on the anchoveta fishery"
+      ]
+    },
+    {
+      "id": "sargasso",
+      "ring": "currents",
+      "title": "The sea with no shores",
+      "text": "Inside the North Atlantic gyre lies the Sargasso Sea — the only sea on Earth with no coastline, bounded entirely by currents. Rafts of golden sargassum weed drift there, sheltering young turtles, fish, and whole communities. And beneath it, in water no one has ever watched, the eels of both Europe and North America come to spawn: in 1922 Johannes Schmidt, after years of trawling for ever-smaller larvae, traced them back to this quiet gyre.",
+      "status": "settled",
+      "sources": [
+        "Schmidt, \"The breeding places of the eel\", Philosophical Transactions of the Royal Society (1922)"
+      ]
+    },
+    {
+      "id": "denmark-strait",
+      "ring": "currents",
+      "title": "The largest waterfall is underwater",
+      "text": "Between Greenland and Iceland, dense Arctic water spills over a sill and falls some three and a half kilometres into the Irminger Basin — a cataract far taller than any waterfall on land, carrying several million cubic metres of water per second. No one will ever see it: it is a waterfall of cold water descending through slightly warmer water, invisible except to instruments. It is one of the main drains by which the deep Atlantic is filled.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of the Denmark Strait overflow, e.g. Dickson & Brown, \"The production of North Atlantic Deep Water\", Journal of Geophysical Research (1994)"
+      ]
+    },
+    {
+      "id": "waves",
+      "ring": "currents",
+      "title": "The sea answering the sky",
+      "text": "Wind raises waves, and a wave is mostly energy in transit: the water itself moves in circles and stays roughly where it was, while the storm’s energy travels on, sometimes across a whole ocean, arriving as ordered swell on a calm shore days later. Wave size is set by wind speed, how long it blows, and the fetch — the distance of water it has to work on. The longest swells have periods and wavelengths that let them outrun the weather that made them.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Ocean Service, \"Waves\" and ocean-wave accounts"
+      ]
+    },
+    {
+      "id": "rogue-waves",
+      "ring": "currents",
+      "title": "The wave that was a sailors’ tale",
+      "text": "For centuries, sailors reported single waves of monstrous height rising from ordinary seas, and science mostly filed the stories under exaggeration. Then, on New Year’s Day 1995, a laser instrument on the Draupner gas platform in the North Sea measured one: about twenty-six metres tall in a sea of twelve-metre waves. Satellite radar surveys afterwards found such giants in every ocean. The sea had been telling the truth all along; it was waiting for instruments that could keep up.",
+      "status": "settled",
+      "sources": [
+        "Haver, \"A possible freak wave event measured at the Draupner jacket\" (2004)",
+        "European Space Agency, MaxWave project results (2004)"
+      ]
+    },
+    {
+      "id": "tides",
+      "ring": "currents",
+      "title": "The sea breathing",
+      "text": "Twice a day, most coasts feel the ocean rise and fall: the tide, raised by the Moon’s gravity drawing the water toward it (and, by the geometry of the Earth–Moon system, away on the far side), with the Sun adding or subtracting its pull through the month — spring tides at new and full moon, neaps at the quarters. The tide is a wave longer than any other on Earth, and continents, bays, and shelves decide how large it arrives.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Ocean Service, \"Tides and water levels\""
+      ]
+    },
+    {
+      "id": "fundy",
+      "ring": "currents",
+      "title": "Sixteen metres, twice a day",
+      "text": "The Bay of Fundy, between Nova Scotia and New Brunswick, has the largest tides on Earth: at Burntcoat Head the extreme recorded range is 16.3 metres, and average spring tides run to 14.5 metres. The cause is resonance — the Gulf of Maine and Fundy system sloshes with a natural period close to the tidal period, so each push arrives in time with the last, the way pushes build a swing. Fishing boats there sit on the mud at low water and float five storeys up at high.",
+      "status": "settled",
+      "sources": [
+        "Guinness World Records, greatest tides: Burntcoat Head mean spring range 14.5 m, extreme range 16.3 m",
+        "Canadian Hydrographic Service, Bay of Fundy tide records"
+      ]
+    },
+    {
+      "id": "moon-recedes",
+      "ring": "currents",
+      "title": "The Moon is leaving, slowly",
+      "text": "The tides are a brake. Friction from the sloshing seas slows the Earth’s rotation — the day lengthens by a couple of milliseconds per century — and the lost spin is handed to the Moon, which retreats about 3.8 centimetres a year, a rate measured by laser reflectors left on its surface by Apollo astronauts. Fossil corals confirm the bookkeeping: growth rings show the Devonian year had about four hundred days, each some twenty-two hours long.",
+      "status": "settled",
+      "sources": [
+        "Wells, \"Coral growth and geochronometry\", Nature 197 (1963)",
+        "Lunar laser ranging results, Apollo reflector experiments"
+      ]
+    },
+    {
+      "id": "tsunami",
+      "ring": "currents",
+      "title": "The wave that crosses oceans",
+      "text": "A tsunami is not a wind wave but the whole water column displaced, usually by an undersea earthquake. In deep water it travels at jet speed — seven hundred kilometres an hour or more — with a height ships do not notice; only in the shallows does it rear up, sometimes arriving as a sudden withdrawal of the sea before the flood. On 26 December 2004 a magnitude 9.1 earthquake off Sumatra sent one across the Indian Ocean, and some two hundred and thirty thousand people died around its shores.",
+      "status": "settled",
+      "sources": [
+        "USGS, Sumatra–Andaman earthquake and tsunami records (2004)",
+        "UNESCO Intergovernmental Oceanographic Commission, tsunami accounts"
+      ]
+    },
+    {
+      "id": "lituya",
+      "ring": "currents",
+      "title": "Five hundred metres up the mountain",
+      "text": "The highest wave run-up ever recorded was not in the open ocean. In 1958 an earthquake shook a landslide of rock into Alaska’s Lituya Bay, and the displaced water surged 524 metres up the opposite mountainside, stripping forest to bedrock. It was a wave made by falling rock in a confined fjord — a local cataclysm, witnessed by boat crews who rode it out and lived. It stands as the measured limit of what moving water can do.",
+      "status": "settled",
+      "sources": [
+        "Miller, \"Giant waves in Lituya Bay, Alaska\", US Geological Survey Professional Paper 354 (1960)"
+      ]
+    },
+    {
+      "id": "heat-bank",
+      "ring": "climate",
+      "title": "The planet’s savings account",
+      "text": "Between 1971 and 2018 the ocean absorbed about ninety-one per cent of the excess energy trapped in the climate system by human activity; the land took about five per cent, melting ice three, and the air itself one. The ocean is the climate’s memory and its flywheel: without its appetite for heat, the surface world would already have warmed several times more than it has. The bill is deferred, not cancelled — the heat is in the water, and the water keeps it for centuries.",
+      "status": "settled",
+      "sources": [
+        "IPCC, Sixth Assessment Report, Working Group I (2021), Summary for Policymakers, energy-budget assessment"
+      ]
+    },
+    {
+      "id": "top-metres",
+      "ring": "climate",
+      "title": "Three metres of sea outweigh the sky",
+      "text": "Water holds heat extraordinarily well. The top two or three metres of the ocean contain about as much heat as the entire atmosphere above them, and the full ocean’s heat capacity dwarfs the air’s by a factor of about a thousand. This is why coastal climates lag the seasons — the sea is still releasing summer in October and winter in April — and why the ocean, once warmed, does not cool again on any human timescale.",
+      "status": "settled",
+      "sources": [
+        "Standard comparisons in climate science, e.g. Trenberth, \"Changes in precipitation with climate change\", Climate Research (2011)"
+      ]
+    },
+    {
+      "id": "water-cycle",
+      "ring": "climate",
+      "title": "Where rain is born",
+      "text": "Roughly five-sixths of all the water that evaporates on Earth rises from the ocean’s surface. The ocean returns some 425,000 cubic kilometres of vapour to the sky each year, and about nine-tenths of it rains straight back — but the remainder drifts over the continents and falls as the rain and snow that fill every river, lake, and aquifer on land. Every drink of fresh water is ocean water on a short loan.",
+      "status": "settled",
+      "sources": [
+        "US Geological Survey, \"The ocean and the water cycle\": ocean evaporation 425,000 of 505,000 cubic kilometres per year"
+      ]
+    },
+    {
+      "id": "enso",
+      "ring": "climate",
+      "title": "The Pacific’s slow heartbeat",
+      "text": "Every two to seven years the tropical Pacific swings between El Niño, when its eastern surface warms and the trade winds slacken, and La Niña, when the cold state intensifies. The swing rearranges weather worldwide: droughts in Australia and Indonesia, floods in Peru and California, failed or bumper fisheries as the Humboldt upwelling falters. It is the largest single source of year-to-year climate variation on Earth, and its strongest modern episodes — 1982–83, 1997–98, 2015–16 — are remembered by farmers on every continent.",
+      "status": "settled",
+      "sources": [
+        "NOAA Climate Prediction Center, ENSO diagnostic records"
+      ]
+    },
+    {
+      "id": "hurricanes",
+      "ring": "climate",
+      "title": "Storms are heat engines",
+      "text": "A tropical cyclone is a machine for moving heat out of the ocean: it can only form where surface water is warmer than about 26.5 degrees Celsius, where the air is moist, and far enough from the equator — usually at least five degrees — for the Earth’s rotation to spin it. The winds get the headlines, but the deadliest part is usually the storm surge, the dome of seawater the storm pushes ashore. Warmer seas raise the ceiling on how strong such storms can become.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Hurricane Center, tropical cyclone climatology"
+      ]
+    },
+    {
+      "id": "monsoon",
+      "ring": "climate",
+      "title": "The seasonal reversal",
+      "text": "Land heats and cools far faster than water, and the monsoons are the atmosphere’s answer: in summer the hot continent draws in moist ocean air, which rises and rains; in winter the flow reverses. The South Asian monsoon is the greatest of these systems, and its rains water the crops of more than a billion people — a harvest decided each year by the temperature difference between a continent and an ocean.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of monsoon dynamics, e.g. Webster et al., \"Monsoons\", Journal of Geophysical Research (1998)"
+      ]
+    },
+    {
+      "id": "sea-ice-albedo",
+      "ring": "climate",
+      "title": "The white mirror",
+      "text": "Sea ice is the ocean wearing a mirror: its bright surface reflects most sunlight back to space, while open water absorbs nearly all of it. Arctic September sea ice has been shrinking at about thirteen per cent per decade since satellite records began — each loss exposing dark water that absorbs more heat and melts more ice. It is the clearest amplifier in the climate system, and it is one reason the Arctic warms several times faster than the planet as a whole.",
+      "status": "settled",
+      "sources": [
+        "NASA Scientific Visualization Studio, Arctic sea ice minimum trend, about 13 per cent per decade (September)"
+      ]
+    },
+    {
+      "id": "sea-level",
+      "ring": "climate",
+      "title": "Twenty centimetres and quickening",
+      "text": "Global mean sea level rose about twenty centimetres between 1901 and 2018, and the rise is accelerating: from 1.3 millimetres a year early in the twentieth century to 3.7 millimetres a year in 2006–2018. Half the rise in the satellite-era budget is simply the ocean expanding as it warms; most of the rest is meltwater from glaciers and the great ice sheets. The ocean keeps the score of the whole climate in a single number, readable on every coast.",
+      "status": "settled",
+      "sources": [
+        "IPCC, Sixth Assessment Report, Working Group I (2021), Chapter 9 and Summary for Policymakers"
+      ]
+    },
+    {
+      "id": "carbon-sink",
+      "ring": "climate",
+      "title": "A quarter of our smoke, dissolved",
+      "text": "The ocean has taken up roughly a quarter of the carbon dioxide humanity has emitted — a service beyond price, bought at a price. Carbon dissolves more readily in cold water, sinks with deep circulation, and is carried down by the biological pump of falling plankton remains, to be stored for centuries in the deep. Without this sink, the air would hold far more of our emissions and the surface world would be far hotter than it is.",
+      "status": "settled",
+      "sources": [
+        "Global Carbon Budget (2023), ocean sink estimates; IPCC Sixth Assessment Report (2021)"
+      ]
+    },
+    {
+      "id": "acidification",
+      "ring": "climate",
+      "title": "The other carbon problem",
+      "text": "Dissolved carbon dioxide makes carbonic acid. Since the industrial era began, the surface ocean’s pH has fallen by about a tenth of a unit — a change of roughly thirty per cent in hydrogen-ion concentration, because the pH scale is logarithmic — and carbonate ions, the raw material of shells and coral skeletons, have grown scarcer. Ocean acidification proceeds in lockstep with emissions, needs no further warming to do its damage, and is, geologically speaking, happening at extraordinary speed.",
+      "status": "settled",
+      "sources": [
+        "NOAA Pacific Marine Environmental Laboratory, \"Ocean Acidification: State of the Science\" fact sheet"
+      ]
+    },
+    {
+      "id": "amoc-future",
+      "ring": "climate",
+      "title": "Will the Atlantic overturning fail?",
+      "text": "The Atlantic’s overturning circulation — the sinking in the north and slow return that the Gulf Stream crowns — is expected to weaken as the planet warms and fresh meltwater dilutes the northern seas. The IPCC judges a weakening this century very likely, but an abrupt collapse before 2100 not expected, with medium confidence. Some recent studies, reading early-warning signals in the data, argue the risk is being understated. Direct measurements from the RAPID mooring array, running only since 2004, show how variable the current naturally is — which is part of why the argument is hard to settle. This brain holds it contested.",
+      "status": "contested",
+      "sources": [
+        "IPCC, Sixth Assessment Report, Working Group I (2021), AMOC assessment",
+        "RAPID Climate Change programme, Atlantic overturning measurements (2004– )"
+      ]
+    },
+    {
+      "id": "maritime-mildness",
+      "ring": "climate",
+      "title": "Why the coast keeps its temper",
+      "text": "Live beside the ocean and the seasons soften: winters are milder, summers cooler, frosts rarer than at the same latitude inland. The cause is the water’s memory — it stores summer’s heat and repays it slowly all winter. Whole agricultural geographies, from vineyards to citrus groves, are drawn along the lines where the ocean’s moderation reaches. The effect fades with distance from the shore, which is why \"maritime\" and \"continental\" are climates, not just addresses.",
+      "status": "settled",
+      "sources": [
+        "Standard climatology, e.g. Barry & Chorley, Atmosphere, Weather and Climate"
+      ]
+    },
+    {
+      "id": "oxygen-loss",
+      "ring": "climate",
+      "title": "An ocean holding its breath less well",
+      "text": "Warm water holds less dissolved gas, and a warmer, more stratified ocean mixes oxygen downward more slowly. The result is measurable: the ocean’s total dissolved oxygen has fallen by about two per cent since 1960, with the losses concentrated in particular regions and depths. Two per cent sounds small; spread over the largest habitat on Earth, and falling on animals already near their limits in the oxygen-minimum zones, it is a slow tightening of the sea’s breath.",
+      "status": "settled",
+      "sources": [
+        "Schmidtko, Stramma & Visbeck, \"Decline in global oceanic oxygen content during the past five decades\", Nature 542 (2017)"
+      ]
+    },
+    {
+      "id": "the-shelf",
+      "ring": "floor",
+      "title": "The drowned edge of the continents",
+      "text": "Around every continent runs a shallow apron of submerged land — the continental shelf, sloping gently to a break at about a hundred and thirty metres, beyond which the floor falls away to the abyss. The shelves are only about seven per cent of the seafloor, but sunlit and river-fed, they hold most of the ocean’s life and nearly all its fisheries. In the ice ages, with sea level down by more than a hundred metres, they were dry coastal plain: people and animals walked where trawlers now fish.",
+      "status": "settled",
+      "sources": [
+        "Standard marine geology, e.g. Kennett, Marine Geology (1982)"
+      ]
+    },
+    {
+      "id": "where-the-floor-lies",
+      "ring": "floor",
+      "title": "Most of the floor is deep",
+      "text": "More than seventy per cent of the ocean is between three thousand and six thousand metres deep. The typical seafloor is not the shelf of the picture books but an abyssal plain in permanent darkness, thousands of metres down, at near-freezing temperatures. The ocean people swim in, dive in, and photograph is the bright margin of a mostly deep and mostly unseen body.",
+      "status": "settled",
+      "sources": [
+        "AccessScience, \"Ocean\" (Scripps Institution of Oceanography): more than 70 per cent of the oceans lie between 3,000 and 6,000 metres deep"
+      ]
+    },
+    {
+      "id": "abyssal-plains",
+      "ring": "floor",
+      "title": "The flattest places on Earth",
+      "text": "Abyssal plains are among the flattest surfaces on the planet: volcanic terrain of hills and ridges, buried so completely under centuries-deep rain of sediment that the relief is ironed to a few metres over hundreds of kilometres. They spread widest in the Atlantic and Indian oceans; in the Pacific, the ring of trenches traps sediment before it can reach the interior, and the plains there are patchier and rougher.",
+      "status": "settled",
+      "sources": [
+        "Standard marine geology accounts of abyssal plains"
+      ]
+    },
+    {
+      "id": "the-ridge",
+      "ring": "floor",
+      "title": "The longest mountain range, unseen",
+      "text": "Running through every ocean is a system of submarine mountains some sixty-five thousand kilometres long — the mid-ocean ridge, the longest mountain range on Earth, longer than the Andes, Rockies, and Himalayas combined, and almost entirely unexplored when its existence was established. Along its crest, the Earth’s crust is being pulled apart and new seafloor is born. A rift valley runs down its centre in the Atlantic, deeper in places than the Grand Canyon is deep.",
+      "status": "settled",
+      "sources": [
+        "NOAA Ocean Exploration, \"Mid-ocean ridge\""
+      ]
+    },
+    {
+      "id": "spreading",
+      "ring": "floor",
+      "title": "The tape recorder on the floor",
+      "text": "In 1962 Harry Hess proposed that the seafloor spreads from the ridges; a year later, Vine and Matthews showed the proof was written on the floor itself. As new crust cools, it records the Earth’s magnetic field — which flips at irregular intervals — so the seafloor carries mirror-image stripes of magnetism on either side of the ridge, a tape recording of the field’s history. In 1968 the drilling ship Glomar Challenger confirmed the stripes’ meaning: crust grows older, steadily, with distance from the ridge.",
+      "status": "settled",
+      "sources": [
+        "Vine & Matthews, \"Magnetic anomalies over oceanic ridges\", Nature 199 (1963)",
+        "Histories of the Deep Sea Drilling Project (1968)"
+      ]
+    },
+    {
+      "id": "young-floor",
+      "ring": "floor",
+      "title": "No old seafloor",
+      "text": "None of the ocean floor is older than about two hundred million years. The seafloor is continuously created at the ridges and consumed in the trenches, so its oldest surviving scraps — in the western Pacific and the Mediterranean — date only from the age of the dinosaurs, while the continents preserve rocks twenty times older. The ocean’s floor is younger than the ocean. Every map of it is a map of a surface still being made.",
+      "status": "settled",
+      "sources": [
+        "Standard plate-tectonic accounts; ages from ocean drilling and magnetic anomaly records"
+      ]
+    },
+    {
+      "id": "trenches",
+      "ring": "floor",
+      "title": "Where the Earth swallows itself",
+      "text": "Where one plate dives beneath another, the seafloor bends into a trench — the deepest features on Earth, arcing for thousands of kilometres. The Mariana Trench runs about 2,550 kilometres; above such subduction zones rise island arcs and the volcanoes of the Ring of Fire, and in them are generated the largest earthquakes on the planet. The trenches are where the ocean floor goes to die, carrying its sediments and its water down into the mantle.",
+      "status": "settled",
+      "sources": [
+        "Encyclopaedia Britannica, \"Mariana Trench\"; USGS plate tectonics accounts"
+      ]
+    },
+    {
+      "id": "challenger-deep",
+      "ring": "floor",
+      "title": "The bottom of the world",
+      "text": "The deepest known point in the ocean is the Challenger Deep, at the southern end of the Mariana Trench. The best modern measurement, from pressure instruments carried down by the submersible Limiting Factor, puts it at 10,935 metres, give or take six. It is named for HMS Challenger II, which echo-sounded the depression in 1951. Mount Everest, set into the trench, would stand with its summit more than two kilometres underwater.",
+      "status": "settled",
+      "sources": [
+        "Greenaway et al., \"Revised depth of the Challenger Deep from submersible transects\", Oceanography (2021)"
+      ]
+    },
+    {
+      "id": "vents-found",
+      "ring": "floor",
+      "title": "Hot springs where none could be",
+      "text": "In February 1977 the submersible Alvin, exploring the Galápagos Rift two and a half kilometres down, found warm water shimmering from cracks in the lava — and around it, dense crowds of giant white clams, mussels, and red-tipped tubeworms, an oasis of large animals where the textbooks said only sparse life could creep. The expedition had brought no biologist; it was crewed by geologists looking for the predicted hot springs of the spreading ridges. They found the springs, and an entire unsuspected way of life arranged around them.",
+      "status": "settled",
+      "sources": [
+        "Woods Hole Oceanographic Institution, history of the 1977 Galápagos Rift expedition",
+        "Corliss et al., \"Submarine thermal springs on the Galápagos Rift\", Science 203 (1979)"
+      ]
+    },
+    {
+      "id": "black-smokers",
+      "ring": "floor",
+      "title": "Smoke at three hundred and fifty degrees",
+      "text": "Two years after the vents, on the East Pacific Rise, Alvin found their fiercer form: chimneys of metal sulfide jetting water so hot the first probe’s tip melted in it. A rebuilt probe read 350 degrees Celsius. The \"smoke\" is not smoke but a blizzard of metal-sulfide particles precipitating as the scalding, mineral-laden water meets the near-freezing sea; it builds the chimneys themselves, which can grow metres in a season and topple in a night. Later measurements elsewhere have passed four hundred degrees — water kept liquid only by the crushing pressure.",
+      "status": "settled",
+      "sources": [
+        "Woods Hole Oceanographic Institution, Oceanus, on the 1979 East Pacific Rise discovery",
+        "Spiess et al., RISE expedition reports (1980)"
+      ]
+    },
+    {
+      "id": "lost-city",
+      "ring": "floor",
+      "title": "The white towers",
+      "text": "In 2000, scientists stumbled on a different kind of vent field on the Mid-Atlantic Ridge: Lost City, where the chemistry is alkaline rather than acidic, the water a gentle forty to ninety degrees, and the chimneys are white carbonate towers up to about sixty metres tall — the largest a small cathedral. Its reactions are driven by seawater meeting the mantle rock peridotite. Because its chemistry resembles the conditions some researchers propose for the origin of life, this quiet field may matter more than the flamboyant smokers.",
+      "status": "settled",
+      "sources": [
+        "Kelley et al., \"An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 30° N\", Nature 412 (2001)"
+      ]
+    },
+    {
+      "id": "cold-seeps",
+      "ring": "floor",
+      "title": "Cold fire: the seeps",
+      "text": "Not all deep oases are hot. At cold seeps, methane and hydrogen sulfide leak from the sediment without any volcanic heating, and communities of mussels, clams, and tubeworms live on the microbes that eat the gases. The first were found in 1983–84 on the Florida Escarpment in the Gulf of Mexico — including worms that live inside frozen methane hydrate, the ice that burns. Seeps and vents together dot the continental margins like a second, hidden coastline of life.",
+      "status": "settled",
+      "sources": [
+        "Paull et al., \"Biology and geology of the Florida Escarpment\", Science 226 (1984)"
+      ]
+    },
+    {
+      "id": "seamounts",
+      "ring": "floor",
+      "title": "A hundred thousand drowned volcanoes",
+      "text": "The seafloor is studded with seamounts — volcanoes that rose from the floor and stopped short of the surface, or once stood as islands and sank. Satellite gravity surveys suggest there are likely more than a hundred thousand rising a kilometre or more; only a small fraction have been mapped in detail, and most have never been visited. They are islands in the deep in every sense: currents quicken around them, life concentrates on them, and many carry species found nowhere else.",
+      "status": "settled",
+      "sources": [
+        "Kim & Wessel, \"New global seamount census from altimetry-derived gravity data\", Geophysical Journal International (2011)"
+      ]
+    },
+    {
+      "id": "atolls",
+      "ring": "floor",
+      "title": "Darwin’s sinking islands",
+      "text": "Darwin, who never saw an atoll form, reasoned that the ring-shaped coral islands of the Pacific are reefs that grew upward as their volcanic foundations slowly sank — the reef keeping pace with the sea while the mountain drowned beneath it. A century later, in 1952, drilling on Enewetak Atoll passed through more than a kilometre of shallow-water reef limestone and struck volcanic rock, exactly as the theory required. It remains one of the great long-distance predictions in science.",
+      "status": "settled",
+      "sources": [
+        "Darwin, The Structure and Distribution of Coral Reefs (1842)",
+        "Ladd et al., Enewetak drilling results (1952–53)"
+      ]
+    },
+    {
+      "id": "turbidity",
+      "ring": "floor",
+      "title": "Avalanches in the dark",
+      "text": "In November 1929 an earthquake off the Grand Banks of Newfoundland broke transatlantic telegraph cables one after another, downslope, over hours. Bruce Heezen and Maurice Ewing later read the sequence for what it was: a turbidity current, an underwater avalanche of sediment-laden water racing down the continental slope fast enough to snap cable after cable. Such currents carve the great submarine canyons and spread the deep-sea fans — the largest, the Bengal Fan, runs some three thousand kilometres from the mouths of the Ganges and Brahmaputra.",
+      "status": "settled",
+      "sources": [
+        "Heezen & Ewing, \"Turbidity currents and submarine slumps, and the 1929 Grand Banks earthquake\", American Journal of Science 250 (1952)"
+      ]
+    },
+    {
+      "id": "nodules",
+      "ring": "floor",
+      "title": "Stones that grow on shark teeth",
+      "text": "Scattered across the deep Pacific floor lie polymetallic nodules — lumps of manganese, nickel, cobalt, and copper the size of potatoes, which grow around a nucleus, often a shark’s tooth or a fragment of bone, at a few millimetres per million years: among the slowest constructions on Earth. The Challenger expedition hauled up the first in the 1870s. A century and a half later they are at the centre of the argument over deep-sea mining, because what grows that slowly does not grow back.",
+      "status": "settled",
+      "sources": [
+        "Challenger Reports, on manganese nodules (1891)",
+        "International Seabed Authority, polymetallic nodule fact materials"
+      ]
+    },
+    {
+      "id": "sediment-archive",
+      "ring": "floor",
+      "title": "The floor is a library",
+      "text": "Everything that dies in the surface ocean rains down, and the seafloor keeps the record: shells of plankton accumulate as calcareous and siliceous oozes, and in the far Pacific, red clay gathers at about a millimetre per thousand years. Drill cores through this archive — layer by layer of shells whose chemistry records the temperature of vanished seas — are how we know the timing and rhythm of the ice ages. The ocean writes its autobiography on its own floor, in shells.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of marine sedimentation and palaeoceanography, e.g. Emiliani and Shackleton isotope records"
+      ]
+    },
+    {
+      "id": "phytoplankton",
+      "ring": "sunlight",
+      "title": "The drifting meadows",
+      "text": "The foundation of nearly every ocean food web is not a plant you can see but a drifting multitude: phytoplankton — diatoms in glass houses, dinoflagellates that swim with whip-like tails, coccolithophores armoured in chalk scales, and cyanobacteria smaller than any of them. Together they fix as much carbon as all the forests and grasslands on land, in a layer of water that is, by ocean standards, a film — and they are eaten, mostly, within days of dividing.",
+      "status": "settled",
+      "sources": [
+        "Field et al., \"Primary production of the biosphere\", Science 281 (1998)"
+      ]
+    },
+    {
+      "id": "half-the-oxygen",
+      "ring": "sunlight",
+      "title": "Half of every breath",
+      "text": "NOAA’s reckoning is that the ocean produces at least half of the world’s oxygen, most of it from plankton photosynthesis in the sunlit layer. Nearly all of that oxygen is consumed again within the sea by the breathing and decay of marine life itself — the ocean is roughly in balance, year to year. But the surplus it leaked over geological time is the reason the air holds oxygen at all: the breathable atmosphere is, in large part, an ocean invention.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Ocean Service, \"How much oxygen comes from the ocean?\""
+      ]
+    },
+    {
+      "id": "prochlorococcus",
+      "ring": "sunlight",
+      "title": "The smallest gardener",
+      "text": "The most abundant photosynthetic organism on Earth was not discovered until 1988, when shipboard flow cytometers on a research cruise revealed a cyanobacterium so small — about six-tenths of a micrometre across — and so dimly fluorescent that it had hidden in plain sight in every sample ever taken. Prochlorococcus crowds the warm surface waters of the tropics and subtropics in numbers beyond intuition, and by itself accounts for a large share of the open ocean’s photosynthesis.",
+      "status": "settled",
+      "sources": [
+        "Chisholm et al., \"A novel free-living prochlorophyte abundant in the oceanic euphotic zone\", Nature 334 (1988)"
+      ]
+    },
+    {
+      "id": "diatoms",
+      "ring": "sunlight",
+      "title": "Glass houses",
+      "text": "Diatoms build their shells from silica — opal — in two ornamented halves like a pillbox, and they are responsible for a substantial share, by some estimates two-fifths, of the ocean’s photosynthesis. Being heavier than water, they sink when they die, carrying their carbon down with them; their accumulated shells form diatomaceous earth, mined on land from ancient seas and used in everything from filters to toothpaste. When you hold that pale powder, you are holding a graveyard of plankton.",
+      "status": "settled",
+      "sources": [
+        "Nelson et al., \"Production and dissolution of biogenic silica in the ocean\", Global Biogeochemical Cycles (1995)",
+        "Tréguer et al., on diatoms and the silica cycle"
+      ]
+    },
+    {
+      "id": "coccolithophores",
+      "ring": "sunlight",
+      "title": "The cliffs are made of plankton",
+      "text": "Coccolithophores plate their cells in tiny discs of calcite, and when they bloom in their millions they turn whole seas milky turquoise — swirls visible from orbit. Their discarded and sunken plates built the chalk: the White Cliffs of Dover are, in essence, a cliff of plankton armour, laid down in a warm sea of the Cretaceous. Few sights make the scale of plankton clearer than a coastline made of their remains.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of chalk formation and coccolithophore biology"
+      ]
+    },
+    {
+      "id": "krill",
+      "ring": "sunlight",
+      "title": "The hinge of the Southern Ocean",
+      "text": "Antarctic krill are shrimp-like crustaceans about six centimetres long whose total biomass is estimated in the hundreds of millions of tonnes — one of the largest for any single wild species. They graze phytoplankton and winter under the sea ice, and in turn they are the ration on which the Southern Ocean runs: whales, seals, penguins, squid, and fish all key their years to krill. Remove the hinge and the whole door falls.",
+      "status": "settled",
+      "sources": [
+        "Atkinson et al., \"Oceanic circumpolar habitats of Antarctic krill\", and krill biomass assessments (2009)"
+      ]
+    },
+    {
+      "id": "copepods",
+      "ring": "sunlight",
+      "title": "The most numerous animals",
+      "text": "Copepods — tiny crustaceans, most of them a few millimetres long — graze the phytoplankton and are eaten by nearly everything larger. They are strong candidates for the most numerous multicellular animals on the planet. Many commute daily, rising to feed at the surface by night and sinking by day, and their faecal pellets, packaged and dense, are one of the main vehicles carrying carbon into the deep sea. The ocean’s bookkeeping runs on animals most people have never heard of.",
+      "status": "settled",
+      "sources": [
+        "Standard zooplankton accounts, e.g. Mauchline, The Biology of Calanoid Copepods (1998)"
+      ]
+    },
+    {
+      "id": "microbial-loop",
+      "ring": "sunlight",
+      "title": "The web inside the web",
+      "text": "The textbook food chain — plankton, fish, whale — leaks. A large share of the carbon plankton fix dissolves into the water, where bacteria reclaim it and are eaten by microscopic grazers, which are eaten by larger ones: a microbial loop, recognised in the 1970s and 80s, through which much of the ocean’s production cycles before any fish sees it. The ocean feeds itself first through its smallest citizens, and the great animals live on what the loop lets through.",
+      "status": "settled",
+      "sources": [
+        "Pomeroy, \"The ocean’s food web, a changing paradigm\", BioScience (1974)",
+        "Azam et al., \"The ecological role of water-column microbes in the sea\", Marine Ecology Progress Series (1983)"
+      ]
+    },
+    {
+      "id": "kelp",
+      "ring": "sunlight",
+      "title": "A forest that grows half a metre a day",
+      "text": "Giant kelp is among the fastest-growing organisms on Earth: under good conditions Macrocystis lengthens by as much as forty-six centimetres — eighteen inches — in a single day, reaching up from the cold floor to form canopies forty-five metres overhead. Kelp forests shelter hundreds of species, calm the water, and rival rainforests in the life packed into them. They grow where cold, nutrient-rich water meets rocky shore — the upwelling coasts of the world.",
+      "status": "settled",
+      "sources": [
+        "NOAA National Ocean Service and Monterey Bay Aquarium accounts of giant kelp growth"
+      ]
+    },
+    {
+      "id": "otters",
+      "ring": "sunlight",
+      "title": "The otter, the urchin, and the forest",
+      "text": "Off the North Pacific coast, a simple triangle governs whole ecosystems. Sea otters eat sea urchins; sea urchins eat kelp. Where otters were hunted out for their fur, urchins multiplied and mowed the kelp forests down to barrens; where otters returned, the forests grew back. James Estes documented the cascade in the 1970s, and it became the classic demonstration that a single predator can hold up an entire habitat — the keystone idea, proven in salt water.",
+      "status": "settled",
+      "sources": [
+        "Estes & Palmisano, \"Sea otters: their role in structuring nearshore communities\", Science 185 (1974)"
+      ]
+    },
+    {
+      "id": "reefs",
+      "ring": "sunlight",
+      "title": "Cities on a paradox",
+      "text": "Coral reefs occupy well under one per cent of the seafloor yet harbour roughly a quarter of all described marine species — the most crowded real estate in the ocean. They are built by animals, the coral polyps, farming algae inside their own tissues in sunlit tropical water that is otherwise nearly empty of nutrients. Charles Darwin wondered at life flourishing in a desert; the answer is recycling so tight that almost nothing is wasted. The city feeds itself on its own leavings, and sunlight.",
+      "status": "settled",
+      "sources": [
+        "Spalding, Ravilious & Green, World Atlas of Coral Reefs (2001)",
+        "Darwin, The Structure and Distribution of Coral Reefs (1842)"
+      ]
+    },
+    {
+      "id": "great-barrier-reef",
+      "ring": "sunlight",
+      "title": "The largest thing life built",
+      "text": "The Great Barrier Reef is not one reef but about three thousand, with some nine hundred islands, spread over 344,400 square kilometres of the Coral Sea — an area larger than many countries, and the largest structure on Earth made by living organisms. Its builders are corals millimetres across; its timescale is eighteen thousand years of growth since the last ice age flooded the shelf. It can be seen, as a system, from space; it can be damaged, as a system, within a single hot summer.",
+      "status": "settled",
+      "sources": [
+        "Great Barrier Reef Marine Park Authority, reef facts and figures"
+      ]
+    },
+    {
+      "id": "bleaching",
+      "ring": "sunlight",
+      "title": "When the cities starve white",
+      "text": "Corals live on sugars made by the algae inside them. When the water stays too warm for too long, the partnership breaks: the coral expels its algae, turns bone white, and begins to starve — bleaching. Some recover if the heat passes; many do not. The world has now had four global bleaching events — 1998, 2010, the long 2014–17 event, and 2023–25, the largest yet recorded, with bleaching-level heat stress on reefs in every ocean basin. The margin between a living reef and a white one is about a degree, held for a few weeks too long.",
+      "status": "settled",
+      "sources": [
+        "NOAA Coral Reef Watch, fourth global coral bleaching event announcements (2024–25)"
+      ]
+    },
+    {
+      "id": "seagrass",
+      "ring": "sunlight",
+      "title": "Flowers that went back to sea",
+      "text": "Seagrasses are not seaweeds but true flowering plants — kin to lilies — that returned to the sea and now flower, and are pollinated, underwater. Their meadows shelter the young of fish and shellfish, graze turtles and dugongs, and lock carbon into the mud for millennia. Genetic work in the Mediterranean found a single meadow of Posidonia that is one clone spread over kilometres of seafloor; its age is estimated in the tens of thousands of years, which would make it among the oldest living things on Earth.",
+      "status": "settled",
+      "sources": [
+        "Arnaud-Haond et al., \"Implications of extreme life span in clonal organisms\", PLoS ONE (2012)"
+      ]
+    },
+    {
+      "id": "mangroves",
+      "ring": "sunlight",
+      "title": "Trees in the tide",
+      "text": "Mangroves are trees that solved salt: some exclude it at their roots, some excrete it through their leaves, and their arching prop roots breathe through snorkels at low tide. Between those roots, in the calm they create, the young of a remarkable share of tropical fish and shellfish species spend their first months. Mangrove coasts blunt storm surges measurably, and their muds bury carbon faster, area for area, than most forests on land. They are nursery, seawall, and vault in one.",
+      "status": "settled",
+      "sources": [
+        "Alongi, \"Carbon cycling and storage in mangrove forests\", Annual Review of Marine Science (2014)"
+      ]
+    },
+    {
+      "id": "sardine-run",
+      "ring": "sunlight",
+      "title": "The greatest shoal on Earth",
+      "text": "Each austral winter, off South Africa, one of the largest animal gatherings on the planet assembles: billions of sardines move north in shoals that can stretch for kilometres, trailed by a travelling festival of common dolphins, sharks, seals, and gannets raining from the sky, with Bryde’s whales lunging through the bait balls. The sardine run is the sunlit ocean’s abundance made visible — the plankton of a whole coastline, converted to fish, converted briefly to spectacle.",
+      "status": "settled",
+      "sources": [
+        "Published accounts of the KwaZulu-Natal sardine run, e.g. van der Lingen et al., in Biology of Sardines (2009)"
+      ]
+    },
+    {
+      "id": "made-light",
+      "ring": "dark",
+      "title": "Three of four make their own light",
+      "text": "In the dark ocean, light is not rare — it is the local language. When researchers classified more than 350,000 animals filmed by robot submersibles off California, from the surface to 3,900 metres, they found that seventy-six per cent of the individuals could make light of their own. Bioluminescence is not an exotic garnish on deep life; it is close to its default condition, and the share stays roughly constant however deep you go.",
+      "status": "settled",
+      "sources": [
+        "Martini & Haddock, \"Quantification of bioluminescence from the surface to the deep sea demonstrates its predominance as an ecological trait\", Scientific Reports 7 (2017)"
+      ]
+    },
+    {
+      "id": "uses-of-light",
+      "ring": "dark",
+      "title": "What the lamps are for",
+      "text": "Living light is used the way we use light, and in ways we don’t. It is a lure dangled before a mouth; a headlight for hunting; a flash to startle; a burglar alarm — some animals, seized, light up to attract a bigger predator to eat their attacker; and camouflage, as hatchetfish tune their belly lights to match the faint light from above and erase their own silhouette. The trick has evolved independently dozens of times, which suggests the dark ocean rewards it the way the land rewards eyes.",
+      "status": "settled",
+      "sources": [
+        "Widder, \"Bioluminescence in the ocean: origins of biological, chemical, and ecological diversity\", Science 329 (2010)"
+      ]
+    },
+    {
+      "id": "anglerfish",
+      "ring": "dark",
+      "title": "The fisherman and her husband",
+      "text": "The deep-sea anglerfishes fish with light: the female carries a modified fin ray tipped with glowing symbiotic bacteria, a lamp dangled over her jaws. Stranger is the marriage. In many species the male is a dwarf who, finding a female in the dark, bites her and may fuse into her body permanently — a lifelong parasite-mate. Naturalists long catalogued the attached males as parasites or juveniles; it was Charles Regan who, in 1925, recognised a specimen’s passenger as its husband.",
+      "status": "settled",
+      "sources": [
+        "Regan, on ceratioid reproduction (1925); standard anglerfish accounts",
+        "Pietsch, Oceanic Anglerfishes (2009)"
+      ]
+    },
+    {
+      "id": "angler-pair",
+      "ring": "dark",
+      "title": "Seen alive at last, 2018",
+      "text": "For a century the fused anglerfish pair was known only from dead specimens hauled up in nets. In 2018, divers in a submersible off the Azores filmed a living fanfin anglerfish at eight hundred metres with her tiny husband attached — the first time the arrangement had ever been seen in life, her fin filaments and whiskers lit like fibre optics in the dark. The deep sea still surrenders its commonest arrangements only once a century.",
+      "status": "settled",
+      "sources": [
+        "Rebikoff-Niggeler observations, reported 2018 (Science news coverage of the Azores dive)"
+      ]
+    },
+    {
+      "id": "giant-squid",
+      "ring": "dark",
+      "title": "The kraken, on camera",
+      "text": "The giant squid was known for centuries from carcasses on beaches and beaks in sperm-whale stomachs, and no human saw one alive in its own world until 2004, when Japanese researchers photographed one at nine hundred metres off the Ogasawara Islands; the first video in its habitat came in 2012. Its eyes, up to about twenty-seven centimetres across, are among the largest in the animal kingdom — plausibly built to spot the approach of the one predator big enough to hunt it, the sperm whale, by the plankton sparks its bulk disturbs.",
+      "status": "settled",
+      "sources": [
+        "Kubodera & Mori, \"First-ever observations of a live giant squid in the wild\", Proceedings of the Royal Society B 272 (2005)",
+        "Roper & Shea, on giant squid biology"
+      ]
+    },
+    {
+      "id": "colossal-squid",
+      "ring": "dark",
+      "title": "Heavier than the giant",
+      "text": "The colossal squid of the Antarctic is shorter than the giant squid but built heavier — the largest invertebrate by mass — and where the giant has suckers ringed with teeth, the colossal arms its clubs with swivelling hooks. Its beak is the largest known of any squid, which is another way of saying sperm whales eat animals bigger than the biggest we have ever measured whole. Almost everything known of it comes from specimens taken from stomachs and a handful of captures.",
+      "status": "settled",
+      "sources": [
+        "Te Papa Tongarewa Museum, colossal squid specimen records (2007)"
+      ]
+    },
+    {
+      "id": "whale-fall",
+      "ring": "dark",
+      "title": "A whale falls, a town rises",
+      "text": "When a whale dies and sinks, it delivers a banquet to a floor that lives on crumbs — the organic equivalent, in one spot, of centuries of marine snow. The carcass is used in overlapping acts: first sharks, hagfish, and swarming crustaceans strip the flesh; then worms and snails mine the scraps in the sediment; then, for years to decades, bacteria draw the fats from the bones themselves and feed clams and mussels in the dark. Craige Smith’s work showed these whale-fall communities may also be stepping stones by which vent and seep animals cross the abyss.",
+      "status": "settled",
+      "sources": [
+        "Smith & Baco, \"Ecology of whale falls at the deep-sea floor\", Oceanography and Marine Biology: An Annual Review 41 (2003)"
+      ]
+    },
+    {
+      "id": "osedax",
+      "ring": "dark",
+      "title": "The worm that eats bones",
+      "text": "Osedax — \"bone-devourer\" — is a worm with no mouth, no stomach, and no anus, which nevertheless eats whales. Found in 2002 on a sunken grey-whale carcass nearly three kilometres down in Monterey Canyon, the females root into bone and farm symbiotic bacteria in their roots that dissolve and digest it for them; the males never grow up at all, remaining microscopic larvae-like dwarfs living in harems inside the females’ tubes. It was a new genus, a new family, and a new way of being an animal, waiting on a whale skeleton.",
+      "status": "settled",
+      "sources": [
+        "Rouse, Goffredi & Vrijenhoek, \"Osedax: bone-eating marine worms with dwarf males\", Science 305 (2004)"
+      ]
+    },
+    {
+      "id": "chemosynthesis",
+      "ring": "dark",
+      "title": "Life with the sun switched off",
+      "text": "The vent and seep communities run on a second kind of primary production: chemosynthesis. Bacteria harvest energy not from light but from chemistry — oxidising the hydrogen sulfide, hydrogen, and methane that pour from the seafloor — and animals farm them the way surface life farms plants: inside their own tissues, as with the tubeworms and giant clams, or on their surfaces, grazed like lawns. Until 1977, every food web known began with the sun. This one begins with the Earth.",
+      "status": "settled",
+      "sources": [
+        "Cavanaugh et al., \"Prokaryotic cells in the hydrothermal vent tube worm Riftia pachyptila\", Science 213 (1981)"
+      ]
+    },
+    {
+      "id": "riftia",
+      "ring": "dark",
+      "title": "The gutless giant",
+      "text": "Riftia pachyptila, the giant tubeworm of the vents, has no mouth and no gut at any point in its adult life. It feeds entirely through bacteria housed in a dedicated organ, supplying them with sulfide, oxygen, and carbon dioxide gathered by its blood-red plume — a worm acting as a farm, a mine, and a lung for its own livestock. It is also among the fastest-growing marine invertebrates known: its tube can lengthen by most of a metre in a year, in water that would be desert without the vents.",
+      "status": "settled",
+      "sources": [
+        "Lutz et al., \"Rapid growth at deep-sea vents\", Nature 371 (1994)",
+        "Grassle, \"Hydrothermal vent communities\", (1986)"
+      ]
+    },
+    {
+      "id": "yeti-crab",
+      "ring": "dark",
+      "title": "The crab that farms its own fur",
+      "text": "In 2005, explorers on the Pacific–Antarctic Ridge found a white, blind crab with silkily hairy arms, promptly nicknamed the yeti crab. The hairs harbour gardens of bacteria, which the crab tends and harvests. A relative discovered at Costa Rican seeps waves its arms slowly and rhythmically in the seeping fluid — apparently farming, stirring the flow over its bacterial crop. In the dark, even crabs become gardeners.",
+      "status": "settled",
+      "sources": [
+        "Macpherson, Jones & Segonzac, \"A new squat lobster family of Galatheoidea (Kiwa hirsuta)\", Zoosystema (2005)",
+        "Thurber, Jones & Schnabel, \"Dancing for food in the deep sea\", PLoS ONE (2011)"
+      ]
+    },
+    {
+      "id": "pompeii-worm",
+      "ring": "dark",
+      "title": "The worm on the chimney wall",
+      "text": "Alvinella pompejana, the Pompeii worm, lives plastered to the walls of black smokers in paper tubes, its feathery gills in water a few degrees cold and its tail toward the vent’s heat. Water at its tube openings has been measured above sixty degrees Celsius, and the worm endures temperature swings no other animal tolerates — its back is insulated by a fleece of bacteria. Exactly how hot the worm itself gets is argued over, because the probes and the worm rarely agree to be measured at once.",
+      "status": "settled",
+      "sources": [
+        "Cary et al., \"On the temperature of the Pompeii worm\", (1998); Desbruyères et al., vent fauna accounts"
+      ]
+    },
+    {
+      "id": "scaly-foot",
+      "ring": "dark",
+      "title": "The snail in iron armour",
+      "text": "The scaly-foot snail of Indian Ocean vents wears armour no other animal has: its shell is layered with iron sulfide, and the scales overlapping its foot are mineralised with iron too — a snail that grew a coat of metal, presumably as protection from the crabs and snails that hunt it with venom. In 2019 it became the first deep-sea species placed on the endangered list because of a human threat: the seabed mining that may one day target its vent fields.",
+      "status": "settled",
+      "sources": [
+        "Chen et al., on Chrysomallon squamiferum (2015)",
+        "IUCN Red List assessment of Chrysomallon squamiferum (2019)"
+      ]
+    },
+    {
+      "id": "snailfish",
+      "ring": "dark",
+      "title": "The deepest fish",
+      "text": "The deepest fish ever seen is a snailfish filmed in 2022 at 8,336 metres in the Izu–Ogasawara Trench, ghostly white and translucent, swimming where the pressure would crush a human in an instant. Its Mariana relatives live from about six thousand to over eight thousand metres: soft, scaleless, with skulls that never fully close — a design that yields to pressure instead of resisting it. Below them, the trenches belong to animals without backbones.",
+      "status": "settled",
+      "sources": [
+        "Jamieson et al., deepest-fish observations, Izu–Ogasawara Trench (2022–23)",
+        "Linley et al., on Mariana snailfish, Zootaxa (2016)"
+      ]
+    },
+    {
+      "id": "xenophyophores",
+      "ring": "dark",
+      "title": "Single cells the size of fists",
+      "text": "Some of the largest organisms on the abyssal floor are single cells. Xenophyophores are foraminifera — amoeba-like protists — that build fragile cases from sediment grains and grow to ten or twenty centimetres across, stippling the plains in their millions and giving smaller animals shelter and footing in a world of mud. They have been found even in the Challenger Deep. A cell you could hold in two hands, doing the work of a reef at village scale.",
+      "status": "settled",
+      "sources": [
+        "Gooday et al., on xenophyophore ecology; Levin, \"Giant protists\", (1994)"
+      ]
+    },
+    {
+      "id": "dumbo-octopus",
+      "ring": "dark",
+      "title": "The deepest octopus",
+      "text": "The dumbo octopuses, Grimpoteuthis, swim by flapping ear-like fins, in the manner of the cartoon elephant they are named for, and they hold the depth record for octopuses: one was filmed at 6,957 metres in the Java Trench in 2020, drifting over the hadal floor. They have no ink — it would be useless in the dark — and they swallow their prey whole: small crustaceans and worms, taken one unhurried mouthful at a time.",
+      "status": "settled",
+      "sources": [
+        "Jamieson & Vecchione, \"First in situ observation of Cephalopoda at 6,957 m\", Marine Biology (2020)"
+      ]
+    },
+    {
+      "id": "vampire-squid",
+      "ring": "dark",
+      "title": "Neither vampire nor squid",
+      "text": "Vampyroteuthis infernalis — \"the vampire squid from hell\" — is neither squid nor octopus but the sole survivor of its own order, and it does not hunt. It haunts the oxygen-minimum zones, where few predators can follow, and fishes passively: it trails a sticky filament and harvests marine snow, wrapping the fall of the surface world into little pellets. Its scientific name promises a monster; the animal is a patient vegetarian of the dark, eating the weather of a world it never sees.",
+      "status": "settled",
+      "sources": [
+        "Robison et al., on Vampyroteuthis feeding, Proceedings of the Royal Society B (2012)"
+      ]
+    },
+    {
+      "id": "barreleye",
+      "ring": "dark",
+      "title": "The fish with the glass head",
+      "text": "Macropinna microstoma, the barreleye, has a head like a fighter plane’s canopy: a transparent dome filled with fluid, inside which two great green barrel-shaped eyes point upward to scan for silhouettes. Drawings from dead specimens showed the eyes fixed in place; in 2009, MBARI’s cameras found living fish and showed the eyes can rotate forward under the dome when the fish feeds — a solution to seeing in the twilight that no one had guessed from the corpses.",
+      "status": "settled",
+      "sources": [
+        "Robison & Reisenbichler, \"Macropinna microstoma and the paradox of its tubular eyes\", Copeia (2008)"
+      ]
+    },
+    {
+      "id": "brine-pools",
+      "ring": "dark",
+      "title": "Lakes at the bottom of the sea",
+      "text": "In the Gulf of Mexico, the Red Sea, and the Mediterranean, the seafloor holds lakes: pools of brine so salty and dense — seeping from buried salt beds — that they sit on the bottom with their own shorelines and rippling surfaces, visibly distinct from the water above. The brine holds no oxygen and often carries poisons; fish that blunder in die, and their preserved bodies have been found along the shores. Mussels crowd the rims, harvesting the chemistry at the edge of the lethal water.",
+      "status": "settled",
+      "sources": [
+        "Published accounts of Gulf of Mexico brine pools, e.g. Joye et al. (2009); NOAA Ocean Exploration, brine pool explorations"
+      ]
+    },
+    {
+      "id": "greenland-shark",
+      "ring": "dark",
+      "title": "The four-hundred-year shark",
+      "text": "The Greenland shark drifts the cold North Atlantic and Arctic at a walking pace, nearly blind, often with a small glowing copepod dangling from its cornea. Radiocarbon dating of its eye lenses, published in 2016, put the largest females at roughly four centuries old — the longest-lived vertebrate known — and suggested females may not breed until they are about a hundred and fifty. It was already old when the ships that hunted it were new. Almost everything else about its life is unobserved.",
+      "status": "settled",
+      "sources": [
+        "Nielsen et al., \"Eye lens radiocarbon reveals centuries of longevity in the Greenland shark\", Science 353 (2016)"
+      ]
+    },
+    {
+      "id": "blue-whale",
+      "ring": "wanderers",
+      "title": "The largest animal that ever lived",
+      "text": "The blue whale is the largest animal known to have existed on Earth — larger than any dinosaur: reliably measured to just under thirty metres, with adults commonly well over a hundred tonnes. It eats almost nothing but krill, tonnes of them a day in season, lunging open-mouthed through swarms and straining the water out through baleen. Its heart beats a few times a minute at depth; its calls are among the lowest and loudest of any animal’s, pitched to cross ocean basins.",
+      "status": "settled",
+      "sources": [
+        "Encyclopaedia Britannica, \"Blue whale\"; Sears & Perrin, in Encyclopedia of Marine Mammals (2009)"
+      ]
+    },
+    {
+      "id": "whale-song",
+      "ring": "wanderers",
+      "title": "Songs that travel like fashion",
+      "text": "Male humpback whales in a breeding population all sing versions of one song, which changes over the season — and the changes spread. Researchers tracking songs across the South Pacific found that new themes composed off eastern Australia travelled eastward, population by population, to French Polynesia over a few years, each group of whales learning and remixing its neighbours’ hit. It is cultural transmission, documented across an ocean, in animals whose brains evolved in water.",
+      "status": "settled",
+      "sources": [
+        "Garland et al., \"Dynamic horizontal cultural transmission of humpback whale song at the ocean basin scale\", Current Biology 21 (2011)"
+      ]
+    },
+    {
+      "id": "sperm-whale",
+      "ring": "wanderers",
+      "title": "The hunter in the dark",
+      "text": "The sperm whale is the largest toothed predator on Earth and its great diver: it hunts squid, including the giant squid, more than two thousand metres down, in total darkness, by echolocation. Its clicks are among the loudest sounds any animal makes. It finds its prey, and returns to breathe, on a single breath held for the better part of an hour or more — a mammal that commutes between the bright surface and the midnight zone several times a day.",
+      "status": "settled",
+      "sources": [
+        "Watkins & Schevill, sperm whale acoustics; Watwood et al., \"Deep-diving foraging behaviour of sperm whales\", Journal of Animal Ecology (2006)"
+      ]
+    },
+    {
+      "id": "cuviers",
+      "ring": "wanderers",
+      "title": "The deepest breath",
+      "text": "The mammal dive records belong to an unglamorous beaked whale. Tagged Cuvier’s beaked whales off California have been recorded at 2,992 metres — within a few hundred metres of the seafloor there — and submerged for three hours and forty-two minutes on a single breath. They do this routinely, in darkness, hunting squid and fish, surfacing briefly and quietly, as if the most extreme dives in mammal history were simply the commute.",
+      "status": "settled",
+      "sources": [
+        "Schorr et al., \"First long-term behavioral records from Cuvier’s beaked whales\", PLoS ONE (2014)",
+        "Quick et al., \"Extreme diving in mammals: first estimates of behavioural aerobic dive limits in Cuvier’s beaked whales\", Journal of Experimental Biology (2020)"
+      ]
+    },
+    {
+      "id": "elephant-seal",
+      "ring": "wanderers",
+      "title": "Asleep on the way down",
+      "text": "Northern elephant seals spend most of the year at sea and almost all of that time underwater, diving nearly continuously and surfacing for minutes at a time. They even sleep down there: tracking studies show they nap for about ten minutes at a time during slow, spiralling drift dives, totalling roughly two hours a day at sea — a fraction of what they sleep on land. The ocean’s great travellers do not rest from it; they rest inside it, falling.",
+      "status": "settled",
+      "sources": [
+        "Kendall-Bar et al., \"Brain activity of diving seals reveals short sleep cycles at depth\", Science 380 (2023)"
+      ]
+    },
+    {
+      "id": "leatherback",
+      "ring": "wanderers",
+      "title": "The reptile in the cold sea",
+      "text": "The leatherback is a sea turtle built like no other: no hard shell, a body kept warm by dark colour, counter-current heat exchangers, and sheer size, so it can hunt jellyfish in subpolar water that would stun its hard-shelled kin. It dives past a thousand metres and crosses whole oceans — one turtle tracked by satellite swam 20,558 kilometres across the Pacific from Indonesia toward North America, among the longest journeys ever recorded for a marine animal.",
+      "status": "settled",
+      "sources": [
+        "Benson et al., \"Large-scale movements and high-use areas of western Pacific leatherback turtles\", Ecosphere (2011)"
+      ]
+    },
+    {
+      "id": "arctic-tern",
+      "ring": "wanderers",
+      "title": "Two summers a year",
+      "text": "The Arctic tern commutes between the ends of the Earth: breeding around the North Atlantic and North Pacific, wintering in the Antarctic summer, and so seeing more daylight than any other creature. Geolocators on Greenland birds measured average journeys of about seventy thousand kilometres a year — pole to pole and back, with long detours into the winds. A tern that lives thirty years flies far enough, over its life, to go to the Moon and back several times over.",
+      "status": "settled",
+      "sources": [
+        "Egevang et al., \"Tracking of Arctic terns reveals longest animal migration\", PNAS 107 (2010)"
+      ]
+    },
+    {
+      "id": "white-shark",
+      "ring": "wanderers",
+      "title": "Nicole’s crossing",
+      "text": "White sharks were long cast as coastal homebodies; satellite tags rewrote them as ocean voyagers. A shark nicknamed Nicole, tagged off South Africa in 2003, swam to Western Australia and back — some twenty thousand kilometres in nine months, the first recorded transoceanic return migration by a white shark. Others from California gather each winter at a remote mid-Pacific region dubbed the White Shark Café, whose purpose — feeding, mating, both — is still argued over.",
+      "status": "settled",
+      "sources": [
+        "Bonfil et al., \"Transoceanic migration, spatial dynamics, and population linkages of white sharks\", Science 310 (2005)"
+      ]
+    },
+    {
+      "id": "grey-whale",
+      "ring": "wanderers",
+      "title": "The longest commute of any mammal",
+      "text": "Grey whales feed in the summer shallows of the Bering and Chukchi seas and breed in the warm lagoons of Baja California, and they swim the whole way: up to twenty thousand kilometres there and back each year, among the longest migrations of any mammal. They travel within sight of the coast, close enough that shore-based watchers have counted them for decades — a migration conducted, uniquely, in public.",
+      "status": "settled",
+      "sources": [
+        "Standard grey whale accounts, e.g. Jones & Swartz, in Encyclopedia of Marine Mammals (2009)"
+      ]
+    },
+    {
+      "id": "salmon",
+      "ring": "wanderers",
+      "title": "Coming home by magnetism and smell",
+      "text": "A Pacific salmon returns from years in the open ocean to the very stream where it hatched. Experiments and tracking indicate it navigates the ocean by an inherited magnetic map — reading the Earth’s field the way we read signposts — and then, near home, follows the smell of its natal water. The journey imports the ocean into the mountains: bears, eagles, and the forest itself are fertilised by the bodies of fish that grew at sea.",
+      "status": "settled",
+      "sources": [
+        "Putman et al., \"An inherited magnetic map guides ocean navigation in juvenile Pacific salmon\", Current Biology (2013)",
+        "Hasler & Scholz, Olfactory Imprinting and Homing in Salmon (1983)"
+      ]
+    },
+    {
+      "id": "the-eels",
+      "ring": "wanderers",
+      "title": "The journey no one has witnessed",
+      "text": "Both European and American eels leave their rivers as silver eels and swim thousands of kilometres to the Sargasso Sea to spawn — and die there, as far as anyone can tell. Johannes Schmidt proved the destination in 1922 by finding ever-smaller larvae toward the gyre, and satellite tags have now followed adults most of the way. But no one has ever found their eggs in the wild or watched the spawning. The most familiar fish in Europe’s rivers keeps the central act of its life entirely private, in the middle of the Atlantic.",
+      "status": "open",
+      "sources": [
+        "Schmidt, \"The breeding places of the eel\" (1922)",
+        "Wright et al., \"First direct evidence of adult European eels migrating to their breeding place in the Sargasso Sea\", Scientific Reports (2022)"
+      ]
+    },
+    {
+      "id": "nightly-commute",
+      "ring": "wanderers",
+      "title": "The largest migration happens nightly",
+      "text": "The greatest migration on Earth is vertical, and it happens every day. At dusk, an immense company of lanternfish, krill, squid, and small crustaceans rises from the twilight zone — hundreds of metres — to feed in the surface waters under cover of darkness; before dawn they sink again, out of reach of the day’s hunters. Sonar layers that puzzled wartime operators, who read them as a false seafloor, were this: the ocean’s population, commuting. The carbon they carry down in their bodies is a measurable share of the biological pump.",
+      "status": "settled",
+      "sources": [
+        "Standard accounts of diel vertical migration, e.g. Hays, \"A review of the adaptive significance and ecosystem consequences of zooplankton diel vertical migrations\", Hydrobiologia (2003)"
+      ]
+    },
+    {
+      "id": "tuna",
+      "ring": "wanderers",
+      "title": "Warm-blooded fish on highways",
+      "text": "Atlantic bluefin tuna are among the few fish that run warm: heat exchangers keep their swimming muscles, eyes, and gut above the water temperature, powering a predator that can cross the Atlantic in a matter of weeks. Electronic tags have followed individuals from the Gulf of Mexico spawning grounds to the Mediterranean and back, dissolving the old picture of separate eastern and western stocks into one well-travelled population — a fact with consequences for how they must be protected.",
+      "status": "settled",
+      "sources": [
+        "Block et al., \"Electronic tagging and population structure of Atlantic bluefin tuna\", Nature 434 (2005)"
+      ]
+    },
+    {
+      "id": "pytheas",
+      "ring": "crossing",
+      "title": "The first northerner",
+      "text": "Around 325 BCE, Pytheas of Massalia — a Greek from what is now Marseille — sailed out of the Mediterranean, around Britain, and north to a place he called Thule, reporting a sea that was neither water nor air but something \"congealed\", where the summer sun barely set. His book is lost and his critics called him a liar for centuries. Modern readers, checking his latitudes and his tides, mostly conclude he was telling the truth about the edge of the known world.",
+      "status": "settled",
+      "sources": [
+        "Pytheas, On the Ocean (lost; fragments in Strabo and Pliny)",
+        "Cunliffe, The Extraordinary Voyage of Pytheas the Greek (2001)"
+      ]
+    },
+    {
+      "id": "necho",
+      "ring": "crossing",
+      "title": "The sun on the right hand",
+      "text": "Herodotus reports that Pharaoh Necho II, around 600 BCE, sent Phoenician sailors down the Red Sea to circumnavigate Africa, and that they came back through the Pillars of Heracles three years later. Their proof, he says, was a thing he himself did not believe: that in rounding the continent’s south they had the sun on their right hand — to the north of them. It is exactly what a crew in the southern hemisphere would see. The detail that made the story sound false is the strongest sign it may be true; the voyage itself remains unproven.",
+      "status": "contested",
+      "sources": [
+        "Herodotus, Histories 4.42"
+      ]
+    },
+    {
+      "id": "polynesians",
+      "ring": "crossing",
+      "title": "The greatest navigators",
+      "text": "The largest ocean on Earth was settled, island by island, by navigators without compass, chart, or metal. Polynesian voyagers read the stars’ rising and setting points, the shapes and rhythms of swells refracting around islands still below the horizon, the flight of birds at dusk, and the colour of clouds over lagoons — and in double-hulled canoes they populated the triangle from Hawai‘i to Rapa Nui to Aotearoa, the greatest expanse of water any pre-industrial people ever made home.",
+      "status": "settled",
+      "sources": [
+        "Lewis, We, the Navigators (1972)",
+        "Finney, \"Voyaging and isolation in Rapa Nui prehistory\", (1994)"
+      ]
+    },
+    {
+      "id": "hokulea",
+      "ring": "crossing",
+      "title": "1976: the old roads, sailed again",
+      "text": "When the voyaging canoe Hōkūle‘a sailed from Hawai‘i to Tahiti in 1976, she was navigated without instruments by Mau Piailug, a master navigator from the tiny island of Satawal, who steered by stars, swell, and birds as his teachers had. The voyage was a proof performed in public: the methods in the old chants worked, across two thousand six hundred kilometres of open Pacific. It ignited a revival of voyaging culture that continues today.",
+      "status": "settled",
+      "sources": [
+        "Polynesian Voyaging Society, Hōkūle‘a 1976 voyage records"
+      ]
+    },
+    {
+      "id": "norse-year",
+      "ring": "crossing",
+      "title": "The year 1021",
+      "text": "Norse sailors reached North America around the turn of the eleventh century and built at L’Anse aux Meadows in Newfoundland — a fact long established by archaeology. In 2021 it acquired a precision rare in ancient history: wood at the site, cut with metal tools only the Norse there possessed, carries tree rings marked by a known cosmic-ray event of 993 CE, and counting outward gives the exact year the tree was felled: 1021. We know the year Europeans first lived in the Americas to the year, five centuries before Columbus.",
+      "status": "settled",
+      "sources": [
+        "Kuitems et al., \"Evidence for European presence in the Americas in AD 1021\", Nature 601 (2021)"
+      ]
+    },
+    {
+      "id": "zheng-he",
+      "ring": "crossing",
+      "title": "The treasure fleets",
+      "text": "Between 1405 and 1433, the Chinese admiral Zheng He led seven voyages of fleets dwarfing anything Europe would float for generations — hundreds of vessels at their height — through Southeast Asia and the Indian Ocean to India, Arabia, and the East African coast. They traded, charted, and carried giraffes home to an astonished court. Then the voyages stopped, the records were sidelined, and the Indian Ocean’s largest fleet became a story its own country largely set aside.",
+      "status": "settled",
+      "sources": [
+        "Dreyer, Zheng He: China and the Oceans in the Early Ming Dynasty (2007)"
+      ]
+    },
+    {
+      "id": "da-gama",
+      "ring": "crossing",
+      "title": "The monsoon road",
+      "text": "Vasco da Gama’s fleet rounded Africa and reached India in 1498, opening the sea route from Europe to Asia. The decisive leg — the direct crossing of the Indian Ocean from East Africa to Calicut — rode the monsoon winds, the seasonal highway Arab, Indian, and African sailors had used for centuries; European accounts long credited a local pilot for the crossing. The route da Gama opened remade the world’s trade, and its costs were paid first by the peoples of the coasts he reached.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of the 1497–99 voyage, e.g. Subrahmanyam, The Career and Legend of Vasco da Gama (1997)"
+      ]
+    },
+    {
+      "id": "magellan",
+      "ring": "crossing",
+      "title": "Eighteen men came home",
+      "text": "In 1519 five ships and some two hundred and seventy men left Spain to find a westward route to the Spice Islands. Three years later one ship, the Victoria, completed the first circumnavigation under Juan Sebastián Elcano, with eighteen men aboard. Ferdinand Magellan, who conceived and led the expedition, was dead in the Philippines; he had named the ocean he crossed the Pacific — peaceful — for the calm that received him. The voyage proved in practice what the maps had only proposed: the oceans are one, and the Earth can be sailed around.",
+      "status": "settled",
+      "sources": [
+        "Pigafetta, Relazione del primo viaggio intorno al mondo (c. 1525); standard expedition histories"
+      ]
+    },
+    {
+      "id": "longitude",
+      "ring": "crossing",
+      "title": "The answer was a clock",
+      "text": "Latitude could be read from the sun and stars; longitude could not, and the error wrecked fleets — in 1707, some two thousand British sailors died on the Scilly rocks in a single navigational mistake. Parliament’s Longitude Act of 1714 offered a fortune for a solution. It was won, in effect, by a clock: John Harrison’s fourth timekeeper, H4, lost only a handful of seconds on a trial voyage to Jamaica in 1761–62. Carry the time of home port, compare it with local noon, and the difference is your longitude. The ocean had made the problem; a watch solved it.",
+      "status": "settled",
+      "sources": [
+        "Sobel, Longitude (1995); Board of Longitude records"
+      ]
+    },
+    {
+      "id": "cook",
+      "ring": "crossing",
+      "title": "Charting the Pacific",
+      "text": "James Cook’s three voyages (1768–79) charted more coastline than any explorer before him — New Zealand, Australia’s east coast, the Pacific Northwest, the Hawaiian Islands — carrying the new chronometers that made such charts trustworthy, and testing them. His ships’ regime of fresh provisions, cleanliness, and ventilation kept scurvy, the sailor’s plague, at bay decades before its cause was understood. The Pacific that emerged from his surveys is recognisably the one on modern maps.",
+      "status": "settled",
+      "sources": [
+        "Beaglehole (ed.), The Journals of Captain James Cook (1955–74)"
+      ]
+    },
+    {
+      "id": "maury",
+      "ring": "crossing",
+      "title": "The pathfinder of the seas",
+      "text": "Matthew Fontaine Maury, an American naval officer lamed by injury, spent his shore career mining thousands of ships’ logbooks for their winds and currents, and published the distilled result as charts that shortened passages by days — and, in 1855, The Physical Geography of the Sea, often counted the first textbook of oceanography. His insight was statistical before the word was common in science: the ocean’s habits could be learned from the accumulated record of everyone who had ever crossed it.",
+      "status": "settled",
+      "sources": [
+        "Maury, The Physical Geography of the Sea (1855)",
+        "Williams, Matthew Fontaine Maury, Scientist of the Sea (1963)"
+      ]
+    },
+    {
+      "id": "azoic",
+      "ring": "crossing",
+      "title": "The lifeless deep that wasn’t",
+      "text": "In 1843 Edward Forbes, dredging in the Aegean, concluded that life thinned with depth and must vanish entirely below about five hundred and fifty metres — an \"azoic zone\" of lifeless deep. It was tidy, influential, and wrong. Within a few decades, animals hauled up from far deeper — on survey dredges and on the telegraph cables being laid across the Atlantic — killed the theory outright. The azoic episode is kept in this brain as a monument: a confident, reasonable extrapolation, corrected by the simple act of looking.",
+      "status": "settled",
+      "sources": [
+        "Forbes, report on Aegean invertebrates (1843); histories of the azoic hypothesis and its refutation"
+      ]
+    },
+    {
+      "id": "challenger-expedition",
+      "ring": "crossing",
+      "title": "The voyage that founded a science",
+      "text": "From 1872 to 1876, HMS Challenger — a corvette stripped of most guns to make room for laboratories — sailed 68,890 nautical miles through every ocean, taking soundings, temperatures, and samples at hundreds of stations. She brought home some 4,700 species new to science, including the first manganese nodules, and her fifty volumes of Reports, completed in 1895, effectively founded oceanography as a discipline. Modern ocean science still sails in her wake; the deepest place on Earth is named for her successor ship.",
+      "status": "settled",
+      "sources": [
+        "Challenger Reports (1885–95); Corfield, The Silent Landscape (2003)"
+      ]
+    },
+    {
+      "id": "fram-drift",
+      "ring": "crossing",
+      "title": "Frozen in on purpose",
+      "text": "Fridtjof Nansen, reasoning that a current crosses the Arctic Ocean, had a ship built to survive being frozen into the pack ice — and in 1893 deliberately froze the Fram in, off Siberia. Three years later she emerged near Spitsbergen, having drifted across the polar sea and proved the Arctic is a deep ocean, not the shallow shelf or open polar sea some expected. The expedition’s observations of ice drifting sideways to the wind set Ekman the problem that founded modern physical oceanography.",
+      "status": "settled",
+      "sources": [
+        "Nansen, Farthest North (1897); Fram expedition records"
+      ]
+    },
+    {
+      "id": "bathysphere",
+      "ring": "crossing",
+      "title": "First eyes in the deep",
+      "text": "In the summer of 1934, off Bermuda, naturalist William Beebe and engineer Otis Barton were lowered to 923 metres in the Bathysphere — a steel ball a metre and a half across, hung from a cable, with quartz windows. They were the first humans to see the deep ocean’s animals alive in their own darkness and come back to describe them: lights winking on and off in blue-black water, creatures no net had ever delivered intact. Everything since — Alvin, the robots, the cameras — descends from that ball.",
+      "status": "settled",
+      "sources": [
+        "Beebe, Half Mile Down (1934)"
+      ]
+    },
+    {
+      "id": "aqua-lung",
+      "ring": "crossing",
+      "title": "The lung that freed the diver",
+      "text": "In 1943 Jacques-Yves Cousteau and Émile Gagnan perfected the Aqua-Lung: a demand regulator feeding air from a tank on the diver’s back, untethering the diver from the surface hose for the first time. Within a generation, any scientist could work for an hour in the top tens of metres of any ocean on Earth. The sunlit zone became a place humans could visit routinely — and the deep sea’s exploration turned from spectacle to fieldwork.",
+      "status": "settled",
+      "sources": [
+        "Cousteau & Dumas, The Silent World (1953)"
+      ]
+    },
+    {
+      "id": "tharp",
+      "ring": "crossing",
+      "title": "The valley in the middle of the ocean",
+      "text": "In the early 1950s, Marie Tharp plotted echo-soundings of the North Atlantic floor by hand — women were not then taken on the survey ships — and noticed a valley running down the crest of the Mid-Atlantic Ridge: a rift, where the crust itself was splitting. Her colleague Bruce Heezen at first dismissed it; the data would not let him. The maps she drew, and the famous painted panoramas made from them with Heinrich Berann, put the moving seafloor in front of the world’s eyes and helped carry the argument for plate tectonics.",
+      "status": "settled",
+      "sources": [
+        "Tharp & Heezen, physiographic diagrams of the ocean floor (1950s–77)",
+        "Felt, Soundings: The Story of the Remarkable Woman Who Mapped the Ocean Floor (2012)"
+      ]
+    },
+    {
+      "id": "trieste",
+      "ring": "crossing",
+      "title": "Twenty minutes at the bottom of the world",
+      "text": "On 23 January 1960, the bathyscaphe Trieste — a balloon of gasoline for lift, a steel sphere for two men — carried Jacques Piccard and Don Walsh down for nearly five hours to the floor of Challenger Deep, registering 10,916 metres. They stayed about twenty minutes, in a swirl of stirred silt, and came back up. No human returned to that depth for fifty-two years — longer than the gap between the first Moon landing and today’s lunar missions, spent instead on a place eleven kilometres under our own sea.",
+      "status": "settled",
+      "sources": [
+        "Piccard & Dietz, Seven Miles Down (1961); Walsh, expedition accounts"
+      ]
+    },
+    {
+      "id": "piccard-fish",
+      "ring": "crossing",
+      "title": "The fish that may not have been",
+      "text": "Piccard reported that, in Trieste’s last moments on the bottom, a flatfish swam through the light — proof, it seemed, that vertebrate life reached the very deepest point. The report has since been doubted: no fish has ever been confirmed below about 8,400 metres, and the slow shape in the silt was plausibly a sea cucumber. The story survives here marked contested — an honest report from a stirred, dim window, in the first twenty minutes anyone ever spent there.",
+      "status": "contested",
+      "sources": [
+        "Jamieson, The Hadal Zone (2015), on the Trieste flatfish report"
+      ]
+    },
+    {
+      "id": "alvin",
+      "ring": "crossing",
+      "title": "The little submersible that could",
+      "text": "Alvin, commissioned in 1964 and rebuilt many times since — little of the original remains but the name and the role — is the workhorse of deep exploration: the craft that found the first hydrothermal vents in 1977, surveyed the Titanic’s wreck in 1986 after its cameras were found by the towed sled Argo the summer before, and has carried more scientists to the deep seafloor than any vehicle in history. It is rated, after its latest rebuild, to six thousand five hundred metres — most of the ocean floor, within reach of three people at a time.",
+      "status": "settled",
+      "sources": [
+        "Woods Hole Oceanographic Institution, Alvin history and specifications"
+      ]
+    },
+    {
+      "id": "cameron-sullivan",
+      "ring": "crossing",
+      "title": "The extremes, in one lifetime",
+      "text": "In 2012 James Cameron piloted Deepsea Challenger to the bottom of Challenger Deep alone — the first solo dive. In 2020 Kathy Sullivan, who in 1984 had walked in space, descended to the same floor aboard Limiting Factor, becoming the first person to have visited both extremes of human travel: the vacuum above the atmosphere and the deepest water on Earth. The two journeys that defined the twentieth century’s frontiers fit, in the end, inside one career.",
+      "status": "settled",
+      "sources": [
+        "National Geographic, Deepsea Challenger expedition (2012)",
+        "EYOS Expeditions and Caladan Oceanic, Challenger Deep mission records (2020)"
+      ]
+    },
+    {
+      "id": "argo-array",
+      "ring": "crossing",
+      "title": "Four thousand robots, taking the ocean’s pulse",
+      "text": "Since the 2000s the ocean has been watched from inside by Argo: a fleet of some four thousand free-drifting robotic floats, spread over every ocean, which sink to two thousand metres and rise again every ten days, measuring temperature and salinity on the way up and radioing the results home — freely, to anyone. The array reached its planned three thousand floats in November 2007; by 2012 it had logged its millionth profile, twice what research ships gathered in the whole twentieth century. Most of what we know about the warming ocean comes from these tireless, unglamorous machines.",
+      "status": "settled",
+      "sources": [
+        "Roemmich et al., \"On the future of Argo\", Frontiers in Marine Science (2019)",
+        "Argo programme records, millionth profile (2012)"
+      ]
+    },
+    {
+      "id": "satellites",
+      "ring": "crossing",
+      "title": "The ocean watched from above",
+      "text": "Satellites gave the ocean a second set of eyes. Radar altimeters, flown continuously since TOPEX/Poseidon in 1992, measure the height of the sea surface to within centimetres — producing the unbroken global record of sea-level rise — while other instruments read surface temperature, winds, ice cover, and the green tint of plankton blooms. The newest, SWOT (2022), maps water-surface height in fine detail. But satellites see only the skin: for everything below a few metres, there is still no substitute for going.",
+      "status": "settled",
+      "sources": [
+        "NASA and CNES, TOPEX/Poseidon and Jason mission records; NASA SWOT mission (2022)"
+      ]
+    },
+    {
+      "id": "census",
+      "ring": "crossing",
+      "title": "Ten years of counting",
+      "text": "From 2000 to 2010 the Census of Marine Life ran the largest stock-take of ocean life ever attempted: some 2,700 scientists from more than eighty nations, 540 expeditions, and a single shared database. It formally described more than 1,200 species as new and collected thousands more awaiting description — in well-studied waters as much as in the deep. Its real product was a baseline: a dated, global account of what lived where, against which a changing ocean can be measured.",
+      "status": "settled",
+      "sources": [
+        "Census of Marine Life, First Census of Marine Life 2010: Highlights of a Decade of Discovery"
+      ]
+    },
+    {
+      "id": "trade",
+      "ring": "human-sea",
+      "title": "The world rides on water",
+      "text": "About eighty per cent of world trade by volume travels by sea — grain, ore, oil, and the container ships that carry nearly everything else, the largest of them loading upwards of twenty thousand steel boxes at a time. Shipping is the cheapest way humans have ever found to move matter, and the modern world is built on that cheapness: the ocean is not a barrier between economies but the connective tissue among them.",
+      "status": "settled",
+      "sources": [
+        "UNCTAD, Review of Maritime Transport (recent editions)"
+      ]
+    },
+    {
+      "id": "cables",
+      "ring": "human-sea",
+      "title": "The internet is mostly undersea",
+      "text": "The cloud lives on the seafloor. Fibre-optic cables laid across the ocean floor — armoured in the shallows, no thicker than a garden hose in the deep — carry more than ninety-five per cent of intercontinental data traffic: the calls, films, files, and money of the connected world, as pulses of light under the abyssal plains. Satellites, for all their glamour, carry the remainder. When a cable is cut by an anchor or an earthquake, a continent can feel it within the hour.",
+      "status": "settled",
+      "sources": [
+        "TeleGeography, submarine cable traffic analyses"
+      ]
+    },
+    {
+      "id": "protein",
+      "ring": "human-sea",
+      "title": "What the ocean feeds us",
+      "text": "Aquatic foods supply at least a fifth of the animal protein eaten by 3.2 billion people, and fish alone provide about fifteen per cent of all animal protein consumed worldwide — a share far higher in many coastal and island nations, where seafood is not a luxury but the protein itself. No other wild harvest feeds people at anything like this scale, which is why the state of the stocks is a food-security question and not only an environmental one.",
+      "status": "settled",
+      "sources": [
+        "FAO, The State of World Fisheries and Aquaculture (2024): aquatic foods and protein shares"
+      ]
+    },
+    {
+      "id": "the-catch",
+      "ring": "human-sea",
+      "title": "The plateau",
+      "text": "Marine capture fisheries landed about 79.7 million tonnes of aquatic animals in 2022, and the figure has barely moved since the late 1980s — even as fleets grew larger, more powerful, and more far-ranging. The plateau is the story: the wild ocean’s harvest stopped growing a generation ago, not because the boats stopped trying but because the sea, fished at this intensity, gives what it gives. Every increase in seafood since has come from farms.",
+      "status": "settled",
+      "sources": [
+        "FAO, The State of World Fisheries and Aquaculture (2024): marine capture production, 79.7 million tonnes (2022)"
+      ]
+    },
+    {
+      "id": "farms-pass-catch",
+      "ring": "human-sea",
+      "title": "The year the farms passed the boats",
+      "text": "In 2022, for the first time in history, humanity farmed more aquatic animals than it caught: 94.4 million tonnes from aquaculture against a smaller wild catch. The crossing went almost unremarked, but it closes an era that began with the first fish traps — the whole of human history in which seafood meant hunting. What the ocean gives us from now on will increasingly be what we grow in it, with all the questions of feed, disease, and siting that farming brings.",
+      "status": "settled",
+      "sources": [
+        "FAO, The State of World Fisheries and Aquaculture (2024): aquaculture 94.4 million tonnes of aquatic animals (2022)"
+      ]
+    },
+    {
+      "id": "overfished",
+      "ring": "human-sea",
+      "title": "A third of the stocks, overdrawn",
+      "text": "The FAO’s long count is sobering: the share of monitored marine fish stocks fished beyond biologically sustainable levels reached 37.7 per cent in 2021, up from about ten per cent in 1974. The same record carries the counterweight: where fishing is limited by enforced, science-based rules, stocks commonly stabilise and rebuild — the failures are of governance more than of biology. The ocean can sustain a large harvest. It cannot sustain an ungoverned one.",
+      "status": "settled",
+      "sources": [
+        "FAO, The State of World Fisheries and Aquaculture (2024): 37.7 per cent of stocks overfished (2021)",
+        "Hilborn et al., \"Effective fisheries management instrumental in improving fish stock status\", PNAS 117 (2020)"
+      ]
+    },
+    {
+      "id": "whaling",
+      "ring": "human-sea",
+      "title": "Three million whales",
+      "text": "Industrial whaling in the twentieth century killed roughly three million whales — among the largest removals of animal biomass ever inflicted by one species on others — and drove the great whales to fractions of their numbers: Antarctic blue whales were reduced to a few hundred survivors of a population once in the hundreds of thousands. The international moratorium on commercial whaling took effect in 1986. Since then some populations, many humpbacks among them, have climbed back remarkably; the blue whale remains a shadow of its former abundance, recovering on a timescale of generations.",
+      "status": "settled",
+      "sources": [
+        "Rocha, Clapham & Ivashchenko, \"Emptying the oceans: a summary of industrial whaling catches in the 20th century\", Marine Fisheries Review (2014)",
+        "International Whaling Commission, moratorium (1982, effective 1986)"
+      ]
+    },
+    {
+      "id": "plastic-inflow",
+      "ring": "human-sea",
+      "title": "The leak",
+      "text": "Plastic reaches the ocean at a rate estimated at around eleven million tonnes a year — through rivers, storm drains, winds, lost fishing gear, and the slow crumbling of everything plastic left outdoors. The material does not biodegrade on any useful timescale; it fragments. Sunlight and waves mill it into microplastic particles that now turn up in rain, in seafood, in sea ice, and in the bodies of animals from surface plankton to trench amphipods. The leak is recent — within living memory, this contaminant did not exist at all.",
+      "status": "settled",
+      "sources": [
+        "The Pew Charitable Trusts and SYSTEMIQ, Breaking the Plastic Wave (2020): about 11 million tonnes entering the ocean annually"
+      ]
+    },
+    {
+      "id": "garbage-patch",
+      "ring": "human-sea",
+      "title": "The patch that is a soup",
+      "text": "The Great Pacific Garbage Patch is not an island of rubbish you could stand on. Surveyed by vessels and aircraft, it is a dilute soup spread over some 1.6 million square kilometres of the North Pacific gyre — about 79,000 tonnes and an estimated 1.8 trillion pieces of plastic, most of them small. The surprise in the nets was the mass: nearly half of it was lost and discarded fishing gear, nets still fishing on their own — ghost gear — long after their owners let them go.",
+      "status": "settled",
+      "sources": [
+        "Lebreton et al., \"Evidence that the Great Pacific Garbage Patch is rapidly accumulating plastic\", Scientific Reports 8 (2018)"
+      ]
+    },
+    {
+      "id": "plastic-deep",
+      "ring": "human-sea",
+      "title": "No \"away\" anymore",
+      "text": "In 2019, researchers examined amphipods — small crustaceans — collected from six deep-ocean trenches around the Pacific and found plastic fibres or fragments in the guts of animals from every trench. In the Mariana Trench, the deepest place on Earth, every single animal sampled carried plastic. The contaminant had been falling as marine snow into the hadal zone for as long as it has existed. There is no longer a part of the ocean that human industry has not reached.",
+      "status": "settled",
+      "sources": [
+        "Jamieson et al., \"Microplastics and synthetic particles ingested by deep-sea amphipods in six of the deepest marine ecosystems on Earth\", Royal Society Open Science 6 (2019)"
+      ]
+    },
+    {
+      "id": "dead-zones",
+      "ring": "human-sea",
+      "title": "Where the coast suffocates",
+      "text": "Fertiliser washed from farmland feeds algal blooms in coastal seas; when the blooms die and rot, the decay consumes the water’s oxygen, and fish flee or suffocate in the hypoxic water left behind. More than four hundred such coastal dead zones have been catalogued — at the mouths of the Mississippi and the great rivers of Europe and Asia, and across the Baltic — and their combined area has grown with the fertiliser age. The striking fact is the address of the cause: the dead zones are made on land, upstream, by how we farm.",
+      "status": "settled",
+      "sources": [
+        "Diaz & Rosenberg, \"Spreading dead zones and consequences for marine ecosystems\", Science 321 (2008)"
+      ]
+    },
+    {
+      "id": "noise",
+      "ring": "human-sea",
+      "title": "The loud century",
+      "text": "The ocean’s natural soundscape — whale song, snapping shrimp, rain, ice — has acquired an industrial undertone. Low-frequency noise from shipping has roughly doubled every decade since the 1960s in busy waters, travelling as efficiently through the sound channel as the whale calls it now masks. For animals that find food, mates, and their way by listening, a noisier ocean is a smaller one. The interference is recent, mechanical, and — unlike most pollution — stops the moment the source does.",
+      "status": "settled",
+      "sources": [
+        "Frisk, \"Noiseonomics: the relationship between ambient noise levels in the ocean and global economic trends\", Scientific Reports 2 (2012)"
+      ]
+    },
+    {
+      "id": "mining-question",
+      "ring": "human-sea",
+      "title": "The nodules, and the argument",
+      "text": "The polymetallic nodules of the abyssal plains hold nickel, cobalt, and copper that a battery-hungry century wants, and mining consortia propose to collect them with machines crawling the deep floor. Against this stands the character of the place: ecosystems growing at millimetres per million years, largely undescribed, whose recovery from disturbance would run on geological time. The rules are being written now, by the International Seabed Authority, and marine scientists are publicly divided — some calling for a moratorium, others for careful, monitored trials. This brain records the argument as genuinely open.",
+      "status": "contested",
+      "sources": [
+        "International Seabed Authority, exploration regulations and contractor records",
+        "Published calls for a precautionary pause, e.g. in Nature (2021– )"
+      ]
+    },
+    {
+      "id": "protection",
+      "ring": "human-sea",
+      "title": "A tenth, promised to become a third",
+      "text": "Less than a tenth of the ocean — about eight per cent — lies within marine protected areas, and a smaller share still is strongly protected. In 2022 the world’s governments pledged to protect thirty per cent of the ocean by 2030. A missing piece arrived with the High Seas Treaty, adopted in 2023 to govern the two-thirds of the ocean beyond national jurisdiction; it entered into force in January 2026, giving the high seas their first real framework for protection. What the ocean’s next decade looks like depends on whether the pledges are surveyed as lines on maps or enforced as law.",
+      "status": "settled",
+      "sources": [
+        "Protected Planet / UNEP-WCMC marine protected area coverage",
+        "UN Agreement on Biodiversity Beyond National Jurisdiction (2023), entry into force January 2026",
+        "Kunming–Montreal Global Biodiversity Framework, Target 3 (2022)"
+      ]
+    },
+    {
+      "id": "undescribed",
+      "ring": "open-deep",
+      "title": "Most of it has no name",
+      "text": "The described marine species number about two hundred and forty thousand. Estimates of the true total run from under a million to more than two million, and by any of them, most ocean species have never been collected, let alone named. New species turn up not only at vents and in trenches but in harbour mud and on well-studied coasts. The catalogue of ocean life is not nearly finished; it is barely begun, and the ocean is changing faster than the counting.",
+      "status": "open",
+      "sources": [
+        "Appeltans et al., \"The magnitude of global marine species diversity\", Current Biology 22 (2012)",
+        "Mora et al., \"How many species are there on Earth and in the ocean?\", PLoS Biology 9 (2011)",
+        "World Register of Marine Species, described-species counts"
+      ]
+    },
+    {
+      "id": "unmapped",
+      "ring": "open-deep",
+      "title": "The map is a quarter drawn",
+      "text": "For all the satellites and survey ships, only 28.7 per cent of the seafloor had been mapped to modern standards when Seabed 2030 reported in April 2026 — the rest is known from gravity’s blur, at resolutions of kilometres. The surfaces of the Moon and Mars are mapped more completely than the floor of our own ocean. The international Seabed 2030 project exists to finish the map; at present rates the century may turn first.",
+      "status": "open",
+      "sources": [
+        "Nippon Foundation–GEBCO Seabed 2030, coverage figure 28.7 per cent (April 2026), reported in the International Hydrographic Review"
+      ]
+    },
+    {
+      "id": "fish-limit",
+      "ring": "open-deep",
+      "title": "Is there a floor for fish?",
+      "text": "The deepest fish ever seen sits at 8,336 metres, and none has ever been confirmed below about 8,400. There may be a reason written in chemistry: fish concentrate a compound, trimethylamine N-oxide, to protect their proteins from pressure, and below roughly 8,400 metres the concentration needed would make their cells saltier than the sea itself — an osmotic wall. If the hypothesis holds, the deepest fifth of the ocean’s depth range is closed to fish forever, and the trenches belong, at the bottom, to the spineless.",
+      "status": "open",
+      "sources": [
+        "Yancey et al., \"Marine fish may be biochemically constrained from inhabiting the deepest ocean depths\", PNAS 111 (2014)"
+      ]
+    },
+    {
+      "id": "vent-dispersal",
+      "ring": "open-deep",
+      "title": "How do you cross a desert to an oasis?",
+      "text": "Vent fields are islands of habitat scattered along sixty-five thousand kilometres of ridge, separated by deep desert — yet the same animal families appear at vents an ocean apart. Their larvae must ride currents for weeks or months, find a needle of hot water in the abyss, and settle; whale falls and wood falls may serve as stepping stones. When an eruption sterilised a stretch of the East Pacific Rise in 2006, recolonisation came fast but in a changed order, from sources still not fully traced. The map of connections between the deep’s oases is mostly blank.",
+      "status": "open",
+      "sources": [
+        "Mullineaux et al., on larval dispersal and recolonisation at the East Pacific Rise (2010)"
+      ]
+    },
+    {
+      "id": "deep-biosphere",
+      "ring": "open-deep",
+      "title": "The life underneath the life",
+      "text": "Drilling has found microbes living kilometres down inside seafloor sediments and in the fractured basalt beneath them, metabolising so slowly that a cell might divide once in centuries, on energy budgets near the minimum that chemistry allows. How deep this subseafloor biosphere extends, how much of Earth’s living matter it holds, and where its floor is — temperature alone sets some limit — are open questions with a startling edge: by cell count, a large share of Earth’s life may live under the ocean rather than in it.",
+      "status": "open",
+      "sources": [
+        "Kallmeyer et al., \"Global distribution of microbial abundance and biomass in subseafloor sediment\", PNAS 109 (2012)",
+        "Inagaki et al., IODP Expedition 370 results on the temperature limit of life (2016– )"
+      ]
+    },
+    {
+      "id": "twilight-question",
+      "ring": "open-deep",
+      "title": "The twilight zone’s fortune",
+      "text": "In 2014, acoustic surveys suggested the twilight zone might hold on the order of ten billion tonnes of fish — ten times the previous guess, and more than the rest of the ocean’s fish combined. The estimate is disputed, and everything hangs on it: those fish haul carbon down as they commute, feed the tuna and whales we value, and are eyed as a future fishery for fishmeal. Whether the twilight zone is a vault to be guarded or a larder to be opened is one of the largest unsettled questions in the ocean — being decided, mostly, before it is understood.",
+      "status": "contested",
+      "sources": [
+        "Irigoien et al., \"Large mesopelagic fishes biomass and trophic efficiency in the open ocean\", Nature Communications 5 (2014)"
+      ]
+    },
+    {
+      "id": "other-oceans",
+      "ring": "open-deep",
+      "title": "The next oceans are not on Earth",
+      "text": "The ocean habit turns out to be common. Jupiter’s moon Europa and Saturn’s moon Enceladus both hide global oceans under shells of ice. Cassini flew through Enceladus’s plumes and tasted salt water carrying silica grains — evidence of hot rock reacting with water at the bottom of that alien sea, the same arrangement as Earth’s vents. The Europa Clipper spacecraft, launched in 2024, arrives in 2030 to survey its ocean from orbit. Whether anything lives in those dark waters is now a question with missions attached.",
+      "status": "open",
+      "sources": [
+        "Postberg et al., \"Sodium salts in E-ring ice grains from an ocean below the surface of Enceladus\", Nature 459 (2009)",
+        "NASA, Europa Clipper mission records (launched 2024)"
+      ]
+    },
+    {
+      "id": "origin-of-life",
+      "ring": "open-deep",
+      "title": "Did life begin at the vents?",
+      "text": "One leading account of life’s origin places it at alkaline vents like Lost City. There, geology itself maintains the kind of chemical imbalance cells live on — natural proton gradients across mineral walls, of the same kind every cell now maintains with its own machinery. The fit is elegant and the chemistry is real; what is missing is the proof, and the four-billion-year-old crime scene has long since been recycled by the seafloor’s own conveyor. It remains the most consequential open question the ocean holds: whether the dark at the bottom of the sea is where we are all from.",
+      "status": "open",
+      "sources": [
+        "Russell, Hall & Martin, on alkaline hydrothermal vents and the origin of life (2010)",
+        "Lane, The Vital Question (2015)"
+      ]
+    },
+    {
+      "id": "sea-level-future",
+      "ring": "open-deep",
+      "title": "The number that is not yet written",
+      "text": "How high the sea rises this century is, in the end, a question about ice: the ocean’s own expansion is well understood, but the great ice sheets of Greenland and West Antarctica hold enough water to raise sea level by many metres, and how fast they can slide, crack, and retreat is the largest uncertainty in the whole forecast. The difference between a manageable century and a drowning one is being decided in a few hundred kilometres of Antarctic coastline. The ocean will deliver the verdict to every shore on Earth.",
+      "status": "open",
+      "sources": [
+        "IPCC, Sixth Assessment Report, Working Group I (2021), sea-level projections and low-likelihood, high-impact outcomes"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "one-water",
+      "why": "The core’s first claim is the unity of the sea; this point makes it."
+    },
+    {
+      "from": "core",
+      "to": "the-numbers",
+      "why": "The core’s figures — the coverage, the share of Earth’s water — are measured here."
+    },
+    {
+      "from": "core",
+      "to": "sunlight-zone",
+      "why": "The core says almost everything lives by the surface light; the zones begin there."
+    },
+    {
+      "from": "core",
+      "to": "the-conveyor",
+      "why": "The core’s deep circulation, given its name and timescale."
+    },
+    {
+      "from": "core",
+      "to": "challenger-deep",
+      "why": "The core’s \"nearly eleven kilometres down\" is this point, measured."
+    },
+    {
+      "from": "core",
+      "to": "half-the-oxygen",
+      "why": "The core credits the ocean with half the air’s oxygen; here is the reckoning."
+    },
+    {
+      "from": "core",
+      "to": "made-light",
+      "why": "The core says the depths are lit by animals; the count behind that claim is here."
+    },
+    {
+      "from": "core",
+      "to": "vents-found",
+      "why": "The core’s \"chemistry that needs no sun\" begins with this dive in 1977."
+    },
+    {
+      "from": "core",
+      "to": "trieste",
+      "why": "The core’s depth is a place two men actually reached; this is their dive."
+    },
+    {
+      "from": "core",
+      "to": "trade",
+      "why": "The core’s shore-dwelling species now moves its whole economy on this water."
+    },
+    {
+      "from": "core",
+      "to": "unmapped",
+      "why": "The core admits how recently the ocean became visible; the unfinished map is the measure of it."
+    },
+    {
+      "from": "core",
+      "to": "blue-whale",
+      "why": "The largest animal in the core’s ocean gets its own point among the wanderers."
+    },
+    {
+      "from": "one-water",
+      "to": "the-numbers",
+      "why": "One ocean — and here is how much of the world it is."
+    },
+    {
+      "from": "the-numbers",
+      "to": "pacific-half",
+      "why": "Half of those numbers belong to a single basin."
+    },
+    {
+      "from": "pacific-half",
+      "to": "southern-ocean",
+      "why": "The newest-named basin is defined not by coasts but by the Pacific’s southern neighbour-current."
+    },
+    {
+      "from": "southern-ocean",
+      "to": "why-salty",
+      "why": "From the ocean’s divisions to its substance: why all of it is salt."
+    },
+    {
+      "from": "why-salty",
+      "to": "salt-steady",
+      "why": "The salt accumulated — and then, surprisingly, stopped accumulating."
+    },
+    {
+      "from": "salt-steady",
+      "to": "thin-skin",
+      "why": "The seasoned water is, for all its extent, a film on a stone planet."
+    },
+    {
+      "from": "thin-skin",
+      "to": "where-water-came",
+      "why": "A film so thin invites the question of where it came from."
+    },
+    {
+      "from": "where-water-came",
+      "to": "first-ocean",
+      "why": "The delivery debate ends at the first ocean itself, of which nothing survives."
+    },
+    {
+      "from": "first-ocean",
+      "to": "freezing-point",
+      "why": "Whatever the first sea was like, the present one obeys this small cold rule — and it drives the circulation."
+    },
+    {
+      "from": "freezing-point",
+      "to": "why-blue",
+      "why": "From the ocean’s cold physics to its colour: another property of the water itself."
+    },
+    {
+      "from": "why-blue",
+      "to": "wetter-hemisphere",
+      "why": "The blue is unevenly spread: one hemisphere is nearly all of it."
+    },
+    {
+      "from": "wetter-hemisphere",
+      "to": "living-space",
+      "why": "The water world is also the living world’s main volume."
+    },
+    {
+      "from": "one-water",
+      "to": "southern-ocean",
+      "why": "The Southern Ocean is the clearest proof of the one-ocean claim: its boundary is moving water, not land."
+    },
+    {
+      "from": "sunlight-zone",
+      "to": "twilight-zone",
+      "why": "Below the lit layer, the light fails by degrees."
+    },
+    {
+      "from": "twilight-zone",
+      "to": "midnight-zone",
+      "why": "Deeper still, the last of the sunlight gives out entirely."
+    },
+    {
+      "from": "midnight-zone",
+      "to": "abyssal-zone",
+      "why": "Below the midnight zone lie the plains."
+    },
+    {
+      "from": "abyssal-zone",
+      "to": "hadal-zone",
+      "why": "And below the plains, the trenches cut one zone further."
+    },
+    {
+      "from": "hadal-zone",
+      "to": "pressure",
+      "why": "The hadal zone’s defining fact is the weight of the water above it."
+    },
+    {
+      "from": "pressure",
+      "to": "red-goes-first",
+      "why": "Pressure is one vertical gradient; the dismantling of sunlight is the other."
+    },
+    {
+      "from": "red-goes-first",
+      "to": "thermocline",
+      "why": "Light fades smoothly; temperature falls down a staircase with one steep step."
+    },
+    {
+      "from": "thermocline",
+      "to": "deep-temperature",
+      "why": "Below the step, the ocean settles into its true condition: cold."
+    },
+    {
+      "from": "deep-temperature",
+      "to": "sofar",
+      "why": "The cold, layered water also conducts sound in a way the air never does."
+    },
+    {
+      "from": "sofar",
+      "to": "the-bloop",
+      "why": "The listening instruments built for that channel heard something unexplained in 1997."
+    },
+    {
+      "from": "the-bloop",
+      "to": "oxygen-minimum",
+      "why": "From sound to breath: the mid-depth layers where even oxygen runs thin."
+    },
+    {
+      "from": "oxygen-minimum",
+      "to": "marine-snow",
+      "why": "What the thin layers and everything below them eat is the snowfall from above."
+    },
+    {
+      "from": "sunlight-zone",
+      "to": "marine-snow",
+      "why": "The sunlight zone’s dead become the deep’s food; the snow is the connection."
+    },
+    {
+      "from": "gyres",
+      "to": "ekman",
+      "why": "The gyres turn because the wind’s push runs sideways, as Ekman showed."
+    },
+    {
+      "from": "ekman",
+      "to": "western-intensification",
+      "why": "Ekman’s mathematics has a sequel: why the gyres’ western edges run fast."
+    },
+    {
+      "from": "western-intensification",
+      "to": "gulf-stream",
+      "why": "The fastest of the western currents, and the first to be charted."
+    },
+    {
+      "from": "gulf-stream",
+      "to": "europe-warmth",
+      "why": "The famous current raises a famous question about Europe’s winters."
+    },
+    {
+      "from": "europe-warmth",
+      "to": "kuroshio",
+      "why": "The Pacific’s twin current carries the same puzzle in a darker colour."
+    },
+    {
+      "from": "kuroshio",
+      "to": "acc",
+      "why": "From the basin-bounded currents to the one current no basin bounds."
+    },
+    {
+      "from": "acc",
+      "to": "the-conveyor",
+      "why": "The surface’s mightiest flow meets the deep’s slowest one around Antarctica."
+    },
+    {
+      "from": "the-conveyor",
+      "to": "sinking-water",
+      "why": "The conveyor runs because water at the two ends of the Earth gets heavy enough to sink."
+    },
+    {
+      "from": "sinking-water",
+      "to": "upwelling",
+      "why": "What sinks must somewhere rise: the conveyor’s return, made visible at the coasts."
+    },
+    {
+      "from": "upwelling",
+      "to": "sargasso",
+      "why": "Upwelling’s opposite is the gyre’s still centre, where nothing rises and the weed gathers."
+    },
+    {
+      "from": "sargasso",
+      "to": "denmark-strait",
+      "why": "Another hidden motion: the deep water’s great waterfall, spilling toward the abyss."
+    },
+    {
+      "from": "denmark-strait",
+      "to": "waves",
+      "why": "From the slow falls of deep water to the fast ones on the surface."
+    },
+    {
+      "from": "waves",
+      "to": "rogue-waves",
+      "why": "Among the wind’s waves, a few were long reported and long disbelieved."
+    },
+    {
+      "from": "rogue-waves",
+      "to": "tides",
+      "why": "The waves are weather; the tide is astronomy, and larger."
+    },
+    {
+      "from": "tides",
+      "to": "fundy",
+      "why": "Where resonance tunes a bay to the tide, the breathing becomes a spectacle."
+    },
+    {
+      "from": "fundy",
+      "to": "moon-recedes",
+      "why": "The tides that fill Fundy are also, grain by grain, pushing the Moon away."
+    },
+    {
+      "from": "moon-recedes",
+      "to": "tsunami",
+      "why": "The Moon’s slow wave contrasts with the fastest wave the sea can make."
+    },
+    {
+      "from": "tsunami",
+      "to": "lituya",
+      "why": "The measured limit of a wave was set not by an earthquake at sea but by falling rock in a fjord."
+    },
+    {
+      "from": "gulf-stream",
+      "to": "kuroshio",
+      "why": "Twins across the world: the two great warm western boundary currents."
+    },
+    {
+      "from": "the-conveyor",
+      "to": "denmark-strait",
+      "why": "The Denmark Strait cataract is one of the conveyor’s main filling drains."
+    },
+    {
+      "from": "heat-bank",
+      "to": "top-metres",
+      "why": "The ocean can bank so much heat because even its skin outweighs the sky."
+    },
+    {
+      "from": "top-metres",
+      "to": "water-cycle",
+      "why": "The warm skin is also where the sky gets its water."
+    },
+    {
+      "from": "water-cycle",
+      "to": "enso",
+      "why": "The ocean–air exchange has a rhythm section: the Pacific’s great oscillation."
+    },
+    {
+      "from": "enso",
+      "to": "hurricanes",
+      "why": "El Niño rearranges the storm seasons; the storms themselves are the ocean’s heat escaping violently."
+    },
+    {
+      "from": "hurricanes",
+      "to": "monsoon",
+      "why": "Storms are the sudden version; the monsoon is the same land–sea argument conducted seasonally."
+    },
+    {
+      "from": "monsoon",
+      "to": "sea-ice-albedo",
+      "why": "From the tropics’ engine to the poles’ mirror, which is failing."
+    },
+    {
+      "from": "sea-ice-albedo",
+      "to": "sea-level",
+      "why": "Melting ice and warming water meet in the single number every coast can read."
+    },
+    {
+      "from": "sea-level",
+      "to": "carbon-sink",
+      "why": "The sea rises partly because of the heat; the carbon it swallowed is the other half of its service."
+    },
+    {
+      "from": "carbon-sink",
+      "to": "acidification",
+      "why": "The carbon service has an invoice, written in the water’s chemistry."
+    },
+    {
+      "from": "acidification",
+      "to": "amoc-future",
+      "why": "The changed ocean raises the question of its circulation’s stability."
+    },
+    {
+      "from": "amoc-future",
+      "to": "maritime-mildness",
+      "why": "Whatever the overturning’s future, the ocean’s day-to-day gift to coasts is its even temper."
+    },
+    {
+      "from": "maritime-mildness",
+      "to": "oxygen-loss",
+      "why": "The warming that softens coasts is also thinning the ocean’s breath."
+    },
+    {
+      "from": "heat-bank",
+      "to": "argo-array",
+      "why": "The heat bank’s ledger is kept by the Argo floats, profile by profile."
+    },
+    {
+      "from": "the-shelf",
+      "to": "where-the-floor-lies",
+      "why": "The familiar shelf is the exception; most of the floor is deep."
+    },
+    {
+      "from": "where-the-floor-lies",
+      "to": "abyssal-plains",
+      "why": "The deep floor’s characteristic surface is the plain."
+    },
+    {
+      "from": "abyssal-plains",
+      "to": "the-ridge",
+      "why": "The plains are bounded and fed by the mountain system at the ocean’s centre."
+    },
+    {
+      "from": "the-ridge",
+      "to": "spreading",
+      "why": "The ridge is where the floor is made; the stripes on it are the proof."
+    },
+    {
+      "from": "spreading",
+      "to": "young-floor",
+      "why": "A floor forever being made is a floor that is never old."
+    },
+    {
+      "from": "young-floor",
+      "to": "trenches",
+      "why": "The floor dies where it was born’s opposite: in the trenches."
+    },
+    {
+      "from": "trenches",
+      "to": "challenger-deep",
+      "why": "The deepest trench holds the deepest point."
+    },
+    {
+      "from": "challenger-deep",
+      "to": "vents-found",
+      "why": "The ridges’ other gift, besides new crust, was found by accident in 1977."
+    },
+    {
+      "from": "vents-found",
+      "to": "black-smokers",
+      "why": "The gentle seeps of 1977 had a fiercer sibling, found two years later."
+    },
+    {
+      "from": "black-smokers",
+      "to": "lost-city",
+      "why": "Not all vents are smokers: the white towers run on different chemistry entirely."
+    },
+    {
+      "from": "lost-city",
+      "to": "cold-seeps",
+      "why": "And not all deep oases are hot at all."
+    },
+    {
+      "from": "cold-seeps",
+      "to": "seamounts",
+      "why": "From oases on the margins to the deep’s own islands."
+    },
+    {
+      "from": "seamounts",
+      "to": "atolls",
+      "why": "Some seamounts once stood in the sun; Darwin read their drowning in the atolls."
+    },
+    {
+      "from": "atolls",
+      "to": "turbidity",
+      "why": "The floor is not still: it avalanches, and the avalanches cut canyons and build fans."
+    },
+    {
+      "from": "turbidity",
+      "to": "nodules",
+      "why": "On the quietest plains, the slowest constructions on Earth accumulate."
+    },
+    {
+      "from": "nodules",
+      "to": "sediment-archive",
+      "why": "The nodules grow inside the floor’s other product: its written archive of shells."
+    },
+    {
+      "from": "the-ridge",
+      "to": "vents-found",
+      "why": "The vents sit on the ridge system; finding the ridge’s hot springs was the ridge’s second revelation."
+    },
+    {
+      "from": "phytoplankton",
+      "to": "half-the-oxygen",
+      "why": "The drifting meadows’ largest gift to the air is measured here."
+    },
+    {
+      "from": "half-the-oxygen",
+      "to": "prochlorococcus",
+      "why": "Much of that gift comes from an organism not discovered until 1988."
+    },
+    {
+      "from": "prochlorococcus",
+      "to": "diatoms",
+      "why": "From the smallest photosynthesizer to the most ornate: the diatoms and their glass houses."
+    },
+    {
+      "from": "diatoms",
+      "to": "coccolithophores",
+      "why": "Silica in one lineage, chalk in another — the two great shell-building plankton."
+    },
+    {
+      "from": "coccolithophores",
+      "to": "krill",
+      "why": "The plankton’s point, in the south, is to become krill."
+    },
+    {
+      "from": "krill",
+      "to": "copepods",
+      "why": "Krill are the giants of the grazing world; copepods are its multitude."
+    },
+    {
+      "from": "copepods",
+      "to": "microbial-loop",
+      "why": "The grazers are only half the story; the other half is microbial and was found late."
+    },
+    {
+      "from": "microbial-loop",
+      "to": "kelp",
+      "why": "From the drifting microscopic to the largest algae of all: the kelp forests."
+    },
+    {
+      "from": "kelp",
+      "to": "otters",
+      "why": "The kelp forest’s fate hangs on a triangle with a mammal at its top."
+    },
+    {
+      "from": "otters",
+      "to": "reefs",
+      "why": "Top-down control in cold water; in the tropics, the crowded cities are built from below."
+    },
+    {
+      "from": "reefs",
+      "to": "great-barrier-reef",
+      "why": "The reef idea at its largest scale: a system of thousands, the size of a country."
+    },
+    {
+      "from": "great-barrier-reef",
+      "to": "bleaching",
+      "why": "The great system’s fragility is the same as every reef’s, and it is measured in degrees."
+    },
+    {
+      "from": "bleaching",
+      "to": "seagrass",
+      "why": "Beyond the reefs, quieter meadows do the sheltering and the carbon-keeping."
+    },
+    {
+      "from": "seagrass",
+      "to": "mangroves",
+      "why": "Seagrass below the tide, mangroves astride it: the coast’s two planted defences."
+    },
+    {
+      "from": "mangroves",
+      "to": "sardine-run",
+      "why": "The nurseries grow the fish; the sardine run is what grown abundance looks like at sea."
+    },
+    {
+      "from": "phytoplankton",
+      "to": "krill",
+      "why": "Direct line: the Southern Ocean’s food web is two steps long, plankton to krill to whale."
+    },
+    {
+      "from": "made-light",
+      "to": "uses-of-light",
+      "why": "Three of four animals glow; the uses of the glow are a catalogue of ingenuity."
+    },
+    {
+      "from": "uses-of-light",
+      "to": "anglerfish",
+      "why": "The most famous lamp in the ocean dangles over the most famous jaws."
+    },
+    {
+      "from": "anglerfish",
+      "to": "angler-pair",
+      "why": "The anglerfish’s strange marriage was a rumour from the nets until 2018."
+    },
+    {
+      "from": "angler-pair",
+      "to": "giant-squid",
+      "why": "From the deep’s most intimate secret to its most famous monster, also long unseen alive."
+    },
+    {
+      "from": "giant-squid",
+      "to": "colossal-squid",
+      "why": "The giant has a heavier southern relative, known mostly from the same stomachs."
+    },
+    {
+      "from": "colossal-squid",
+      "to": "whale-fall",
+      "why": "Squid feed whales at the surface of the deep; dead whales feed everything at its bottom."
+    },
+    {
+      "from": "whale-fall",
+      "to": "osedax",
+      "why": "On the whale’s bones lives the worm that made them a habitat."
+    },
+    {
+      "from": "osedax",
+      "to": "chemosynthesis",
+      "why": "Osedax farms bacteria; at the vents, whole communities run on the same principle."
+    },
+    {
+      "from": "chemosynthesis",
+      "to": "riftia",
+      "why": "Chemosynthesis’s emblem is the gutless worm that farms its food inside itself."
+    },
+    {
+      "from": "riftia",
+      "to": "yeti-crab",
+      "why": "The tubeworm farms within; the yeti crab farms on its own arms."
+    },
+    {
+      "from": "yeti-crab",
+      "to": "pompeii-worm",
+      "why": "From the farmers to the extremist: the worm that lives on the chimney wall itself."
+    },
+    {
+      "from": "pompeii-worm",
+      "to": "scaly-foot",
+      "why": "The chimney wall’s neighbour wears the only iron armour in the animal kingdom."
+    },
+    {
+      "from": "scaly-foot",
+      "to": "snailfish",
+      "why": "From the vents’ shallows, by hadal standards, to the deepest fish of all."
+    },
+    {
+      "from": "snailfish",
+      "to": "xenophyophores",
+      "why": "Below the fish, the trenches still hold giants — single-celled ones."
+    },
+    {
+      "from": "xenophyophores",
+      "to": "dumbo-octopus",
+      "why": "The abyssal plains’ stipple of giant cells, and above them the deepest octopus, drifting."
+    },
+    {
+      "from": "dumbo-octopus",
+      "to": "vampire-squid",
+      "why": "Two gentle cephalopods of the dark: the dumbo, and the snow-fisher misnamed a vampire."
+    },
+    {
+      "from": "vampire-squid",
+      "to": "barreleye",
+      "why": "The vampire squid haunts the thin-air layers; the barreleye hunts the twilight with a glass head."
+    },
+    {
+      "from": "barreleye",
+      "to": "brine-pools",
+      "why": "Strange heads above; strange shores below — lakes within the sea."
+    },
+    {
+      "from": "brine-pools",
+      "to": "greenland-shark",
+      "why": "From the toxic lakes to the cold north, where the slowest and oldest shark drifts."
+    },
+    {
+      "from": "made-light",
+      "to": "anglerfish",
+      "why": "The statistic made flesh: the anglerfish’s lamp is bioluminescence put to work."
+    },
+    {
+      "from": "blue-whale",
+      "to": "whale-song",
+      "why": "The largest wanderer is matched in culture, if not size, by the singing humpback."
+    },
+    {
+      "from": "whale-song",
+      "to": "sperm-whale",
+      "why": "Songs travel horizontally; the sperm whale’s journey is vertical, into the squid’s dark."
+    },
+    {
+      "from": "sperm-whale",
+      "to": "cuviers",
+      "why": "The sperm whale dives deep; the beaked whale dives deeper and longer."
+    },
+    {
+      "from": "cuviers",
+      "to": "elephant-seal",
+      "why": "The mammals’ other extreme: not the deepest dive but the most relentless schedule."
+    },
+    {
+      "from": "elephant-seal",
+      "to": "leatherback",
+      "why": "From the mammals to the reptile that solved the cold sea in its own way."
+    },
+    {
+      "from": "leatherback",
+      "to": "arctic-tern",
+      "why": "The turtle crosses one ocean; the tern commutes between the poles of the whole planet."
+    },
+    {
+      "from": "arctic-tern",
+      "to": "white-shark",
+      "why": "The bird’s route is written in daylight; the shark’s crossings were invisible until the tags."
+    },
+    {
+      "from": "white-shark",
+      "to": "grey-whale",
+      "why": "The shark crosses in secret; the grey whale makes the same scale of journey along the shore, in public."
+    },
+    {
+      "from": "grey-whale",
+      "to": "salmon",
+      "why": "The whales migrate to breed and feed; the salmon migrates home to die, and feeds a forest."
+    },
+    {
+      "from": "salmon",
+      "to": "the-eels",
+      "why": "Two famous homecomings: the salmon’s is witnessed yearly; the eel’s has never been witnessed at all."
+    },
+    {
+      "from": "the-eels",
+      "to": "nightly-commute",
+      "why": "The eels cross an ocean once in a life; the lanternfish cross a whole zone of it every night."
+    },
+    {
+      "from": "nightly-commute",
+      "to": "tuna",
+      "why": "The nightly commuters are prey; the tuna are the warm-blooded hunters that cross oceans to find them."
+    },
+    {
+      "from": "blue-whale",
+      "to": "krill",
+      "why": "The largest animal eats the small hinge of the Southern Ocean — the shortest food chain at the largest scale."
+    },
+    {
+      "from": "pytheas",
+      "to": "necho",
+      "why": "Two ancient reports, both doubted: the Greek’s ice and the Phoenicians’ sun."
+    },
+    {
+      "from": "necho",
+      "to": "polynesians",
+      "why": "From the possibly-true tale to the demonstrably supreme navigators of the pre-instrument world."
+    },
+    {
+      "from": "polynesians",
+      "to": "hokulea",
+      "why": "The old methods were proved again, in public, in 1976."
+    },
+    {
+      "from": "hokulea",
+      "to": "norse-year",
+      "why": "Another northern people, another exact shore: the Norse, dated to a single year."
+    },
+    {
+      "from": "norse-year",
+      "to": "zheng-he",
+      "why": "Five centuries of voyaging later, the largest fleets afloat were China’s."
+    },
+    {
+      "from": "zheng-he",
+      "to": "da-gama",
+      "why": "The treasure fleets withdrew; two generations later the Portuguese arrived on the same monsoon roads."
+    },
+    {
+      "from": "da-gama",
+      "to": "magellan",
+      "why": "Da Gama opened the eastern road; Magellan’s fleet closed the world’s circle westward."
+    },
+    {
+      "from": "magellan",
+      "to": "longitude",
+      "why": "Circumnavigation proved the world round and sailable; finding one’s place on it remained deadly guesswork."
+    },
+    {
+      "from": "longitude",
+      "to": "cook",
+      "why": "The chronometer’s first great user: Cook, charting the Pacific with the new clocks."
+    },
+    {
+      "from": "cook",
+      "to": "maury",
+      "why": "Cook charted the coasts; Maury charted the water itself, from the logs of ten thousand Cooks’ sailors."
+    },
+    {
+      "from": "maury",
+      "to": "azoic",
+      "why": "The surface was being charted just as a confident error about the deep was being published."
+    },
+    {
+      "from": "azoic",
+      "to": "challenger-expedition",
+      "why": "The expedition that killed the azoic idea properly, by looking everywhere."
+    },
+    {
+      "from": "challenger-expedition",
+      "to": "fram-drift",
+      "why": "Challenger founded the science; Nansen gave it its Arctic proof and its next problem."
+    },
+    {
+      "from": "fram-drift",
+      "to": "bathysphere",
+      "why": "From drifting over the deep to descending into it, in a steel ball."
+    },
+    {
+      "from": "bathysphere",
+      "to": "aqua-lung",
+      "why": "The ball showed the deep to two men at a time; the lung opened the shallows to everyone."
+    },
+    {
+      "from": "aqua-lung",
+      "to": "tharp",
+      "why": "While divers explored the top, a woman at a desk in New York was revealing the bottom."
+    },
+    {
+      "from": "tharp",
+      "to": "trieste",
+      "why": "Tharp mapped the ridge’s rift; Piccard and Walsh descended to the trench’s floor."
+    },
+    {
+      "from": "trieste",
+      "to": "piccard-fish",
+      "why": "The bottom visit’s most famous observation is also its most doubted."
+    },
+    {
+      "from": "piccard-fish",
+      "to": "alvin",
+      "why": "After the heroic one-off dives came the workhorse that made the deep a workplace."
+    },
+    {
+      "from": "alvin",
+      "to": "cameron-sullivan",
+      "why": "Alvin opened the deep; half a century on, the extremes were revisited by new craft and one remarkable passenger."
+    },
+    {
+      "from": "cameron-sullivan",
+      "to": "argo-array",
+      "why": "From the rarest journeys to the most routine: four thousand robots now make the trip every ten days."
+    },
+    {
+      "from": "argo-array",
+      "to": "satellites",
+      "why": "The floats watch from inside; the satellites watch the skin from above."
+    },
+    {
+      "from": "satellites",
+      "to": "census",
+      "why": "The modern instruments set the stage for the modern stock-take: ten years of counting everything."
+    },
+    {
+      "from": "challenger-expedition",
+      "to": "census",
+      "why": "The Census was Challenger’s heir: the same impulse, at planetary scale and with databases."
+    },
+    {
+      "from": "trade",
+      "to": "cables",
+      "why": "Ships carry the world’s goods; the cables under them carry its words."
+    },
+    {
+      "from": "cables",
+      "to": "protein",
+      "why": "From what the ocean carries for us to what it feeds us."
+    },
+    {
+      "from": "protein",
+      "to": "the-catch",
+      "why": "Three billion people’s protein rides on a harvest that stopped growing a generation ago."
+    },
+    {
+      "from": "the-catch",
+      "to": "farms-pass-catch",
+      "why": "The plateau’s consequence arrived in 2022: the farms passed the boats."
+    },
+    {
+      "from": "farms-pass-catch",
+      "to": "overfished",
+      "why": "Farming grows; the wild stocks’ ledger is the harder read."
+    },
+    {
+      "from": "overfished",
+      "to": "whaling",
+      "why": "The stocks’ story has a completed precedent: the whales, hunted to the edge and partly back."
+    },
+    {
+      "from": "whaling",
+      "to": "plastic-inflow",
+      "why": "The killing mostly stopped; the leaking never started to."
+    },
+    {
+      "from": "plastic-inflow",
+      "to": "garbage-patch",
+      "why": "The leak’s most famous address is a gyre in the North Pacific."
+    },
+    {
+      "from": "garbage-patch",
+      "to": "plastic-deep",
+      "why": "The patch is the visible fraction; the trenches hold the rest of the story."
+    },
+    {
+      "from": "plastic-deep",
+      "to": "dead-zones",
+      "why": "Plastic is the new pollutant; the oldest is fertiliser, suffocating the coasts."
+    },
+    {
+      "from": "dead-zones",
+      "to": "noise",
+      "why": "From what we pour in to what we broadcast in: the rising noise."
+    },
+    {
+      "from": "noise",
+      "to": "mining-question",
+      "why": "The newest pressure would arrive with machines on the abyssal floor itself."
+    },
+    {
+      "from": "mining-question",
+      "to": "protection",
+      "why": "Against all of it, the countervailing act: protection, now with a treaty for the high seas."
+    },
+    {
+      "from": "whaling",
+      "to": "blue-whale",
+      "why": "The hunt’s greatest target is the wanderers’ first point; its recovery is measured in generations."
+    },
+    {
+      "from": "undescribed",
+      "to": "unmapped",
+      "why": "The unnamed species live, mostly, on the unmapped floor: two ignorances with the same shape."
+    },
+    {
+      "from": "unmapped",
+      "to": "fish-limit",
+      "why": "On the mapped fraction, even the basic rules — like how deep a fish can be — are still hypotheses."
+    },
+    {
+      "from": "fish-limit",
+      "to": "vent-dispersal",
+      "why": "The fish limit is chemistry; the vent puzzle is geography: how life crosses between oases."
+    },
+    {
+      "from": "vent-dispersal",
+      "to": "deep-biosphere",
+      "why": "Below the oases and the plains alike runs another unknown: the biosphere inside the floor."
+    },
+    {
+      "from": "deep-biosphere",
+      "to": "twilight-question",
+      "why": "The unknowns are stacked: life under the floor, and a disputed fortune of fish above it."
+    },
+    {
+      "from": "twilight-question",
+      "to": "other-oceans",
+      "why": "Earth’s ocean is not the only one to wonder about; it is not even the only one with missions."
+    },
+    {
+      "from": "other-oceans",
+      "to": "origin-of-life",
+      "why": "The alien oceans matter partly because of what our own may have done at its beginning."
+    },
+    {
+      "from": "origin-of-life",
+      "to": "sea-level-future",
+      "why": "From the ocean’s first question to its most urgent one: what it will do to the shores this century."
+    },
+    {
+      "from": "freezing-point",
+      "to": "sinking-water",
+      "why": "The sinking of cold salty water is the freezing-point point, put to work."
+    },
+    {
+      "from": "southern-ocean",
+      "to": "acc",
+      "why": "The Southern Ocean exists because this current draws its boundary."
+    },
+    {
+      "from": "acc",
+      "to": "krill",
+      "why": "The current that walls off Antarctica also drives the upwelling that feeds the krill."
+    },
+    {
+      "from": "upwelling",
+      "to": "enso",
+      "why": "El Niño is what happens when the Pacific’s greatest upwelling falters."
+    },
+    {
+      "from": "enso",
+      "to": "the-catch",
+      "why": "When the Humboldt upwelling fails in an El Niño, the world’s largest fishery feels it first."
+    },
+    {
+      "from": "waves",
+      "to": "hurricanes",
+      "why": "Ordinary waves are wind’s work; hurricane waves are the same physics at its most violent."
+    },
+    {
+      "from": "tsunami",
+      "to": "challenger-expedition",
+      "why": "Challenger’s era measured tsunamis by their arrival times; the science of the deep ocean and the waves on it grew up together."
+    },
+    {
+      "from": "heat-bank",
+      "to": "hurricanes",
+      "why": "Hurricanes are the heat bank’s withdrawals, made in a few violent days."
+    },
+    {
+      "from": "carbon-sink",
+      "to": "coccolithophores",
+      "why": "The carbon sink has a geological arm: the chalk-makers’ shells, sinking and staying."
+    },
+    {
+      "from": "acidification",
+      "to": "reefs",
+      "why": "Acidification’s first victims are the builders that precipitate carbonate — the reefs."
+    },
+    {
+      "from": "sea-level",
+      "to": "sea-level-future",
+      "why": "The measured rise so far is the opening of the question the open ring ends with."
+    },
+    {
+      "from": "vents-found",
+      "to": "chemosynthesis",
+      "why": "The 1977 dive found the animals; the chemistry that feeds them is the deep’s second sun."
+    },
+    {
+      "from": "black-smokers",
+      "to": "pompeii-worm",
+      "why": "The smokers’ chimneys are the Pompeii worm’s home ground."
+    },
+    {
+      "from": "lost-city",
+      "to": "origin-of-life",
+      "why": "Lost City is the living exhibit in the case for life’s origin at the vents."
+    },
+    {
+      "from": "cold-seeps",
+      "to": "brine-pools",
+      "why": "Seeps exhale methane; the brine pools collect the seafloor’s strangest water. Both are chemistry made visible."
+    },
+    {
+      "from": "trenches",
+      "to": "trieste",
+      "why": "The trenches’ deepest floor is the one Trieste reached in 1960."
+    },
+    {
+      "from": "challenger-deep",
+      "to": "piccard-fish",
+      "why": "The flatfish doubt lives at this point: it was reported here, in the stirred silt."
+    },
+    {
+      "from": "snailfish",
+      "to": "fish-limit",
+      "why": "The snailfish family holds the depth record that the TMAO hypothesis tries to explain."
+    },
+    {
+      "from": "pressure",
+      "to": "hadal-zone",
+      "why": "The hadal zone is where pressure’s arithmetic reaches eleven hundred atmospheres."
+    },
+    {
+      "from": "oxygen-minimum",
+      "to": "vampire-squid",
+      "why": "The oxygen minimum layer is the vampire squid’s home water, and its stillness is an adaptation to it."
+    },
+    {
+      "from": "sofar",
+      "to": "whale-song",
+      "why": "The channel built for navies is also the whale’s highway: the songs travel it."
+    },
+    {
+      "from": "marine-snow",
+      "to": "whale-fall",
+      "why": "Snow is the deep’s daily bread; a whale fall is its feast — the same economy at two scales."
+    },
+    {
+      "from": "marine-snow",
+      "to": "carbon-sink",
+      "why": "The snow is also a carbon conveyor: what sinks and stays buried is the sink made literal."
+    },
+    {
+      "from": "phytoplankton",
+      "to": "sediment-archive",
+      "why": "The archive on the floor is written by the plankton above: shell by shell, the ocean keeps its own diary."
+    },
+    {
+      "from": "diatoms",
+      "to": "sediment-archive",
+      "why": "Diatom shells are the archive’s most legible hand: the oozes are their accumulated glass."
+    },
+    {
+      "from": "the-shelf",
+      "to": "mangroves",
+      "why": "The shelf’s shallowest edge is where the mangroves stand."
+    },
+    {
+      "from": "seamounts",
+      "to": "tuna",
+      "why": "Seamounts gather life at every level — which is why the tuna fleets gather there too."
+    },
+    {
+      "from": "nodules",
+      "to": "mining-question",
+      "why": "The nodules are the object of the mining argument: geology’s slowest product, industry’s newest target."
+    },
+    {
+      "from": "sargasso",
+      "to": "the-eels",
+      "why": "The Sargasso is the eels’ destination: the gyre’s still centre is their spawning sea."
+    },
+    {
+      "from": "garbage-patch",
+      "to": "gyres",
+      "why": "The patch exists because the gyre does: the same circulation that organises the ocean collects its plastic."
+    },
+    {
+      "from": "plastic-inflow",
+      "to": "marine-snow",
+      "why": "The microplastic now falls with the snow — the deep’s food carrying the surface’s contaminant."
+    },
+    {
+      "from": "twilight-zone",
+      "to": "twilight-question",
+      "why": "The twilight zone’s disputed fortune is this ring’s fish, counted by echo."
+    },
+    {
+      "from": "nightly-commute",
+      "to": "marine-snow",
+      "why": "The commuters graze the snow on its way down and carry some of it deeper, packaged."
+    },
+    {
+      "from": "made-light",
+      "to": "midnight-zone",
+      "why": "Bioluminescence rules the midnight zone because it is the only light there is."
+    },
+    {
+      "from": "maury",
+      "to": "gyres",
+      "why": "Maury’s charts were the gyres’ first portraits, drawn from ten thousand logbooks."
+    },
+    {
+      "from": "tharp",
+      "to": "spreading",
+      "why": "Tharp’s rift valley was the visible crack that seafloor spreading explained."
+    },
+    {
+      "from": "bathysphere",
+      "to": "made-light",
+      "why": "Beebe’s dispatches from the Bathysphere were the world’s first reports of the deep’s living light."
+    },
+    {
+      "from": "polynesians",
+      "to": "arctic-tern",
+      "why": "The two greatest navigation traditions: the Polynesians reading the sea, the tern simply never leaving summer."
+    },
+    {
+      "from": "satellites",
+      "to": "sea-level",
+      "why": "The unbroken sea-level record exists because the altimeter satellites never stopped flying."
+    },
+    {
+      "from": "census",
+      "to": "undescribed",
+      "why": "The Census’s thousand new species are the measured edge of the undescribed majority."
+    },
+    {
+      "from": "protection",
+      "to": "great-barrier-reef",
+      "why": "The Great Barrier Reef is the protection idea’s largest single test."
+    },
+    {
+      "from": "overfished",
+      "to": "farms-pass-catch",
+      "why": "Overfishing and the farming turn are the same story read from two sides."
+    },
+    {
+      "from": "noise",
+      "to": "whale-song",
+      "why": "The noise problem is the song problem: the singers and the ships share one channel."
+    },
+    {
+      "from": "dead-zones",
+      "to": "oxygen-loss",
+      "why": "The coastal dead zones are the local form of the global deoxygenation."
+    },
+    {
+      "from": "whale-fall",
+      "to": "chemosynthesis",
+      "why": "A whale fall’s last stage runs on chemosynthesis — the oasis principle, rehearsed on a carcass."
+    },
+    {
+      "from": "grey-whale",
+      "to": "whaling",
+      "why": "The grey whale was hunted nearly out, protected, and recovered — the whaling story’s hopeful chapter."
+    },
+    {
+      "from": "tides",
+      "to": "longitude",
+      "why": "Both were navigation’s puzzles: the tides predicted by theory, longitude solved by a clock."
+    },
+    {
+      "from": "ekman",
+      "to": "fram-drift",
+      "why": "Ekman’s theory was born from the Fram’s sideways drift — the expedition posed the problem."
+    },
+    {
+      "from": "deep-temperature",
+      "to": "greenland-shark",
+      "why": "The cold deep’s condition is the Greenland shark’s whole life: slow, dark, and centuries long."
+    },
+    {
+      "from": "where-water-came",
+      "to": "other-oceans",
+      "why": "Earth’s water-delivery question now has company: the icy moons got oceans of their own, somehow."
+    },
+    {
+      "from": "salt-steady",
+      "to": "brine-pools",
+      "why": "The steady salt of the open ocean has a concentrated cousin: the brine pools, saltier than the sea can bear."
+    },
+    {
+      "from": "one-water",
+      "to": "pacific-half",
+      "why": "The one ocean’s largest share is the Pacific: half the water in a single basin."
+    },
+    {
+      "from": "thin-skin",
+      "to": "where-the-floor-lies",
+      "why": "The film metaphor made precise: nearly all of the film is more than two hundred metres deep."
+    },
+    {
+      "from": "living-space",
+      "to": "undescribed",
+      "why": "The largest living space is also the least catalogued: the two facts are the same fact."
+    },
+    {
+      "from": "thermocline",
+      "to": "the-conveyor",
+      "why": "The thermocline is the lid the conveyor’s cold water lives under."
+    },
+    {
+      "from": "deep-temperature",
+      "to": "deep-biosphere",
+      "why": "The cold dark water overlies a colder, darker world: life inside the floor itself."
+    },
+    {
+      "from": "pressure",
+      "to": "snailfish",
+      "why": "Pressure’s arithmetic is the snailfish’s daily condition, written in its soft skull."
+    },
+    {
+      "from": "marine-snow",
+      "to": "sediment-archive",
+      "why": "Snow that is eaten feeds the deep; snow that is not becomes the archive."
+    },
+    {
+      "from": "gyres",
+      "to": "garbage-patch",
+      "why": "The gyre’s slow inward drift gathers weed in one sea and plastic in another."
+    },
+    {
+      "from": "waves",
+      "to": "sardine-run",
+      "why": "The sardine run rides the cold inshore water the winter waves stir up."
+    },
+    {
+      "from": "denmark-strait",
+      "to": "amoc-future",
+      "why": "The cataract is one of the overturning’s filling spouts; its flow is among the quantities the weakening debate watches."
+    },
+    {
+      "from": "top-metres",
+      "to": "phytoplankton",
+      "why": "The top metres that outweigh the sky are also where the plankton work."
+    },
+    {
+      "from": "water-cycle",
+      "to": "monsoon",
+      "why": "The monsoon is the water cycle’s largest seasonal gesture: the ocean handing its vapour to a continent."
+    },
+    {
+      "from": "sea-ice-albedo",
+      "to": "southern-ocean",
+      "why": "The Southern Ocean carries much of the planet’s sea ice — and its albedo."
+    },
+    {
+      "from": "the-ridge",
+      "to": "young-floor",
+      "why": "The ridge’s spreading is why no part of the floor is old."
+    },
+    {
+      "from": "spreading",
+      "to": "tharp",
+      "why": "The stripes proved the spreading; Tharp’s rift was its first visible hint."
+    },
+    {
+      "from": "seamounts",
+      "to": "white-shark",
+      "why": "Seamounts are waypoints for the wanderers too: sharks navigate to them across empty water."
+    },
+    {
+      "from": "turbidity",
+      "to": "cables",
+      "why": "Turbidity currents are the cable-layers’ oldest enemy: the 1929 break was their first measurement."
+    },
+    {
+      "from": "kelp",
+      "to": "seagrass",
+      "why": "Kelp and seagrass: the two rooted gardens of the sunlit coast, one algal, one flowering."
+    },
+    {
+      "from": "reefs",
+      "to": "atolls",
+      "why": "A reef that keeps growing as its island sinks becomes an atoll: Darwin’s subsidence theory joins the two points."
+    },
+    {
+      "from": "bleaching",
+      "to": "acidification",
+      "why": "The reefs face the heat and the acid together — the twin invoices of the carbon century."
+    },
+    {
+      "from": "giant-squid",
+      "to": "sperm-whale",
+      "why": "The squid’s existence was proved in the sperm whale’s stomach long before it was filmed."
+    },
+    {
+      "from": "whale-song",
+      "to": "noise",
+      "why": "The song and the noise share the SOFAR channel: one evolved for it, one blunders into it."
+    },
+    {
+      "from": "salmon",
+      "to": "protein",
+      "why": "The salmon’s return feeds forests; its catch feeds people — the protein point at a single species’ scale."
+    },
+    {
+      "from": "tuna",
+      "to": "overfished",
+      "why": "The tuna are the wanderers most directly inside the overfishing ledger."
+    },
+    {
+      "from": "longitude",
+      "to": "satellites",
+      "why": "Longitude was solved by carrying time; it is kept now by clocks in orbit."
+    },
+    {
+      "from": "cook",
+      "to": "polynesians",
+      "why": "Cook’s charts met the Polynesians’ ocean already inhabited and named: two cartographies, one sea."
+    },
+    {
+      "from": "fram-drift",
+      "to": "ekman",
+      "why": "The Fram’s sideways drift was the observation; Ekman’s spiral was its explanation."
+    },
+    {
+      "from": "alvin",
+      "to": "vents-found",
+      "why": "Alvin is the craft that found the vents — the workhorse’s most famous dive."
+    },
+    {
+      "from": "argo-array",
+      "to": "heat-bank",
+      "why": "Argo keeps the heat bank’s books: the 91 per cent figure is its floats’ testimony."
+    },
+    {
+      "from": "cables",
+      "to": "turbidity",
+      "why": "The cables cross a floor that occasionally moves: turbidity currents broke them in sequence in 1929."
+    },
+    {
+      "from": "trade",
+      "to": "plastic-inflow",
+      "why": "The ships that carry the world’s goods also carry, in lost gear and spilled cargo, part of the leak."
+    },
+    {
+      "from": "protection",
+      "to": "reefs",
+      "why": "Reef protection is where the protected-area idea began; the treaty extends it to the open sea."
+    },
+    {
+      "from": "unmapped",
+      "to": "seamounts",
+      "why": "The unmapped floor still hides whole seamounts: new ones are found by gravity’s hints, then surveyed."
+    }
+  ],
+  "patches": [],
+  "genesis_sha256": "586d0b28250bff07120f5a377d5e83fe885714901e631415d50f486b053060d7"
+}
