@@ -224,6 +224,28 @@
    "blurb": "Before you download a single picture, this brain teaches you to see one. It starts where every viewer starts — with the flat bargain of paint on a surface, the steering of the eye, the skeleton of light and dark, colour as a set of relationships — then walks the whole long road: the oldest story ever dated, painted around a pig in a Sulawesi cave at least 51,200 years ago; Egypt's grid and Greece's canon; gold leaf and stained glass; Brunelleschi's mirror and Alberti's window, set against China's moving viewpoint and the geometry of girih tiles; ultramarine priced by the ounce in contracts, oil painting's invented inventor, mummy brown and Prussian blue; the camera's shock of 1839 (and the famous death-of-painting quote its supposed author never said); the wild beasts of 1905, the black square in the icon corner, the urinal the open exhibition hid; and at the end the questions that never close — a forger who fooled the experts because he painted what their theories predicted, a Rembrandt that stopped being one without a brushstroke changing, and the newest machine standing where the camera once stood. Every claim here is graded — settled, contested, or open — because learning to look and learning to doubt are the same lesson."
   },
   {
+   "brain_id": "bb180f48-c2b5-4a7f-b27f-ced72b0556e8",
+   "title": "Myths of the World",
+   "file": "myths-of-the-world.sbf2.brain",
+   "bytes": 180504,
+   "points": 116,
+   "synapses": 245,
+   "rings": 11,
+   "editions": 1,
+   "genesis_sha256": "2a6975b7b52470627dfc0143a9bdb3d4b241cc119c6d418e94ee72cd8de1b935",
+   "head_sha256": "2a6975b7b52470627dfc0143a9bdb3d4b241cc119c6d418e94ee72cd8de1b935",
+   "file_sha256": "6e222dd07a0227f258daef465f39c28131d6496a47dff0ef6995621212c3db50",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "N5PCCEPJJyDdEFcwAuNVKlQJoWs5tiSWe92eCdZe0BETr6h3cc33DUsIUS7BNfZ5wWw2hEUaS0pz8uP8toyCBA=="
+   },
+   "patches": [],
+   "blurb": "Every people on Earth has told itself the same handful of enormous stories — how the world began, why the waters once rose, who stole the fire, where the dead go, and how it will all end — and no two peoples have told them alike. This brain holds those stories side by side: Babylon’s order cut from a goddess’s body and the Rigveda’s hymn that doubts its own creation; the flood that answered human noise and the flood that was drained by thirteen years of labour; Esu at the crossroads, Anansi buying the Sky God’s stories, Raven stealing the sun out of a box; Inanna stripped at the seven gates, the Hero Twins beating Death at his own ballgame, Baldr waiting in Hel for the world to end and begin again. Each story is told as its own tradition tells it, with its oldest text and its keepers named — the baked clay library, the memorised Veda, the single surviving copy of the Popol Vuh. Where scholars have built great patterns from these stories — the dying-and-rising god, the hero’s one journey — the patterns stand here with their critics beside them, because the argument is part of the knowledge. And where nobody knows — how old a story can be, what was shown at Eleusis, why the tales of distant peoples rhyme — the brain leaves the question standing in the open frontier, where it belongs. Open it anywhere; the rings are the great questions, and every story in them is still being told by somebody."
+  },
+  {
    "brain_id": "3003794c-9db3-42ce-9f62-a5e2a648aa8d",
    "title": "Maps & the Shape of the Earth",
    "file": "maps.sbf2.brain",
@@ -708,6 +730,28 @@
    "blurb": "A sphere brain on the Ghent Altarpiece — the Adoration of the Mystic Lamb, completed in 1432 for a Ghent chapel by Hubert van Eyck, who began it, and his brother Jan, who finished it: the most stolen artwork in history, mapped the way the record actually runs. Here is the work: twelve oak panels, heaven assembled around a bleeding Lamb, a weekday face and a festival face. Here are the makers: an elder brother with no other surviving painting, a frame verse that names them both, and a six-year silence between a death and a dedication. Here are the patrons: two childless burghers who bought perpetual prayer and got perpetual fame. Here are the wanderings: iconoclasts and emperors, Paris and Berlin, a pawn ticket and a peace treaty, a salt mine and the men who flew it home. Here is the missing panel: a ransom correspondence, a deathbed, an envelope marked 'mutualité', and a police file still open after ninety years. And here is the restoration: a public campaign, centimetre by centimetre, that stripped away a sixteenth-century veil, gave the Lamb back its confronting face, proved the frame's verse original, and found the elder brother's hand beneath the younger's. Where the record is a claim, a theory or a debate, the point says so in its own lines; the questions the record does not close are held open at the rim."
   },
   {
+   "brain_id": "8426bf03-d693-4978-aa55-e72184f6f6d9",
+   "title": "The Bible",
+   "file": "the-bible.sbf2.brain",
+   "bytes": 176956,
+   "points": 105,
+   "synapses": 209,
+   "rings": 7,
+   "editions": 1,
+   "genesis_sha256": "b23bdea1ba3e1957f1cdbe8e44fd1a9327e21d92c14a630ed0886d042d35d0b6",
+   "head_sha256": "b23bdea1ba3e1957f1cdbe8e44fd1a9327e21d92c14a630ed0886d042d35d0b6",
+   "file_sha256": "e6729a4c379123e863b8e4e69848ce084824071c379da5765b1a97bd8ec1eb40",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "NpLc4OzYmYfixUXXLn+6SSmlWvyucOB3KSMELsEijOSscyOOud4+LaWp1P7YfQkVe7CyN51k+VGVQr8hW/grDQ=="
+   },
+   "patches": [],
+   "blurb": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a book, not a belief. The Bible is a library of ancient texts — written in Hebrew, Aramaic and Greek across roughly a thousand years, gathered into canons that differ between traditions, copied by hand for some fifteen centuries, and translated into more languages than any book in history. That record — manuscripts, canon lists, scribal practice, printing, translation, and the scholarship that studies them — is documented, and this brain maps the documentation. Begin at the centre, with the library itself. Then walk the shelves in any order: the canons that drew the boundaries, differently, community by community; the manuscripts that carried the text, from silver amulets and cave scrolls to the great codices and the storeroom that kept everything; the writing, where authorship and dating are filed as scholarship files them — the documentary hypothesis and its critics, the lost source Q, the disputed letters — positions labelled, none preached; the copyists, who counted letters, accumulated four hundred thousand variants, and built the discipline that weighs them; the translations, from seventy-two legendary elders in Alexandria through Jerome, Wycliffe and Tyndale to a counted 769 languages; and the open questions, where the record honestly runs out. One discipline runs through it, the wall this project keeps with every sacred subject: what the traditions hold is stated as what the traditions hold, accurately and respectfully, and attributed to them. Where scholars disagree — about dates, authors, or lost sources — the disagreement is filed as scholarship, with its standing. This brain adjudicates no theological claim: it affirms none and denies none, because its subject is the book — how it was written, gathered, copied, canonised and translated — and the book's history is rich enough to fill a sphere on its own."
+  },
+  {
    "brain_id": "ceff50c2-ac2f-4c57-aadb-104833cb2de4",
    "title": "The Quran",
    "file": "the-quran.sbf2.brain",
@@ -906,6 +950,28 @@
    "blurb": "A sphere brain on Pompeii: a working Roman town of perhaps eleven to twenty thousand people — bakers, fullers, politicians, children, the enslaved — buried by Vesuvius in 79 CE and read back, word by word, over two and a half centuries of excavation. Here are the city as it lived, the mountain it lived beside, the two days that ended it told from the one eyewitness account that survives, the centuries it lay buried and looted, the digging that recovered it from treasure hunt to science, the people the digging found, and the warning the place still delivers to the hundreds of thousands who live on the mountain now. Fact and estimate are kept apart throughout: populations and death tolls are labelled estimates with their methods shown, the eruption's date — August by the manuscripts, autumn by the newest evidence — is carried as the open argument it is, and the dead are treated as persons, named where names survive and left unembellished where they do not. Begin at the centre."
   },
   {
+   "brain_id": "8c83285d-0b2e-44ee-8719-b2578621da88",
+   "title": "The Antikythera Mechanism",
+   "file": "antikythera-mechanism.sbf2.brain",
+   "bytes": 159039,
+   "points": 93,
+   "synapses": 185,
+   "rings": 7,
+   "editions": 1,
+   "genesis_sha256": "e290e9a90b36cc885880684c928eda5fc1a1e2611295d4d3b2d6cd237a6be492",
+   "head_sha256": "e290e9a90b36cc885880684c928eda5fc1a1e2611295d4d3b2d6cd237a6be492",
+   "file_sha256": "11ae5805963358db9daab6887d085e4e588b31014cbf16d03b97c1143ec40624",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "0+yImGFcq9RADekTJdUOZHfurp15qVXf/d0ZUdBMDq8z2x4HZUEceIcCBDIp+8nqM5JrE5ODigy8VHaSlzX2BQ=="
+   },
+   "patches": [],
+   "blurb": "The Antikythera mechanism is the most complex machine to survive from the ancient world: a bronze geared cosmos, about the size of a shoebox, built in the second century BC to compute the cycles of the Sun, the Moon and the eclipses — and plausibly to display the planets — from a single turning input. Sponge divers found it in 1900 in a Roman-era wreck of Greek treasure off the island of Antikythera; after two thousand years on the seabed it sat in the National Archaeological Museum in Athens as a lump of corroded bronze, misread for half a century as a kind of astrolabe, before X-rays, CT scanners and raking light read the gears and the 3,500 letters of its own instruction manual out of the corrosion. This brain follows the evidence in the order it arrived: the wreck and the divers; the lump and its eighty-two fragments; the gear trains and the pin-and-slot that imitates the Moon's uneven motion; the dials — Metonic, Saros, the Games, the Egyptian ring — and the inscriptions that explain them; the makers argued over (Archimedes' shadow, Hipparchos's Rhodes, a Corinthian calendar); the dating argued over (letter forms near 150–100 BC against dial epochs reaching back to 205 BC); the reconstructions, from Derek de Solla Price's 'Gears from the Greeks' to the UCL team's 2021 cosmos model — a model, carried as a model — and the live fights over its calendar ring's holes and whether its gears ever truly ran. It ends where the record ends: with the questions still open, including the largest of them — whether the planets turned on its face or only in its text — and with the singularity that governs them all. This is the only one. There are no siblings to check it against, and every claim in these pages is priced accordingly."
+  },
+  {
    "brain_id": "4ee67283-9607-4ec9-9bcd-71f3dfafa143",
    "title": "The Wow! Signal",
    "file": "wow-signal.sbf2.brain",
@@ -992,6 +1058,28 @@
    },
    "patches": [],
    "blurb": "A sphere brain on the Library of Alexandria: the royal collection the Ptolemies built inside the Mouseion — its founding under the first kings, its dockside confiscations and copying floors, the librarians who edited Homer and measured the Earth, the numbers the ancient world claimed for it and the conversions those numbers demand — and its dying, which was not a fire but six centuries of purge, dockside burning, abolished stipends, a ruined quarter, and a format change, with the one-fire legend kept in its own ring and labeled as legend. Every ancient claim is filed with its author's name and its author's distance from the event; every destruction wears its date and its evidence weight; the elegy and the audit both get their full say. Begin at the centre."
+  },
+  {
+   "brain_id": "6f2a1c94-8b3d-4e57-a1c6-5d9e02f47b38",
+   "title": "Robert Johnson",
+   "file": "robert-johnson.sbf2.brain",
+   "bytes": 182280,
+   "points": 94,
+   "synapses": 206,
+   "rings": 7,
+   "editions": 1,
+   "genesis_sha256": "b4787f95c226679721b376236f645b6e5d38d555dcac80619d87da4980aafd3b",
+   "head_sha256": "b4787f95c226679721b376236f645b6e5d38d555dcac80619d87da4980aafd3b",
+   "file_sha256": "6b5c21d4ed88b5c859226442462b4991b8e25c340bd97b314a969f08cd8b806e",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "wxOYpa1mEYeVGdj+5qAaIRuEsZV6dWTGoi00uqkkmCXfrqjnqRqCMYOlANXG5eLO1Mqg03g/eIcFy21HycWWBg=="
+   },
+   "patches": [],
+   "blurb": "This brain organises the documented record of Robert Johnson — the life at its true thinness, the five days of recording that hold his whole legacy, the death the paperwork barely catches, the crossroads legend filed as legend with its archaeology exposed, the resurrection that began in 1961, the small hard corpus of evidence, and the questions still open. The wall runs through the whole sphere: what is documented is stated as documented, what is testimony is labelled testimony, what is legend is honoured as folklore and refused as biography. Twenty-nine songs outweigh the life that made them; this map keeps both ledgers, and does not merge them."
   },
   {
    "brain_id": "812a4d69-16e5-451e-b946-b98834eb3d26",
