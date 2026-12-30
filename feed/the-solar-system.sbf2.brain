@@ -1,0 +1,2585 @@
+{
+  "format": "sphere-brain",
+  "sbf": "2.0",
+  "brain_id": "9adc5dcc-ddf8-4f58-ad07-4e0bd68f0a27",
+  "title": "The Solar System",
+  "authored": "2026-12-30",
+  "author": "VCIN",
+  "provenance": {
+    "sources": [
+      "NASA NSSDC Planetary Fact Sheet (updated 13 November 2026): masses, diameters, rotations, distances, periods, temperatures, and moon counts for all eight planets and Pluto",
+      "NASA Science planet and Sun fact pages, and NASA/JPL mission pages and status reports: Voyager, Galileo, Cassini, Juno, New Horizons, Parker Solar Probe, Europa Clipper, Lucy, Psyche, Dragonfly, DART, and the Mars fleet",
+      "ESA and JAXA mission reporting: Rosetta, JUICE, Hera, and BepiColombo’s arrival at Mercury (November–December 2026), including the orbit-insertion anomaly and the unreleased sunshield",
+      "IAU and Minor Planet Center records: the 2006 planet definition and resolutions, and the March 2025 recognition of 128 new moons of Saturn",
+      "Primary papers named point by point in each point’s sources: Connelly et al. (2012) on the age of the first solids; Walsh et al. (2011) and Tsiganis et al. (2005) on the migration models; Sánchez-Lavega et al. (2024) on the Great Red Spot; Iess et al. (2019) on the mass of Saturn’s rings; Morgado et al. (2023) on Quaoar’s ring; Thomas et al. (2023) on DART’s measured effect; Seligman et al. (2025) on 3I/ATLAS",
+      "Standard histories and textbooks for the discovery era: Kepler and Newton, the 1846 discovery of Neptune, Halley’s comet in the records since 240 BCE"
+    ],
+    "method": "SBF 2.0 genesis composed from the public scientific record of the Solar System: its measurements, its mission reports, and its refereed literature, with current figures dated where they move (moon counts as recognised in March 2025; Voyager positions as of 30 December 2026). Figures were re-grounded figure by figure against the sources above before assembly. Disputed matters are carried as contested points, unanswered ones as open points; nothing ungrounded is carried as settled. No personal information about any person appears anywhere in this brain; attribution is the format’s own."
+  },
+  "preamble": "A sphere brain on the Solar System: the star that holds nearly all of it, the cloud it was made from, the clockwork it runs on, the four rocky worlds and the four giants, the moons that turned out to be worlds, the dwarf planets and the belts of leftovers, the comets that fall out of the dark, the machines we have sent to see it all, and the questions it has not yet answered.",
+  "core": {
+    "id": "core",
+    "title": "One star, and everything it kept",
+    "text": "The Solar System is what one cloud of gas and dust became: a star holding 99.86 per cent of the mass, and around it a thin remainder arranged into eight planets, a handful of dwarf planets, hundreds of moons, and uncounted smaller bodies, all turning the same way, in nearly the same plane, like the memory of the disk they were born in. It is four and a half billion years old, it is still being explored by machines we built, and its outermost citizens — the comets of the Oort cloud — live a quarter of the way to the next star. Everything in this brain is measured, visited, or honestly still unknown."
+  },
+  "rings": [
+    {
+      "id": "sun",
+      "name": "THE SUN",
+      "note": "The star itself: its fire, its layers, its wind, and the bubble it blows around everything."
+    },
+    {
+      "id": "origins",
+      "name": "HOW IT WAS MADE",
+      "note": "From a collapsing cloud to eight planets: the construction, and the arguments about how it went."
+    },
+    {
+      "id": "clockwork",
+      "name": "THE CLOCKWORK",
+      "note": "The rules the whole machine runs on: orbits, resonances, tides, and the measures we take of it."
+    },
+    {
+      "id": "rocky",
+      "name": "THE ROCKY WORLDS",
+      "note": "Mercury, Venus, Earth, and Mars: four small worlds of iron and stone, each with a different fate."
+    },
+    {
+      "id": "giants",
+      "name": "THE GIANTS",
+      "note": "Jupiter, Saturn, Uranus, and Neptune: the worlds that hold most of what the Sun left over."
+    },
+    {
+      "id": "moons",
+      "name": "THE MOONS",
+      "note": "Worlds in their own right: fire moons, ocean moons, captured moons, and one that rules our tides."
+    },
+    {
+      "id": "small-worlds",
+      "name": "THE SMALL WORLDS",
+      "note": "The dwarf planets: too round to be rubble, too small to clear their roads — and proud of it."
+    },
+    {
+      "id": "belts",
+      "name": "THE BELTS AND THE CLOUD",
+      "note": "The leftover building material: the asteroid belt, the Kuiper belt, and the comet cloud at the edge of the dark."
+    },
+    {
+      "id": "comets",
+      "name": "COMETS AND FALLING STONES",
+      "note": "Visitors from the cold storage: comets, meteors, impacts, and the new art of moving an asteroid."
+    },
+    {
+      "id": "visitors",
+      "name": "THE VISITORS",
+      "note": "The machines we have sent: flybys, orbiters, landers, and the two now sailing between the stars."
+    },
+    {
+      "id": "open",
+      "name": "THE OPEN SYSTEM",
+      "note": "What the Solar System has not yet told us."
+    }
+  ],
+  "memories": [
+    {
+      "id": "sun-star",
+      "ring": "sun",
+      "title": "A yellow dwarf, almost all of everything",
+      "text": "The Sun is a G-type main-sequence star, a yellow dwarf 1.39 million kilometres across — about 109 Earths side by side — with a mass of 1.9885 × 10³⁰ kilograms, some 333,000 Earths. That is 99.86 per cent of all the mass in the Solar System: everything else in this brain, every planet, moon, and comet together, is the remaining seventh of one per cent. About 1.3 million Earths would fit inside it.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, \"Sun: Facts\"",
+        "NASA NSSDC, Sun fact sheet"
+      ]
+    },
+    {
+      "id": "sun-fusion",
+      "ring": "sun",
+      "title": "The fire at the centre",
+      "text": "At the Sun’s core the temperature reaches about 15.7 million kelvin and the density about 150 grams per cubic centimetre — leaden plasma squeezed past anything on Earth. There the proton–proton chain fuses roughly 600 million tonnes of hydrogen into helium every second, and about four million tonnes of that mass simply leaves as light and heat. The energy then fights its way outward through the radiative zone on a random walk of zigzagging photons that takes, by most estimates, of the order of a hundred thousand years — so the sunlight warming you today was made before there were human beings to be warmed.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, \"Sun: Facts\"",
+        "Standard solar models, e.g. Bahcall, Pinsonneault & Basu (2001)"
+      ]
+    },
+    {
+      "id": "sun-layers",
+      "ring": "sun",
+      "title": "Layers of a star",
+      "text": "Above the core, energy radiates outward to about seventy per cent of the radius, then boils the rest of the way through a convection zone of rising and falling plasma. The visible surface, the photosphere, sits at 5,772 kelvin and is freckled with granulation — the tops of convection cells each about as wide as a continent. Above it lie the chromosphere and then the corona, the Sun’s outer atmosphere, which for reasons still argued over runs to millions of degrees while the surface below it is thousands of times cooler.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, \"Sun: Facts\"",
+        "IAU nominal solar values (2015)"
+      ]
+    },
+    {
+      "id": "sun-composition",
+      "ring": "sun",
+      "title": "What the Sun is made of",
+      "text": "By mass the Sun is about seventy-three per cent hydrogen and twenty-five per cent helium, with everything else — oxygen, carbon, iron, and every other element — sharing the last two per cent. Astronomers call that two per cent \"metals,\" and it matters out of all proportion: it is the part the planets are made of. We know the recipe because the Sun’s light, spread into a spectrum, is crossed by dark absorption lines, each one the fingerprint of an element in its atmosphere — the same lines that first revealed helium on the Sun, in 1868, before it was ever found on Earth.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, \"Sun: Facts\"",
+        "Asplund et al. (2009), solar photospheric abundances"
+      ]
+    },
+    {
+      "id": "sun-rotation",
+      "ring": "sun",
+      "title": "A star that spins unevenly",
+      "text": "The Sun is not solid, and it does not turn like a top. Its equator completes a rotation in about twenty-five days while the regions near its poles take nearer thirty-five, and the interior turns at yet other rates that helioseismology — the study of sound waves ringing through the Sun — has mapped layer by layer. This differential rotation winds the Sun’s magnetic field up like thread on a spool, and the winding drives much of what the Sun does next.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, solar rotation summaries",
+        "Reviews of helioseismology, e.g. Christensen-Dalsgaard (2002)"
+      ]
+    },
+    {
+      "id": "sun-cycle",
+      "ring": "sun",
+      "title": "The eleven-year heartbeat",
+      "text": "Roughly every eleven years the Sun’s magnetic activity rises to a stormy maximum — sunspots multiply, flares and eruptions peak — then subsides, and the whole magnetic field flips its polarity and begins again. Sunspots are cooler, darker patches where magnetic fields choke the flow of heat, some of them wider than the Earth. The present cycle, the twenty-fifth since records began, was declared at its maximum in October 2024 by NASA, NOAA, and the international prediction panel.",
+      "status": "settled",
+      "sources": [
+        "NASA/NOAA/ESA announcement of Solar Cycle 25 maximum, October 2024",
+        "NASA Science, \"Sun: Facts\""
+      ]
+    },
+    {
+      "id": "sun-flares",
+      "ring": "sun",
+      "title": "Storms from the Sun",
+      "text": "Solar flares are the largest explosions in the Solar System, and the coronal mass ejections that often accompany them can throw a billion tonnes of charged plasma into space. When one struck Earth in September 1859 — the Carrington Event, named for the astronomer who watched the flare — telegraph systems sparked and failed and aurorae burned over the tropics. A comparable storm in March 1989 collapsed Quebec’s power grid in ninety seconds and left six million people in the dark. Modern civilisation runs on satellites and grids that the Sun can reach; space weather is now forecast like weather.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, accounts of the 1859 Carrington Event",
+        "Hydro-Québec / NASA records of the March 1989 storm"
+      ]
+    },
+    {
+      "id": "sun-wind",
+      "ring": "sun",
+      "title": "The wind that never stops",
+      "text": "The corona is so hot that its outer layers escape the Sun’s gravity entirely, streaming outward in all directions as the solar wind — a thin plasma flowing past Earth at a few hundred kilometres a second. Eugene Parker predicted it in 1958, when the idea was still doubted, and spacecraft measured it within a few years; the probe that now dives into the corona bears his name. The wind inflates the heliosphere, a bubble of solar influence carved into the interstellar medium, and everything in this brain lives inside it.",
+      "status": "settled",
+      "sources": [
+        "Parker (1958), ApJ 128",
+        "NASA Science, solar wind summaries"
+      ]
+    },
+    {
+      "id": "sun-heliosphere",
+      "ring": "sun",
+      "title": "The bubble and its skin",
+      "text": "Where the solar wind slows abruptly, at a boundary called the termination shock, the heliosphere begins its long outer shore. Voyager 1 crossed that shock in December 2004 at 94 AU from the Sun; Voyager 2 crossed in 2007 at 84 AU — the bubble is squashed, not round. Both then crossed the heliopause, the true edge where solar wind gives way to the wind between the stars: Voyager 1 in August 2012 at 121.6 AU, Voyager 2 in November 2018 at 119 AU. They are the only machines ever to have tasted interstellar space directly.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Voyager mission status reports",
+        "Stone et al. (2013) and Stone et al. (2019), Science"
+      ]
+    },
+    {
+      "id": "sun-neutrinos",
+      "ring": "sun",
+      "title": "Ghosts from the core",
+      "text": "Fusion in the core also makes neutrinos — particles so aloof that some sixty-five billion of them pass through every square centimetre of you every second, day and night alike, the night ones having crossed the whole Earth first. Detectors buried in mines caught a mere handful, and for thirty years they counted only a third of the expected number: the solar neutrino problem. Its resolution, confirmed in 2001–02, was that neutrinos change flavour on the way — a discovery about the particles, not the Sun, which won a share of the 2015 Nobel Prize in Physics and proved the core’s fire is exactly where theory said it was.",
+      "status": "settled",
+      "sources": [
+        "SNO Collaboration results (2001–02)",
+        "Nobel Prize in Physics 2015 citation"
+      ]
+    },
+    {
+      "id": "sun-touch",
+      "ring": "sun",
+      "title": "The probe that touched the Sun",
+      "text": "NASA’s Parker Solar Probe, launched in 2018, flies through the corona itself. On 24 December 2024 it passed just 6.1 million kilometres above the visible surface at about 692,000 kilometres an hour — closer to the Sun, and faster, than any human-made object has ever been — behind a carbon heat shield facing temperatures near 1,400 degrees Celsius while its instruments sat near room temperature. It has repeated passes at that distance since, most recently in December 2026.",
+      "status": "settled",
+      "sources": [
+        "Johns Hopkins APL / NASA Parker Solar Probe releases, December 2024",
+        "NASA Parker Solar Probe mission pages"
+      ]
+    },
+    {
+      "id": "origins-nebula",
+      "ring": "origins",
+      "title": "The cloud that fell inward",
+      "text": "The Solar System began about 4.6 billion years ago when part of a cold molecular cloud — gas and dust between the stars, the wreckage of earlier generations of stars — began to collapse under its own gravity. As it fell inward it spun faster, like a skater drawing in her arms, and flattened into a rotating disk with most of the mass at the centre. The centre heated until it lit as the Sun; the disk around it, holding barely a thousandth of the mass, became everything else. The planets still orbit in that disk’s plane, in that disk’s direction: the collapse is written into the architecture.",
+      "status": "settled",
+      "sources": [
+        "Standard nebular theory, from Kant (1755) and Laplace (1796) to modern disk models",
+        "NASA Science, solar system formation summaries"
+      ]
+    },
+    {
+      "id": "origins-oldest",
+      "ring": "origins",
+      "title": "The oldest things there are",
+      "text": "The oldest dated solids in the Solar System are calcium–aluminium-rich inclusions — pale flecks inside primitive meteorites — measured at 4.568 billion years old. They condensed from the hot inner nebula in its first few hundred thousand years, before any planet existed, and meteorites have carried them, unaltered, ever since. Every age in the system is counted from them: they are year zero.",
+      "status": "settled",
+      "sources": [
+        "Connelly et al. (2012), Science 338 — Pb–Pb age of CAIs",
+        "Bouvier & Wadhwa (2010), Nature Geoscience"
+      ]
+    },
+    {
+      "id": "origins-pebbles",
+      "ring": "origins",
+      "title": "From dust to worlds",
+      "text": "Building planets is harder than it sounds: dust grains stick, but metre-sized boulders drift into the star, and kilometre bodies must grow by gravity alone. The modern picture runs from dust to pebbles, then — where the disk’s gas drag concentrated pebbles into streams that collapsed under their own gravity — straight to planetesimals a hundred kilometres wide, skipping the dangerous sizes. Those collided and merged over tens of millions of years into the rocky planets, while beyond the snow line the cores of the giants grew fast enough to capture gas before the disk blew away.",
+      "status": "settled",
+      "sources": [
+        "Johansen et al. (2015), Science Advances — streaming instability",
+        "Reviews of planet formation, e.g. Raymond et al. (2014)"
+      ]
+    },
+    {
+      "id": "origins-snowline",
+      "ring": "origins",
+      "title": "The snow line",
+      "text": "In the young disk there was a distance — a few AU out, near where Jupiter would form — beyond which it was cold enough for water to freeze in space. Across that snow line the amount of solid material jumped severalfold, because ice joined rock as building material. That is why the system divides as it does: small dry rocky worlds inside the line, and outside it cores that grew big enough, quickly enough, to seize hydrogen and helium from the disk itself and become giants. The line is gone; the division it made is permanent.",
+      "status": "settled",
+      "sources": [
+        "Standard disk models; Hayashi (1981) minimum-mass solar nebula",
+        "NASA Science, formation summaries"
+      ]
+    },
+    {
+      "id": "origins-water",
+      "ring": "origins",
+      "title": "Where Earth’s water came from",
+      "text": "Earth formed inside the snow line, from dry material, yet it has oceans. The water must have arrived in the building blocks or been delivered by impacts, and the fingerprint used to judge the suspects is the ratio of deuterium to ordinary hydrogen in the water. Comets measured so far mostly fail the match — the water in comet 67P, tasted by Rosetta, carries about three times Earth’s proportion of deuterium — while carbon-rich asteroids of the kind that still fall as carbonaceous chondrite meteorites match the oceans well. The leading verdict: Earth’s water came mostly with asteroid-like material, much of it possibly there from the start.",
+      "status": "settled",
+      "sources": [
+        "Altwegg et al. (2015), Science — Rosetta ROSINA results for 67P",
+        "Alexander et al. (2012), Science — chondrite D/H systematics"
+      ]
+    },
+    {
+      "id": "origins-grand-tack",
+      "ring": "origins",
+      "title": "The Grand Tack",
+      "text": "One influential model has Jupiter misbehaving in its youth: growing early, it ploughed inward through the disk to about 1.5 AU — roughly Mars’s present orbit — until Saturn, growing behind it, caught up and locked it into a resonance that dragged them both back outward, like a sailboat tacking against the wind. The excursion would explain two otherwise awkward facts: Mars is oddly small, as if its feeding zone were truncated, and the asteroid belt mixes dry inner material with icy outer material, as if something had stirred it from both directions. It is a model, not a measurement, and it is argued about accordingly.",
+      "status": "contested",
+      "sources": [
+        "Walsh et al. (2011), Nature 475 — the Grand Tack hypothesis",
+        "Subsequent debate in the planet-formation literature"
+      ]
+    },
+    {
+      "id": "origins-nice",
+      "ring": "origins",
+      "title": "The Nice model: the giants move",
+      "text": "In the model named for the French city where it was drafted, the four giant planets began in a tighter, tidier row, surrounded by a broad disk of leftover icy planetesimals. Gravitational jostling eventually broke the arrangement: the giants lurched outward (Uranus and Neptune possibly swapping places), and the planetesimal disk rained inward, scattering comets everywhere and flinging the Kuiper belt into its present shape. Something like this is needed to explain the belt, the Trojans, and the captured moons; exactly when it happened — within the first hundred million years, on current evidence, rather than in a late cataclysm — is part of the continuing argument.",
+      "status": "contested",
+      "sources": [
+        "Tsiganis et al. (2005), Nature 435 — the Nice model",
+        "Clement et al. (2018) and later timing studies"
+      ]
+    },
+    {
+      "id": "origins-bombardment",
+      "ring": "origins",
+      "title": "The Late Heavy Bombardment",
+      "text": "Rocks brought back from the Moon cluster in age around 3.9 billion years, as if the Moon — and by implication the Earth — were pounded by impacts in a spike some six or seven hundred million years after the system formed: the Late Heavy Bombardment. The clustering is real in the samples, but the samples all come from near one great basin, Imbrium, whose debris may have salted every landing site. Whether there was a true cataclysm or merely the long tail of accretion, sampled unfairly, remains one of the system’s genuine open arguments — carried here as contested, because it is.",
+      "status": "contested",
+      "sources": [
+        "Tera, Papanastassiou & Wasserburg (1974) — the original cataclysm claim",
+        "Boehnke & Harrison (2016), PNAS — the case against a sharp spike"
+      ]
+    },
+    {
+      "id": "origins-trigger",
+      "ring": "origins",
+      "title": "A supernova’s push?",
+      "text": "Meteorites carry the decay products of aluminium-26 and iron-60 — isotopes that live only a few million years and are forged in massive stars. Their presence in the system’s first solids says a massive star died nearby just as the Sun was born, and one long-standing idea is that its shock wave both seeded the cloud with those isotopes and gave it the push that started its collapse. The isotopes are measured fact; the push is inference, and other nurseries — winds from massive stars in the same birth cluster — could have delivered them without any single dramatic trigger.",
+      "status": "contested",
+      "sources": [
+        "Cameron & Truran (1977) — the trigger hypothesis",
+        "Reviews of short-lived radionuclides in early solar system materials"
+      ]
+    },
+    {
+      "id": "origins-disks-elsewhere",
+      "ring": "origins",
+      "title": "Other systems, caught in the act",
+      "text": "Since 2014 the ALMA radio observatory has photographed planet-forming disks around young stars in fine detail — most famously HL Tauri, a star younger than a million years whose disk already carries dark rings and gaps, the signature of planets sweeping their lanes. Thousands of finished exoplanets now stand as the comparison set for our one system: giant planets hugging their stars, compact rows of super-Earths, architectures we do not have. Our system’s history has to be read as one outcome among many — orderly, and perhaps not the most common kind.",
+      "status": "settled",
+      "sources": [
+        "ALMA Partnership (2015), ApJ Letters — the HL Tauri image",
+        "NASA Exoplanet Archive counts"
+      ]
+    },
+    {
+      "id": "clock-au",
+      "ring": "clockwork",
+      "title": "The astronomical unit",
+      "text": "The system’s yardstick is the astronomical unit: the mean distance from Earth to Sun, fixed by definition since 2012 at exactly 149,597,870.7 kilometres. Light covers it in eight minutes nineteen seconds, so we always see the Sun as it was eight minutes ago — and Neptune, thirty units out, as it was more than four hours ago. Every distance in this brain is measured against that one span.",
+      "status": "settled",
+      "sources": [
+        "IAU Resolution B2 (2012) — the au as a defined length",
+        "NASA NSSDC Planetary Fact Sheet"
+      ]
+    },
+    {
+      "id": "clock-kepler",
+      "ring": "clockwork",
+      "title": "Kepler’s rules, Newton’s reason",
+      "text": "Between 1609 and 1619 Johannes Kepler, working from Tycho Brahe’s meticulous observations of Mars, extracted three rules: planets move in ellipses with the Sun at one focus; each sweeps out equal areas in equal times, hurrying near the Sun and dawdling far away; and the square of a planet’s year matches the cube of its distance. In 1687 Newton showed all three fall out of a single law of universal gravitation — the rules became a reason, and the clockwork had a mechanism.",
+      "status": "settled",
+      "sources": [
+        "Kepler, Astronomia Nova (1609) and Harmonices Mundi (1619)",
+        "Newton, Principia (1687)"
+      ]
+    },
+    {
+      "id": "clock-resonance",
+      "ring": "clockwork",
+      "title": "Resonances: the gears mesh",
+      "text": "Where orbital periods fall into simple ratios, gravity’s small tugs arrive in step and add up. Pluto circles three times for Neptune’s every two, locked in a 3:2 resonance that keeps them from ever meeting. Jupiter’s moons Io, Europa, and Ganymede are chained 1:2:4 — for each of Ganymede’s orbits Europa makes two and Io four, the only triple resonance known. In the asteroid belt the same mechanism works in reverse: at distances where a body would circle three times per Jupiter orbit, the tugs add up to ejection, and the Kirkwood gaps stand empty.",
+      "status": "settled",
+      "sources": [
+        "Standard celestial mechanics; Murray & Dermott, Solar System Dynamics (1999)"
+      ]
+    },
+    {
+      "id": "clock-mercury-spin",
+      "ring": "clockwork",
+      "title": "Mercury’s three-for-two day",
+      "text": "Mercury turns exactly three times on its axis for every two journeys around the Sun — a 3:2 spin–orbit resonance, settled into long ago by the Sun’s tides on the planet’s lopsided figure. The consequence is a calendar no novelist would dare: one full solar day on Mercury, sunrise to sunrise, lasts two Mercurian years — 176 Earth days. Radar pulses bounced off the planet in 1965 first exposed the slow spin, overturning the long-held belief that Mercury kept one face to the Sun forever.",
+      "status": "settled",
+      "sources": [
+        "Pettengill & Dyce (1965), Nature — radar determination of Mercury’s rotation",
+        "NASA NSSDC Mercury fact sheet"
+      ]
+    },
+    {
+      "id": "clock-tides",
+      "ring": "clockwork",
+      "title": "Tides: the slow theft",
+      "text": "The Moon’s gravity raises two bulges in Earth’s oceans, and Earth’s faster spin drags the near bulge ahead of the Moon — which tugs the Moon forward into a higher, wider orbit while braking Earth’s rotation in payment. Laser reflectors left on the lunar surface measure the theft precisely: the Moon recedes 3.8 centimetres a year, and the day lengthens by roughly two milliseconds a century. Run the film backward and the Moon was once far closer and the day far shorter; run it forward and total solar eclipses are temporary, ending in some six hundred million years when the Moon is too far away to cover the Sun.",
+      "status": "settled",
+      "sources": [
+        "Lunar laser ranging results, Apollo reflector network",
+        "NASA Science, Moon facts"
+      ]
+    },
+    {
+      "id": "clock-seasons",
+      "ring": "clockwork",
+      "title": "Seasons are tilt, not distance",
+      "text": "Earth’s axis leans 23.4 degrees, and it is the lean — not our distance from the Sun — that makes the seasons: each hemisphere takes its half-year facing the Sun more directly, then yields. The proof is in the calendar: Earth is actually nearest the Sun in early January, in the depth of the northern winter. Mars leans 25.2 degrees and has Earthlike seasons, only longer; Uranus, knocked onto its side, has the strangest of all.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Planetary Fact Sheet — obliquities",
+        "NASA Science, Earth facts"
+      ]
+    },
+    {
+      "id": "clock-lagrange",
+      "ring": "clockwork",
+      "title": "Five places to park",
+      "text": "In any two-body system there are five points where a third, small body can keep station with the pair, held by the balance of their gravities and the turning frame: the Lagrange points. The two stable ones, L4 and L5, sixty degrees ahead of and behind a planet, collect tenants — Jupiter’s Trojan asteroids camp there in thousands. We park machines at the rest: solar observatories watch the Sun from Earth’s L1, and the James Webb Space Telescope works from L2, a million and a half kilometres out on the night side.",
+      "status": "settled",
+      "sources": [
+        "Standard celestial mechanics",
+        "NASA mission pages for SOHO and Webb"
+      ]
+    },
+    {
+      "id": "clock-precession",
+      "ring": "clockwork",
+      "title": "The wobbling axis",
+      "text": "Earth’s axis does not point forever at Polaris: like a slowing top, it traces a full circle in about 26,000 years, a motion called precession, known since Hipparchus compared star charts across two centuries. Combined with slow changes in the tilt itself and in the shape of the orbit — the Milankovitch cycles, on timescales of tens to hundreds of thousands of years — it redistributes sunlight between the seasons and hemispheres, and the rhythm matches the coming and going of the ice ages in the geological record.",
+      "status": "settled",
+      "sources": [
+        "Standard references on precession and Milankovitch cycles",
+        "Hays, Imbrie & Shackleton (1976), Science"
+      ]
+    },
+    {
+      "id": "clock-scale",
+      "ring": "clockwork",
+      "title": "The system, to scale",
+      "text": "Shrink the Sun to a ball 1.4 metres across and the system becomes walkable: Earth is a peppercorn a centimetre wide, 150 metres away; Jupiter a grapefruit at three-quarters of a kilometre; Neptune a plum nearly four and a half kilometres off, circling in a park gone dark and quiet. And the nearest other star, at the same scale, is forty thousand kilometres away. The Solar System is mostly nothing, arranged around one bright centre — which is why the planets took so long to visit, and why the comets of the Oort cloud are so profoundly far.",
+      "status": "settled",
+      "sources": [
+        "Arithmetic from NASA NSSDC diameters and distances"
+      ]
+    },
+    {
+      "id": "clock-chaos",
+      "ring": "clockwork",
+      "title": "Orderly, but not forever guaranteed",
+      "text": "The clockwork is stable on every timescale that matters to us, but long computer integrations show it is technically chaotic: stretch the calculations to billions of years and tiny uncertainties bloom. In such integrations Mercury’s eccentric orbit, in about one per cent of trials, destabilises within the next five billion years — wandering far enough to collide with Venus or fall toward the Sun, and unsettling the inner system as it goes. The other ninety-nine per cent of futures are calm. It is the system’s one known structural flaw, and it is scheduled, if at all, for after the Sun itself has changed beyond recognition.",
+      "status": "settled",
+      "sources": [
+        "Batygin & Laughlin (2008), ApJ 683",
+        "Laskar & Gastineau (2009), Nature 459"
+      ]
+    },
+    {
+      "id": "mercury-shrunk",
+      "ring": "rocky",
+      "title": "Mercury: the planet that shrank",
+      "text": "Mercury is the smallest planet — 4,879 kilometres across — and the densest after Earth, because most of it is core: an iron heart some 2,000 kilometres in radius, filling about eighty-five per cent of the planet’s radius, wrapped in a silicate rind only a few hundred kilometres thick. As the great core cooled, the whole planet contracted, and its surface wrinkled like the skin of a drying apple into lobate scarps — cliffs hundreds of kilometres long and up to a kilometre high. Why Mercury is so iron-rich is its own mystery: a giant impact that stripped its mantle away is the usual suspect, unproven.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Mercury fact sheet",
+        "MESSENGER mission results summaries, NASA/JHU APL"
+      ]
+    },
+    {
+      "id": "mercury-weather",
+      "ring": "rocky",
+      "title": "Four hundred degrees, both ways",
+      "text": "With almost no atmosphere — only a whisper of atoms knocked off its own surface by sunlight and impacts — Mercury cannot carry heat from day side to night. The noon equator reaches about 430 degrees Celsius, hot enough to melt lead; the midnight side falls to about minus 180, colder than anywhere on Earth’s surface by a hundred degrees. No planet swings wider. And yet, in the one place the Sun never reaches, there is ice.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Mercury fact sheet — temperature range",
+        "NASA Science, Mercury facts"
+      ]
+    },
+    {
+      "id": "mercury-ice",
+      "ring": "rocky",
+      "title": "Ice at the closest planet",
+      "text": "At Mercury’s poles the floors of deep craters lie in permanent shadow, never touched by sunlight in billions of years, and act as cold traps colder than the night side. Earth-based radar saw bright, reflective deposits there in the 1990s, and NASA’s MESSENGER orbiter confirmed in 2012 that they are water ice — in places nearly pure, in places buried under a dark insulating blanket of organic-rich material. The innermost planet keeps frozen water at its poles: the system is stranger than the map suggests.",
+      "status": "settled",
+      "sources": [
+        "NASA/JHU APL MESSENGER announcement, November 2012",
+        "Neumann et al. (2013), Science"
+      ]
+    },
+    {
+      "id": "venus-backwards",
+      "ring": "rocky",
+      "title": "Venus: the planet that turns the wrong way",
+      "text": "Venus spins backwards — retrograde, against the direction of its orbit and of every other planet’s spin — and it spins with majestic slowness: one rotation takes 243 Earth days, longer than its year of 225 days. Its axis is tipped 177.4 degrees, which is to say it is nearly upside down, and a popular account blames an ancient collision for flipping it; the truth is that tidal and atmospheric torques may have done the job without any impact, and the case is not closed. From its surface, if you could see through the murk, the Sun would rise in the west — once every 117 Earth days.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Venus fact sheet",
+        "Correia & Laskar (2001), Nature — Venus spin evolution"
+      ]
+    },
+    {
+      "id": "venus-furnace",
+      "ring": "rocky",
+      "title": "Venus: the furnace next door",
+      "text": "Venus is Earth’s near-twin in size — 12,104 kilometres across — and its cautionary tale. A carbon dioxide atmosphere ninety-two times denser than Earth’s presses on its surface with the weight of a kilometre of ocean, and its greenhouse effect runs without limit: the surface everywhere, poles and equator, night and day, sits at about 464 degrees Celsius, hot enough to melt lead, under clouds of sulphuric acid. The surface itself is young — crater counts say the whole face was repaved a few hundred million years ago, as if the planet periodically melts its own crust clean. Whether Venus once had oceans, and for how long, is one of the great unsettled questions of the inner system.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Venus fact sheet",
+        "Magellan mission results; reviews of Venus resurfacing"
+      ]
+    },
+    {
+      "id": "venus-phosphine",
+      "ring": "rocky",
+      "title": "The phosphine affair",
+      "text": "In 2020 a team reported phosphine gas in Venus’s clouds — a gas that on Earth is made by life and by industry, and that known chemistry struggles to produce in Venusian conditions. The claim drew worldwide attention and immediate, heavyweight scepticism: re-analyses shrank the signal toward the edge of detectability, and later observations have neither cleanly confirmed nor cleanly killed it. The honest position, several years on, is that the detection itself is unresolved — a live lesson in how a claim at the edge of the data should be carried: neither believed nor buried.",
+      "status": "contested",
+      "sources": [
+        "Greaves et al. (2021), Nature Astronomy — the original claim",
+        "Subsequent re-analyses and follow-up observations, 2021–2024"
+      ]
+    },
+    {
+      "id": "earth-blue",
+      "ring": "rocky",
+      "title": "Earth: the reference world",
+      "text": "Earth, 12,756 kilometres across, is the standard against which every other world in this brain is silently compared — the one astronomical unit, the one Earth mass, the one year. It is the only planet with liquid-water oceans on its surface (seventy-one per cent of it), the only one with an oxygen atmosphere, the only one with plate tectonics continuously recycling its crust, and the only place in the universe where life is known to exist. Its magnetic field, raised by the churning liquid iron of its outer core, deflects the solar wind that stripped Mars bare.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Earth fact sheet",
+        "NASA Science, Earth facts"
+      ]
+    },
+    {
+      "id": "earth-moon-pair",
+      "ring": "rocky",
+      "title": "An unusually large moon",
+      "text": "Earth’s Moon is a quarter of its diameter — by far the largest moon, relative to its planet, among the eight planets, so large that the pair is sometimes fairly called a double planet. The two are bound by more than sentiment: the Moon stabilises Earth’s axial tilt against chaotic wandering, drives the tides under which much early life evolved, and lengthens the day it once hurried. The Moon gets its own full telling in the moons ring of this brain; here it stands as part of Earth’s identity, because without it this would be a different planet.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Earth and Moon fact sheets",
+        "Laskar et al. (1993) — lunar stabilisation of obliquity"
+      ]
+    },
+    {
+      "id": "mars-mountain",
+      "ring": "rocky",
+      "title": "Mars: the tallest mountain",
+      "text": "Olympus Mons on Mars is a shield volcano about 600 kilometres across — the size of France, roughly — rising some 22 kilometres above its surroundings, two and a half times the height of Everest above the sea. It could grow so large because Mars has no plate tectonics: the crust stayed still over the hot spot for billions of years while the lava piled up, and the weaker gravity let the pile stand taller. Beside it runs Valles Marineris, a canyon system more than 4,000 kilometres long that would stretch across the United States — not carved by any river, but a crack where the crust pulled apart.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Mars facts",
+        "USGS / Mars Orbiter Laser Altimeter topography"
+      ]
+    },
+    {
+      "id": "mars-air",
+      "ring": "rocky",
+      "title": "Mars: air too thin to feel",
+      "text": "Mars today is a frozen desert under an atmosphere of carbon dioxide less than one per cent as thick as Earth’s — about six thousandths of our surface pressure, too thin for liquid water to sit stable on the surface, and too thin to stop the rain of ultraviolet and cosmic radiation. Its mean temperature is minus 65 degrees Celsius; a warm equatorial noon can touch twenty degrees while the same night falls a hundred lower. Yet the thin air still works: it raises planet-wide dust storms that can veil the whole globe for months, and lays frost and dry-ice snow on the winter pole.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Mars fact sheet",
+        "NASA Science, Mars facts"
+      ]
+    },
+    {
+      "id": "mars-year",
+      "ring": "rocky",
+      "title": "A Martian year",
+      "text": "Mars turns in 24 hours 37 minutes — close enough to our day that mission teams live on \"Mars time\" and call each day a sol — and circles the Sun in 687 Earth days. Tilted 25.2 degrees, nearly Earth’s tilt, it has true seasons; but its orbit is noticeably elliptical, so southern summers, arriving near perihelion, run shorter and fiercer than northern ones. The polar caps breathe with the seasons: carbon dioxide frost comes and goes over permanent caps of water ice that, melted, would cover the planet in an ocean eleven metres deep.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Mars fact sheet",
+        "NASA Science, Mars facts"
+      ]
+    },
+    {
+      "id": "mars-water",
+      "ring": "rocky",
+      "title": "Mars: the water that was",
+      "text": "The dry Mars of today is a ruin of a wetter world. Orbiters have mapped dendritic valley networks, deltas, and lake beds; rovers have stood in ancient stream gravels and on the shore deposits of a lake that filled Gale crater for millions of years, and Perseverance now works a river delta in Jezero. The water went two ways: some escaped to space as the atmosphere thinned — Mars’s remaining air is measurably enriched in heavy isotopes, the signature of loss — and some survives as ice: in the polar caps, in buried glaciers at mid-latitudes, and perhaps as brines that still, on the best evidence, barely flow.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Mars water history summaries",
+        "MAVEN mission results on atmospheric escape (2015 onward)"
+      ]
+    },
+    {
+      "id": "mars-moons",
+      "ring": "rocky",
+      "title": "Phobos and Deimos",
+      "text": "Mars has two moons, Fear and Panic, named for the attendants of the war god: lumpy, dark, cratered bodies 22 and 12 kilometres across that look like captured asteroids and may be exactly that — or rubble blasted off Mars itself, a question a Japanese sample-return mission, MMX, is being sent to settle. Phobos orbits in under eight hours, faster than Mars turns, so it rises in the west and crosses the sky twice a sol; and it is spiralling inward, a couple of metres a century, until in thirty to fifty million years Mars’s tides will tear it into a ring.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Mars moons summaries",
+        "JAXA MMX mission pages"
+      ]
+    },
+    {
+      "id": "rocky-interiors",
+      "ring": "rocky",
+      "title": "Iron hearts, different fates",
+      "text": "All four rocky planets separated as they melted: iron sank to form cores, light rock floated up as mantles and crusts. What differed was the sequel. Earth’s core still churns and powers a global magnetic field. Mars’s smaller core cooled and stilled early — its field died more than four billion years ago, leaving magnetised patches in the old southern crust as a fossil, and the unshielded atmosphere to the solar wind’s erosion. Venus, Earth-sized, has no internally generated field at all, for reasons — a core fully solid, or layered and unstirring — that remain genuinely unclear.",
+      "status": "settled",
+      "sources": [
+        "NASA InSight results on the Martian core (2021)",
+        "Standard planetary-interiors references"
+      ]
+    },
+    {
+      "id": "rocky-craters",
+      "ring": "rocky",
+      "title": "Craters are clocks",
+      "text": "Every airless or thin-aired surface in the inner system is written over with impact craters, and because impacts fall at statistically steady rates, counting craters dates the ground: the more craters, the older the surface. Calibrated against Apollo samples of known age, crater counting is how we know the lunar highlands are ancient, Venus’s face is young, and Mars’s northern plains younger than its southern highlands. The Moon keeps the master record — the bombardment history of all four worlds, preserved in a sky with no weather to erase it.",
+      "status": "settled",
+      "sources": [
+        "Standard lunar chronology, calibrated by Apollo sample ages",
+        "Neukum & Ivanov crater-chronology literature"
+      ]
+    },
+    {
+      "id": "jupiter-king",
+      "ring": "giants",
+      "title": "Jupiter: more than everything else twice over",
+      "text": "Jupiter’s mass — 1.898 × 10²⁷ kilograms, 318 Earths — is two and a half times the mass of all the other planets combined. It is 142,984 kilometres across, spins in under ten hours, and is, in composition, a failed star: mostly hydrogen and helium in near-solar proportions. It is not close to stardom, though: it would need roughly eighty times its present mass before its core could sustain hydrogen fusion. What it has instead is seniority — the first planet to form, and the gravitational fact every other orbit in the system is arranged around.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Jupiter fact sheet",
+        "NASA Science, Jupiter facts"
+      ]
+    },
+    {
+      "id": "jupiter-inside",
+      "ring": "giants",
+      "title": "Inside Jupiter",
+      "text": "Jupiter has no surface: its hydrogen atmosphere deepens until the gas becomes a hot liquid, then, under pressures of millions of atmospheres, an electrically conducting fluid — metallic hydrogen — that generates the strongest planetary magnetic field in the system, whose magnetosphere is the largest single structure in the Solar System, its tail reaching nearly to Saturn’s orbit. NASA’s Juno orbiter found the core is not the compact ball theory expected but a dilute, fuzzy region spread through much of the interior — possibly the scar of a head-on collision with a young planet early in Jupiter’s life.",
+      "status": "settled",
+      "sources": [
+        "Juno gravity results, Iess et al. (2018), Nature",
+        "NASA Science, Jupiter facts"
+      ]
+    },
+    {
+      "id": "jupiter-spot",
+      "ring": "giants",
+      "title": "The Great Red Spot",
+      "text": "The Great Red Spot is a storm wider than the Earth that has raged for at least about a hundred and ninety years — and it is shrinking. Drawings of the 1800s give it a span near forty thousand kilometres, wide enough for three Earths; Voyager measured 23,300 kilometres in 1979; Hubble put it near 14,000 in 2024, and found it breathing — swelling and squeezing on a roughly ninety-day rhythm no model yet explains. Its winds run at several hundred kilometres an hour around a calm, cold centre, and its red chemistry — compounds cooked by sunlight from gases dredged up from below — is still not fully identified.",
+      "status": "settled",
+      "sources": [
+        "Sánchez-Lavega et al. (2024), Geophysical Research Letters",
+        "NASA/ESA Hubble OPAL releases (2024)"
+      ]
+    },
+    {
+      "id": "jupiter-spot-identity",
+      "ring": "giants",
+      "title": "Whose spot is it?",
+      "text": "Giovanni Domenico Cassini described a \"Permanent Spot\" on Jupiter in 1665, and for centuries it was assumed to be the same storm we see today. A 2024 study of the historical record concluded otherwise: Cassini’s spot was tracked until 1713 and then lost for over a century, and the present spot — first certainly drawn in 1831 — most likely formed later, probably from an instability in the jets rather than as a survivor from 1665. The Great Red Spot is still the oldest known storm on any planet; it is just probably not as old as its reputation.",
+      "status": "contested",
+      "sources": [
+        "Sánchez-Lavega et al. (2024), Geophysical Research Letters"
+      ]
+    },
+    {
+      "id": "jupiter-shield",
+      "ring": "giants",
+      "title": "The shield that also aims",
+      "text": "Jupiter is often called Earth’s shield, credited with sweeping up or deflecting comets that might otherwise strike us — and it did famously catch one, Shoemaker–Levy 9, in 1994. Careful simulations complicate the tribute: Jupiter also perturbs asteroids and comets onto Earth-crossing paths, and for some populations of impactors a system without a Jupiter would be safer, not more dangerous. The honest verdict is that Jupiter’s net effect depends on which impactors you count, and the counting is not finished.",
+      "status": "contested",
+      "sources": [
+        "Horner & Jones (2008–2010), studies of Jupiter’s influence on impact rates",
+        "Grazier (2016), Astrobiology"
+      ]
+    },
+    {
+      "id": "saturn-light",
+      "ring": "giants",
+      "title": "Saturn: the planet that would float",
+      "text": "Saturn is 120,536 kilometres across and 95 Earths in mass, but it is the least dense of all the planets — 0.687 grams per cubic centimetre, less than water. In a large enough ocean, Saturn would float: the oldest line in planetary science, and still the fastest way to feel how different the giants are from the rocky worlds. It spins in about ten and a half hours, bulges visibly at its equator, and radiates more heat than it receives from the Sun — the giants are still warm from their own making.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Saturn fact sheet",
+        "NASA Science, Saturn facts"
+      ]
+    },
+    {
+      "id": "saturn-rings",
+      "ring": "giants",
+      "title": "The rings",
+      "text": "Saturn’s rings span about 280,000 kilometres from edge to edge, yet the main rings are in places only about ten metres thick — proportionally thinner than a sheet of paper across a football field — and are made of almost pure water ice, in pieces from grains to house-sized boulders, which is why they shine so brightly. They are not solid and not still: waves ripple through them from the moons, spokes of dark dust come and go, and Cassini found them slowly raining material into the planet — the rings are dissolving, and on geological timescales they are a temporary feature.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Saturn rings summaries",
+        "Cassini Grand Finale results (2017–2019)"
+      ]
+    },
+    {
+      "id": "saturn-rings-age",
+      "ring": "giants",
+      "title": "How old are the rings?",
+      "text": "The rings look pristine, and that is the problem. Ice exposed to the system’s dust should darken like old snow, yet Saturn’s rings are bright — which suggests they are young, perhaps a hundred million years old, born when dinosaurs walked, from the shredding of an icy moon or a captured comet. Cassini’s measurements of the rings’ surprisingly small mass strengthened the young case. But models in which the rings clean themselves, or started far more massive, keep the old case — rings as old as Saturn — alive. It is one of the system’s best arguments, and it is not settled.",
+      "status": "contested",
+      "sources": [
+        "Iess et al. (2019), Science — Cassini gravity measurement of ring mass",
+        "Crida et al. (2019) and the continuing literature"
+      ]
+    },
+    {
+      "id": "saturn-hexagon",
+      "ring": "giants",
+      "title": "The hexagon",
+      "text": "Circling Saturn’s north pole is a jet stream bent into a hexagon — a standing wave in the atmosphere, each side longer than Earth’s diameter, the whole figure nearly thirty thousand kilometres across. Voyager photographed it in 1981 and Cassini studied it for thirteen years, through the turning of Saturn’s seasons, watching its colour shift as sunlight returned to the pole. Laboratory tanks reproduce such polygons with rotating fluids: it is what a fast jet does when it is confined and stable, written on the sky at planetary scale.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Saturn hexagon summaries",
+        "Cassini imaging results; Aguiar et al. (2010) laboratory analogue"
+      ]
+    },
+    {
+      "id": "uranus-sideways",
+      "ring": "giants",
+      "title": "Uranus: the planet on its side",
+      "text": "Uranus is tipped 97.8 degrees — past sideways — so it rolls around the Sun like a barrel, its rings and moons orbiting over its poles. Each pole gets about twenty-one years of continuous sunlight followed by twenty-one of darkness in its eighty-four-year year. The usual explanation is a collision with an Earth-sized body in the system’s violent youth. Voyager 2, its only visitor, recorded minus 224 degrees Celsius in its atmosphere — the coldest planetary temperature ever measured — on a world that radiates almost no internal heat, unlike its three giant siblings.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC Uranus fact sheet",
+        "NASA Science, Uranus facts"
+      ]
+    },
+    {
+      "id": "uranus-quiet",
+      "ring": "giants",
+      "title": "Uranus: the quiet giant",
+      "text": "Uranus was the first planet found with a telescope — William Herschel, 1781, initially reporting a comet — and it remains the least explored of the giants: one flyby, in 1986, is all we have. Methane high in its atmosphere absorbs red light and gives it a serene blue-green face that, at the flyby, showed almost nothing: a handful of clouds on a featureless globe. Later telescopes have watched storms brighten and its polar cap evolve with the decades-long seasons, but its interior, its oddly off-centre magnetic field, and its history are still mostly inference. A return is owed.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Uranus facts",
+        "Voyager 2 Uranus encounter records (1986)"
+      ]
+    },
+    {
+      "id": "neptune-found",
+      "ring": "giants",
+      "title": "Neptune: found with a pencil",
+      "text": "Neptune was discovered in the mathematics before it was seen in the sky. Uranus was wandering from its predicted path, and in 1846 Urbain Le Verrier in Paris and John Couch Adams in Cambridge independently calculated where an unseen planet must be pulling it. On 23 September 1846, Johann Galle in Berlin pointed his telescope at Le Verrier’s coordinates and found Neptune within a degree — the supreme triumph of Newtonian gravity. Galileo had actually recorded it in 1612 and 1613, twice, and filed it as a fixed star.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of the 1846 discovery",
+        "NASA Science, Neptune facts"
+      ]
+    },
+    {
+      "id": "neptune-winds",
+      "ring": "giants",
+      "title": "Neptune: the fastest winds",
+      "text": "Neptune, 49,528 kilometres across, is the most distant planet — thirty times Earth’s distance from the Sun, receiving a nine-hundredth of our sunlight — and yet it drives the fastest winds in the Solar System, up to about two thousand kilometres an hour, fuelled less by the feeble Sun than by heat leaking from its own interior: Neptune radiates more than twice the energy it receives. Voyager 2 in 1989 found a Great Dark Spot, an Earth-sized storm that had vanished by the time Hubble looked a few years later; new dark spots have formed since, and one enormous one reversed its drift in 2020 for reasons no one has explained.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Neptune facts",
+        "Hubble OPAL monitoring of Neptune’s dark spots"
+      ]
+    },
+    {
+      "id": "giants-rings-all",
+      "ring": "giants",
+      "title": "All four giants have rings",
+      "text": "Saturn’s are merely the ones that show off. Jupiter has a tenuous ring of dust knocked off its small inner moons, found by Voyager 1 in 1979. Uranus wears a set of narrow, dark rings, discovered in 1977 when the planet passed in front of a star and the rings blinked its light beforehand and after. Neptune’s rings are clumped into bright arcs — partial rings, denser in segments, whose stability long puzzled dynamicists. Ring systems seem to be what giant planets do; Saturn’s are the spectacular, and possibly the temporary, exception.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, ring system summaries",
+        "Elliot et al. (1977) — Uranus ring discovery by stellar occultation"
+      ]
+    },
+    {
+      "id": "giants-interiors",
+      "ring": "giants",
+      "title": "Diamond rain and hot ice",
+      "text": "Deep inside Uranus and Neptune, theory and laboratory experiment agree on wonders: methane squeezed at hundreds of thousands of atmospheres should break apart and rain carbon as diamonds toward the core, and water at those pressures and temperatures enters a superionic state — oxygen locked in a crystal lattice while hydrogen ions flow through it like a liquid — a phase since produced in laser-shock experiments on Earth. These interiors have never been sampled; everything claimed about them is model and analogy, stated here as such.",
+      "status": "settled",
+      "sources": [
+        "Kraus et al. (2017), Nature Astronomy — diamond formation in laser-shocked hydrocarbons",
+        "Millot et al. (2018), Nature — superionic water ice"
+      ]
+    },
+    {
+      "id": "giants-migration",
+      "ring": "giants",
+      "title": "The giants did not stay home",
+      "text": "The giant planets almost certainly did not form where they now sit. Their cores needed more ice and rock than the disk held at their present distances, and their present orbits bear the marks of travel: the models in the origins ring of this brain have Jupiter tacking inward and out again in its youth, and all four giants later lurching outward into a planetesimal disk, scattering the evidence — the Kuiper belt’s structure, the Trojans, the captured irregular moons — across the outer system. The outer Solar System is a crime scene, and the giants are both suspects and witnesses.",
+      "status": "settled",
+      "sources": [
+        "Reviews of giant-planet migration, e.g. Morbidelli (2014)"
+      ]
+    },
+    {
+      "id": "moons-census",
+      "ring": "moons",
+      "title": "A census that keeps changing",
+      "text": "The Solar System’s moons now number in the hundreds, and the count is a moving target set by telescope surveys. When the International Astronomical Union recognised 128 new moons of Saturn in March 2025, Saturn’s tally rose to 274 — more than all the other planets’ moons combined — against Jupiter’s 95, Uranus’s 28, and Neptune’s 16. Most of the new moons are irregulars: a few kilometres wide, on wide, tilted, often backward orbits, almost certainly fragments of larger bodies shattered in collisions. The big moons, though — the worlds among them — are few, and they are the subject of this ring.",
+      "status": "settled",
+      "sources": [
+        "Minor Planet Center circulars, March 2025 — Saturn moon recognitions",
+        "NASA NSSDC Planetary Fact Sheet — moon counts"
+      ]
+    },
+    {
+      "id": "moon-origin",
+      "ring": "moons",
+      "title": "The Moon: born in a collision",
+      "text": "About four and a half billion years ago, the young Earth was struck by a Mars-sized world the literature calls Theia. The impactor’s core sank into Earth; a spray of vaporised rock from both bodies went into orbit and gathered, probably within years, into the Moon — which is why Moon rocks match Earth’s mantle so closely in their isotopes. The newborn Moon hung perhaps fifteen times closer than it does today, raising monstrous tides on an Earth whose day lasted about six hours. Every feature of the Earth–Moon system since — the lengthening day, the receding Moon, the eclipses — is that collision still playing out.",
+      "status": "settled",
+      "sources": [
+        "Canup & Asphaug (2001), Nature — giant-impact modelling",
+        "Apollo sample isotope studies"
+      ]
+    },
+    {
+      "id": "moon-farside",
+      "ring": "moons",
+      "title": "Two faces of the Moon",
+      "text": "The Moon turns once per orbit, tidally locked, so one face is turned to us forever and the other was unseen until the Soviet Luna 3 photographed it in 1959. The two faces are startlingly different: the near side is paved with dark lava plains, the maria; the far side is almost all bright, cratered highland, with thicker crust — an asymmetry still argued over, with the heat of the newborn Earth and a later giant impact both proposed as sculptors. In January 2019 China’s Chang’e-4 made the first soft landing on the far side, in the great South Pole–Aitken basin, and in 2024 Chang’e-6 brought far-side soil home.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Moon facts",
+        "CNSA Chang’e-4 (2019) and Chang’e-6 (2024) mission records"
+      ]
+    },
+    {
+      "id": "io-fire",
+      "ring": "moons",
+      "title": "Io: the volcano world",
+      "text": "Io, innermost of Jupiter’s four great moons, is the most volcanically active body known: more than four hundred volcanoes, resurfacing the whole moon so fast that not one impact crater has survived on it. It is kneaded by Jupiter’s tides — its orbit kept slightly eccentric by its resonant dance with Europa and Ganymede — and the flexing melts its interior. Its surface is painted in sulphur and sulphur dioxide frost, yellow, orange, and white; its plumes rise three hundred kilometres; and its escaping atmosphere feeds a glowing torus of ionised gas around Jupiter. Voyager 1 caught the first eruption in 1979, a fountain on the limb of a moon that was supposed to be dead like ours.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Io facts",
+        "Galileo and Juno Io observations"
+      ]
+    },
+    {
+      "id": "europa-ocean",
+      "ring": "moons",
+      "title": "Europa: the ocean under the ice",
+      "text": "Europa’s face is a ball of cracked ice — smooth, young, and lined with rust-red fractures — and beneath it, the evidence says, lies a global salt-water ocean. The case is cumulative: an induced magnetic field that requires a conducting layer near the surface, geology that shows the crust moving like pack ice, and models giving an ice shell perhaps twenty kilometres thick over an ocean sixty to a hundred and fifty kilometres deep — likely more liquid water than all of Earth’s seas. NASA’s Europa Clipper, launched in October 2024, arrives in 2030 to test the case instrument by instrument.",
+      "status": "settled",
+      "sources": [
+        "Khurana et al. (1998), Nature — Galileo magnetometer evidence",
+        "NASA Europa Clipper mission pages"
+      ]
+    },
+    {
+      "id": "europa-plumes",
+      "ring": "moons",
+      "title": "Europa’s maybe-geysers",
+      "text": "Several times, telescopes and old spacecraft data have seemed to show water spraying from Europa: Hubble ultraviolet images in 2012–2016 suggested plumes two hundred kilometres tall, and a re-examination of Galileo’s 1997 flyby found the signatures of a jet in its magnetometer and plasma data. But the sightings are sparse, marginal, and unrepeated on demand; later campaigns have as often found nothing. If real, plumes would let a spacecraft taste Europa’s ocean without drilling. Whether they are real, and how often they fire, is honestly unresolved — which is why Clipper carries instruments to settle it.",
+      "status": "contested",
+      "sources": [
+        "Roth et al. (2014), Science — Hubble plume report",
+        "Jia et al. (2018), Nature Astronomy — Galileo reanalysis",
+        "Subsequent non-detections in the literature"
+      ]
+    },
+    {
+      "id": "ganymede-giant",
+      "ring": "moons",
+      "title": "Ganymede: bigger than Mercury",
+      "text": "Ganymede, at 5,268 kilometres across, is the largest moon in the Solar System — wider than the planet Mercury, though only half its mass — and the only moon known to generate its own magnetic field from within, like a small planet. It keeps its water as a deep stack: models and Hubble’s observations of its aurorae point to a salt ocean a hundred kilometres down, beneath a thick icy crust, possibly layered with further ice and water horizons. Europe’s JUICE spacecraft, arriving in 2031, will end its mission in orbit around Ganymede — the first time a machine has orbited any moon but our own.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Ganymede facts",
+        "Saur et al. (2015) — Hubble auroral evidence for Ganymede’s ocean",
+        "ESA JUICE mission pages"
+      ]
+    },
+    {
+      "id": "callisto-old",
+      "ring": "moons",
+      "title": "Callisto: the oldest face",
+      "text": "Callisto is the most heavily cratered body in the Solar System — a surface of dirty ice saturated with impacts, essentially unchanged for four billion years, the oldest landscape known. Where its sister moons were melted, mixed, and remade by tides, Callisto, farthest of the four from Jupiter, stayed cold and undifferentiated, a fossil of the system’s first days. Even it may hide an ocean: Galileo’s magnetometer found the same induced signature as at Europa, a whisper of salt water under the ancient ice.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Callisto facts",
+        "Khurana et al. (1998), Nature"
+      ]
+    },
+    {
+      "id": "titan-world",
+      "ring": "moons",
+      "title": "Titan: the world with weather",
+      "text": "Titan is the only moon with a real atmosphere — nitrogen, like Earth’s, but half again as thick at the surface — under which a whole meteorology of hydrocarbons runs: methane clouds, methane rain, rivers that carve channels, and lakes and seas of liquid methane and ethane near the poles, the largest of them, Kraken Mare, comparable in area to the Caspian Sea. In January 2005 Europe’s Huygens probe parachuted through that orange haze and landed on a plain of rounded ice cobbles — still the most distant landing ever made. Beneath Titan’s ice crust, measurements of its tides say, lies yet another water ocean. NASA’s Dragonfly rotorcraft is due to fly there in the 2030s.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Titan facts",
+        "Cassini–Huygens mission results (2005–2017)"
+      ]
+    },
+    {
+      "id": "enceladus-geysers",
+      "ring": "moons",
+      "title": "Enceladus: the moon that sprays its ocean",
+      "text": "Enceladus is five hundred kilometres of the brightest ice in the Solar System — the most reflective world known — and at its south pole, four parallel cracks nicknamed the tiger stripes vent geysers of salty water into space, feeding Saturn’s E ring. Cassini flew through the plume and tasted it: salt grains that require liquid water in contact with rock, and silica particles so young they must come from hot water — above ninety degrees — reacting with rock on a seafloor today. Libration measurements proved the ice shell is not frozen to the core: the ocean beneath is global. If anywhere beyond Earth is set up for life as we know it, this small moon keeps making the case.",
+      "status": "settled",
+      "sources": [
+        "Porco, Helfenstein & Thomas (2006), Science — the plume",
+        "Hsu et al. (2015), Nature — silica grains and hydrothermal activity",
+        "Thomas et al. (2016), Icarus — the global ocean"
+      ]
+    },
+    {
+      "id": "moons-odd-ones",
+      "ring": "moons",
+      "title": "The odd ones",
+      "text": "A tour of the system’s eccentrics: Mimas, whose Herschel crater — a third of the moon’s width — makes it resemble a certain film space station, and which may hide a young ocean of its own; Iapetus, half coal-dark and half snow-bright, wearing a mountain ridge around its equator like the seam on a walnut; Miranda, Uranus’s small moon, patched with the Verona Rupes, cliffs perhaps twenty kilometres tall — the highest known — where a dropped stone would fall for ten minutes; and Pan, Saturn’s ravioli-shaped shepherd, which has swept its lane in the rings and gathered a ridge of ring dust around its middle.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, moon fact summaries",
+        "Cassini imaging of Pan (2017)"
+      ]
+    },
+    {
+      "id": "triton-captive",
+      "ring": "moons",
+      "title": "Triton: the captured world",
+      "text": "Triton orbits Neptune backwards — retrograde, against the planet’s spin — which no moon born in place should do. It is a captured Kuiper belt world, kin to Pluto, seized when Neptune was young, and its capture would have wrecked whatever moons Neptune had before. Voyager 2 in 1989 found a pinkish cantaloupe terrain of nitrogen ice and active geysers: dark plumes rising eight kilometres, driven by sunlight warming gas under translucent ice — a greenhouse engine on a world of minus 235 degrees. Triton is spiralling slowly inward; in some three and a half billion years Neptune’s tides will shred it into a magnificent ring.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, Triton facts",
+        "Voyager 2 Neptune encounter records (1989)"
+      ]
+    },
+    {
+      "id": "charon-twin",
+      "ring": "moons",
+      "title": "Charon: the other half of Pluto",
+      "text": "Charon is half Pluto’s size — 1,212 kilometres against 2,377 — so large relative to its partner that the pair’s balance point lies in space above Pluto’s surface: a true double world, each keeping the same face to the other forever. New Horizons in 2015 found Charon stranger than expected: a dark red polar cap, nicknamed Mordor, stained by methane bled from Pluto and cold-trapped at the winter pole, and a canyon system girdling the equator, as if the moon had once swollen as an internal ocean froze and cracked its own shell.",
+      "status": "settled",
+      "sources": [
+        "NASA New Horizons results (2015 onward)",
+        "Stern et al. (2015), Science"
+      ]
+    },
+    {
+      "id": "moons-shepherds",
+      "ring": "moons",
+      "title": "Shepherds and sculptors",
+      "text": "Small moons earn their keep as sculptors. Saturn’s Prometheus and Pandora patrol the F ring, stealing its material and raising waves; Daphnis, orbiting inside the Keeler gap, raises vertical ripples in the ring edges like a plough in snow; Pan keeps the wide Encke gap open. At Jupiter, the tiny moons Metis and Adrastea are the source of the main ring’s dust, ground off them by micrometeorites. The moons and the rings are one system, each continually remaking the other.",
+      "status": "settled",
+      "sources": [
+        "Cassini imaging results",
+        "NASA Science, Saturn rings and moons summaries"
+      ]
+    },
+    {
+      "id": "moons-ocean-family",
+      "ring": "moons",
+      "title": "The ocean moons, as a class",
+      "text": "Step back and the moons ring holds a discovery bigger than any single world: liquid water, the first requirement of life as we know it, is not rare in the outer system but routine. Europa, Enceladus, Ganymede, and Callisto hold oceans; Titan has one under its ice and lakes of another liquid on top; Triton and Pluto show signs of past or present water within. The habitable zone — the region where a world can be wet — turned out not to be a narrow band around the Sun but a property of ice, tides, and time, extending to the edge of the planets. The search for life in the Solar System now lives mostly in this ring.",
+      "status": "settled",
+      "sources": [
+        "Synthesis of Galileo, Cassini, and New Horizons results",
+        "NASA ocean worlds programme summaries"
+      ]
+    },
+    {
+      "id": "moons-names",
+      "ring": "moons",
+      "title": "How moons get their names",
+      "text": "New moons are numbers first — provisional designations from the Minor Planet Center — and earn names only when their orbits are secure, under rules kept by the International Astronomical Union. The traditions are old and kept deliberately: Jupiter’s moons are figures from Zeus’s tangled mythology, Saturn’s are giants and titans of many cultures, Neptune’s are sea gods and nymphs, and Uranus’s — uniquely — are characters from Shakespeare and Pope, from Miranda and Ariel to the tiny Margaret. Most of Saturn’s hundreds of irregulars will stay numbers for a long while yet: the census has outrun the naming.",
+      "status": "settled",
+      "sources": [
+        "IAU Working Group for Planetary System Nomenclature conventions",
+        "Minor Planet Center practice"
+      ]
+    },
+    {
+      "id": "pluto-demoted",
+      "ring": "small-worlds",
+      "title": "The vote of 2006",
+      "text": "On 24 August 2006, at its Prague assembly, the International Astronomical Union adopted the first formal definition of \"planet\": a body that orbits the Sun, is round under its own gravity, and has cleared its neighbourhood of other debris. Pluto passes the first two tests and plainly fails the third — it swims in the Kuiper belt among thousands of peers — and so it was reclassified as a dwarf planet, with Ceres, Eris, Haumea, and Makemake for company. The definition was a vote, not a discovery, and the argument it started has never entirely stopped.",
+      "status": "settled",
+      "sources": [
+        "IAU Resolution B5 (2006)",
+        "Standard histories of the Prague assembly"
+      ]
+    },
+    {
+      "id": "eris-trigger",
+      "ring": "small-worlds",
+      "title": "Eris: the troublemaker",
+      "text": "Eris was found in images taken in 2003 at Palomar Observatory and announced in 2005 by Mike Brown, Chad Trujillo, and David Rabinowitz — a scattered-disc world at first reported larger than Pluto, and later measured slightly smaller in width (2,326 kilometres) but twenty-seven per cent more massive. That mass, won from the orbit of its moon Dysnomia, is what forced the issue: either Pluto was one of dozens of planets, or it was not one at all. Brown titled his memoir of the affair \"How I Killed Pluto and Why It Had It Coming.\"",
+      "status": "settled",
+      "sources": [
+        "Brown, Trujillo & Rabinowitz (2005) — discovery announcement",
+        "Sicardy et al. (2011), Nature — Eris occultation size"
+      ]
+    },
+    {
+      "id": "pluto-heart",
+      "ring": "small-worlds",
+      "title": "Pluto: the heart",
+      "text": "New Horizons reached Pluto on 14 July 2015 after a nine-and-a-half-year flight and found a world far livelier than the dead snowball expected. Its emblem is the great heart, Tombaugh Regio, whose western lobe, Sputnik Planitia, is a sea of convecting nitrogen ice a thousand kilometres wide, craterless and young, slowly turning itself over like a lava lamp. Around it stand water-ice mountains kilometres high, possible ice volcanoes, a thin nitrogen atmosphere with layered hazes, and evidence that Pluto, too, may keep an ocean against its core. The demoted planet outshone most of the official ones.",
+      "status": "settled",
+      "sources": [
+        "Stern et al. (2015), Science — New Horizons first results",
+        "NASA New Horizons mission summaries"
+      ]
+    },
+    {
+      "id": "ceres-first",
+      "ring": "small-worlds",
+      "title": "Ceres: first of the small worlds",
+      "text": "Ceres was the first small world ever found — Giuseppe Piazzi, 1 January 1801 — and has been reclassified twice since: planet, then asteroid, then in 2006 dwarf planet, the only one in the inner system. It is 940 kilometres across, a third of the asteroid belt’s whole mass, and NASA’s Dawn orbiter (2015–2018) found it wet inside: bright salt deposits in Occator crater where briny water welled up recently, and Ahuna Mons, a dome that appears to be a volcano of salty mud. Ceres is less a rock than a small, frozen ocean world that never got its chance.",
+      "status": "settled",
+      "sources": [
+        "NASA Dawn mission results",
+        "Ruesch et al. (2016), Science — Ahuna Mons"
+      ]
+    },
+    {
+      "id": "haumea-egg",
+      "ring": "small-worlds",
+      "title": "Haumea: the egg that spins",
+      "text": "Haumea rotates once every 3.9 hours — the fastest spin of any large body in the system — and the spin has stretched it into a triaxial egg, roughly 1,960 by 1,518 by 996 kilometres. It wears a thin ring, found in 2017 when it crossed a distant star, and travels with two moons and a whole family of icy fragments, the debris of an ancient collision that presumably also set it spinning. It is named for the Hawaiian goddess of fertility; its moons are her daughters.",
+      "status": "settled",
+      "sources": [
+        "Ortiz et al. (2017), Nature — Haumea’s ring",
+        "NASA Science, Haumea facts"
+      ]
+    },
+    {
+      "id": "makemake",
+      "ring": "small-worlds",
+      "title": "Makemake: the Easter world",
+      "text": "Makemake was discovered over Easter 2005 — the team nicknamed it Easterbunny — and now carries the name of the creator god of Easter Island, Rapa Nui. It is about 1,430 kilometres wide, red with irradiated methane ice, cold beyond Pluto’s usual haunts at some forty-five times Earth’s distance from the Sun, and was found in 2016 to have a small dark moon, MK2, that may explain why Makemake’s surface stays so evenly frozen. Together with Pluto, Eris, and Haumea it is one of the four dwarf planets beyond Neptune recognised by name.",
+      "status": "settled",
+      "sources": [
+        "Parker et al. (2016), ApJ Letters — discovery of Makemake’s moon",
+        "NASA Science, Makemake facts"
+      ]
+    },
+    {
+      "id": "sedna-edge",
+      "ring": "small-worlds",
+      "title": "Sedna: the almost-outsider",
+      "text": "Sedna, found in 2003, never comes closer to the Sun than 76 AU — three times Neptune’s distance at its very nearest — and takes about 11,400 years over an orbit that carries it out to roughly 937 AU, deep in the inner Oort cloud’s territory. Nothing in the present system can have placed it there: Neptune’s gravity cannot reach it. Something did — a passing star in the Sun’s birth cluster, a rogue planet long since ejected, or the still-hypothetical Planet Nine are the standing suspects. Sedna, about a thousand kilometres wide and rust-red, is the closest thing we have to a fossil of the system’s birth environment.",
+      "status": "settled",
+      "sources": [
+        "Brown, Trujillo & Rabinowitz (2004), ApJ — Sedna discovery",
+        "Reviews of detached-object dynamics"
+      ]
+    },
+    {
+      "id": "quaoar-ring",
+      "ring": "small-worlds",
+      "title": "Quaoar’s impossible ring",
+      "text": "Quaoar, a thousand-kilometre Kuiper belt world, was found in 2023 to wear a dense ring — at a distance where rings are not supposed to survive. Beyond the Roche limit, loose material should clump into a moon within decades (and Quaoar already has one, Weywot); inside it, tides forbid clumping. Quaoar’s ring sits far outside that limit and stays a ring, dense as Saturn’s in places. Collisions among unseen moonlets, or an unusually elastic kind of ice, have been proposed; the puzzle stands, and it has company — the centaur Chariklo and the dwarf planet Haumea also carry rings where the old rules grow thin.",
+      "status": "settled",
+      "sources": [
+        "Morgado et al. (2023), Nature — Quaoar’s ring",
+        "Pereira et al. (2023), Astronomy & Astrophysics"
+      ]
+    },
+    {
+      "id": "small-definition-fight",
+      "ring": "small-worlds",
+      "title": "The definition, disputed",
+      "text": "A substantial body of planetary scientists has never accepted the 2006 definition, and says so in print: that \"clearing the neighbourhood\" is a property no planet fully satisfies (Earth shares its orbit with thousands of asteroids), that the criterion is about location rather than the body itself, and that a geophysical definition — round, never a star, never mind the orbit — better matches how the word is used in practice. Under that definition the Solar System has well over a hundred planets, including our Moon. The IAU has not revisited the question; the two usages continue side by side, and this brain follows the official one while recording the dissent.",
+      "status": "contested",
+      "sources": [
+        "Metzger et al. (2019), Icarus — the geophysical case",
+        "IAU Resolution B5 (2006)"
+      ]
+    },
+    {
+      "id": "small-many-more",
+      "ring": "small-worlds",
+      "title": "How many dwarf planets?",
+      "text": "Five are official. The queue behind them is long: Orcus, Quaoar, Gonggong, and Sedna are recognised by most workers as certainly round; hundreds more candidates wait in the catalogues, and estimates for the Kuiper belt and beyond run to hundreds of qualifying worlds, most of them still undiscovered in the dark. The deep surveys of the coming decade — above all the Vera Rubin Observatory’s ten-year scan of the southern sky — are expected to multiply the known population several times over. The dwarf planets may yet outnumber the planets by a hundred to one.",
+      "status": "settled",
+      "sources": [
+        "Brown, \"How many dwarf planets are there in the outer solar system?\" — running catalogue",
+        "Rubin Observatory / LSST survey projections"
+      ]
+    },
+    {
+      "id": "vesta-survivor",
+      "ring": "small-worlds",
+      "title": "Vesta: the survivor",
+      "text": "Vesta, 525 kilometres across, is the asteroid belt’s second-greatest mass and something rarer than a dwarf planet: a surviving protoplanet, differentiated like a small Earth — iron core, rocky mantle, basalt lava plains — whose growth simply stopped when Jupiter’s gravity stirred the belt. Its south pole carries a crater 505 kilometres wide, blasted out by an impact that scattered the Vesta family of asteroids; pieces of that family still arrive on Earth as the HED meteorites, the only meteorites whose parent world we have visited and identified. Dawn orbited it in 2011–12 before flying on to Ceres.",
+      "status": "settled",
+      "sources": [
+        "NASA Dawn mission results",
+        "Russell et al. (2012), Science"
+      ]
+    },
+    {
+      "id": "belt-place",
+      "ring": "belts",
+      "title": "The asteroid belt",
+      "text": "Between Mars and Jupiter, roughly 2.2 to 3.2 times Earth’s distance from the Sun, the leftovers of planet-building circle in a broad, sparse band: the asteroid belt. A planet should have formed here and did not — Jupiter’s gravity kept the material stirring too fast to gather, and most of the original mass was thrown away entirely. What remains is not a crowded field but a near-vacuum with keepsakes: a spacecraft can cross the belt in relative safety, as several have, and the whole of it together masses only about four per cent of our Moon.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, asteroid belt summaries",
+        "Krasinsky et al. (2002) — belt mass estimate"
+      ]
+    },
+    {
+      "id": "belt-ceres-share",
+      "ring": "belts",
+      "title": "Ceres holds a third of it",
+      "text": "The belt’s mass is concentrated at the top: Ceres alone is about a third of the total, and with Vesta, Pallas, and Hygiea the four largest bodies hold more than half. Below them the population runs steeply downhill — a few hundred asteroids wider than a hundred kilometres, perhaps a million wider than one kilometre, and uncounted gravel. The belt is less a swarm of equals than a few failed planets and the dust of their unfinished world.",
+      "status": "settled",
+      "sources": [
+        "NASA NSSDC asteroid data",
+        "Main-belt population surveys, e.g. Bottke et al. (2005)"
+      ]
+    },
+    {
+      "id": "belt-kinds",
+      "ring": "belts",
+      "title": "Three kinds of rock",
+      "text": "Belt asteroids sort by their spectra into families of composition: the dark carbon-rich C-types, three quarters of the whole, kin to the carbonaceous chondrite meteorites; the brighter stony S-types of the inner belt; and the metallic M-types, widely read as the exposed iron cores of protoplanets that were smashed apart. One M-type, Psyche — some 226 kilometres wide, among the most massive asteroids — is the target of a NASA mission launched in 2023 and arriving in 2029, to test whether it really is a stripped core: the only chance we may ever get to visit a planet’s heart.",
+      "status": "settled",
+      "sources": [
+        "NASA Psyche mission pages",
+        "Standard asteroid taxonomy references"
+      ]
+    },
+    {
+      "id": "belt-trojans",
+      "ring": "belts",
+      "title": "The Trojans: two camps at Jupiter’s side",
+      "text": "Sixty degrees ahead of Jupiter and sixty degrees behind, at the stable Lagrange points, two swarms of asteroids travel with the planet — the Greeks and the Trojans, named for heroes of the Iliad, with each camp’s spies (Hektor, Patroclus) placed in the other by early accident of naming. The swarms are vast: bodies larger than a kilometre may number about a million, rivalling the main belt. They are darker and redder than belt asteroids and probably captured from the Kuiper belt as the giants migrated. NASA’s Lucy spacecraft, launched in 2021, is flying a twelve-year tour of both camps.",
+      "status": "settled",
+      "sources": [
+        "NASA Lucy mission pages",
+        "Jewitt, Trujillo & Luu (2000) — Trojan population estimate"
+      ]
+    },
+    {
+      "id": "belt-near-earth",
+      "ring": "belts",
+      "title": "The near-Earth population",
+      "text": "Some asteroids wander in: nudged by resonances and sunlight’s slow push (the Yarkovsky effect), they leave the belt for orbits that cross the planets. More than thirty-five thousand near-Earth asteroids are now catalogued, and the survey net is thought to have caught over ninety per cent of the kilometre-sized ones — the civilisation-threatening class — while the smaller, city-damaging class remains mostly uncounted. Watching them is a going concern of governments now, and the Rubin Observatory is expected to transform the census.",
+      "status": "settled",
+      "sources": [
+        "NASA Center for Near-Earth Object Studies catalogue counts",
+        "Planetary Defense Coordination Office summaries"
+      ]
+    },
+    {
+      "id": "kuiper-place",
+      "ring": "belts",
+      "title": "The Kuiper belt",
+      "text": "Beyond Neptune, from about 30 to 55 AU, the second and greater belt of the system spreads: the Kuiper belt, a thick donut of icy bodies — perhaps a hundred thousand wider than a hundred kilometres — of which Pluto is merely the largest known citizen. It was predicted on paper by Kenneth Edgeworth and Gerard Kuiper in the 1940s–50s, and doubted for decades, until David Jewitt and Jane Luu found its first confirmed new member, the object now called Albion, in 1992. It is the source of the short-period comets, and a remnant: models say it began with tens of Earth masses and has been scoured down to a tenth of one or less.",
+      "status": "settled",
+      "sources": [
+        "Jewitt & Luu (1993) — discovery of 1992 QB1",
+        "Reviews of Kuiper belt mass and structure"
+      ]
+    },
+    {
+      "id": "arrokoth",
+      "ring": "belts",
+      "title": "Arrokoth: the untouched",
+      "text": "On 1 January 2019, New Horizons flew past the most distant object ever visited: Arrokoth, a 36-kilometre contact binary in the cold classical Kuiper belt — two lobes, gently joined, like a snowman made of primordial mud. It had clearly never been heated, battered, or much disturbed since the disk: the two lobes drifted together at walking pace and stuck. Arrokoth is what planetesimals look like before planets happen to them — direct evidence that at least some worlds were born by soft accumulation, not violence — preserved four and a half billion years in the deep freeze at 43 AU.",
+      "status": "settled",
+      "sources": [
+        "Stern et al. (2019), Science — New Horizons Arrokoth results"
+      ]
+    },
+    {
+      "id": "scattered-disc",
+      "ring": "belts",
+      "title": "The scattered disc",
+      "text": "Interleaved with the Kuiper belt is the scattered disc: bodies like Eris, flung outward by Neptune during the giants’ migration onto long, tilted, eccentric orbits that carry them far from the plane. Scattered-disc objects are still leaking inward today, becoming the Centaurs that wander among the giant planets and, eventually, some of the comets. Where the Kuiper belt is the settled suburb, the scattered disc is the population that never quite settled — the system’s restless fringe, short of the cloud itself.",
+      "status": "settled",
+      "sources": [
+        "Standard references on trans-Neptunian populations",
+        "Gladman et al. (2008) — orbital classification"
+      ]
+    },
+    {
+      "id": "oort-cloud",
+      "ring": "belts",
+      "title": "The Oort cloud",
+      "text": "In 1950 Jan Oort, studying the orbits of long-period comets, inferred that the Sun is wrapped in a vast spherical shell of icy bodies — beginning perhaps two thousand AU out and reaching to a hundred thousand AU or more, a quarter of the way to the nearest star. The Oort cloud may hold a trillion comets, several Earth masses in all, parked in near-darkness at a few degrees above absolute zero, so weakly bound that passing stars and the galaxy’s tide can shake one loose and send it falling toward the Sun for a million years. It has never been seen. Everything known about it is deduced from the comets it occasionally drops on us — the system’s largest structure, and its most hypothetical.",
+      "status": "settled",
+      "sources": [
+        "Oort (1950), Bulletin of the Astronomical Institutes of the Netherlands",
+        "Reviews of Oort cloud dynamics, e.g. Dones et al. (2015)"
+      ]
+    },
+    {
+      "id": "belts-dust",
+      "ring": "belts",
+      "title": "Dust: the system’s weather",
+      "text": "The belts are forever grinding themselves down: collisions among asteroids and the shedding of comets fill the inner system with dust, visible on the clearest nights as the zodiacal light, a faint cone along the ecliptic after dusk. Earth sweeps up tens of thousands of tonnes of that dust a year — most of the meteoroids in every meteor shower are comet crumbs, laid along their parents’ orbits like gravel on a road. The Solar System is not a clean machine; it is a construction site still slowly settling, and the settling dust falls on us.",
+      "status": "settled",
+      "sources": [
+        "NASA estimates of interplanetary dust influx",
+        "Standard references on the zodiacal cloud"
+      ]
+    },
+    {
+      "id": "comet-anatomy",
+      "ring": "comets",
+      "title": "Anatomy of a comet",
+      "text": "A comet is a nucleus of ice and dust, typically a few kilometres wide, which Fred Whipple in 1950 memorably called a dirty snowball. Far from the Sun it is inert and black as charcoal. Brought within about three AU, its ices begin to sublime, and it grows a coma — an atmosphere of gas and dust that can swell larger than the Sun — and two tails: a straight blue ion tail blown directly away from the Sun by the solar wind, and a curved, yellowish dust tail lagging along its path. Both tails always point away from the Sun, so a departing comet travels tail-first.",
+      "status": "settled",
+      "sources": [
+        "Whipple (1950) — the icy conglomerate model",
+        "NASA Science, comet facts"
+      ]
+    },
+    {
+      "id": "halley",
+      "ring": "comets",
+      "title": "Halley’s comet",
+      "text": "The most famous comet has been watched the longest: Chinese records trace it to 240 BCE, it hangs embroidered in the Bayeux Tapestry over the Norman Conquest, and in 1531, 1607, and 1682 it was followed by astronomers whose data let Edmond Halley declare it one returning object and predict its return for 1758. It came, on schedule, and has returned every seventy-four to seventy-nine years since — most recently in 1986, when an armada of spacecraft flew out to meet it and Giotto photographed its black, jetting nucleus from six hundred kilometres. It is due again in July 2061, considerably closer and better placed for watching.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of Halley’s comet",
+        "ESA Giotto mission records (1986)"
+      ]
+    },
+    {
+      "id": "comet-families",
+      "ring": "comets",
+      "title": "Two roads in",
+      "text": "Comets arrive from both of the system’s cold stores, and their orbits say which. Short-period comets — under two hundred years, mostly in the ecliptic plane, many of them captives of Jupiter — leak inward from the Kuiper belt and scattered disc. Long-period comets fall from the Oort cloud on orbits of thousands to millions of years, arriving from every direction at every inclination, as befits a spherical shell. A long-period comet at its first passage is dynamically new: it has been falling toward the Sun, undisturbed, since before there were humans to see it leave.",
+      "status": "settled",
+      "sources": [
+        "Standard comet dynamics references",
+        "Oort (1950); Jewitt (2015) review"
+      ]
+    },
+    {
+      "id": "rosetta",
+      "ring": "comets",
+      "title": "Rosetta: living with a comet",
+      "text": "The European Space Agency’s Rosetta mission spent ten years reaching comet 67P/Churyumov–Gerasimenko, then did something no mission had done: it went into orbit around the comet in 2014 and rode with it through perihelion, watching its jets turn on and its cliffs crumble. Its lander, Philae, bounced twice on landing and came to rest in shadow, working for fifty-seven hours on battery. The comet proved to be two lobes fused — a rubber duck of black, fluffy, carbon-rich rubble, porous as meringue — and its water, measured precisely, does not match Earth’s oceans, a result that reshaped the story of where our water came from.",
+      "status": "settled",
+      "sources": [
+        "ESA Rosetta mission results (2014–2016)",
+        "Altwegg et al. (2015), Science"
+      ]
+    },
+    {
+      "id": "comet-samples",
+      "ring": "comets",
+      "title": "Bringing the cold home",
+      "text": "Four missions have carried pieces of small bodies back to Earth. Stardust flew through comet Wild 2’s coma in 2004 and returned its dust in 2006 — grains that included material forged in the hot inner nebula, proof that the young disk mixed its ingredients across the whole system. Japan’s Hayabusa and Hayabusa2 sampled the asteroids Itokawa and Ryugu (5.4 grams home in 2020), and NASA’s OSIRIS-REx delivered about a hundred and twenty grams of the asteroid Bennu in September 2023 — carbon-rich, water-bearing rubble of exactly the kind that may have stocked the early Earth.",
+      "status": "settled",
+      "sources": [
+        "NASA Stardust, OSIRIS-REx mission records",
+        "JAXA Hayabusa2 mission records"
+      ]
+    },
+    {
+      "id": "meteors-words",
+      "ring": "comets",
+      "title": "Meteoroid, meteor, meteorite",
+      "text": "The vocabulary of falling stones is precise, and worth keeping: a meteoroid is the object in space, from dust grain to boulder; a meteor is the streak of light as it burns in the atmosphere — the shooting star; a meteorite is whatever survives to be picked up. The great annual showers are Earth crossing comet trails: the Perseids each August are the leavings of comet Swift–Tuttle, the Leonids of Tempel–Tuttle. One shower breaks the pattern: the December Geminids come from Phaethon, an asteroid that behaves, faintly, like a comet — a boundary case the system is full of.",
+      "status": "settled",
+      "sources": [
+        "NASA Science, meteor facts",
+        "International Meteor Organization shower calendar"
+      ]
+    },
+    {
+      "id": "impacts-record",
+      "ring": "comets",
+      "title": "The impact record",
+      "text": "Impacts are not history’s exception; they are one of its authors. Sixty-six million years ago a body ten or more kilometres wide struck Mexico’s Yucatán and dug the 180-kilometre Chicxulub crater, and the non-avian dinosaurs and three quarters of all species ended in the aftermath. In 1908 a far smaller body exploded over Tunguska in Siberia and flattened some two thousand square kilometres of forest without leaving a crater. Arizona’s Barringer crater, fifty thousand years old and a kilometre wide, shows what even a modest iron asteroid does. The craters ring of this brain explains how we date surfaces by them; this point is simpler: the falling has never stopped.",
+      "status": "settled",
+      "sources": [
+        "Schulte et al. (2010), Science — Chicxulub review",
+        "Standard accounts of Tunguska (1908) and Barringer crater"
+      ]
+    },
+    {
+      "id": "chelyabinsk",
+      "ring": "comets",
+      "title": "Chelyabinsk: the warning shot",
+      "text": "On 15 February 2013 a rock about twenty metres wide came out of the morning Sun over Chelyabinsk, Russia — undetected, because it approached from the daylight sky — and exploded some twenty-three kilometres up with roughly half a megaton of energy. The shock wave blew in windows across the city and injured about fifteen hundred people, nearly all of them cut by glass from windows they had walked to, to watch the light. No one was killed. It remains the largest recorded entry since Tunguska and the standing demonstration that the dangerous size class is the one we mostly cannot see coming.",
+      "status": "settled",
+      "sources": [
+        "Brown et al. (2013), Nature — Chelyabinsk airburst analysis",
+        "Popova et al. (2013), Science"
+      ]
+    },
+    {
+      "id": "shoemaker-levy",
+      "ring": "comets",
+      "title": "The week Jupiter was bombarded",
+      "text": "In July 1992 a comet, Shoemaker–Levy 9, passed so close to Jupiter that the planet’s tides pulled it into a string of twenty-one fragments. Two years later, from 16 to 22 July 1994, the fragments struck Jupiter one by one in the first collision between Solar System bodies ever witnessed — fireballs rising thousands of kilometres, Earth-sized dark scars lingering for months. The whole world watched through telescopes, and the lesson landed with the impacts: such things still happen, and planetary defence went from eccentricity to policy.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL records of the 1994 impacts",
+        "Standard histories of the Shoemaker–Levy 9 event"
+      ]
+    },
+    {
+      "id": "dart",
+      "ring": "comets",
+      "title": "DART: the first rehearsal",
+      "text": "On 26 September 2022 NASA flew the DART spacecraft into Dimorphos, the 160-metre moon of the asteroid Didymos, at some 22,500 kilometres an hour — the first deliberate attempt to move a celestial body. It worked better than designed: Dimorphos’s orbit around Didymos shortened by thirty-three minutes, from eleven hours fifty-five to eleven hours twenty-two, the impact’s momentum amplified by the spray of ejected rock. Europe’s Hera spacecraft is now en route to survey the crater and the reshaped moonlet. No known asteroid threatens Earth in the coming century; DART was a rehearsal, held early on purpose.",
+      "status": "settled",
+      "sources": [
+        "NASA DART mission results (2022)",
+        "Thomas et al. (2023), Nature — the measured period change"
+      ]
+    },
+    {
+      "id": "comet-sungrazers",
+      "ring": "comets",
+      "title": "Sungrazers and the comet census",
+      "text": "Some comets are drawn to the fire: the Kreutz sungrazers, fragments of one great comet broken up over centuries, dive within a whisker of the Sun’s surface, and most do not come back. The champion comet-finder in history is not a telescope on a mountain but the SOHO spacecraft, parked between Earth and Sun since 1995, whose coronagraph has logged more than five thousand comets — most of them small sungrazers burning up in its field of view. The census of the system’s ice is still being taken, largely by accident, in the glare of the Sun itself.",
+      "status": "settled",
+      "sources": [
+        "ESA/NASA SOHO comet discovery log — five thousandth comet, 2024"
+      ]
+    },
+    {
+      "id": "visitors-first",
+      "ring": "visitors",
+      "title": "First, the telescopes",
+      "text": "For three and a half centuries the Solar System was explored by light alone. Galileo’s small telescope in 1610 found Jupiter’s four great moons — the first clear proof that not everything circles the Earth — along with the phases of Venus and spots on the Sun. Herschel added Uranus in 1781, the asteroids began appearing in 1801, Neptune was computed before it was seen, and Pluto was blinked out of photographic plates in 1930. Radar joined after the Second World War, bouncing signals off the Moon, Venus, and Mercury and fixing their distances and spins. Everything since 1957 has been the second age: going there.",
+      "status": "settled",
+      "sources": [
+        "Standard histories of telescopic astronomy",
+        "NASA Science, exploration history summaries"
+      ]
+    },
+    {
+      "id": "pioneer",
+      "ring": "visitors",
+      "title": "Pioneer: the first out",
+      "text": "Pioneer 10, launched in March 1972, was the pathfinder: first craft through the asteroid belt, first to fly by Jupiter (December 1973), and first to be set on a trajectory out of the Solar System entirely, carrying the famous gold-anodised plaque — a map of where it came from and pictures of its makers, designed by Carl Sagan and Frank Drake and drawn by Linda Salzman Sagan. Its twin, Pioneer 11, added Saturn in 1979. Pioneer 10’s last faint signal reached Earth in January 2003, from beyond eighty AU; it is coasting now toward the star Aldebaran, two million years away.",
+      "status": "settled",
+      "sources": [
+        "NASA Pioneer mission records",
+        "NASA Science, Pioneer 10 mission page"
+      ]
+    },
+    {
+      "id": "voyager-tour",
+      "ring": "visitors",
+      "title": "The Grand Tour",
+      "text": "In 1965 a graduate student, Gary Flandro, noticed that the four giant planets would soon line up in a spiral that recurs only every 176 years — positioned so one spacecraft, slung from each by gravity, could visit them all. NASA built that mission: Voyager 2 launched first, on 20 August 1977, on the long road to all four; Voyager 1 followed on 5 September on a faster track to Jupiter and Saturn, with Titan as its prize. Both still fly. Nothing like the alignment will recur until the twenty-second century, and nothing like the mission is likely ever to be flown again.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Voyager mission history",
+        "Flandro (1966), Acta Astronautica"
+      ]
+    },
+    {
+      "id": "voyager-giants",
+      "ring": "visitors",
+      "title": "Voyager at the giants",
+      "text": "The encounters rewrote four worlds in five years: at Jupiter (1979), the first active volcano seen beyond Earth, erupting on Io, and Europa’s cracked ice shell; at Saturn (1980–81), rings resolved into thousands of ringlets and Titan’s opaque orange atmosphere. Voyager 1, its Titan pass complete, turned north out of the plane of the planets forever. Voyager 2 flew on alone — to Uranus in 1986 and Neptune in 1989, still the only visits those worlds have ever received, returning Miranda’s cliffs and Triton’s nitrogen geysers from a spacecraft designed in the early 1970s.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Voyager encounter records",
+        "Stone & Miner (1986), Science — Uranus results"
+      ]
+    },
+    {
+      "id": "voyager-portrait",
+      "ring": "visitors",
+      "title": "The family portrait and the pale blue dot",
+      "text": "On 14 February 1990, from some six billion kilometres away — beyond Neptune — Voyager 1 turned its cameras back, at Carl Sagan’s urging, and took the Solar System’s family portrait: sixty frames in which Neptune, Uranus, Saturn, Jupiter, Venus, and Earth appear as points of light. Earth occupies a fraction of one pixel, caught in a band of scattered sunlight: the pale blue dot. The cameras were then switched off forever, to save power for the instruments of the long cruise. Every human who has ever lived is in that fraction of a pixel, on a mote of dust suspended in a sunbeam.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Solar System Family Portrait (1990)",
+        "Sagan, Pale Blue Dot (1994)"
+      ]
+    },
+    {
+      "id": "voyager-now",
+      "ring": "visitors",
+      "title": "The farthest voices",
+      "text": "The Voyagers are now in interstellar space and still reporting. On 18 November 2026 Voyager 1 passed one light-day from Earth — the first human-made object so far that its radio signal, travelling at light speed, needs more than a full day to reach us; on 30 December 2026 it stood 173.5 AU from Earth, with Voyager 2 at about 145 AU. Power is nearly gone: by late 2026 only two of Voyager 1’s instruments were still switched on. That same month the probe fell silent for a spell — engineering data returned on 8 December, science on the 19th — a reminder that every transmission now is borrowed time, gratefully received.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Voyager mission status, December 2026",
+        "NASA update of 22 December 2026 — Voyager 1 science data resumed"
+      ]
+    },
+    {
+      "id": "galileo",
+      "ring": "visitors",
+      "title": "Galileo: the first Jupiter orbiter",
+      "text": "Galileo arrived at Jupiter in December 1995, dropped a probe into the atmosphere — the only direct sample of a giant planet ever taken — and spent eight years touring the system despite a main antenna that never opened, working through a low-gain straw. On the way in it had already made history, flying past the asteroids Gaspra and Ida and discovering Ida’s tiny moon Dactyl, the first known moon of an asteroid. Its magnetometer built the case for Europa’s ocean. In 2003, its work done and its fuel spent, Galileo was flown deliberately into Jupiter so it could never one day crash into, and contaminate, Europa.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Galileo mission records",
+        "Belton et al. (1996) — Ida and Dactyl results"
+      ]
+    },
+    {
+      "id": "cassini",
+      "ring": "visitors",
+      "title": "Cassini: thirteen years at Saturn",
+      "text": "Cassini reached Saturn in 2004 carrying Europe’s Huygens lander, which it released to Titan — the landing of January 2005, on a shore of ice cobbles under orange smog, remains the most distant ever made. Then Cassini itself settled in for thirteen years and 294 orbits: it found Enceladus’s geysers and tasted their salt, mapped Titan’s seas, watched a storm encircle Saturn, and read the rings like a record of the system’s youth. With fuel failing, the team chose a Grand Finale — twenty-two dives through the gap between planet and rings — and on 15 September 2017 flew Cassini into Saturn, transmitting to the end, so its bones would never threaten Enceladus.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Cassini mission records",
+        "ESA Huygens landing records (2005)"
+      ]
+    },
+    {
+      "id": "juno",
+      "ring": "visitors",
+      "title": "Juno: reading Jupiter’s depths",
+      "text": "Juno arrived at Jupiter on 4 July 2016 and flies a daring polar orbit, diving between the planet’s radiation belts every fifty-three days to graze the cloud tops — the closest approaches ever flown, through the strongest magnetic field and worst radiation at any planet, survived by putting its electronics in a titanium vault. It has mapped Jupiter’s gravity and magnetic field to unprecedented depth, found the dilute core, measured water in the equatorial atmosphere, and in its extended mission flown close past Ganymede, Europa, and Io, returning the best views of those moons in a generation.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Juno mission pages and results"
+      ]
+    },
+    {
+      "id": "new-horizons",
+      "ring": "visitors",
+      "title": "New Horizons: the deep-field mission",
+      "text": "New Horizons, the fastest craft ever launched from Earth, took nine and a half years to cross to Pluto and remade it in a single afternoon’s flyby on 14 July 2015 — hearts, glaciers, hazes, and all. It then flew on to Arrokoth in 2019, the farthest encounter ever made, and is still travelling outward through the Kuiper belt, more than sixty AU from the Sun, measuring the dust and plasma of a region no other working craft will reach in our lifetimes. Its cameras have also turned homeward to take the starfield’s measure from a vantage no one else has: parallax photographs of the nearest stars, visibly shifted against their Earth-seen places.",
+      "status": "settled",
+      "sources": [
+        "NASA New Horizons mission pages",
+        "Stern et al. (2015, 2019), Science"
+      ]
+    },
+    {
+      "id": "mars-fleet",
+      "ring": "visitors",
+      "title": "The Mars fleet",
+      "text": "Mars is the only planet inhabited, so far as we know, entirely by robots. Viking 1 made the first fully successful landing in July 1976; Pathfinder’s little Sojourner, in 1997, was the first rover on any planet; Spirit and Opportunity, landed in 2004 for ninety-day missions, worked for six and nearly fifteen years, Opportunity covering more than a marathon’s distance before a global dust storm ended it in 2018. Curiosity (2012) still climbs its mountain in Gale crater; Perseverance (2021) works the Jezero delta, sealing samples for a future return; and orbiters from America, Europe, India, the Emirates, and China have kept the planet under watch, China’s Zhurong rover working the surface through 2021–22.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Mars mission records",
+        "ESA, ISRO, UAE Space Agency, and CNSA mission records"
+      ]
+    },
+    {
+      "id": "ingenuity",
+      "ring": "visitors",
+      "title": "Ingenuity: the first aircraft on another world",
+      "text": "Perseverance carried a passenger: Ingenuity, a 1.8-kilogram helicopter built as a technology demonstration, expected to attempt at most five flights in the thin Martian air — air one per cent as dense as Earth’s, in which its rotors had to spin at some 2,500 revolutions a minute. On 19 April 2021 it rose three metres, hovered, and landed: the first powered, controlled flight on another planet. It then flew seventy-one more times over nearly three years, scouting ahead of the rover, before a hard landing on 18 January 2024 broke a rotor blade and ended its flying. Seventy-two flights, from a five-flight experiment.",
+      "status": "settled",
+      "sources": [
+        "NASA/JPL Ingenuity mission records (2021–2024)"
+      ]
+    },
+    {
+      "id": "mercury-venus-visitors",
+      "ring": "visitors",
+      "title": "Messengers to the inner worlds",
+      "text": "Mercury has had three visitors: Mariner 10, which flew by three times in 1974–75 and mapped half the planet; MESSENGER, which orbited from 2011 to 2015 and found the polar ice; and BepiColombo — Europe and Japan’s twin orbiters — which after an eight-year cruise and six Mercury flybys entered orbit on 21 November 2026. The arrival burn cut short on a software fault and left the pair in a higher orbit than planned, but they separated on schedule on 9 December 2026, the first two spacecraft ever to orbit Mercury together; one loose end, a sunshield that failed to release in mid-December, was still being worked as this brain was written, with joint science due to begin in 2027. Venus, meanwhile, was mapped through its clouds by Magellan’s radar (1990–94), and the only pictures from its surface remain those of the Soviet Venera landers, which survived the furnace for at most about two hours.",
+      "status": "settled",
+      "sources": [
+        "ESA/JAXA BepiColombo arrival reports, November–December 2026",
+        "NASA MESSENGER and Magellan mission records"
+      ]
+    },
+    {
+      "id": "parker-watchers",
+      "ring": "visitors",
+      "title": "The Sun watchers",
+      "text": "A small fleet keeps the Sun under continuous watch: SOHO, at the L1 point since 1995, whose comet tally runs into the thousands; the Solar Dynamics Observatory, photographing the Sun’s full face every few seconds since 2010; Europe’s Solar Orbiter, climbing out of the ecliptic to give us our first good look at the Sun’s poles; and Parker Solar Probe, which does not watch from a distance at all but flies through the corona, sampling the wind where it is born. Between them they have turned the Sun from a light in the sky into a place with weather, seasons, and a forecast.",
+      "status": "settled",
+      "sources": [
+        "NASA/ESA SOHO, SDO, and Solar Orbiter mission pages",
+        "Johns Hopkins APL Parker Solar Probe pages"
+      ]
+    },
+    {
+      "id": "sample-returns",
+      "ring": "visitors",
+      "title": "Bringing pieces home",
+      "text": "The deepest knowledge comes from touching. Apollo crews brought back 382 kilograms of the Moon; robotic missions since have fetched grams and grains that laboratories on Earth can interrogate far beyond any spacecraft’s instruments: lunar soil from China’s Chang’e-5 (2020) and the first far-side samples from Chang’e-6 (2024); asteroid dust from Hayabusa2 and OSIRIS-REx; comet grains from Stardust; even the solar wind itself, gathered by Genesis and recovered from its hard landing in the Utah desert in 2004. Perseverance’s sealed tubes on Mars are the next cache, awaiting a ride home that has yet to be finally designed.",
+      "status": "settled",
+      "sources": [
+        "NASA and CNSA sample-return records",
+        "JAXA Hayabusa2 mission records"
+      ]
+    },
+    {
+      "id": "visitors-coming",
+      "ring": "visitors",
+      "title": "On the way",
+      "text": "The visitors ring does not close; it has a manifest. Europa Clipper is cruising to Jupiter (arriving April 2030, with an Earth flyby in December 2026 to set it up), to fly past Europa forty-nine times. Europe’s JUICE follows, arriving in 2031 and ending in orbit around Ganymede. Lucy is touring toward the Trojan swarms; Psyche toward the metal asteroid of its name (2029); ESA’s Hera is flying to inspect DART’s crater. Dragonfly, a nuclear-powered rotorcraft the size of a small car, is to launch in 2028 and fly on Titan in 2034. The outer system, visited so briefly so far, is about to be inhabited.",
+      "status": "settled",
+      "sources": [
+        "NASA Europa Clipper, Lucy, Psyche, Dragonfly mission pages",
+        "ESA JUICE and Hera mission pages"
+      ]
+    },
+    {
+      "id": "open-planet-nine",
+      "ring": "open",
+      "title": "Planet Nine",
+      "text": "In 2016 Konstantin Batygin and Mike Brown pointed out that the most distant known Kuiper belt objects — a dozen worlds with orbits reaching hundreds of AU — have their elongated orbits aligned in a way chance should not allow, as if herded by something massive: a planet of perhaps five to ten Earth masses, circling at several hundred AU, never yet seen. The counter-case is honest too: the alignments may be an artefact of looking hardest in a few patches of sky, and unbiased surveys find the clustering weaker. The planet has not been found; the new Rubin Observatory, built for exactly such deep, wide searches, is the best hope of settling it. Carried open, because it is.",
+      "status": "open",
+      "sources": [
+        "Batygin & Brown (2016), Astronomical Journal 151",
+        "Napier et al. (2021) and the bias debate",
+        "Rubin Observatory survey plans"
+      ]
+    },
+    {
+      "id": "open-oort-unseen",
+      "ring": "open",
+      "title": "The cloud no one has seen",
+      "text": "The largest structure in the Solar System is an inference. No telescope has ever imaged the Oort cloud; its trillion comets are individually far too faint and far apart, and the whole shell is too diffuse to glow. We know it the way we know the wind — by its effects, in the rain of long-period comets whose orbits point back to a spherical reservoir. Probes will not reach it for centuries: Voyager 1, the fastest-leaving object we have, will not pass through its inner edge for some three hundred years, and will be long silent when it does.",
+      "status": "open",
+      "sources": [
+        "Oort (1950)",
+        "NASA/JPL Voyager fact sheets — Oort cloud passage estimates"
+      ]
+    },
+    {
+      "id": "open-corona",
+      "ring": "open",
+      "title": "Why is the corona so hot?",
+      "text": "The Sun’s visible surface is 5,772 kelvin. Its atmosphere, the corona, is millions of degrees — hundreds of times hotter, the wrong way round, like the air a metre above a campfire outscorching the flames. Two mechanisms share the blame in current theory: countless tiny flares (\"nanoflares\") too small to see individually, and magnetic waves dissipating their energy aloft. Parker Solar Probe now flies through the corona measuring it directly, and has found the wind full of sudden magnetic switchbacks whose role is argued over in real time. The books are not closed; the probe is still inside the question.",
+      "status": "open",
+      "sources": [
+        "NASA Parker Solar Probe science summaries",
+        "Kasper et al. (2019), Nature — switchback observations"
+      ]
+    },
+    {
+      "id": "open-ice-giant-return",
+      "ring": "open",
+      "title": "The unvisited giants",
+      "text": "Uranus and Neptune have received one flyby apiece — in 1986 and 1989, by a spacecraft designed in the early 1970s. Between them they are the least-known class of planet we have, and the commonest class around other stars. The 2023–2032 United States planetary science decadal survey named a Uranus orbiter and probe the highest-priority new flagship mission: a journey of more than a decade, to arrive in the 2040s. It has not yet been funded into being. Until someone goes back, the ice giants remain the system’s largest gap between importance and knowledge.",
+      "status": "open",
+      "sources": [
+        "National Academies, Origins, Worlds, and Life — the 2023–2032 decadal survey"
+      ]
+    },
+    {
+      "id": "open-ocean-life",
+      "ring": "open",
+      "title": "Is anything alive out there?",
+      "text": "The ocean moons hold liquid water, organic chemistry, and — at Enceladus at least — hot rock under the sea: the full recipe, as far as we know it, for life. No instrument yet sent could have detected life in those oceans; Europa Clipper and JUICE will measure habitability, not inhabitants. A plume-sampling flyby, a lander on Enceladus’s bright ice, a melt probe — all are proposals, not missions. Whether the Solar System has a second genesis is the largest question this brain contains, and it is entirely open.",
+      "status": "open",
+      "sources": [
+        "NASA ocean worlds programme summaries",
+        "ESA JUICE and NASA Europa Clipper mission objectives"
+      ]
+    },
+    {
+      "id": "open-interstellar",
+      "ring": "open",
+      "title": "Messengers from other stars",
+      "text": "Three visitors from interstellar space have now been caught passing through. The first, 1I/‘Oumuamua (2017), showed no comet’s tail yet accelerated as if gently pushed — sunlight on an unusually thin body, outgassing of invisible gases, and more exotic claims have all been argued, and the object is gone before the argument ended. The second, 2I/Borisov (2019), was an honest comet. The third, 3I/ATLAS, found on 1 July 2025, is a large, carbon-dioxide-rich comet that crossed inside Mars’s orbit in October 2025, passed Earth at a safe distance that December, and is now outbound forever; some estimates of its speed and chemistry make it older than the Sun itself. There must be many more, unseen: the census of other stars’ debris has only just begun.",
+      "status": "open",
+      "sources": [
+        "Seligman et al. (2025), ApJ Letters — discovery of 3I/ATLAS",
+        "Meech et al. (2017), Nature — ‘Oumuamua",
+        "Jewitt & Luu (2019) — 2I/Borisov"
+      ]
+    },
+    {
+      "id": "open-mars-samples",
+      "ring": "open",
+      "title": "The tubes on Mars",
+      "text": "On the floor of Jezero crater sit more than two dozen sealed titanium tubes: rock cores, regolith, and atmosphere, cached by Perseverance since 2021, with ten more deposited as a backup depot on the surface. They are, by design, the first cargo of a sample-return campaign — and the campaign itself has been redesigned repeatedly as its projected cost grew, with NASA through 2025–26 weighing competing cheaper architectures, some commercial, some involving a later, simpler lander. As this brain was written, the tubes wait, the plan is unsettled, and the samples’ ride home is the largest unfinished piece of business in planetary exploration.",
+      "status": "open",
+      "sources": [
+        "NASA Mars Sample Return programme statements (2024–2026)",
+        "NASA/JPL Perseverance sample-caching records"
+      ]
+    },
+    {
+      "id": "open-sun-fate",
+      "ring": "open",
+      "title": "The far future",
+      "text": "In about five billion years the Sun’s core hydrogen runs out, and it will swell into a red giant, certainly engulfing Mercury and Venus. Earth’s fate is genuinely disputed: the Sun will shed mass, loosening its grip and letting Earth’s orbit widen — but tidal drag against the giant’s bloated atmosphere may pull the planet in anyway; careful models have it both ways, with the most-cited verdict a narrow escape into a scorched orbit, its oceans long boiled away by the brightening Sun a billion years sooner. The giant then sheds its outer layers as a planetary nebula and retires as a white dwarf, cooling toward black, with the outer planets circling the ember in the dark.",
+      "status": "open",
+      "sources": [
+        "Schröder & Connon Smith (2008), MNRAS — Earth’s fate under the red-giant Sun",
+        "Standard stellar-evolution references"
+      ]
+    },
+    {
+      "id": "open-census",
+      "ring": "open",
+      "title": "The unfinished census",
+      "text": "For all the counts in this brain, the inventory is a fraction. The Kuiper belt’s population below a few kilometres is extrapolated, not counted; the Oort cloud is uncounted in principle; near-Earth asteroids of dangerous-but-small size are mostly uncatalogued; and every moon tally in the moons ring is dated, because surveys keep revising it upward. The Vera Rubin Observatory’s ten-year survey, begun in the mid-2020s, is expected to catalogue millions of small bodies — likely more new objects than all previous surveys combined. This brain will need its numbers refreshed within the decade, and says so on purpose.",
+      "status": "open",
+      "sources": [
+        "Rubin Observatory / LSST solar system science projections",
+        "NASA CNEOS catalogue completeness estimates"
+      ]
+    },
+    {
+      "id": "open-voyager-silence",
+      "ring": "open",
+      "title": "When the Voyagers fall silent",
+      "text": "Sometime in the early 2030s, on present power budgets, the last Voyager instrument will be switched off or the signal will fade below hearing, and the two most distant human artefacts will coast on in silence. Each carries a golden record — sounds and images of Earth, greetings in fifty-five languages, and a pulsar map giving the Sun’s address — expected to remain playable for a billion years, long after every other artefact of our species has weathered away. The Solar System’s longest story will then be told by two silent machines, outward bound, in the dark between the stars.",
+      "status": "open",
+      "sources": [
+        "NASA/JPL Voyager mission status and power projections"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "sun-star",
+      "why": "The core begins where the mass is: nearly all of it is the Sun."
+    },
+    {
+      "from": "core",
+      "to": "origins-nebula",
+      "why": "The core says the system was born from one cloud; the origins ring tells how."
+    },
+    {
+      "from": "core",
+      "to": "clock-au",
+      "why": "The core’s distances are all measured against this one span."
+    },
+    {
+      "from": "core",
+      "to": "mercury-shrunk",
+      "why": "The rocky worlds begin with the smallest and strangest."
+    },
+    {
+      "from": "core",
+      "to": "jupiter-king",
+      "why": "Among the planets, Jupiter is the gravitational fact; the giants begin with it."
+    },
+    {
+      "from": "core",
+      "to": "moons-census",
+      "why": "The moons are counted before they are visited."
+    },
+    {
+      "from": "core",
+      "to": "pluto-demoted",
+      "why": "The small worlds begin with the argument that defined them."
+    },
+    {
+      "from": "core",
+      "to": "belt-place",
+      "why": "The leftovers begin with the belt that failed to become a planet."
+    },
+    {
+      "from": "core",
+      "to": "comet-anatomy",
+      "why": "The comets begin with what a comet is."
+    },
+    {
+      "from": "core",
+      "to": "visitors-first",
+      "why": "The visitors begin with the only instrument we had for three centuries: light."
+    },
+    {
+      "from": "core",
+      "to": "open-planet-nine",
+      "why": "The open ring begins with the planet that may not exist."
+    },
+    {
+      "from": "sun-star",
+      "to": "sun-fusion",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-fusion",
+      "to": "sun-layers",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-layers",
+      "to": "sun-composition",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-composition",
+      "to": "sun-rotation",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-rotation",
+      "to": "sun-cycle",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-cycle",
+      "to": "sun-flares",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-flares",
+      "to": "sun-wind",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-wind",
+      "to": "sun-heliosphere",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-heliosphere",
+      "to": "sun-neutrinos",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-neutrinos",
+      "to": "sun-touch",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "origins-nebula",
+      "to": "origins-oldest",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "origins-oldest",
+      "to": "origins-pebbles",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "origins-pebbles",
+      "to": "origins-snowline",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "origins-snowline",
+      "to": "origins-water",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "origins-water",
+      "to": "origins-grand-tack",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "origins-grand-tack",
+      "to": "origins-nice",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "origins-nice",
+      "to": "origins-bombardment",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "origins-bombardment",
+      "to": "origins-trigger",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "origins-trigger",
+      "to": "origins-disks-elsewhere",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "clock-au",
+      "to": "clock-kepler",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "clock-kepler",
+      "to": "clock-resonance",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "clock-resonance",
+      "to": "clock-mercury-spin",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "clock-mercury-spin",
+      "to": "clock-tides",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "clock-tides",
+      "to": "clock-seasons",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "clock-seasons",
+      "to": "clock-lagrange",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "clock-lagrange",
+      "to": "clock-precession",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "clock-precession",
+      "to": "clock-scale",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "clock-scale",
+      "to": "clock-chaos",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mercury-shrunk",
+      "to": "mercury-weather",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mercury-weather",
+      "to": "mercury-ice",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mercury-ice",
+      "to": "venus-backwards",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "venus-backwards",
+      "to": "venus-furnace",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "venus-furnace",
+      "to": "venus-phosphine",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "venus-phosphine",
+      "to": "earth-blue",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "earth-blue",
+      "to": "earth-moon-pair",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "earth-moon-pair",
+      "to": "mars-mountain",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mars-mountain",
+      "to": "mars-air",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mars-air",
+      "to": "mars-year",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mars-year",
+      "to": "mars-water",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mars-water",
+      "to": "mars-moons",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mars-moons",
+      "to": "rocky-interiors",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "rocky-interiors",
+      "to": "rocky-craters",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "jupiter-king",
+      "to": "jupiter-inside",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "jupiter-inside",
+      "to": "jupiter-spot",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "jupiter-spot",
+      "to": "jupiter-spot-identity",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "jupiter-spot-identity",
+      "to": "saturn-light",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "saturn-light",
+      "to": "saturn-rings",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "saturn-rings",
+      "to": "saturn-rings-age",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "saturn-rings-age",
+      "to": "saturn-hexagon",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "saturn-hexagon",
+      "to": "uranus-sideways",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "uranus-sideways",
+      "to": "uranus-quiet",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "uranus-quiet",
+      "to": "neptune-found",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "neptune-found",
+      "to": "neptune-winds",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "neptune-winds",
+      "to": "giants-rings-all",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "giants-rings-all",
+      "to": "giants-interiors",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "giants-interiors",
+      "to": "giants-migration",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "moons-census",
+      "to": "moon-origin",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "moon-origin",
+      "to": "moon-farside",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "moon-farside",
+      "to": "io-fire",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "io-fire",
+      "to": "europa-ocean",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "europa-ocean",
+      "to": "europa-plumes",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "europa-plumes",
+      "to": "ganymede-giant",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "ganymede-giant",
+      "to": "callisto-old",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "callisto-old",
+      "to": "titan-world",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "titan-world",
+      "to": "enceladus-geysers",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "enceladus-geysers",
+      "to": "moons-odd-ones",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "moons-odd-ones",
+      "to": "triton-captive",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "triton-captive",
+      "to": "charon-twin",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "charon-twin",
+      "to": "moons-shepherds",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "moons-shepherds",
+      "to": "moons-ocean-family",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "moons-ocean-family",
+      "to": "moons-names",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "pluto-demoted",
+      "to": "eris-trigger",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "eris-trigger",
+      "to": "pluto-heart",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "pluto-heart",
+      "to": "ceres-first",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "ceres-first",
+      "to": "haumea-egg",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "haumea-egg",
+      "to": "makemake",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "makemake",
+      "to": "sedna-edge",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sedna-edge",
+      "to": "quaoar-ring",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "quaoar-ring",
+      "to": "small-definition-fight",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "small-definition-fight",
+      "to": "small-many-more",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "small-many-more",
+      "to": "vesta-survivor",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "belt-place",
+      "to": "belt-ceres-share",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "belt-ceres-share",
+      "to": "belt-kinds",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "belt-kinds",
+      "to": "belt-trojans",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "belt-trojans",
+      "to": "belt-near-earth",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "belt-near-earth",
+      "to": "kuiper-place",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "kuiper-place",
+      "to": "arrokoth",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "arrokoth",
+      "to": "scattered-disc",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "scattered-disc",
+      "to": "oort-cloud",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "oort-cloud",
+      "to": "belts-dust",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "comet-anatomy",
+      "to": "halley",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "halley",
+      "to": "comet-families",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "comet-families",
+      "to": "rosetta",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "rosetta",
+      "to": "comet-samples",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "comet-samples",
+      "to": "meteors-words",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "meteors-words",
+      "to": "impacts-record",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "impacts-record",
+      "to": "chelyabinsk",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "chelyabinsk",
+      "to": "shoemaker-levy",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "shoemaker-levy",
+      "to": "dart",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "dart",
+      "to": "comet-sungrazers",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "visitors-first",
+      "to": "pioneer",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "pioneer",
+      "to": "voyager-tour",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "voyager-tour",
+      "to": "voyager-giants",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "voyager-giants",
+      "to": "voyager-portrait",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "voyager-portrait",
+      "to": "voyager-now",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "voyager-now",
+      "to": "galileo",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "galileo",
+      "to": "cassini",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "cassini",
+      "to": "juno",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "juno",
+      "to": "new-horizons",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "new-horizons",
+      "to": "mars-fleet",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mars-fleet",
+      "to": "ingenuity",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "ingenuity",
+      "to": "mercury-venus-visitors",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "mercury-venus-visitors",
+      "to": "parker-watchers",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "parker-watchers",
+      "to": "sample-returns",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sample-returns",
+      "to": "visitors-coming",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "open-planet-nine",
+      "to": "open-oort-unseen",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "open-oort-unseen",
+      "to": "open-corona",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "open-corona",
+      "to": "open-ice-giant-return",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "open-ice-giant-return",
+      "to": "open-ocean-life",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "open-ocean-life",
+      "to": "open-interstellar",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "open-interstellar",
+      "to": "open-mars-samples",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "open-mars-samples",
+      "to": "open-sun-fate",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "open-sun-fate",
+      "to": "open-census",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "open-census",
+      "to": "open-voyager-silence",
+      "why": "The telling continues in order around the ring."
+    },
+    {
+      "from": "sun-wind",
+      "to": "clock-au",
+      "why": "The wind blows outward past every mark on the scale."
+    },
+    {
+      "from": "sun-touch",
+      "to": "parker-watchers",
+      "why": "Parker is one of a fleet of Sun watchers; the fleet gets its own point."
+    },
+    {
+      "from": "sun-heliosphere",
+      "to": "voyager-now",
+      "why": "The Voyagers that crossed the bubble’s skin are still out there, reporting."
+    },
+    {
+      "from": "sun-cycle",
+      "to": "sun-flares",
+      "why": "At the cycle’s peak the storms come thickest."
+    },
+    {
+      "from": "origins-snowline",
+      "to": "belt-place",
+      "why": "The belt sits near the old snow line’s country, which is why its rocks are mixed with ice-rich bodies."
+    },
+    {
+      "from": "origins-water",
+      "to": "rosetta",
+      "why": "Rosetta’s measurement of a comet’s water is a key witness in the case for Earth’s oceans."
+    },
+    {
+      "from": "origins-grand-tack",
+      "to": "giants-migration",
+      "why": "The Grand Tack is one chapter of the giants’ larger travels."
+    },
+    {
+      "from": "origins-nice",
+      "to": "giants-migration",
+      "why": "The Nice model is the giants’ migration told from the planets’ side."
+    },
+    {
+      "from": "origins-bombardment",
+      "to": "rocky-craters",
+      "why": "The bombardment’s evidence is written in craters, and craters are the clocks that date it."
+    },
+    {
+      "from": "clock-resonance",
+      "to": "io-fire",
+      "why": "The same resonance that empties the Kirkwood gaps keeps Io’s volcanoes lit."
+    },
+    {
+      "from": "clock-mercury-spin",
+      "to": "mercury-shrunk",
+      "why": "Mercury’s strange day belongs to the clockwork; the planet itself is here."
+    },
+    {
+      "from": "clock-tides",
+      "to": "moon-origin",
+      "why": "The tides are the collision’s longest echo."
+    },
+    {
+      "from": "clock-lagrange",
+      "to": "belt-trojans",
+      "why": "The Trojans live at the Lagrange points this point defines."
+    },
+    {
+      "from": "clock-seasons",
+      "to": "uranus-sideways",
+      "why": "Tilt makes seasons everywhere; Uranus is the extreme case."
+    },
+    {
+      "from": "mercury-ice",
+      "to": "mercury-venus-visitors",
+      "why": "MESSENGER confirmed the ice; BepiColombo is there now."
+    },
+    {
+      "from": "venus-furnace",
+      "to": "mercury-venus-visitors",
+      "why": "Magellan saw through the furnace’s clouds; the Veneras landed in it."
+    },
+    {
+      "from": "earth-moon-pair",
+      "to": "moon-origin",
+      "why": "Earth’s partner gets its full telling in the moons ring."
+    },
+    {
+      "from": "mars-moons",
+      "to": "belt-near-earth",
+      "why": "Phobos and Deimos look like captured members of the near-Earth population’s kin."
+    },
+    {
+      "from": "mars-water",
+      "to": "mars-fleet",
+      "why": "The rovers were sent to read the water’s record in the rocks."
+    },
+    {
+      "from": "jupiter-shield",
+      "to": "shoemaker-levy",
+      "why": "The comet Jupiter caught in 1994 is the shield argument’s favourite exhibit."
+    },
+    {
+      "from": "jupiter-spot-identity",
+      "to": "jupiter-spot",
+      "why": "The question of which spot this is hangs over the storm’s biography."
+    },
+    {
+      "from": "saturn-rings-age",
+      "to": "saturn-rings",
+      "why": "The rings’ brightness is the evidence their age is argued from."
+    },
+    {
+      "from": "giants-migration",
+      "to": "triton-captive",
+      "why": "Triton’s capture is one of the migration’s casualties — Neptune’s original moons were wrecked by it."
+    },
+    {
+      "from": "moons-census",
+      "to": "open-census",
+      "why": "Every count in the census is provisional, as the open ring admits."
+    },
+    {
+      "from": "europa-ocean",
+      "to": "open-ocean-life",
+      "why": "Europa’s ocean is where the life question is sharpest."
+    },
+    {
+      "from": "europa-plumes",
+      "to": "europa-ocean",
+      "why": "The plumes matter because of the ocean they might be spraying."
+    },
+    {
+      "from": "enceladus-geysers",
+      "to": "open-ocean-life",
+      "why": "Enceladus makes the strongest case that the ocean moons could be inhabited."
+    },
+    {
+      "from": "ganymede-giant",
+      "to": "visitors-coming",
+      "why": "JUICE will end in orbit around Ganymede — the first moon so honoured."
+    },
+    {
+      "from": "titan-world",
+      "to": "visitors-coming",
+      "why": "Dragonfly is being built to fly in Titan’s skies."
+    },
+    {
+      "from": "charon-twin",
+      "to": "pluto-heart",
+      "why": "Charon is half of the Pluto system; the heart belongs to the other half."
+    },
+    {
+      "from": "pluto-heart",
+      "to": "new-horizons",
+      "why": "New Horizons is the machine that showed us the heart."
+    },
+    {
+      "from": "ceres-first",
+      "to": "belt-ceres-share",
+      "why": "Ceres is both a dwarf planet and a third of the belt."
+    },
+    {
+      "from": "vesta-survivor",
+      "to": "belt-place",
+      "why": "Vesta is the belt’s second mass and its most planet-like survivor."
+    },
+    {
+      "from": "sedna-edge",
+      "to": "open-planet-nine",
+      "why": "Sedna’s inexplicable orbit is one of the trails that led to Planet Nine."
+    },
+    {
+      "from": "quaoar-ring",
+      "to": "saturn-rings",
+      "why": "Quaoar’s ring breaks the rules Saturn’s rings taught us."
+    },
+    {
+      "from": "belt-kinds",
+      "to": "visitors-coming",
+      "why": "The Psyche mission is flying to test the stripped-core reading of the metal asteroids."
+    },
+    {
+      "from": "belt-trojans",
+      "to": "visitors-coming",
+      "why": "Lucy is on its twelve-year tour of the Trojan camps."
+    },
+    {
+      "from": "arrokoth",
+      "to": "new-horizons",
+      "why": "Arrokoth was New Horizons’ second and farthest encounter."
+    },
+    {
+      "from": "oort-cloud",
+      "to": "open-oort-unseen",
+      "why": "The cloud is real in its effects and unseen in itself; the open ring carries the admission."
+    },
+    {
+      "from": "comet-families",
+      "to": "oort-cloud",
+      "why": "The long-period comets’ home is the cloud; the families point names it."
+    },
+    {
+      "from": "halley",
+      "to": "comet-sungrazers",
+      "why": "Halley is the famous periodic; the sungrazers are the innumerable anonymous."
+    },
+    {
+      "from": "impacts-record",
+      "to": "dart",
+      "why": "The record of impacts is why the rehearsal was held."
+    },
+    {
+      "from": "belt-near-earth",
+      "to": "dart",
+      "why": "The near-Earth census is the population DART rehearsed against."
+    },
+    {
+      "from": "chelyabinsk",
+      "to": "belt-near-earth",
+      "why": "Chelyabinsk’s rock came from the population the census is still completing."
+    },
+    {
+      "from": "voyager-giants",
+      "to": "uranus-quiet",
+      "why": "Voyager 2’s single flyby is still nearly all we know of Uranus."
+    },
+    {
+      "from": "voyager-now",
+      "to": "open-voyager-silence",
+      "why": "The farthest voices will one day stop; the open ring keeps their ending."
+    },
+    {
+      "from": "cassini",
+      "to": "enceladus-geysers",
+      "why": "Cassini found the geysers and flew through them."
+    },
+    {
+      "from": "galileo",
+      "to": "europa-ocean",
+      "why": "Galileo’s magnetometer built the first case for Europa’s ocean."
+    },
+    {
+      "from": "juno",
+      "to": "jupiter-inside",
+      "why": "Juno is the instrument that found Jupiter’s dilute core."
+    },
+    {
+      "from": "sample-returns",
+      "to": "comet-samples",
+      "why": "The comet and asteroid samples are the small-body chapter of the returns."
+    },
+    {
+      "from": "open-ice-giant-return",
+      "to": "uranus-quiet",
+      "why": "The return to Uranus is owed; the open ring files the debt."
+    },
+    {
+      "from": "open-mars-samples",
+      "to": "sample-returns",
+      "why": "The Mars tubes are the returns programme’s unfinished business."
+    },
+    {
+      "from": "open-corona",
+      "to": "sun-layers",
+      "why": "The corona’s impossible heat is the open question hanging over the Sun’s layers."
+    },
+    {
+      "from": "open-interstellar",
+      "to": "comet-anatomy",
+      "why": "The interstellar visitors are comets and near-comets from other systems’ cold stores."
+    },
+    {
+      "from": "mercury-venus-visitors",
+      "to": "open-census",
+      "why": "Even the best-mapped inner system keeps unfinished business; the census point generalises it."
+    },
+    {
+      "from": "sun-flares",
+      "to": "parker-watchers",
+      "why": "The storms are why the Sun now has forecasters."
+    },
+    {
+      "from": "sun-fusion",
+      "to": "sun-neutrinos",
+      "why": "The neutrinos are the core fire’s direct witnesses, arriving eight minutes after they are made."
+    },
+    {
+      "from": "juno",
+      "to": "io-fire",
+      "why": "Juno’s extended mission flew close past Io and saw the volcanoes near."
+    },
+    {
+      "from": "mars-fleet",
+      "to": "open-mars-samples",
+      "why": "Perseverance’s other job — the cached tubes — is planetary exploration’s unfinished business."
+    },
+    {
+      "from": "venus-phosphine",
+      "to": "open-ocean-life",
+      "why": "The phosphine claim was, at heart, a claim about life; the open ring holds the larger question."
+    },
+    {
+      "from": "voyager-giants",
+      "to": "triton-captive",
+      "why": "Voyager 2 found Triton’s geysers at the end of the Grand Tour."
+    },
+    {
+      "from": "pluto-demoted",
+      "to": "kuiper-place",
+      "why": "Pluto failed the third test because of the belt it swims in."
+    },
+    {
+      "from": "eris-trigger",
+      "to": "scattered-disc",
+      "why": "Eris is the scattered disc’s most consequential citizen."
+    },
+    {
+      "from": "moons-odd-ones",
+      "to": "saturn-rings",
+      "why": "Pan’s ridge is made of the rings it shepherds."
+    },
+    {
+      "from": "dart",
+      "to": "visitors-coming",
+      "why": "Hera is flying to inspect DART’s work."
+    }
+  ],
+  "genesis_sha256": "a1fc411d588fc56bb708be46dc94fe970b75335afea0d4ca01b9115161fee12e",
+  "patches": [],
+  "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "aQRBcq2WhkYAvEHyyrRsoui15WbzgxsxO+r8Zj0gek6RQACVPl3vCkpDU09bUvkBGM6pefhf9xs98/XgB6w/CQ=="
+  }
+}
