@@ -1,0 +1,273 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 11,
+ "parent": "cb68b88c9afbd4df6f5b7867382be35cd372c79ef3aa8523b0c54d74c7d7d98c",
+ "state": "88158d0e96ab4b1f89a1561f846681fb4608d0b01c5affd00ce19dbc2273c6f0",
+ "patch": {
+  "id": "p10",
+  "date": "2026-12-31",
+  "why": "Brauer, Nohel & Schneider, Linear Mathematics: row echelon form, abstract vector spaces, systems of linear differential equations, the matrix exponential, the Laplace transform.",
+  "parent": "cb68b88c9afbd4df6f5b7867382be35cd372c79ef3aa8523b0c54d74c7d7d98c",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-brauer-linear-mathematics",
+     "ring": "books",
+     "title": "The tenth book: Brauer, Nohel & Schneider, Linear Mathematics",
+     "text": "Linear Mathematics: An Introduction to Linear Algebra and Linear Differential Equations, by Fred Brauer, John A. Nohel, and Hans Schneider of the University of Wisconsin (W. A. Benjamin, Inc. — title page as photographed; no year photographed, none claimed). Eight chapters: Some Examples (p. 1), Matrix Operations (17), Linear Systems of Algebraic Equations (35), Determinants (71), Vector Spaces (103), Linear Systems of Differential Equations (151), Eigenvalues, Eigenvectors, and Linear Systems of Differential Equations (208), and The Laplace Transform (265); three appendixes (the exponential matrix, 305; existence and uniqueness, 308; generalized eigenvectors and canonical forms, 324); index at 343. the steward photographed its title page, contents, and index on 2026-12-31. The book's architecture deserves its own note: Chapter 1 poses physical problems — a pin-jointed framework, an electric circuit, mass–spring systems — and leaves them standing as promissory notes, redeemed chapters later (§4.6 solves the framework at p. 94; §7.6 solves the circuit at p. 254). It is the second linear algebra book on this shelf, and it fuses what Shields kept in separate chapters: algebra and differential equations are one subject, and the eigenvalue is the hinge.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Brauer, Nohel & Schneider, Linear Mathematics: An Introduction to Linear Algebra and Linear Differential Equations (W. A. Benjamin) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "row-echelon",
+     "ring": "linear-algebra",
+     "title": "Row operations and echelon form: elimination become an algorithm (Ch. 3)",
+     "text": "Chapter 3 turns solving systems into machinery. Solutions and equivalent systems (38) state the governing idea — replace a system only by one with the same solutions; elementary row operations and elementary matrices (41) are the licensed replacements; row equivalence (46) names the relation they generate; the row echelon form (49) is the canonical destination, reached by an algorithm (index: algorithm, 50). Homogeneous systems (55) always admit the trivial solution and ask only whether they admit more; general systems (60) sort themselves by rank — consistent or inconsistent (60), the rank of a matrix standing in the index at 54, 59, 61, 63, 65, 66, 117, 140; and the inverse of a nonsingular matrix is itself computed by row operations (65). It is Shields's elimination grown formal: where Shields eliminated, this book defines the equivalence relation elimination preserves — the SMSG's doctrine of equivalent equations, at matrix scale, with a termination proof built into the form.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Brauer, Nohel & Schneider, Linear Mathematics: An Introduction to Linear Algebra and Linear Differential Equations (W. A. Benjamin) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "determinants-brauer",
+     "ring": "linear-algebra",
+     "title": "Determinants, the second witness (Ch. 4)",
+     "text": "Chapter 4 gives the determinant its own full treatment: definition and notation (71), properties (75, 77), the determinant of the transposed matrix (82), expansion by cofactors of any row or column (87; alien cofactors at 89), and the payoffs — inverses by the adjugate (89–91) and Cramer's rule (89, 93, 94) — before §4.6 spends them on the pin-jointed framework posed in Chapter 1 (94), with another way of evaluating determinants (97) and the Vandermonde determinant (99, 100) closing the chapter. This brain met determinants inside Shields (his Ch. 4, pp. 217–231), as a tool of inversion; here they are the object itself — the single number whose vanishing decides whether a system, a framework, a transformation can stand. Two witnesses, one object; the record keeps both treatments and notes where each puts its weight.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Brauer, Nohel & Schneider, Linear Mathematics: An Introduction to Linear Algebra and Linear Differential Equations (W. A. Benjamin) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "vector-spaces-abstract",
+     "ring": "linear-algebra",
+     "title": "Abstract vector spaces: the space first, coordinates second (Ch. 5)",
+     "text": "Chapter 5 performs the abstraction Shields approached from below. It begins concretely — real Euclidean n-dimensional space (103), the complex Euclidean space beside it (106) — then states the axioms: abstract vector spaces and subspaces (107, 112), span, linear dependence and independence (115–139), basis and dimension (126–140), coordinates with respect to a basis (131, 149). The payoff is §5.6, linear systems revisited (136): the solution set of a homogeneous system is a subspace, its dimension counted by rank — Chapter 3's computations become geometry. Linear transformations (146) and similarity of matrices (147, 150) close the chapter: a transformation is the object; a matrix is merely its portrait in one basis. The index shows the abstraction's reach — vector spaces of functions (110, 111, 120–123), infinite-dimensional spaces (135) — the same axioms housing polynomials, functions, and (in Chapter 6) solutions of differential equations.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Brauer, Nohel & Schneider, Linear Mathematics: An Introduction to Linear Algebra and Linear Differential Equations (W. A. Benjamin) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "linear-ode-systems",
+     "ring": "equations",
+     "title": "Linear systems of differential equations: solutions form a vector space (Ch. 6)",
+     "text": "Chapter 6 cashes Chapter 5's abstraction. A linear system of differential equations (151) — x′ = A(t)x + f(t) — comes with an existence and uniqueness theorem (165; proved in Appendix 2, 308, by successive approximations, 313–319) anchored to initial value problems (156–166). For homogeneous systems (170) the solutions form a vector space — the fundamental set of solutions (172) is literally a basis, a fundamental matrix (175–179) its coordinate frame, and the Wronskian (180, 182, 185, 191), with Abel's formula (182), tests independence. Scalar equations with constant coefficients (183) reduce to the characteristic equation (184) — an algebraic equation whose roots script the solutions; nonhomogeneous systems (195) are answered by variation of constants (196–197). Shields's linear differential operators (his Ch. 6) were the scalar ancestor of this chapter; Conte & de Boor's numerical ODEs are its computational shadow. Here the theory stands whole: dynamics, linearized, is linear algebra in motion.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Brauer, Nohel & Schneider, Linear Mathematics: An Introduction to Linear Algebra and Linear Differential Equations (W. A. Benjamin) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "matrix-exponential",
+     "ring": "linear-algebra",
+     "title": "The exponential of a matrix: e^{At} and the eigenvalue engine (Ch. 7)",
+     "text": "Chapter 7 is the book's engine room. The exponential of a matrix (208–212) is defined by the exponential's own power series with a matrix in the variable's place — the series of matrices converges (209, 306, 307; Appendix 1, 305) — and it solves the fundamental system at a stroke: x′ = Ax has solution x(t) = e^{At}x(0). Computing e^{At} runs through eigenvalues and eigenvectors of matrices (213; characteristic polynomial, 214): independent eigenvectors give a fundamental matrix directly (224); where they run short, generalized eigenvectors and invariant subspaces (Appendix 3, 324–334) complete it, up to the Jordan canonical form (333–334) and block diagonal matrices (329–331). Shields named these objects characteristic vectors (his §5.5) and used them to diagonalize; here they are promoted to the machinery of all linear dynamics — every motion of a linear system is a sum of exponential modes, each eigenvalue a growth rate, each eigenvector a direction that only scales.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Brauer, Nohel & Schneider, Linear Mathematics: An Introduction to Linear Algebra and Linear Differential Equations (W. A. Benjamin) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "phase-plane",
+     "ring": "geometry",
+     "title": "The phase plane: portraits of two-dimensional dynamics (Ch. 7, §§7.4–7.5)",
+     "text": "Sections 7.4–7.5 (pp. 230–262) draw the theory. For a two-dimensional linear system, the eigenvalues dictate a portrait in the phase plane (236–244): orbits (236–244) spiral, saddle, or stream toward rest. The taxonomy is geometric — proper and improper nodes (239–242), saddle points (241), spiral points (243), centers (244), attractors (244, 262) — and it is read off the characteristic polynomial's roots without solving anything explicitly: stability is visible. The physical cast fills the gallery: mass–spring systems (260) with their damping regimes (critical, light, over, 207), resonance (8, 207), electric circuits (254–259), Hooke's law (3, 5, 9, 12) and Newton's second law (9, 12, 260) underneath everything. A phase portrait is a vector field's portrait — every point of the plane carrying its velocity arrow — the SMSG's Part II vectors (index pp. 629–700) come into their own here, as the picture of a differential equation.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Brauer, Nohel & Schneider, Linear Mathematics: An Introduction to Linear Algebra and Linear Differential Equations (W. A. Benjamin) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "laplace-transform",
+     "ring": "functions",
+     "title": "The Laplace transform: differentiation become multiplication (Ch. 8)",
+     "text": "The final chapter (pp. 265–304) is the SMSG's equivalence doctrine at engineering power. The Laplace transform (265) converts a function of t into a function of s; its basic properties (266) include the masterstroke — the transform of a derivative is s times the transform, minus initial values — so a linear differential equation with constant coefficients becomes an algebraic equation, solvable by Chapter 3's methods. The inverse transform (275) brings the answer home; convolution (277) handles products; the Dirac delta function (290) admits impulses; the transfer function (288, 289, 291) and gain function (288–289) describe a system's whole response in one ratio; transient and steady-state solutions (159, 288) separate cleanly. Applications run to linear equations (281) and linear systems (282), and a table of transforms (301) closes the book. Transform, solve the equivalent problem, transform back: the method the SMSG taught on school equations, grown into the working tool of a century of engineers.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Brauer, Nohel & Schneider, Linear Mathematics: An Introduction to Linear Algebra and Linear Differential Equations (W. A. Benjamin) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-brauer-linear-mathematics",
+     "why": "The brain's tenth book: linear algebra fused with linear differential equations."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-brauer-linear-mathematics",
+     "to": "row-echelon",
+     "why": "Chapter 3 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-brauer-linear-mathematics",
+     "to": "determinants-brauer",
+     "why": "Chapter 4 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-brauer-linear-mathematics",
+     "to": "vector-spaces-abstract",
+     "why": "Chapter 5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-brauer-linear-mathematics",
+     "to": "linear-ode-systems",
+     "why": "Chapter 6 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-brauer-linear-mathematics",
+     "to": "matrix-exponential",
+     "why": "Chapter 7 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-brauer-linear-mathematics",
+     "to": "phase-plane",
+     "why": "Sections 7.4–7.5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-brauer-linear-mathematics",
+     "to": "laplace-transform",
+     "why": "Chapter 8 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "row-echelon",
+     "to": "elimination",
+     "why": "Shields's elimination, systematized: row operations, an equivalence relation, and a canonical form."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "row-echelon",
+     "to": "equivalence",
+     "why": "Row equivalence is the SMSG's equivalence doctrine at matrix scale — replace a system only by one with the same solutions."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "determinants-brauer",
+     "to": "inverse-and-determinant",
+     "why": "The second witness to Shields's determinants: same object, its own chapter, weight on Cramer's rule and the adjugate."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "vector-spaces-abstract",
+     "to": "basis-and-dimension",
+     "why": "Shields's basis and dimension, abstracted — the axioms first, Euclidean space as one instance."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "linear-ode-systems",
+     "to": "linear-differential-operators",
+     "why": "Shields's scalar operators grown into systems; the Wronskian serves both books."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "linear-ode-systems",
+     "to": "numerical-odes",
+     "why": "Conte & de Boor integrate numerically what this book solves in closed form — the analytic and numeric roads, side by side again."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "matrix-exponential",
+     "to": "characteristic-vectors",
+     "why": "Shields's characteristic vectors, promoted from a diagonalization tool to the engine of all linear dynamics."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "matrix-exponential",
+     "to": "taylor-and-laurent",
+     "why": "E^{A} is the exponential's Taylor series with a matrix in the variable's place — Churchill's series, put to work."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "phase-plane",
+     "to": "vectors",
+     "why": "A phase portrait is a vector field drawn whole — the SMSG Part II vectors territory, become the picture of a differential equation."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "laplace-transform",
+     "to": "equivalence",
+     "why": "Transform, solve the equivalent algebraic problem, transform back: the SMSG's master method, at engineering power."
+    }
+   }
+  ],
+  "state": "88158d0e96ab4b1f89a1561f846681fb4608d0b01c5affd00ce19dbc2273c6f0"
+ }
+}
