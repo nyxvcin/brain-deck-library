@@ -1,0 +1,303 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 9,
+ "parent": "664710d8d71f9c91d6a666b40b18a304922114b7ef4ae1a6d9182168d81f7ada",
+ "state": "e3208937dc3ac26ac25acc805de5f7bf83ced43048c05b3d0e0274f55dc68253",
+ "patch": {
+  "id": "p8",
+  "date": "2026-12-31",
+  "why": "Churchill, Brown & Verhey, Complex Variables and Applications: analytic functions, Cauchy's theorem, residues, conformal mapping, Riemann surfaces.",
+  "parent": "664710d8d71f9c91d6a666b40b18a304922114b7ef4ae1a6d9182168d81f7ada",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-churchill-complex",
+     "ring": "books",
+     "title": "The eighth book: Churchill, Brown & Verhey, Complex Variables and Applications",
+     "text": "Complex Variables and Applications by Ruel V. Churchill, James W. Brown, and Roger F. Verhey (cover as photographed; no publisher, edition, or year photographed, none claimed). Twelve chapters: Complex Numbers (p. 1), Analytic Functions (22), Elementary Functions (52), Mapping by Elementary Functions (72), Integrals (102), Series (141), Residues and Poles (170), Conformal Mapping (195), Applications of Conformal Mapping (209), The Schwarz-Christoffel Transformation (239), Integral Formulas of Poisson Type (264), and Further Theory of Functions (283), with a bibliography (311), a table of transformations of regions (315), and an index (327). the steward photographed its cover, contents, and index on 2026-12-31. The SMSG's top rung — the complex numbers — here becomes an entire analysis: functions, calculus, and physics on the complex plane.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Churchill, Brown & Verhey, Complex Variables and Applications — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "complex-plane",
+     "ring": "number",
+     "title": "The complex plane completed: polar form, regions, the point at infinity (Ch. 1)",
+     "text": "Chapter 1 rebuilds the SMSG's last number system as a place. Definition and algebraic properties first; then Cartesian coordinates (6), the triangle inequality (9), polar coordinates (11) with argument (11) and Euler's formula (14); powers and roots (14) through De Moivre's theorem (15), the roots of unity standing at attention (15). Then the plane becomes topology: regions (19), open and closed sets (18), boundary points (18), accumulation points (19), domains (19) — Mendelson's vocabulary, assumed as scenery. And the closing stroke: the point at infinity (20), reached by stereographic projection (20) onto the Riemann sphere (20) — the plane capped by a single point where all directions meet, the projective gesture performed on the number system itself.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Churchill, Brown & Verhey, Complex Variables and Applications — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "analytic-functions",
+     "ring": "functions",
+     "title": "Analytic functions: one derivative, total rigidity (Ch. 2)",
+     "text": "Chapter 2 defines the book's central object. A function of a complex variable (22) that has a derivative (35) — a limit approached from every direction of the plane at once — must satisfy the Cauchy-Riemann equations (40; in polar form, 44), and when it does, it is analytic (46): infinitely differentiable, representable by power series, its real and imaginary parts harmonic functions (47), each satisfying Laplace's equation. Nothing on the real line behaves like this; real differentiability is a local courtesy, complex differentiability is a constitution. The sufficient conditions (42–44) and differentiation formulas (36) make it workable, and harmonic conjugates (48) pair each harmonic function with its analytic partner. Mendelson's continuity is the doorway; this is the palace it was guarding.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Churchill, Brown & Verhey, Complex Variables and Applications — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "elementary-complex-functions",
+     "ring": "functions",
+     "title": "The elementary functions on C: exp, trig, and the many-valued logarithm (Ch. 3)",
+     "text": "Chapter 3 re-founds the familiar functions. The exponential function (52) is defined by its series and obeys Euler's formula, so the trigonometric functions (56) are the exponential, rotated — one function wearing two masks, their identities (58) corollaries. Hyperbolic functions (60) complete the family. Then the honest difficulty: the logarithmic function (61) is multiple-valued (23, 303) — every nonzero number has infinitely many logarithms, differing by 2πi — so a branch must be chosen (64, 69, 87), the plane cut along a branch cut (64, 87–92, 307) to keep the function single-valued, with the principal branch (64) as the standard choice. Complex exponents (68) and inverse trigonometric functions (69–70) inherit the same multiplicity. The SMSG's Part II logarithm (pp. 455–529) was a tidy real function; its complex parent is a spiral — and Chapter 12 will build it a surface to live on.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Churchill, Brown & Verhey, Complex Variables and Applications — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "cauchys-theorem",
+     "ring": "functions",
+     "title": "Cauchy's theorem and integral formula — and the fundamental theorem, proved (Ch. 5)",
+     "text": "Chapter 5 is the summit of the book's first half. Contours and line integrals (102–115) lead to the Cauchy-Goursat theorem (116, 121): the integral of an analytic function around a closed contour in a simply connected domain (121) is zero — and in multiply connected domains (121) the holes are exactly where the theorem must be amended, integrals standing guard over them. The Cauchy integral formula (129) follows: every interior value of an analytic function is determined by its boundary values, an average over the surrounding circle; derivatives of all orders exist (131) and are given by kindred formulas; Cauchy's inequality (136) bounds them; Morera's theorem (133) reverses the implication; the maximum principle (135–136, 139) forbids interior maxima of modulus; Liouville's theorem (136) then corners every bounded entire function into constancy — and the chapter closes with the fundamental theorem of algebra, proved at last. The SMSG stated it (p. 290); Conte & de Boor assumed it (p. 25); Churchill's fifth chapter pays the debt.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Churchill, Brown & Verhey, Complex Variables and Applications — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "taylor-and-laurent",
+     "ring": "functions",
+     "title": "Taylor and Laurent series: a function is its series (Ch. 6)",
+     "text": "Chapter 6 makes analyticity concrete: around any point of its domain, an analytic function is a Taylor series (146; Maclaurin, 147), converging in the largest disk the domain allows (circle of convergence, 155). Where the function has an isolated singularity, the Laurent series (150–151) takes over — a power series with negative powers, whose negative tail, the principal part (174), classifies the singularity: finite tail, a pole (174); no tail, removable (175); infinite tail, essential (175), where Picard's theorem (175, 295) says the function takes nearly every value infinitely often. Uniform convergence (156) licenses term-by-term integration and differentiation (158); representations are unique (162); zeros of a nonzero analytic function are isolated (167) and have orders (167). The SMSG's sequences and series were real and earnest; here they become the very substance of functions.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Churchill, Brown & Verhey, Complex Variables and Applications — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "residues",
+     "ring": "functions",
+     "title": "Residues: real integrals evaluated by leaving the real line (Ch. 7)",
+     "text": "Chapter 7 cashes the theory in. The residue (171) of a function at an isolated singularity — one coefficient of its Laurent series — and the residue theorem (172): a contour integral equals 2πi times the sum of the residues inside. Then the applications that justify the whole subject to a skeptic: evaluation of improper real integrals (181–194) — integrals over the whole real line, trigonometric integrals over a period, integrals around a branch point (188) — computed exactly by closing the contour in the complex plane and collecting residues, with Jordan's lemma (192) and the Cauchy principal value (182) managing the details. Conte & de Boor taught this brain to integrate numerically, honestly approximating; the residue calculus is the analytic rival, exact where it applies — the two methods divide the world of integrals between them.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Churchill, Brown & Verhey, Complex Variables and Applications — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "conformal-mapping",
+     "ring": "geometry",
+     "title": "Conformal mapping: physics by change of scenery (Chs. 8–11)",
+     "text": "Chapters 8–11 put analyticity to work on the physical plane. A conformal transformation (197) — isogonal (197), preserving angles with their orientation, its scale factor (198) varying smoothly — carries harmonic functions to harmonic functions (203) and boundary conditions to boundary conditions (205), so a hard problem can be solved in an easy region and carried back. The applications fill two chapters: steady temperatures (209–227) in half planes, quadrants, strips, and plates; electrostatic potential (221–238) in cylinders and about conducting edges; two-dimensional fluid flow (227–262) with its stream function (230), equipotentials (229), sources, sinks, and stagnation points (254–255) — flow around a corner, around a cylinder, and around the Joukowski airfoil (237). The Schwarz-Christoffel transformation (Ch. 10, 239–249) maps the half-plane onto any polygon — triangles (244), rectangles (246), degenerate polygons and the infinite strip (248) — and the Poisson integral formula (Ch. 11, 264–281) solves the Dirichlet problem (203) outright for disk and half plane, Neumann problems beside it. Geometry, in this book, is a method for solving physics.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Churchill, Brown & Verhey, Complex Variables and Applications — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "riemann-surfaces",
+     "ring": "topology",
+     "title": "Riemann surfaces: a home for many-valued functions (Ch. 12)",
+     "text": "The final chapter (283–310) deepens everything. Analytic continuation (283) extends a function along paths, with uniqueness guaranteed and the permanence of functional identities (286) — an identity proved on a scrap of domain holds wherever the function can be continued; the reflection principle (291) crosses real axes. Zeros and poles are counted by the argument principle (298) and Rouché's theorem (300); essential singularities are fenced by the theorems of Weierstrass (295) and Picard (175, 295), and Bolzano-Weierstrass (297) stands in the index as the counting tool. Then the construction the whole book has been approaching: Riemann surfaces (303) — a surface for log z (303), an infinite helicoid of sheets, one per branch; a surface for z^(1/2) (307), two sheets joined at the branch point. A many-valued function is a single-valued function whose domain was too small; give it the right surface and it behaves. Barr cut surfaces from paper and Mendelson glued them from polygons; Churchill grows them out of functions — the topology ring and the functions ring are, at this depth, the same country.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Churchill, Brown & Verhey, Complex Variables and Applications — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-churchill-complex",
+     "why": "The brain's eighth book; the number ladder's top rung becomes an analysis."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-churchill-complex",
+     "to": "complex-plane",
+     "why": "Chapter 1 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-churchill-complex",
+     "to": "analytic-functions",
+     "why": "Chapter 2 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-churchill-complex",
+     "to": "elementary-complex-functions",
+     "why": "Chapter 3 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-churchill-complex",
+     "to": "cauchys-theorem",
+     "why": "Chapter 5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-churchill-complex",
+     "to": "taylor-and-laurent",
+     "why": "Chapter 6 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-churchill-complex",
+     "to": "residues",
+     "why": "Chapter 7 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-churchill-complex",
+     "to": "conformal-mapping",
+     "why": "Chapters 8–11 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-churchill-complex",
+     "to": "riemann-surfaces",
+     "why": "Chapter 12 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "complex-plane",
+     "to": "complex-numbers",
+     "why": "The SMSG's top rung, completed: the same numbers, now a plane with regions, boundaries, and one added point at infinity."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "complex-plane",
+     "to": "argand-diagram",
+     "why": "The Argand diagram grown into a country with its own topology and its own calculus."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "analytic-functions",
+     "to": "continuity",
+     "why": "Mendelson's continuity, strengthened past recognition: one complex derivative implies derivatives of all orders."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "analytic-functions",
+     "to": "function-concept",
+     "why": "The SMSG's function concept, transplanted to the complex plane, where it turns rigid and powerful."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "elementary-complex-functions",
+     "to": "logarithms",
+     "why": "Log z is the SMSG Part II logarithm's complex parent — infinitely many-valued, tamed by a branch and a cut."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "cauchys-theorem",
+     "to": "fundamental-theorem-of-algebra",
+     "why": "The debt paid: stated by the SMSG (p. 290), assumed by Conte & de Boor (p. 25), proved here from Liouville's theorem."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "cauchys-theorem",
+     "to": "fundamental-group",
+     "why": "The theorem holds unamended exactly on hole-free domains; around holes, integrals keep count — the fundamental group's territory, surveyed by calculus."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "taylor-and-laurent",
+     "to": "sequences-and-series",
+     "why": "The SMSG's series, become the substance of functions themselves."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "residues",
+     "to": "numerical-integration",
+     "why": "The exact rival: where Conte & de Boor approximate an integral, residues evaluate it — where they apply."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "conformal-mapping",
+     "to": "homeomorphism",
+     "why": "Conformal maps are homeomorphism's analytic aristocracy: not just continuous with continuous inverse, but angle-preserving."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "riemann-surfaces",
+     "to": "moebius-strip",
+     "why": "Barr's twisted paper surfaces, returned as the natural domains of the logarithm and the square root."
+    }
+   }
+  ],
+  "state": "e3208937dc3ac26ac25acc805de5f7bf83ced43048c05b3d0e0274f55dc68253"
+ }
+}
