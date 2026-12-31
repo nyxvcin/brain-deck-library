@@ -1,0 +1,287 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 6,
+ "parent": "19580f3c153f7816ab8852b9def53652be208e5fa5aa34cab8f99b1c0b8b5373",
+ "state": "69bb8ed7990b15fe7d91650030ed0408089ee0903bdc211c024131e7bd97accd",
+ "patch": {
+  "id": "p5",
+  "date": "2026-12-31",
+  "why": "Barr, Experiments in Topology: surfaces by hand — the Euler characteristic, the Möbius strip, map coloring, networks and Betti numbers.",
+  "parent": "19580f3c153f7816ab8852b9def53652be208e5fa5aa34cab8f99b1c0b8b5373",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-barr-experiments",
+     "ring": "books",
+     "title": "The fifth book: Barr, Experiments in Topology",
+     "text": "Experiments in Topology by Barr (spine; publisher Crowell, as printed at the spine's foot) — a library copy in orange-red cloth, call label QA611 .B26, its cover bearing a line drawing of a triangular surface. Eleven chapters that are experiments before they are lectures: What Is Topology? (p. 1), New Surfaces (20), The Shortest Moebius Strip (40), The Conical Moebius Strip (50), The Klein Bottle (62), The Projective Plane (78), Map Coloring (108), Networks (120), The Trial of the Punctured Torus (136), Continuity and Discreteness (149), and Sets (162), closing In Conclusion (197) with an appendix (200) and index (207). the steward photographed its cover, contents, and index on 2026-12-31. Mendelson defines topology; Barr hands you the scissors.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Barr, Experiments in Topology (Crowell) — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "euler-characteristic",
+     "ring": "topology",
+     "title": "Euler's theorem: V − E + F, the first invariant (Ch. 1)",
+     "text": "Barr opens with topology's founding computation (Ch. 1, Euler's Theorem, p. 10; proof, 10–17): for any polyhedron (10–12, 18), vertices minus edges plus faces equals 2. Stretch the polyhedron, distort it (5, 7, 9) — the number does not move; draw the same count on a torus and it changes (Euler's theorem on a torus, 18). A quantity that survives every distortion is a topological invariant (5), and topology, as Barr defines it (1–4), is the study of exactly those. Jordan curves (7–8, 17) give the chapter's second specimen: a closed curve divides its plane into inside and outside, however it is deformed. Mendelson's homeomorphism point says what 'the same' means; Euler's number is the first tool this brain owns for telling 'different' apart.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Barr, Experiments in Topology (Crowell) — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "moebius-strip",
+     "ring": "topology",
+     "title": "The Moebius strip, and how short it can be (Chs. 2–4)",
+     "text": "Three chapters on one strip of paper. The strip itself (23–25): glue a half-twist into a band and it has one side and one edge — walk its surface and you return mirrored, left and right exchanged (134–135); it is the elementary non-orientable surface (27–28). Then Barr asks the question pure topology forbids and experimenters love: how short can the strip be? Given a strip of fixed width, the shortest Moebius strip that can be formed (Ch. 3, pp. 40–48) is a metric problem about a topological object — Martin Gardner's solution is recorded at 48. The conical strip (Ch. 4, pp. 50–61) and the annular one (52–53) vary the construction, and the later symmetry chapters count twists (82–107): the same object, interrogated by hand for a hundred pages.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Barr, Experiments in Topology (Crowell) — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "barr-surfaces",
+     "ring": "topology",
+     "title": "The Klein bottle and the projective plane, in paper (Chs. 5–6)",
+     "text": "Mendelson's glued polygons, built. The Klein bottle gets a chapter of its own (Ch. 5, pp. 62–77): paper models of it (62–77), the slipped-disk model (72–75), and the demonstration that it is not orientable (63) — its inside is its outside, and any model in our space must pass through itself. The projective plane follows (Ch. 6, pp. 78–82): a paper model (78–79) assembled with cross-caps (79, 81–82, 90–91, 102–103, 105, 127), and a long meditation on symmetry (82–107) through the Gardner model (84–107). Where Mendelson's index lists these surfaces in three lines, Barr spends forty pages cutting and gluing them — the identification construction, learned by the hands.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Barr, Experiments in Topology (Crowell) — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "map-coloring",
+     "ring": "topology",
+     "title": "Map coloring: four colors for the plane, seven for the torus (Ch. 7)",
+     "text": "Chapter 7 (p. 108) takes up coloring maps so that neighboring regions differ. The tiling theorem (108–109) and the Jordan curve theorem (108) set the stage; the four-color map problem (109–119) asks whether four colors always suffice on a plane or sphere; on a torus they do not — maps there need up to seven (map coloring on a torus, 110–111), and on a Moebius strip six (111). The three-color problem (112) and the duals of maps (114–118) — regions become points, adjacencies become edges — turn the puzzle into network theory. In Barr's telling the four-color problem stands open, an honest unsolved problem offered to the reader; this brain records that the book predates the 1976 computer-assisted proof, and keeps Barr's open statement as he made it — a question, not an answer.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Barr, Experiments in Topology (Crowell) — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "networks-and-betti",
+     "ring": "topology",
+     "title": "Networks, the Koenigsberg bridges, and Betti numbers (Ch. 8)",
+     "text": "Chapter 8 (p. 120) begins graph theory at its birthplace: the Koenigsberg Bridges (120–122), Euler's other great problem — cross each bridge once — settled by the law of traverse (122): a network can be traversed in one stroke exactly when its odd vertices number zero or two. Trees (123) are the networks without loops. Then the chapter counts holes: Betti numbers (123–128; Enrico Betti, 124) measure a surface by its cross-cuts (124–128) and loop-cuts (126–128) — how many independent cuts before it falls apart, how many loops cannot shrink away — with a duality between the two (128) that Lefschetz's name (128) attends. Knots close the chapter (132–134; linkedness, 133–134). Where the fundamental group assigns a surface an algebra, Betti numbers assign it a short list of integers: holes, counted.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Barr, Experiments in Topology (Crowell) — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "trial-of-punctured-torus",
+     "ring": "topology",
+     "title": "The Trial of the Punctured Torus (Ch. 9)",
+     "text": "Barr's courtroom chapter (pp. 136–148): the punctured torus is put on trial. The question before the court is inversion — can the surface be turned inside out through its own puncture, as a glove can (inversion of glove, 141–143) and an inner tube can (inversion of inner tube, 136)? The exhibits are models; the testimony is linkedness (145–148) — what is tied to what, and whether the inversion unties it. Kept in this brain as the type specimen of Barr's method and of a certain kind of mathematical argument: a claim about continuous deformation, too slippery for a formula, tried by construction and cross-examination until the geometry confesses.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Barr, Experiments in Topology (Crowell) — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "barr-continuity",
+     "ring": "topology",
+     "title": "Continuity and discreteness: there is no next number (Ch. 10)",
+     "text": "Chapter 10 (p. 149) rebuilds Mendelson's foundations as experiments. It opens with the 'Next Number' (149–150): ask for the next real number after any given one and the request dissolves — between any two reals lies another (rational numbers, 151–154; irrational numbers, 152, 154), so the continuum (154) has no successor, while the rationals, though dense, are denumerable (152–154) and the reals are not. Continuity (151–154) is then assembled from neighborhoods (154–158) and epsilon (155), maxima and minima (150–151, 155, 156) mark the calm points, and limit points (158–161) arrive with their folk ancestor in tow: Achilles and the Tortoise (158–159), Zeno's race restated as a question about limits. Mendelson states these things; Barr makes the reader bump into them.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Barr, Experiments in Topology (Crowell) — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "barr-sets-homotopy",
+     "ring": "topology",
+     "title": "Sets, at the end: the formal theory, earned (Ch. 11)",
+     "text": "Barr saves the foundations for last (Ch. 11, p. 162) — the exact reverse of Mendelson. Sets (162–186): valid or merely true? (162–163), with Bertrand Russell (162) presiding over the paradoxes; Venn diagrams (164–173) draw the operations; open and closed sets (174–178) are defined at 175–176, closures at 178, domains at 178; then transformations (182–187), mappings (186, 188–189, 192), homeomorphism defined outright (189), and the book's final ascent, homotopy (192–196) — closing with compact sets (195–196) and the Bolzano-Weierstrass theorem waiting in the index (180–181). Eleven chapters of handling surfaces earn the reader the right to the definitions; the two topology books in this brain are the same road walked in opposite directions.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Barr, Experiments in Topology (Crowell) — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-barr-experiments",
+     "why": "The brain's fifth book; Mendelson's topology, learned by hand."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-barr-experiments",
+     "to": "euler-characteristic",
+     "why": "Chapter 1 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-barr-experiments",
+     "to": "moebius-strip",
+     "why": "Chapters 2–4 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-barr-experiments",
+     "to": "barr-surfaces",
+     "why": "Chapters 5–6 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-barr-experiments",
+     "to": "map-coloring",
+     "why": "Chapter 7 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-barr-experiments",
+     "to": "networks-and-betti",
+     "why": "Chapter 8 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-barr-experiments",
+     "to": "trial-of-punctured-torus",
+     "why": "Chapter 9 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-barr-experiments",
+     "to": "barr-continuity",
+     "why": "Chapter 10 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-barr-experiments",
+     "to": "barr-sets-homotopy",
+     "why": "Chapter 11 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "euler-characteristic",
+     "to": "homeomorphism",
+     "why": "An invariant is exactly what a homeomorphism cannot change — Euler's number is the first one in this brain."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "moebius-strip",
+     "to": "surfaces-by-identification",
+     "why": "Mendelson's gluing construction, performed with paper and tape."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "barr-surfaces",
+     "to": "surfaces-by-identification",
+     "why": "The Klein bottle and projective plane: Mendelson's index entries, built as models."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "map-coloring",
+     "to": "networks-and-betti",
+     "why": "The dual of a map is a network (114–118); both chapters are Euler's children."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "networks-and-betti",
+     "to": "fundamental-group",
+     "why": "Betti numbers count, in integers, the holes the fundamental group detects algebraically."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "barr-continuity",
+     "to": "continuity",
+     "why": "Mendelson's continuity, rebuilt from neighborhoods and the missing next number."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "barr-continuity",
+     "to": "topological-space",
+     "why": "Neighborhoods and limit points, handled in Ch. 10 before Mendelson's axioms name them."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "barr-sets-homotopy",
+     "to": "mendelson-ch1-sets",
+     "why": "Both books ground topology in set theory — Mendelson in Chapter 1, Barr in Chapter 11."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "barr-sets-homotopy",
+     "to": "fundamental-group",
+     "why": "Homotopy (192–196) closes Barr's book; it is the machinery of Mendelson's summit."
+    }
+   }
+  ],
+  "state": "69bb8ed7990b15fe7d91650030ed0408089ee0903bdc211c024131e7bd97accd"
+ }
+}
