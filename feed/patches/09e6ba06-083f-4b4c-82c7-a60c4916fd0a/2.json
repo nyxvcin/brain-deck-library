@@ -1,0 +1,315 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 2,
+ "parent": "ed1178cb15fd79ca220c89a20f98be8e51260cb0afb3edec1455c3c6492b739a",
+ "state": "10e4c835ad9f7e4abc5b1321e7bbcbefd3cef8dba781ab5b3ce3c798c840724a",
+ "patch": {
+  "id": "p1",
+  "date": "2026-12-31",
+  "why": "The combined index of the SMSG work, Parts I and II: the litany of properties repeated at every rung of the number ladder, and the Part II territories mapped at index grade.",
+  "parent": "ed1178cb15fd79ca220c89a20f98be8e51260cb0afb3edec1455c3c6492b739a",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "the-combined-index",
+     "ring": "books",
+     "title": "The index is one map for the whole work — Parts I and II, to page 865",
+     "text": "The index that follows page 452 of the Part I volume is not Part I's index. Its references run to page 865 (the last entry's territory: subfields intermediate to Q and R, 865), and it indexes both parts of Intermediate Mathematics in a single alphabet — logarithms at 455, trigonometric functions at 561, vectors at 629, sequences at 731, groups at 848. So the genesis holds only the first half of the work directly; the index is a trustworthy map of the second half — every territory it names is really there, at the page it names — while Part II's chapter structure remains unread until the steward photographs it. Points drawn from the index alone say so on their face and carry index-grade confidence.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "the-litany",
+     "ring": "number",
+     "title": "The litany: every rung is asked the same questions",
+     "text": "Read down the index and a pattern repeats at the same page clusters — 5–6, 20–21, 40, 55–57, 63–64, 74–76 — once per number system. Closure (5, 6, 21, 27, 40, 64, 75). Commutativity and associativity (6, 21, 40, 64, 75). Identity (additive 24, multiplicative 6), inverses (additive 25, multiplicative 48), distributivity (21, 41, 64, 76). Then the order questions: trichotomy and dichotomy (6, 13, 16, 20, 40, 63, 74, 75), density (57, 64, 76), the Archimedean property (20, 56, 64, 76), the well-order property for the naturals alone (20, 40). A number system, in this book, is its answers to the litany — which is why the ladder can be climbed at all: each rung is certified by the same examination. The contents showed the ladder; only the index shows the litany.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "fundamental-theorem-of-algebra",
+     "ring": "equations",
+     "title": "The fundamental theorem of algebra (p. 290): the ladder's payoff",
+     "text": "One index line, placed inside Chapter 5's polynomial equations (§5-9, from p. 289): the fundamental theorem of algebra, 290. Every polynomial equation of positive degree has a root among the complex numbers. This is what the whole ladder was for: the naturals could not promise roots, nor the integers, rationals, or reals — x² + 1 = 0 is the standing counterexample — but the complex numbers, the last rung this book builds, close the question for every polynomial at once.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "discriminant",
+     "ring": "equations",
+     "title": "The discriminant reads the roots before the solving starts",
+     "text": "Index: discriminant, 227, 247, 251, 272. The quantity b² − 4ac under a quadratic decides the nature of its roots before any root is computed — two real, one repeated (the index's 'double root', 231), or none real. Note where the references fall: twice in Chapter 4, then again at 251, Chapter 5's first page, and 272, among the complex solutions. The same number is re-read after the complex numbers arrive, and its negative verdict changes meaning: not 'no roots' but 'roots the reals cannot hold'. A concept whose interpretation a later rung revises — kept here as the type specimen.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "argand-diagram",
+     "ring": "geometry",
+     "title": "The Argand diagram: complex numbers, pictured (pp. 276, 707)",
+     "text": "Index: Argand diagram, 276, 277, 707. The graphical representation of Chapter 5 (§5-7) has a name: the Argand diagram, the plane whose points are complex numbers — real part along one axis, imaginary along the other. The reference at 707 shows Part II returning to the picture with polar form (683, 692), argument (693), and De Moivre's theorem (695): the same plane, re-read in radius and angle. Geometry is not an illustration of the complex numbers in this book; it is one of their two native notations.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "systems-classified",
+     "ring": "equations",
+     "title": "Systems are classified by their solution sets: one, none, or infinitely many",
+     "text": "Index: inconsistent systems, 364; consistent systems, 365; dependent systems, 365. Chapter 7's first move (§7-1, solution sets) ripens into a classification: a system is inconsistent when its solution set is empty, consistent when it is not, and dependent when the solution set is infinite — the equations saying the same thing more than once. The classification is by the shape of the answer, not by the look of the equations, and it is what elimination (266) and equivalence (Ch. 7) are for: reaching a form where the shape can be read.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "logarithms",
+     "ring": "functions",
+     "title": "Logarithms: the exponential's inverse, spent at scale (Part II, pp. 455–529)",
+     "text": "Index-grade, from the combined index: logarithm function, 455 — graph of, 456; properties of, 474; common logarithm function, 456; characteristic and mantissa, 488; computation with logarithms, 505; change of base, 512; the constant e as base of natural logarithms, 511; exponential functions, 520; a function's inverse, 523. Chapter 3 defined inverses abstractly; Part II spends the doctrine on the era's working computation engine — the logarithm, the inverse of the exponential, with tables (464, 502, 503) and interpolation (498–501) as its daily practice. Chapter structure unread; the territory and its page spans are the index's own.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "vectors",
+     "ring": "geometry",
+     "title": "Vectors: directed segments grow into a vector space (Part II, pp. 629–700)",
+     "text": "Index-grade, from the combined index: directed line segments, 629, 630 — their addition, 631; components, 644; scalars, 644; the zero vector, 648; multiplication by scalars, 648; inner product, 655, and dot product, 656; applications to physics, 660, 665 (resultant, 665; equilibrium, 667; work, 672; velocity, 674); a mathematical system, 678; isomorphic, 680, 685; vector space, 681; two-dimensional vector space, 682; vectors in three dimensions, 661. And the bridge back: complex numbers and vectors, 684 — the Argand plane and the vector plane are one plane. Part II's geometry starts where Chapter 2's points end: arrows with algebra on them.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "sequences-and-series",
+     "ring": "number",
+     "title": "Sequences and series: the bridge out of algebra (Part II, pp. 731–780)",
+     "text": "Index-grade, from the combined index: sequences and series, 731; sigma notation, 745; arithmetic sequence, 739 (common difference, 739; n-th term, 740; sum, 743); geometric sequence and series, 748 (n-th term, 749; finite sum, 751; infinite geometric series, 774); limit of a sequence, 754; convergent sequence, 756; divergent sequence, 757; theorems on limits, 758; partial sums, 765; the sum of an infinite series, 764, 766; series for eˣ, sin x, cos x, 771; harmonic mean, 780. Note the closing of a circle the index makes visible: 'infinite decimal, 72, 774' — Chapter 1's decimals return as infinite series, the reals' foundation re-met as a limit. This is the on-ramp to calculus, and the book knows it.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "counting",
+     "ring": "number",
+     "title": "Counting: permutations, combinations, and the binomial theorem (Part II, pp. 783–834)",
+     "text": "Index-grade, from the combined index: counting problems, 783; permutations, 783, 795 (circular permutations, 802); combinations, 783, 805 — 'the combination of the n elements taken m at a time', 806, 809; n factorial, 799, with zero factorial, 799; logarithms of n!, 813; the binomial theorem, 783, 818, with Pascal's Theorem, 818; arrangements and partitions, 826; ordered partitions of a set, 831; selections with repetition, 834. Counting is the discrete mirror of the ladder's continuous climb — and its engine, the factorial, is tamed by the logarithms of an earlier chapter (813): Part II's chapters lean on each other.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "abstract-algebra-horizon",
+     "ring": "number",
+     "title": "The last pages abstract the ladder itself: groups, fields, structure (pp. 844–865)",
+     "text": "Index-grade in placement, exact in wording, from the combined index: abstract algebra, 844; algebraic structures, 844, 847; an external operation, 845, and an internal one, 845; group, 848; commutative group, 849 — where Abel's name appears (Abel, N. H., 849); properties of groups, 851; identity element, 851; inverse element, 852; non-abelian group, 854, 857; field, 858; structure, 863; subfield, 863; and the work's final entry of substance, subfields intermediate to Q and R, 865. The book that began by building the number systems ends by naming what a system is: the litany, abstracted into axioms, with the ladder itself as the first examples. Part I's genesis core promised construction as the spine; the whole work's last chapter keeps the promise by turning construction into definition.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "SMSG, Intermediate Mathematics — the combined index (Parts I & II), photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-smsg-intermediate-1",
+     "to": "the-combined-index",
+     "why": "The index bound into this volume, following page 452."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "the-combined-index",
+     "to": "logarithms",
+     "why": "The index maps this Part II territory at pp. 455–529."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "the-combined-index",
+     "to": "vectors",
+     "why": "The index maps this Part II territory at pp. 629–700."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "the-combined-index",
+     "to": "sequences-and-series",
+     "why": "The index maps this Part II territory at pp. 731–780."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "the-combined-index",
+     "to": "counting",
+     "why": "The index maps this Part II territory at pp. 783–834."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "the-combined-index",
+     "to": "abstract-algebra-horizon",
+     "why": "The index maps the work's final territory at pp. 844–865."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "the-litany",
+     "to": "the-number-ladder",
+     "why": "The index shows the litany examined at every rung of the ladder."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "the-litany",
+     "to": "abstract-algebra-horizon",
+     "why": "The litany, abstracted, becomes the group and field axioms of the final pages."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "ch5-complex",
+     "to": "fundamental-theorem-of-algebra",
+     "why": "Stated at p. 290, inside §5-9's polynomial equations."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "fundamental-theorem-of-algebra",
+     "to": "complex-numbers",
+     "why": "The theorem is the complex numbers' certificate of completeness."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "discriminant",
+     "to": "completing-the-square",
+     "why": "Both read the quadratic before solving it: the vertex form shows the graph, the discriminant the roots."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "discriminant",
+     "to": "ch5-complex",
+     "why": "Re-read at pp. 251 and 272, where its negative verdict changes meaning."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "argand-diagram",
+     "to": "complex-numbers",
+     "why": "The diagram is the complex numbers' picture (pp. 276–277)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "ch7-systems-two",
+     "to": "systems-classified",
+     "why": "The classification of §7-1's solution sets (pp. 364–365)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "logarithms",
+     "to": "function-concept",
+     "why": "The logarithm is Chapter 3's inverse doctrine at work (inverse, 523)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "vectors",
+     "to": "distance-and-slope",
+     "why": "Components and the inner product grow from Chapter 2's coordinates and distance."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "vectors",
+     "to": "complex-numbers",
+     "why": "The index binds them itself: 'complex numbers and vectors, 684'."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "sequences-and-series",
+     "to": "the-number-ladder",
+     "why": "Infinite decimals (72) return as infinite series (774): the reals, re-met as limits."
+    }
+   }
+  ],
+  "state": "10e4c835ad9f7e4abc5b1321e7bbcbefd3cef8dba781ab5b3ce3c798c840724a"
+ }
+}
