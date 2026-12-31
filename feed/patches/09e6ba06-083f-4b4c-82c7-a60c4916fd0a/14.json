@@ -1,0 +1,205 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 14,
+ "parent": "96de441c7a74c3b758e54a89c70712555fa6c472e6942b2cbdcf1a2e69b8912a",
+ "state": "a40631a0b80640607a2e4a2b454c7d4c9a581f346308b514262be134f3281210",
+ "patch": {
+  "id": "p13",
+  "date": "2026-12-31",
+  "why": "Askin & Kraft, Econometric Wage and Price Models: estimation, distributed lags, the long-run Phillips curve, and the counterfactual simulation of a policy.",
+  "parent": "96de441c7a74c3b758e54a89c70712555fa6c472e6942b2cbdcf1a2e69b8912a",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-askin-kraft-econometric",
+     "ring": "books",
+     "title": "The thirteenth book: Askin & Kraft, Econometric Wage and Price Models",
+     "text": "Econometric Wage and Price Models: Assessing the Impact of the Economic Stabilization Program, by A. Bradley Askin of the University of California, Irvine, and John Kraft of the University of Florida (Lexington Books, D.C. Heath and Company — title page as photographed; no year photographed, none claimed). Seven chapters: introduction (p. 1); a distributed lag adjustment model (9); an imposed lag adjustment model (31); a current period adjustment model (49); a comparison of the three models (67); the wage and price impacts of the Economic Stabilization Program (79); implications of the analysis, with forecasts for Phase III and beyond; six appendixes of variables, data sources, correlation matrices, preliminary estimates, evaluation tables, and forecast data (113–144). the steward photographed its title page, contents, list of figures, and list of tables on 2026-12-31 — no subject index was photographed, so the book's skeleton here is its contents and its two lists, which for this book is nearly the whole story: the tables enumerate every estimate, stability test, and simulation the argument runs on. The question is a judge's question: the United States froze wages and prices in 1971 and controlled them after — did it work? Three estimated models are built to answer, and Chapter 6 puts the program itself on trial by simulation.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Askin & Kraft, Econometric Wage and Price Models: Assessing the Impact of the Economic Stabilization Program (Lexington Books) — title page, contents, list of figures and list of tables photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "econometric-models",
+     "ring": "models",
+     "title": "Econometric models: equations estimated, not asserted (Ch. 1; Appendixes A–D)",
+     "text": "The genre this book practices: a model whose coefficients are estimated from data rather than set by accounting or calibrated by theory. Wage and price equations are fitted to quarterly observations running 1955:1 to 1971:2; the craft is documented in the open — definition of variables (Appendix A, 113), sources of data (Appendix B, 117), correlation matrices for the wage and price equations (Appendix C), and the preliminary regression runs themselves (Appendix D: coefficient estimates and summary statistics for the preliminary CPA wage and price equation regressions, 129–131). Two audits recur through every chapter's tables: F-statistics from tests of equality across subsets of the sample period (Tables 2-2, 3-1, 4-1, 5-2, 6-3), asking whether the estimated structure held steady or shifted mid-sample; and error measures for the simulations (Tables 2-3, 3-2, 4-2, 5-3), scoring how far the model's replay of history strays from what actually occurred (the figures draw both lines, actual and simulated, e.g. Fig. 2-1, p. 25). Stone's models balanced by construction; these must earn their fit, and the book keeps the receipts where a skeptic can check them.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Askin & Kraft, Econometric Wage and Price Models: Assessing the Impact of the Economic Stabilization Program (Lexington Books) — title page, contents, list of figures and list of tables photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "distributed-lags",
+     "ring": "models",
+     "title": "Distributed lags: three theories of how fast wages and prices adjust (Chs. 2–4)",
+     "text": "The book's three models differ in one belief: how adjustment spreads over time. The distributed lag adjustment model (Ch. 2, p. 9) lets the data choose — a change in prices or unemployment moves wages by fractions spread across many quarters, the individual distributed lag coefficients estimated and tabled (Table 2-1, p. 18, for equations 2.3, 2.4, 2.5); the lag distribution is a sequence of weights whose sum is the full long-run effect. The imposed lag adjustment model (Ch. 3, p. 31) fixes the lag pattern in advance, on theory, and estimates only its scale. The current period adjustment model (Ch. 4, p. 49) denies the lag: adjustment completes within the quarter. Each chapter runs the same gauntlet — specification, empirical estimates, then simulation and mathematical solution (21, 40, 59): the system of difference equations is both simulated forward quarter by quarter and solved in closed form for its steady state, the two answers checked against each other. Tinbergen's gestation lags were technological — capital ripening; these lags are behavioral — contracts, expectations, and habit ripening — but the mathematics is the same: the present as a weighted sum of the past.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Askin & Kraft, Econometric Wage and Price Models: Assessing the Impact of the Economic Stabilization Program (Lexington Books) — title page, contents, list of figures and list of tables photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "phillips-curve",
+     "ring": "models",
+     "title": "The long-run Phillips curve: each model's steady-state tradeoff (Chs. 2–6)",
+     "text": "From each model's mathematical solution the book derives its long-run Phillips curve (Fig. 2-2, p. 28, for the DLA model; Fig. 3-3, p. 45, ILA; Fig. 4-2, p. 64, CPA) — the steady-state relation between inflation and unemployment the system settles onto once all its lags have played out, with the simulated time path of the economy drawn spiraling toward it. The curve is the policymaker's menu: points on it are the combinations of inflation and unemployment the economy offers in the long run, and choosing among them is a targets problem of exactly Tinbergen's kind. Chapter 6 asks the sharper question the controls posed: did the Economic Stabilization Program merely move the economy along its curve, or shift the curve itself — controls induced shifts in the long run Phillips curves (91), drawn with and without controls for all three models (Figs. 6-1, 6-2, 6-3, pp. 92–94). A freeze that only delays adjustment moves you along; a program that changes expectations moves the menu. The book's figures are built to tell those apart.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Askin & Kraft, Econometric Wage and Price Models: Assessing the Impact of the Economic Stabilization Program (Lexington Books) — title page, contents, list of figures and list of tables photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "counterfactual-simulation",
+     "ring": "models",
+     "title": "The counterfactual simulation: history run twice (Ch. 6)",
+     "text": "Chapter 6 (p. 79) is the book's verdict engine, and its method deserves its own point. First the historical simulations are extended through the controls period, 1971:3 to 1972:4 (eighty), and their error measures taken (Table 6-1, p. 82). Then the program is put inside the equations: dummy variable estimates of the direct wage and price impacts (83) treat the Freeze and Phase II as switches in the regressions, and the controls models are re-estimated containing a program variable, ESP_t, over 1955:1 to 1972:4 (Table 6-2, p. 84), stability-tested (Table 6-3, p. 87) and simulated (Tables 6-4, 6-5). Finally the difference: simulate the economy with the controls and without them, and read the program's effect off the gap — alternative estimates in percentage points of the impacts on the annual rates of change in wages and prices during the Freeze and Phase II (Table 6-6, p. 97). It is the controlled experiment rebuilt in arithmetic, for a patient — a whole economy — that cannot be run twice in fact. Stone asked of a projection, consistent with what? This book asks of a policy: compared to what? The counterfactual is the answer, and it is only ever as good as the model that generates it — which is why the book built three.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Askin & Kraft, Econometric Wage and Price Models: Assessing the Impact of the Economic Stabilization Program (Lexington Books) — title page, contents, list of figures and list of tables photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "three-models-one-economy",
+     "ring": "models",
+     "title": "Three models, one economy: comparison as the verdict (Chs. 5, 7)",
+     "text": "Chapter 5 (p. 67) refuses to let any single specification speak for the economy. The three models' main features are set side by side (67), their empirical estimates compared for the same sample (Table 5-1, p. 70), their stability F-statistics pooled (Table 5-2, p. 73), and their simulations and mathematical solutions compared head-on (73), error measures and all (Table 5-3, p. 75). Where the three agree, the conclusion is sturdy; where they diverge, the divergence itself is the finding — the honest width of what the data can say about how wages and prices adjust. Chapter 7 then spends the models forward: forecasts for Phase III and beyond, of wage change and price change under four unemployment assumptions — high, medium high, medium low, low (Tables 7-1 to 7-4, pp. 102–105), with the forecast data, some drawn from the DRI model and some forecast by the authors, tabled in Appendix F (143–144). The discipline is the same one this brain applies to its own shelf: never one witness where three can be had, and report the spread, not just the winner.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Askin & Kraft, Econometric Wage and Price Models: Assessing the Impact of the Economic Stabilization Program (Lexington Books) — title page, contents, list of figures and list of tables photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-askin-kraft-econometric",
+     "why": "The brain's thirteenth book; the models ring turns empirical."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-askin-kraft-econometric",
+     "to": "econometric-models",
+     "why": "Chapter 1 and the appendixes: the book's method."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-askin-kraft-econometric",
+     "to": "distributed-lags",
+     "why": "Chapters 2 through 4 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-askin-kraft-econometric",
+     "to": "phillips-curve",
+     "why": "The long-run curves derived in every model chapter and redrawn in Chapter 6."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-askin-kraft-econometric",
+     "to": "counterfactual-simulation",
+     "why": "Chapter 6 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-askin-kraft-econometric",
+     "to": "three-models-one-economy",
+     "why": "Chapters 5 and 7 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "econometric-models",
+     "to": "least-squares",
+     "why": "The estimation engine: Conte & de Boor's least squares, fitting wage and price equations to twenty years of quarters."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "econometric-models",
+     "to": "error",
+     "why": "Error measures score every simulation against what actually occurred — Conte & de Boor's error, promoted to judge."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "distributed-lags",
+     "to": "sequences-and-series",
+     "why": "A lag distribution is a sequence of weights; its sum is the long-run effect — the SMSG's series, carrying behavior instead of numbers."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "distributed-lags",
+     "to": "macromodel",
+     "why": "Two kinds of lag: Tinbergen's gestation lags ripen capital; Askin & Kraft's adjustment lags ripen contracts and expectations. Same mathematics."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "phillips-curve",
+     "to": "targets-and-instruments",
+     "why": "The curve is Tinbergen's policy problem drawn: a menu of targets, and controls as the attempt to shift the menu rather than slide along it."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "counterfactual-simulation",
+     "to": "distributed-lags",
+     "why": "The verdict is computed by simulating the three lag models with and without the program — the counterfactual rides on the adjustment theories."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "three-models-one-economy",
+     "to": "consistency",
+     "why": "Stone asked, consistent with what? Chapter 5 asks it three ways — consistent with the data, under three rival specifications — and reports the spread."
+    }
+   }
+  ],
+  "state": "a40631a0b80640607a2e4a2b454c7d4c9a581f346308b514262be134f3281210"
+ }
+}
