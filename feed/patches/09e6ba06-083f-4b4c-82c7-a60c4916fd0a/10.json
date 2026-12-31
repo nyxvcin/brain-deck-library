@@ -1,0 +1,251 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 10,
+ "parent": "e3208937dc3ac26ac25acc805de5f7bf83ced43048c05b3d0e0274f55dc68253",
+ "state": "cb68b88c9afbd4df6f5b7867382be35cd372c79ef3aa8523b0c54d74c7d7d98c",
+ "patch": {
+  "id": "p9",
+  "date": "2026-12-31",
+  "why": "Whitesitt, Boolean Algebra and Its Applications: the logic ring — Boolean algebra, symbolic logic, switching circuits, binary arithmetic.",
+  "parent": "e3208937dc3ac26ac25acc805de5f7bf83ced43048c05b3d0e0274f55dc68253",
+  "ops": [
+   {
+    "op": "add_ring",
+    "ring": {
+     "id": "logic",
+     "name": "LOGIC",
+     "note": "Reasoning as algebra: sets, propositions, and the two-valued structures — Boolean algebras — that underlie logic, circuits, and the ground floor of computation."
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-whitesitt-boolean",
+     "ring": "books",
+     "title": "The ninth book: Whitesitt, Boolean Algebra and Its Applications",
+     "text": "Boolean Algebra and Its Applications by J. Eldon Whitesitt of Montana State College (Addison-Wesley Publishing Company, Reading, Massachusetts, and London — title page as photographed; no year photographed, none claimed). Seven chapters: The Algebra of Sets (p. 1), Boolean Algebra (25), Symbolic Logic and the Algebra of Propositions (43), Switching Algebra (75), Relay Circuits and Control Problems (104), Circuits for Arithmetic Computation (135), and Introduction to Probability in Finite Sample Spaces (153); answers at 168, index at 179. the steward photographed its title page, contents, and index on 2026-12-31. Every previous book in this brain works over rich number systems; this one builds everything — sets, logic, circuits, arithmetic, chance — from the poorest algebra of all: two values, and the laws they obey.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "J. Eldon Whitesitt, Boolean Algebra and Its Applications (Addison-Wesley) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "algebra-of-sets",
+     "ring": "topology",
+     "title": "The algebra of sets: school algebra performed on collections (Ch. 1)",
+     "text": "The book opens where Mendelson opened — with sets — but to opposite purpose. Element and set (pp. 1–2, set itself an undefined term), the combination of sets (3: union, intersection, complement), Venn diagrams (5) to make the operations visible, and then the point of the chapter: the fundamental laws (7) — commutative, associative, distributive, absorption (8), complementation (8), De Morgan's laws (8) — are the very laws of school algebra, holding for collections. So sets can be expanded, factored, and simplified (9) exactly as polynomials are; inclusion has its properties (12); equations in sets can be posed under conditions (conditional equations, 15), checked for consistency (17, 22), and solved (19, with greatest and least solutions); and a finite set can be counted (the number of elements in a set, 20). Mendelson took sets upward into topology; Whitesitt takes them sideways into algebra — the same raw material, worked as a calculus.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "J. Eldon Whitesitt, Boolean Algebra and Its Applications (Addison-Wesley) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "boolean-algebra",
+     "ring": "logic",
+     "title": "Boolean algebra: two values, postulates, and a representation theorem (Ch. 2)",
+     "text": "Chapter 2 performs the abstraction. From sets and from logic, Whitesitt extracts one structure: a set with two binary operations and a complement, governed by postulates (the definition and properties, pp. 27–32; Huntington's postulates stand in the index at 27) — identity elements (27), an order relation (32), and the principle of duality (8, 28) doubling every theorem free of charge. Every Boolean function has a disjunctive normal form (33) and a conjunctive normal form (38), complete forms at 35 and 39 — a canonical expansion, as a number has a decimal expansion. And the chapter closes with the representation of a Boolean algebra (41): M. H. Stone's representation theorem (index: Stone, M. H., 41) — every abstract Boolean algebra is isomorphic (41) to a field of sets; the abstraction never floats free of the concrete. The record keeps its Stones distinct: Marshall H. Stone of this theorem is not Richard Stone of the national accounts, the previous book on this shelf — as it keeps Nagell's Möbius function distinct from Barr's Möbius strip. The smallest Boolean algebra has two elements, and it is enough to think with.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "J. Eldon Whitesitt, Boolean Algebra and Its Applications (Addison-Wesley) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "symbolic-logic",
+     "ring": "logic",
+     "title": "Symbolic logic: propositions as a Boolean algebra (Ch. 3)",
+     "text": "Chapter 3 reads the same algebra as reasoning. Propositions and their symbols (43–46), truth values (48), tautologies (48); truth tables (47) decide identities mechanically — the algebra of propositions (49) is Boolean algebra with true and false as its two elements. The subtleties are faced squarely: object logic versus syntax logic (52) — reasoning within the system versus reasoning about it; material implication (52–54) with its antecedent and consequent (53), converse, inverse, and contrapositive (53–54, 66); truth sets (56) tying propositions back to the sets of Chapter 1; quantifiers (59–61) and their negation (60); valid arguments (61) tested by form (63), modus ponens (62) and the syllogism (62, 71) among the sanctioned moves; indirect proofs (66) and proof by counterexample (67). The summit is economy: functionally complete sets of operations (68) — some single operations suffice to build all the rest, the Sheffer stroke functions (69) among them. All of logic, from one connective, if you choose it well.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "J. Eldon Whitesitt, Boolean Algebra and Its Applications (Addison-Wesley) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "switching-algebra",
+     "ring": "computation",
+     "title": "Switching algebra: circuits are Boolean expressions (Chs. 4–5)",
+     "text": "Chapters 4–5 are Claude Shannon's insight (index: Shannon, C. E., 103) at textbook length: a circuit of switches is a Boolean function you can touch. Series connection is conjunction, parallel is disjunction (75, 81); a Boolean function represents a circuit (76), and equal expressions are interchangeable circuits — so simplification of circuits (79–83) is algebra with a hardware budget, and non-series-parallel circuits (83–90, the bridge circuit at 85) force the algebra beyond the naive picture. Design runs the other way: circuits from given properties (94), n-terminal circuits (99), symmetric functions and their circuits (99). Chapter 5 gives the circuits bodies: relays (104) with make, break, and transfer contacts (104, 110), control paths (106), and — the seed of all computing machinery — operate and hold paths (116): a relay that, once fired, holds itself on. A circuit that remembers. Sequential circuits and their sequence diagrams (119) and their design (124) follow: logic with a past.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "J. Eldon Whitesitt, Boolean Algebra and Its Applications (Addison-Wesley) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "binary-arithmetic",
+     "ring": "computation",
+     "title": "Arithmetic from switches: the binary number system and its circuits (Ch. 6)",
+     "text": "Chapter 6 closes the book's great loop: numbers themselves, rebuilt from logic. The binary number system (135–137; conversion of radix, 136) writes every number in the two values of the algebra; logical circuit elements (138) — the flip-flop among them (139) — realize the operations; and arithmetic assembles: the half adder (143) and full adder (144), circuits for addition (144), subtraction with its borrow signal (145–147, half and full subtracters), accumulation in registers (147–149), and a circuit for multiplication (150–151). What the SMSG built upward — number on number, system on system — Whitesitt rebuilds downward: the ground floor of the number ladder is not a number at all but a switch, open or shut. Conte & de Boor's floating-point arithmetic floats on exactly this: their machine's arithmetic is this chapter, wired.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "J. Eldon Whitesitt, Boolean Algebra and Its Applications (Addison-Wesley) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "probability-finite",
+     "ring": "number",
+     "title": "Probability in finite sample spaces: chance, counted (Ch. 7)",
+     "text": "The final chapter (pp. 153–167) turns the algebra of sets into the mathematics of chance. An experiment (154) has outcomes (154) gathered in a sample space (153–154); an event (153–155) is a subset — the algebra of sets returns as the algebra of events, with mutually exclusive events (155) as disjoint sets and independence (163–164) defined on trials. Probability (153) is a measure laid over that algebra. Conditional probability (157–158) restricts the sample space and renormalizes. The counting that prices everything comes from §7-4, some aids to counting (160): the fundamental principle of counting (160), ordered pairs (160), permutations (160), combinations (161), the number of subsets (161) — the SMSG's Part II counting territory (index pp. 783–834), entered here through the door of chance. The chapter ends with Bernoulli trials (163, 165) and the binomial distribution (163, 166): repeated independent trials, counted exactly. Nothing is left vague; in a finite world, chance itself can be enumerated.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "J. Eldon Whitesitt, Boolean Algebra and Its Applications (Addison-Wesley) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-whitesitt-boolean",
+     "why": "The brain's ninth book, and a new ring: logic."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-whitesitt-boolean",
+     "to": "algebra-of-sets",
+     "why": "Chapter 1 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-whitesitt-boolean",
+     "to": "boolean-algebra",
+     "why": "Chapter 2 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-whitesitt-boolean",
+     "to": "symbolic-logic",
+     "why": "Chapter 3 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-whitesitt-boolean",
+     "to": "switching-algebra",
+     "why": "Chapters 4–5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-whitesitt-boolean",
+     "to": "binary-arithmetic",
+     "why": "Chapter 6 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-whitesitt-boolean",
+     "to": "probability-finite",
+     "why": "Chapter 7 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "algebra-of-sets",
+     "to": "mendelson-ch1-sets",
+     "why": "Same raw material, two fates: Mendelson's sets rise into topology; Whitesitt's sets are worked as a calculus."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "algebra-of-sets",
+     "to": "barr-sets-homotopy",
+     "why": "Venn diagrams in both books — Barr drew them at p. 164, Whitesitt at p. 5."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "boolean-algebra",
+     "to": "abstract-algebra-horizon",
+     "why": "The SMSG index ended at 'structure, 863'; a Boolean algebra is a structure wholly captured by postulates, and the smallest one has two elements."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "symbolic-logic",
+     "to": "boolean-algebra",
+     "why": "Propositions under conjunction, disjunction, and negation are a Boolean algebra; the laws of reasoning are the laws of Chapter 2."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "switching-algebra",
+     "to": "floating-point",
+     "why": "Beneath Conte & de Boor's floating-point arithmetic stand these switches and relays; this book is the machine's own account of itself."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "binary-arithmetic",
+     "to": "the-number-ladder",
+     "why": "The ladder's ground floor, rebuilt: numbers from two-valued switches, addition from logic gates."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "binary-arithmetic",
+     "to": "switching-algebra",
+     "why": "Adders and accumulators are switching circuits with an arithmetical job."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "probability-finite",
+     "to": "counting",
+     "why": "The SMSG's promised counting chapter, entered through chance: permutations, combinations, and the binomial coefficients at work."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "probability-finite",
+     "to": "algebra-of-sets",
+     "why": "Events are sets and probability is a measure on their algebra; Chapter 7 is Chapter 1 with weights."
+    }
+   }
+  ],
+  "state": "cb68b88c9afbd4df6f5b7867382be35cd372c79ef3aa8523b0c54d74c7d7d98c"
+ }
+}
