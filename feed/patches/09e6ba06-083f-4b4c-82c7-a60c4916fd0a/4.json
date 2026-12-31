@@ -1,0 +1,385 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 4,
+ "parent": "cd2f53e4a84d2216ef904272d3a1da99d292c665dfbe279c9dfdc6dcfbc35c5a",
+ "state": "48b18e14d90c35e52939b352a822e1cd9f5457703d9fca1a86941bfbd5eeb178",
+ "patch": {
+  "id": "p3",
+  "date": "2026-12-31",
+  "why": "Shields, Elementary Linear Algebra (Second Edition): the linear algebra ring — vector spaces, rank, determinants, characteristic vectors.",
+  "parent": "cd2f53e4a84d2216ef904272d3a1da99d292c665dfbe279c9dfdc6dcfbc35c5a",
+  "ops": [
+   {
+    "op": "add_ring",
+    "ring": {
+     "id": "linear-algebra",
+     "name": "LINEAR ALGEBRA",
+     "note": "Vector spaces, bases and dimension, linear transformations and their matrices: the algebra of everything that adds and scales."
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-shields-linear-algebra",
+     "ring": "books",
+     "title": "The third book: Shields, Elementary Linear Algebra, Second Edition",
+     "text": "Elementary Linear Algebra by Paul C. Shields, Second Edition (no publisher named on the cover as photographed; red cloth, a blue wave design). Six chapters: Matrices and Systems of Equations (pp. 1–66), Independence and Dimension (67–130), Transformations and Matrices (131–186), The Inverse (187–236), Representations of Linear Transformations (237–290), Linear Differential Operators (291–330); an appendix on Dimension Theory (331), a List of Theorems (389), index at 391. the steward photographed its cover, contents, and index on 2026-12-31. The SMSG's last two chapters — systems in two and three variables — are this book's first chapter, grown into a whole subject.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "elimination",
+     "ring": "equations",
+     "title": "Elimination: equivalence, mechanized (Ch. 1 §1)",
+     "text": "The book opens where the SMSG's method becomes an algorithm. A system of linear equations is carried by its augmented matrix (17), and row operations (3) — swap, scale, add one row to another — replace the system by an equivalent one, again and again, until the matrix is reduced (7) and the solution set can simply be read. Nothing is done to the system that changes its solutions; that restraint is the whole theory. The SMSG named the doctrine (equivalent systems, §7-2); Shields builds the machine that runs it, and then spends Chapter 1 asking what the machine proves: nonhomogeneous systems (§2), and for homogeneous systems the existence and uniqueness theorems (§3) — a homogeneous system always has the zero solution, and the question is only whether it has others.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "vector-space",
+     "ring": "linear-algebra",
+     "title": "A vector space: anything that adds and scales by the rules (Ch. 1 §4)",
+     "text": "Chapter 1 §4 (p. 32) performs the book's founding abstraction. A vector space is a set whose elements can be added and multiplied by scalars under the familiar rules — the litany again, in its linear form. The examples break the picture open on purpose: R² (36) and R³ (38) of arrows and n-tuples, yes — but also function spaces (40), the continuous functions C[0,1] (40), polynomials (171): a function is a vector, a polynomial is a vector, anything that adds and scales is a vector. The SMSG's Part II index promised this at a distance ('vector space, 681'); Shields builds it on page 32 and never leaves it. Every later chapter — bases, transformations, differential operators — is this one definition at work.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "basis-and-dimension",
+     "ring": "linear-algebra",
+     "title": "Basis and dimension: coordinates are earned, dimension is a theorem (Ch. 2)",
+     "text": "Chapter 2 gives a space its measurements. Independence (§1, p. 67): no vector in the set is a combination of the others. A basis (§2, p. 76) is an independent set that spans (76) — and relative to a basis every vector has coordinates (77), unique ones; the standard basis (78) is merely the default choice. Dimension (§3, p. 86) is the size of a basis — and that this is well-defined, that every basis of a space has the same size, is a theorem important enough that the book quarantines its full theory in an appendix (Dimension Theory, 331). The Lagrange interpolation formula (91) appears as a basis at work: polynomials wearing coordinates.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "rank",
+     "ring": "linear-algebra",
+     "title": "Rank: the true size of a system (Ch. 2 §4)",
+     "text": "Rank (§4, p. 93) is where Chapter 2 pays Chapter 1. The rank of a matrix is the dimension of its column space (95) — and, a theorem, equally the dimension of its row space (97): rows and columns, counted independently, agree. Beside it stands nullity (93), the dimension of the null space (51) — the space of solutions of the homogeneous system. Rank and nullity together read a system the way the SMSG's classification (consistent, dependent, inconsistent) only named: how many directions of freedom the equations leave, and how many they kill. The index files the summary itself: 'rank as dimension of column space, 95; rank as dimension of row space, 97; and nullity, 93'.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "dot-product",
+     "ring": "linear-algebra",
+     "title": "The dot product: length and angle enter the algebra (Ch. 2 §§5–6)",
+     "text": "Until §5 a vector space has no geometry — no lengths, no angles. The dot product (p. 104; inner product, 111) supplies both: length is the norm (104), perpendicularity is a vanishing product (106), and the cross product (113–114) is the three-dimensional special case. Orthogonal and orthonormal sets (§6, p. 117) are bases with geometry built in, the Gram-Schmidt process (124) manufactures them from any basis, and projection (108–109, 133) — the shadow of one vector on another, itself a linear operation — becomes the book's model transformation. The SMSG's Part II index kept this object in one line ('inner product, 655'); here it gets a chapter's second half and the supplement on Planes and Projection (124).",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "linear-transformation",
+     "ring": "linear-algebra",
+     "title": "A linear transformation, and its matrix: the photograph and the face (Ch. 3)",
+     "text": "Chapter 3's claim is the subject's center. A linear transformation (§1, p. 131) is a function between vector spaces that respects addition and scaling — and the book's examples are chosen to startle: differentiation is one (137), integration is one (137), projection is one (133), reflection (134), rotation (135), even shear (184). Choose bases, and the transformation is recorded by a matrix (§2, p. 140): composition of transformations is multiplication of matrices (§4, p. 158), which is why matrices multiply as strangely as they do. The matrix is not the transformation; it is the transformation's photograph, taken from a particular basis — Chapter 5 exists to develop that photograph from every angle.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "inverse-and-determinant",
+     "ring": "linear-algebra",
+     "title": "The inverse, and the determinant that belongs to the transformation (Ch. 4)",
+     "text": "Chapter 4 asks which transformations can be undone. The inverse of a matrix (§1, p. 187) and the algebra of inverses (§2) come first, then the same question for transformations themselves (§3, p. 202), then changing coordinates (§4, p. 208) — the dictionary between photographs. Determinants close the chapter (§5, p. 217): Laplace expansion (226), the determinant of a product (219), Cramer's rule (227–228) — and the supplement plus Chapter 5's index deliver the moral: 'determinant of a linear transformation, 254'. The number is the transformation's own — it measures whether the transformation collapses space, and by how much — and every matrix of it agrees on the value.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "characteristic-vectors",
+     "ring": "linear-algebra",
+     "title": "Characteristic vectors: the directions a transformation only stretches (Ch. 5 §3)",
+     "text": "Chapter 5 §3 (p. 257) names the eigenvectors of an older vocabulary: a characteristic vector is a direction the transformation refuses to turn — it is stretched by a characteristic value and nothing more happens to it. The characteristic polynomial (260) finds the values; similar matrices (248) are the same transformation in other coordinates, sharing them; matrices similar to diagonal ones (§4, p. 265) are transformations that some basis makes transparent; symmetric matrices (§5, p. 274) always can be, by the spectral theorem (274). The trace (257) keeps the sum of the values. A transformation, fully understood, is a list of directions and stretch factors — the rest is coordinates.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "reduction-of-quadratics",
+     "ring": "geometry",
+     "title": "Reduction of quadratics: the SMSG's conics, classified by spectrum (Ch. 5 §6)",
+     "text": "The book's quiet homecoming (p. 283): a quadratic form — the general second-degree expression of the SMSG's Chapter 6 — is diagonalized by rotating to the characteristic directions of its symmetric matrix, and the conic it defines is read off the signs of the characteristic values: all one sign, an ellipse; mixed, a hyperbola; a zero among them, a parabola. What the SMSG reached geometrically, by focus and directrix in 1960s school dress, Shields reaches algebraically: the conic sections are the spectra of symmetric matrices, drawn. The two treatments stand in this brain facing each other, sixty years of pedagogy apart, both correct.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "linear-differential-operators",
+     "ring": "linear-algebra",
+     "title": "Linear differential operators: calculus, annexed (Ch. 6)",
+     "text": "The final chapter spends everything. A differential operator is a linear transformation on a function space (Ch. 1 §4's stage), so its null space — the solutions of the homogeneous equation — is a vector space whose basis (311–312) is a fundamental set of solutions, and whose dimension counts them. First-order (§1, p. 291), second-order (§2), the translation principle (§3, p. 304), higher orders (§4), undetermined coefficients (§5) for the nonhomogeneous problem, and superposition (320) — the general solution is the homogeneous space plus one particular point, exactly the geometry of Chapter 1's systems. The Wronskian (222) tests independence of functions. Applications close the book (§6): growth and decay (324), half-life (323), mechanical vibrations (325–327), the pendulum (327). Linear algebra ends by solving the equations calculus posed.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "shields-supplements",
+     "ring": "books",
+     "title": "Shields's supplements: the rigor, quarantined but present",
+     "text": "Every chapter of Shields ends with a supplement — Vector Geometry (60), Planes and Projection (124), Linearity (182), Transformations and Determinants (231) — and the book ends with a Dimension Theory appendix (331) and a List of Theorems (389). The pattern matches the SMSG's starred sections and Mendelson's placement of categories: the main road is kept walkable, and the full rigor is set just off it, in print, for whoever is ready. Three books in, this brain records the pattern as a law of the shelf: a good text never hides its depths, and never lets them block the road.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Paul C. Shields, Elementary Linear Algebra, Second Edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-shields-linear-algebra",
+     "why": "The brain's third book; it opens the linear algebra ring."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-shields-linear-algebra",
+     "to": "elimination",
+     "why": "Chapter 1 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-shields-linear-algebra",
+     "to": "basis-and-dimension",
+     "why": "Chapter 2 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-shields-linear-algebra",
+     "to": "linear-transformation",
+     "why": "Chapter 3 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-shields-linear-algebra",
+     "to": "inverse-and-determinant",
+     "why": "Chapter 4 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-shields-linear-algebra",
+     "to": "characteristic-vectors",
+     "why": "Chapter 5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-shields-linear-algebra",
+     "to": "linear-differential-operators",
+     "why": "Chapter 6 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-shields-linear-algebra",
+     "to": "shields-supplements",
+     "why": "The book's structural signature."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "elimination",
+     "to": "equivalence",
+     "why": "Row operations are the SMSG's equivalent-systems doctrine, mechanized."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "elimination",
+     "to": "vector-space",
+     "why": "Chapter 1 §4 grows directly out of the systems of §§1–3."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "vector-space",
+     "to": "vectors",
+     "why": "The SMSG Part II index-grade vectors (681) receive their full construction here."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "vector-space",
+     "to": "abstract-algebra-horizon",
+     "why": "The vector-space axioms are the litany in linear dress — the SMSG's finale, at work."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "vector-space",
+     "to": "basis-and-dimension",
+     "why": "Chapter 2 measures the spaces Chapter 1 defines."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "basis-and-dimension",
+     "to": "rank",
+     "why": "Rank is dimension, applied to a matrix's spaces (Ch. 2 §4)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "rank",
+     "to": "systems-classified",
+     "why": "Rank and nullity are the machinery under the SMSG's one/none/infinitely-many classification."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "basis-and-dimension",
+     "to": "dot-product",
+     "why": "Chapter 2 §§5–6 add geometry to the bases of §§1–3."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "dot-product",
+     "to": "vectors",
+     "why": "The SMSG's inner product (655) in full treatment: length, angle, projection."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "linear-transformation",
+     "to": "function-concept",
+     "why": "A transformation is a function that preserves the operations — the SMSG's concept, with structure added."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "linear-transformation",
+     "to": "inverse-and-determinant",
+     "why": "Chapter 4 continues Chapter 3: which transformations undo, and their determinants."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "inverse-and-determinant",
+     "to": "characteristic-vectors",
+     "why": "Determinants return as the characteristic polynomial's engine (260)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "characteristic-vectors",
+     "to": "reduction-of-quadratics",
+     "why": "Chapter 5 §6 applies §§3–5 to quadratic forms."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "reduction-of-quadratics",
+     "to": "conic-sections",
+     "why": "The SMSG's conics, classified by the signs of characteristic values."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "linear-differential-operators",
+     "to": "vector-space",
+     "why": "Function spaces — Chapter 1 §4's boldest example — are its stage."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "linear-differential-operators",
+     "to": "characteristic-vectors",
+     "why": "Operators have characteristic polynomials too (296); their roots solve the equations."
+    }
+   }
+  ],
+  "state": "48b18e14d90c35e52939b352a822e1cd9f5457703d9fca1a86941bfbd5eeb178"
+ }
+}
