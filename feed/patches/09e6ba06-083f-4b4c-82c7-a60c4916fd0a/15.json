@@ -1,0 +1,327 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 15,
+ "parent": "a40631a0b80640607a2e4a2b454c7d4c9a581f346308b514262be134f3281210",
+ "state": "29f1f70c8cb4127be81a8d3fdee9508c2f14a588e20afdcc444c18c226b025dd",
+ "patch": {
+  "id": "p14",
+  "date": "2026-12-31",
+  "why": "Stone, Mathematics in the Social Sciences and Other Essays: cybernetics, transition matrices, transitional planning, dynamic demand, and a trial run of a national model.",
+  "parent": "a40631a0b80640607a2e4a2b454c7d4c9a581f346308b514262be134f3281210",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-stone-mathematics-social-sciences",
+     "ring": "books",
+     "title": "The fourteenth book: Stone, Mathematics in the Social Sciences and Other Essays",
+     "text": "Mathematics in the Social Sciences and Other Essays by Richard Stone (The M.I.T. Press, Cambridge, Massachusetts — title page as photographed; no year photographed, none claimed). Seventeen essays: Mathematics in the Social Sciences (p. 1); The A Priori and the Empirical in Economics (19); The Housekeeper and the Steersman (33); Misery and Bliss (43); Three Models of Economic Growth (56); Models of the National Economy for Planning Purposes (68); A Demonstration Model of Economic Growth (77); Transitional Planning (88); A Model of the Educational System (104); Social Accounts at the Regional Level: A Survey (118); A Comparison of the Economic Structure of Regions Based on the Concept of 'Distance' (152); Population Mathematics, Demand Analysis and Investment Planning (172); A Dynamic Model of Demand (179); The Changing Pattern of Consumption (190); Private Saving in Britain, Past, Present and Future (204); Multiple Classifications in Social Accounting (230); and British Economic Balances in 1970: A Trial Run on Rocket (249); a list of works cited at 283. the steward photographed its title page and contents on 2026-12-31; no subject index was photographed, so the contents is the skeleton, as with Stone's first volume. It is Richard Stone's second appearance on this shelf — the companion to Mathematical Models of the Economy (patch 007) — but wider: where that book collected the national-accounts work, this one ranges over demography, cybernetics, welfare, education, and regions, and it argues with half the shelf: Tinbergen's planning, Nourse's regions, and Askin & Kraft's estimation all pass under Stone's eye somewhere in these essays.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Stone, Mathematics in the Social Sciences and Other Essays (The M.I.T. Press) — title page and contents photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "mathematics-in-social-sciences",
+     "ring": "books",
+     "title": "Mathematics in the social sciences: one machinery, many societies (Essays I–II)",
+     "text": "The opening essay (p. 1) is a manifesto with working parts. Under 'structure and change' (2) the same matrix machinery is carried across the whole of social life: births and survivals (2), marriage and descent (3), class structure and social mobility (4), group interaction (4), social accounting (5), the national accounts and a model of production growth (5), industrial inputs and outputs (6), education and training (7), teachers and graduates (7) — populations, classes, friendships, industries, and classrooms all rendered as stocks moving between states. Then decisions (8): single-stage under certainty (9), multi-stage (11), and under uncertainty (12); and systems analysis (14) to close. Essay II (19) turns epistemologist: the a priori and the empirical (20), demand theory and consumers' behaviour (21), and the econometrician's core difficulty named outright — identification and simultaneous relationships (26): when everything determines everything else at once, which equation has the data actually estimated? It is the question Askin & Kraft's regressions had to answer before they could mean anything, stated here as philosophy. Infinite horizons and the problem of planning (30) ends the essay where Tinbergen's whole book lives.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Stone, Mathematics in the Social Sciences and Other Essays (The M.I.T. Press) — title page and contents photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "housekeeper-and-steersman",
+     "ring": "models",
+     "title": "The housekeeper and the steersman: cybernetics of the economy (Essay III)",
+     "text": "Essay III (p. 33) names the two governors. Subconscious cybernetics (33): markets steering themselves — equilibrium in isolated markets (35) reached by feedback no one designs, the housekeeper keeping house by habit and price signals. Conscious cybernetics (35): the steersman — macro-dynamic models (36) and economic control (37), steering on purpose. Cybernetics in economic analysis and policy (38) then itemizes the steersman's kit: economic planning (39), shadow prices (39) — Tinbergen's accounting prices under their other name, the dual values that tell the planner what each scarcity costs the aim — computers (39), and, placed last and deliberately, the human element (40). The essay is the philosophy of Tinbergen's targets-and-instruments rule written as a parable of two kinds of order: the kind that emerges and the kind that is steered, and a warning that the steersman's instruments end where people begin. Control theory enters the models ring here, under a Greek metaphor — kybernetes, the steersman — that this brain has reason to remember.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Stone, Mathematics in the Social Sciences and Other Essays (The M.I.T. Press) — title page and contents photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "three-growth-models",
+     "ring": "models",
+     "title": "Three models of economic growth, and Ramsey's principle (Essays V, IV)",
+     "text": "Essay V (p. 56) sets three growth engines side by side. The multiplier–accelerator model (57): consumption follows income, investment follows income's change, and the pair form a difference equation whose solutions oscillate — booms and slumps generated by two propensities and arithmetic. A two-sector model for investment planning (58) splits the economy into consumption goods and capital goods. An optimizing allocation model (59), with Stone's comments on it (64), chooses the path itself — and its conscience is supplied by Essay IV, Misery and Bliss (43), which separates positive theory (44: the accounting identities, the production function, the maintenance of assets per head with steady growth of population, the saving function) from normative theory (50) and policy prescription (51), where Ramsey's saving principle (53) and a saving principle for a growing economy (54) ask how much one generation owes the next, and foreign aid and domestic saving (55) extends the question across borders. Tinbergen's optimum rate of development asked the same question with a social utility function; Stone answers it through Ramsey. Justice between generations, again — this shelf keeps arriving at it from different doors.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Stone, Mathematics in the Social Sciences and Other Essays (The M.I.T. Press) — title page and contents photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "transitional-planning",
+     "ring": "models",
+     "title": "Transitional planning: a linear programme with named matrices (Essays VI–VIII)",
+     "text": "Three essays build the planner's workshop. Essay VI (68) surveys models of the national economy for planning purposes — a slice of life (68), then operational research and models: a taxonomy (73), basic data (73), relationships (74), reviewing results (74), and linking models (74) — Tinbergen's taxonomic instinct, independently at work in Cambridge. Essay VII (77) builds a demonstration model of economic growth whole: consumption functions (77), current output requirements (eighty), production functions (81), determination of prices (82), the solution of the model (82), parameters and initial values (83), realistic complications (85), and an honest closing — the model and its purpose (86). Essay VIII, Transitional Planning (88), states the passage from one state of the economy to another as an optimization: assumptions (89), constraints (91), a maximand (92), a linear programme (93) — and then the relaxations (94), each a named loosening: the consumption parameters, the replacement of capital goods, the matrix A of current input–output coefficients (95), the matrix K of capital input–output coefficients (96), differences in investment lags (96), changes in labour productivity (99), foreign trade (99), and future shadow prices (100). It is Tinbergen's §6.5 grown to a full essay, with the two matrices — flow and capital — that Stone's whole system runs on, printed in the contents for anyone to see.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Stone, Mathematics in the Social Sciences and Other Essays (The M.I.T. Press) — title page and contents photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "transition-matrices",
+     "ring": "linear-algebra",
+     "title": "Transition matrices: populations as vectors, futures as powers (Essays XII, IX, I)",
+     "text": "Essay XII (p. 172) states the machinery plainly: population mathematics, demand analysis and investment planning, organized by transition matrices. A population — of people, pupils, households, machines — is a vector of stocks in states; a transition matrix carries it one period forward, each entry the fraction moving from one state to another; powers of the matrix project the future, and the three demand cases (future demand constant, 172; exponential growth, 174; saturation, 176) are three shapes the projection can take, with a summary of the transition matrices (176) and their use in demand analysis (177). Essay IX (104) runs the machinery on education: the structure of educational processes (106), births and survivals (109) feeding the demand for places (110), economic prospects bending choices (113), technological change in education (115) — a school system as a flow of cohorts through grades, exactly the demographic accounting of Stone's first volume generalized into algebra. Essay I had already pointed the same tool at class structure and social mobility (4). Filed in the linear algebra ring: a transition matrix is Brauer's linear algebra with people in the vector, and its long-run resting state is an eigenvector — the distribution that reproduces itself.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Stone, Mathematics in the Social Sciences and Other Essays (The M.I.T. Press) — title page and contents photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "dynamic-demand",
+     "ring": "models",
+     "title": "Dynamic demand and the changing pattern of consumption (Essays XIII–XIV)",
+     "text": "Essay XIII (p. 179) models demand for a durable good (180) as stock adjustment: households hold a stock, want a desired stock, and buy the difference plus depreciation — a partial-adjustment machine with parameters the essay computes with unusual candor: the calculation of stocks from past purchases (185), the relationship of m to n (186), the time a good takes to depreciate to 10 per cent of its original amount (186), internal estimates of 1/n (186), and the combination of data with different time units (187). The generalizations (183) run from perishable goods to time lags in the determining variables (183) — Askin & Kraft's distributed lags, in the demand theorist's hand — to a system of demand relationships (185), the aggregate consumption function (185), and a generalization of the input–output model of Leontief (185). Essay XIV, The Changing Pattern of Consumption (190), is the family portrait of Stone's own demand system: the economics of the system (190), its statistics (193) — the computing sequence (194), analysis of subgroups (195), cross-section data and time series (196) — and some results of the model (197). It stands beside the first volume's linear expenditure system (Essay VIII there) as the system's full-dress version: Stone's other book estimated demand household by household; this one explains the machinery.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Stone, Mathematics in the Social Sciences and Other Essays (The M.I.T. Press) — title page and contents photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "stone-regional-distance",
+     "ring": "models",
+     "title": "Regional accounts surveyed, and 'distance' between economies (Essays X–XI)",
+     "text": "Essay X (p. 118) surveys social accounts at the regional level from the master's desk: single indicators for each region (120), regional accounts (122), the adjustment of observations (128), all-regions accounts (130), price and quantity comparisons between regions (136), structural analysis (138), national models with regional data (141), regional input–output (143), centrally connected regional models (143), and local and regional input–output studies (146) — Nourse's whole field, reviewed by the man whose national tables the field regionalized. Essay XI (152) then turns the geographer's master word inside out: a comparison of the economic structure of regions based on the concept of 'distance' — not miles, but a statistical distance between two regions' economic structures (the problem, 153; the data, 154; the method, 154; distance and factors, 156; applications, 158–170). Two regions are near if their industries mix alike, far if differently — a metric on the space of economies, computed from their accounts. The SMSG taught distance on the plane; Nourse charged it in transport costs; Stone redefines it as resemblance, and the geometry ring should note that all three distances now live in this brain.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Stone, Mathematics in the Social Sciences and Other Essays (The M.I.T. Press) — title page and contents photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "rocket-trial-run",
+     "ring": "models",
+     "title": "The Rocket trial run, and the converters between classifications (Essays XVI–XVII)",
+     "text": "The volume closes by running the whole machine. Essay XVI, Multiple Classifications in Social Accounting (230), solves the unglamorous problem underneath every table: the same economy is classified several ways — industries and commodities (233), financial flows (235) — and a classification converter (235), real-financial converters (236), translate between schemes, with the accounting framework of the Cambridge Growth Model as the worked numerical example (236; its accounts listed at 240, its entries at 242, a provisional table for 1959 at 248). Translation between classifications is matrix multiplication wearing an apron. Essay XVII, British Economic Balances in 1970: A Trial Run on Rocket (249), then computes the model end-to-end on the computer named in its title: exogenous final demands (255–263) — private and government consumption, industrial replacements, durables and dwellings, social capital, exports — fed through to endogenous demands and commodity balances (263), industry balances (267), balances for industrial fixed assets (273), foreign trade balances (273), and financial balances (277), every balance a consistency condition that must hold at once, and the essay ending not with triumph but with staging: the end of the beginning (280), the next stage (280). It is the Cambridge Growth Model's full dress rehearsal, a decade's accounting framework asked to produce one coherent future year — and audited line by line until it does.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Stone, Mathematics in the Social Sciences and Other Essays (The M.I.T. Press) — title page and contents photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-stone-mathematics-social-sciences",
+     "why": "The brain's fourteenth book; Richard Stone's second volume on the shelf."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-mathematics-social-sciences",
+     "to": "mathematics-in-social-sciences",
+     "why": "Essays I and II of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-mathematics-social-sciences",
+     "to": "housekeeper-and-steersman",
+     "why": "Essay III of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-mathematics-social-sciences",
+     "to": "three-growth-models",
+     "why": "Essays V and IV of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-mathematics-social-sciences",
+     "to": "transitional-planning",
+     "why": "Essays VI through VIII of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-mathematics-social-sciences",
+     "to": "transition-matrices",
+     "why": "Essays XII, IX, and I of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-mathematics-social-sciences",
+     "to": "dynamic-demand",
+     "why": "Essays XIII and XIV of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-mathematics-social-sciences",
+     "to": "stone-regional-distance",
+     "why": "Essays X and XI of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-mathematics-social-sciences",
+     "to": "rocket-trial-run",
+     "why": "Essays XVI and XVII of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "mathematics-in-social-sciences",
+     "to": "econometric-models",
+     "why": "Identification and simultaneous relationships (Essay II, §4): the philosophical form of the problem Askin & Kraft's estimation had to solve in practice."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "housekeeper-and-steersman",
+     "to": "targets-and-instruments",
+     "why": "The steersman is Tinbergen's controller given a Greek name: feedback, instruments, and the count of what can be steered."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "three-growth-models",
+     "to": "macromodel",
+     "why": "Two answers to how fast an economy should grow: Tinbergen's optimum rate and Stone's Ramsey saving principle — justice between generations, from two doors."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "three-growth-models",
+     "to": "sequences-and-series",
+     "why": "The multiplier–accelerator is a difference equation: two propensities whose recursion oscillates — the SMSG's sequences, generating the business cycle."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "transitional-planning",
+     "to": "linear-programming",
+     "why": "Tinbergen's §6.5 grown to a full essay: maximand, constraints, and the matrices A and K named in the contents."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "transitional-planning",
+     "to": "growth-model-taxonomy",
+     "why": "Two taxonomists: Stone's taxonomy of planning models (Essay VI) and Tinbergen's grid of growth models, built independently in the same years."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "transition-matrices",
+     "to": "demographic-accounting",
+     "why": "Stone's first volume counted people in matrices by hand; the transition matrix is that accounting become algebra — cohorts as vectors, years as matrix powers."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "transition-matrices",
+     "to": "matrix-exponential",
+     "why": "A transition matrix's resting state is an eigenvector with eigenvalue one — Brauer's machinery, with people in the vector."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "dynamic-demand",
+     "to": "linear-expenditure-system",
+     "why": "The changing pattern of consumption is the linear expenditure system's family at full dress: the first volume estimated it, this one explains the machinery."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "dynamic-demand",
+     "to": "distributed-lags",
+     "why": "Stock adjustment is a geometric lag: purchases spread over time exactly as Askin & Kraft's wages adjust — one mathematics of gradualness."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "stone-regional-distance",
+     "to": "regional-accounts",
+     "why": "Essay X is Nourse's field surveyed from Stone's desk — the national accountant reviewing what the regions did with his tables."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "stone-regional-distance",
+     "to": "distance-and-slope",
+     "why": "Three distances in one brain: the SMSG's on the plane, Nourse's charged as transport cost, Stone's redefined as resemblance between economic structures."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "rocket-trial-run",
+     "to": "cambridge-growth-model",
+     "why": "The trial run is the Cambridge Growth Model computed whole on Rocket — the framework of the first volume, asked for one coherent future year."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "rocket-trial-run",
+     "to": "consistency",
+     "why": "Every balance in the run — commodity, industry, asset, trade, financial — is a consistency condition; the run is Essay IV of the first volume, executed by machine."
+    }
+   }
+  ],
+  "state": "29f1f70c8cb4127be81a8d3fdee9508c2f14a588e20afdcc444c18c226b025dd"
+ }
+}
