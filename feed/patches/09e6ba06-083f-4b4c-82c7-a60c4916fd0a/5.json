@@ -1,0 +1,385 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 5,
+ "parent": "48b18e14d90c35e52939b352a822e1cd9f5457703d9fca1a86941bfbd5eeb178",
+ "state": "19580f3c153f7816ab8852b9def53652be208e5fa5aa34cab8f99b1c0b8b5373",
+ "patch": {
+  "id": "p4",
+  "date": "2026-12-31",
+  "why": "Conte & de Boor, Elementary Numerical Analysis: the computation ring — floating point, error, iteration, interpolation, numerical integration and differential equations.",
+  "parent": "48b18e14d90c35e52939b352a822e1cd9f5457703d9fca1a86941bfbd5eeb178",
+  "ops": [
+   {
+    "op": "add_ring",
+    "ring": {
+     "id": "computation",
+     "name": "COMPUTATION",
+     "note": "Mathematics in finite arithmetic: floating point, error and its propagation, iteration and convergence, and algorithms that know their own accuracy."
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-conte-deboor-numerical",
+     "ring": "books",
+     "title": "The fourth book: Conte & de Boor, Elementary Numerical Analysis",
+     "text": "Elementary Numerical Analysis: An Algorithmic Approach, by S. D. Conte and Carl de Boor — identified by its spine (dark blue, gold lettering); no edition or publisher is stated on the spine or contents as photographed, and none is claimed here. Seven chapters: Number Systems and Errors (pp. 1–26), The Solution of Nonlinear Equations (27–90), Matrices and Systems of Linear Equations (91–190), Interpolation and Approximation (191–273), Differentiation and Integration (274–318), The Solution of Differential Equations (319–372), Boundary-value Problems (373–387); references at 388, index at 391. the steward photographed its spine, contents, and index on 2026-12-31. The first three books assumed exact numbers. This one begins by withdrawing the assumption.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "floating-point",
+     "ring": "computation",
+     "title": "Floating point: the real line, made finite (Ch. 1)",
+     "text": "Chapter 1 rebuilds number itself for a machine. Integers and fractions are represented in a base (§§1–2); a floating-point number (§3, p. 7) is a mantissa times a power of the base, with an exponent of limited range — so the machine's 'real line' is a finite, unevenly spaced set of points: dense near zero, sparse far away, with overflow above (8) and underflow below (8), and every input rounded (8) or chopped (8) to the nearest representable point. The SMSG's continuum — dense, Archimedean, complete — survives only as an approximation the machine gestures at. Every later chapter of this book is a consequence of this one: arithmetic itself has become approximate, and the approximation must be studied.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "error",
+     "ring": "computation",
+     "title": "Error: the first-class object (Ch. 1 §§4–5)",
+     "text": "The book's true subject, named in its first chapter: error. Round-off error (9) is born in the arithmetic; discretization error (280, 333, 335) is born in the method — a derivative replaced by a difference, an infinite process truncated. Errors propagate (13), and some computations amplify them catastrophically: loss of significance (10–12, 32, 71, 76, 262, 280) when nearly equal numbers subtract and the true digits cancel, instability (13–14, 72, 357, 360) when a recurrence feeds its own noise back as signal with exponential growth (14, 359, 360). The discipline's counter-moves are estimation (§5) and backward error analysis (16, 152): do not ask how wrong the answer is — ask for what nearby problem it is exactly right. No earlier book in this brain needed a point for fallibility. This one is built of it.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "fixed-point-iteration",
+     "ring": "computation",
+     "title": "Fixed-point iteration: cornering a root (Ch. 2)",
+     "text": "Chapter 2's engine for solving f(x) = 0. Rewrite the equation as x = g(x) and iterate: any fixed point of g (44) is a root of f. Around it the chapter arrays the classical hunters — bisection (28–29), which halves an interval guaranteed by the intermediate value theorem (22, 28, 45) and cannot miss; regula falsi (30) and its modification (31); the secant method (32, 40–41) — and the theory that grades them: convergence of a sequence (17ff.), its order (18–20), linear convergence (50, 54), convergence acceleration (50) by Aitken's Δ²-process (53–54), and termination criteria (35, 40, 42) for knowing when to stop. Mendelson's Brouwer theorem promises that fixed points exist; this chapter is how you catch one.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "newtons-method",
+     "ring": "computation",
+     "title": "Newton's method: the tangent line, iterated (Ch. 2 §5)",
+     "text": "The fastest of the hunters (§5, p. 57): from a guess, follow the tangent line to the axis, and repeat. Near a simple root the error squares at each step — quadratic convergence (57ff.) — so correct digits double: 1, 2, 4, 8. The chapter follows it into polynomial equations (§6, p. 66): real roots by Newton with nested multiplication (67) for cheap evaluation, found roots removed by deflation (68, 79, eighty, 187); complex roots by Muller's method (§7, p. 74); and simultaneous nonlinear equations (§8, p. 84), where the Jacobian (86) plays the tangent's role. The fundamental theorem of algebra, filed in the preliminaries (25), guarantees the roots exist — the SMSG proved it mattered (its p. 290); Conte and de Boor make a living finding them.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "condition-number",
+     "ring": "computation",
+     "title": "The condition number: some problems are simply tender (Ch. 3 §§6–7)",
+     "text": "Chapter 3 pauses over linear systems to separate two questions the exact books never had to ask. The residual (143) measures how nearly a computed answer satisfies the equations; the error measures how nearly it equals the true answer — and the two can disagree wildly, because a system can be ill-conditioned (153, 244): its condition number (149, 150ff.), built from norms (142ff.), is the factor by which the problem itself amplifies input error, no matter the algorithm. The remedies are diagnostic and iterative: estimate, then iteratively improve (154–156, 165) — use the residual to correct the answer, repeatedly. A tender problem is not a failed computation; it is a fact about the problem, and this book teaches you to measure it before blaming the method.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "numerical-linear-algebra",
+     "ring": "linear-algebra",
+     "title": "Linear algebra, computed: elimination with pivoting, factorization, iteration (Ch. 3)",
+     "text": "Chapter 3 re-runs Shields's subject as algorithms. Gauss elimination (108, 112ff.) gains a pivoting strategy (123ff.) — partial (125) and total (126) — because a tiny pivot divides by nearly nothing and manufactures error; elimination is factored once into triangular factors (127ff.) and reused, the inverse calculated from the factorization (133–136); compact schemes (137) and Choleski's method (142) exploit symmetry. Where direct methods end, iteration begins: Jacobi (158, 161, 165) and Gauss-Seidel (166–169) iterations converge exactly when fixed-point theory says they should (§9), and the eigenvalue problem (§11, p. 184) is attacked by the power method (175–179) with deflation, Gershgorin's circles (189) bounding where eigenvalues can hide. The exact algebra said what the answer is; this chapter asks what it costs and what can go wrong.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "interpolation",
+     "ring": "computation",
+     "title": "Interpolation, and the case against the single big polynomial (Ch. 4)",
+     "text": "Chapter 4 deputizes a polynomial for a function. Through n+1 points passes exactly one polynomial of degree n (uniqueness, 193) — written in Lagrange form (§1, p. 191) or Newton form (§2, p. 195) with its divided-difference table (§3, p. 201) — and the error (§4, p. 210) carries a warning: at equally spaced points, high-degree interpolation oscillates wildly near the ends. The book's verdict is its most influential (§7, p. 230): the case for piecewise-polynomial interpolation — many small polynomials on subintervals, joined smoothly: piecewise-cubic interpolation (233ff.), the cubic spline (237, 283), breakpoints (233, 290), and Chebyshev points (232, 269, 306) placed to tame the error. It is Carl de Boor's own field arriving inside his own textbook: the spline is this book's signature.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "least-squares",
+     "ring": "computation",
+     "title": "Least squares: when the data is wrong on purpose (Ch. 4 §§9–12)",
+     "text": "Interpolation demands the polynomial pass through every point; data fitting (§9, p. 241) knows better — measured points carry error, so the curve should pass near, minimizing the sum of squared residuals. The normal equations (243, 256) state the optimum; orthogonal polynomials (§10, p. 246 — Legendre 250, Laguerre 252, Hermite 252, generated by a three-term recurrence, 250) make the computation stable; Chebyshev approximation and economization (§12, p. 265) trade a hair of accuracy for a much cheaper polynomial. Geometrically the whole section is Shields's projection grown up: the least-squares fit is the orthogonal projection of the data onto the model space, the scalar product of functions (247) doing the work the dot product did for arrows.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "numerical-integration",
+     "ring": "computation",
+     "title": "Numerical integration and extrapolation to the limit (Ch. 5)",
+     "text": "Chapter 5 evaluates calculus's two operations under finitude. Differentiation (§1, p. 275) is treacherous: difference formulas (214–219) shrink error as the step shrinks — until round-off, divided by the same small step, explodes; there is an optimum step size (282). Integration is kind: the trapezoid rule (287), Simpson's rule (288, 304, 353), composite rules (290), and Gaussian rules (§4, p. 299) whose nodes are placed by orthogonal polynomials for maximal exactness (299). The chapter's crown is Romberg integration (§5, p. 307): compute the integral at several step sizes and extrapolate to the limit (50ff., 307ff.) — Chapter 2's convergence acceleration, Aitken's idea, turned on integrals. Do not take a smaller step; take several, and infer the limit.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "numerical-odes",
+     "ring": "computation",
+     "title": "Differential equations, stepped: Euler to Runge-Kutta, and stability (Chs. 6–7)",
+     "text": "The last two chapters solve by walking. Euler's method (329) follows the slope field in steps, its error estimated and convergence proved (§4, p. 332); Runge-Kutta methods (§5, p. 336) sample the slope several times per step for orders 2 (337) and 4 (338); multistep formulas (§6) reuse history — Adams-Bashforth (341–346) predicts, Adams-Moulton (350ff.) corrects, predictor-corrector pairs (§7) do both; and §9 (p. 357) names the governor of it all: stability — a method whose errors amplify (weakly unstable, 361) produces plausible garbage at any step size. Systems (§11, p. 365) and boundary-value problems (Ch. 7) close the book: finite differences (374) turn them into linear systems, and shooting methods (382ff.) turn them into initial-value problems plus a fixed-point hunt for the missing initial slope. Shields solved differential equations exactly, in operator algebra; here they are survived, step by step, with the error watched at every step.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "algorithmic-approach",
+     "ring": "books",
+     "title": "The algorithmic approach: every method arrives as a program",
+     "text": "The subtitle is the method: each method in Conte and de Boor is stated as an algorithm and then as a working program — FORTRAN in §2.2 (p. 35), and the index's entries trail 'algorithm' and 'program' subentries through the whole book (bisection: algorithm 28, program 35–37; Gauss elimination: algorithm 119, program 122). A numerical method is not finished when it is proved; it is finished when it runs, terminates by a stated criterion, and reports its own accuracy. The index's final entry is the authors' signature and this brain keeps it verbatim: 'Zeitgeist, 396' — the book indexes its own spirit, on its own last page.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "S. D. Conte and Carl de Boor, Elementary Numerical Analysis: An Algorithmic Approach — spine, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-conte-deboor-numerical",
+     "why": "The brain's fourth book; it opens the computation ring."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-conte-deboor-numerical",
+     "to": "floating-point",
+     "why": "Chapter 1 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-conte-deboor-numerical",
+     "to": "fixed-point-iteration",
+     "why": "Chapter 2 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-conte-deboor-numerical",
+     "to": "numerical-linear-algebra",
+     "why": "Chapter 3 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-conte-deboor-numerical",
+     "to": "interpolation",
+     "why": "Chapter 4 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-conte-deboor-numerical",
+     "to": "numerical-integration",
+     "why": "Chapter 5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-conte-deboor-numerical",
+     "to": "numerical-odes",
+     "why": "Chapters 6–7 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-conte-deboor-numerical",
+     "to": "algorithmic-approach",
+     "why": "The book's declared method, from its subtitle."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "floating-point",
+     "to": "error",
+     "why": "Chapter 1 §§4–5: what finite arithmetic does to answers."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "floating-point",
+     "to": "the-number-ladder",
+     "why": "The SMSG's dense, complete continuum, replaced by a finite set of representable numbers."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "error",
+     "to": "condition-number",
+     "why": "Chapter 3 §§6–7: Chapter 1's error discipline applied to linear systems."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "fixed-point-iteration",
+     "to": "brouwer-fixed-point",
+     "why": "Brouwer guarantees a fixed point exists; iteration is the hunt for one."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "fixed-point-iteration",
+     "to": "sequences-and-series",
+     "why": "Convergence of sequences (§1.6), now with rates and termination criteria."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "fixed-point-iteration",
+     "to": "newtons-method",
+     "why": "Chapter 2 §5: the fastest fixed-point iteration."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "newtons-method",
+     "to": "fundamental-theorem-of-algebra",
+     "why": "The theorem (filed at p. 25) guarantees the polynomial roots Newton and deflation hunt."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "numerical-linear-algebra",
+     "to": "condition-number",
+     "why": "Sections 6–7 of Chapter 3."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "numerical-linear-algebra",
+     "to": "elimination",
+     "why": "Shields's elimination re-run with pivoting, factorization, and error analysis."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "numerical-linear-algebra",
+     "to": "characteristic-vectors",
+     "why": "The eigenvalue problem computed: power method, deflation, Gershgorin circles."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "interpolation",
+     "to": "least-squares",
+     "why": "Chapter 4 §§9–12: from passing through points to fitting them."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "interpolation",
+     "to": "function-concept",
+     "why": "A polynomial deputized to stand in for a function."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "least-squares",
+     "to": "dot-product",
+     "why": "Least squares is orthogonal projection — Shields's projection, in function space."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "numerical-integration",
+     "to": "fixed-point-iteration",
+     "why": "Romberg integration is extrapolation to the limit — convergence acceleration (Ch. 2 §4) at work."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "numerical-odes",
+     "to": "linear-differential-operators",
+     "why": "Shields solves them exactly by operator algebra; Conte and de Boor step them and watch stability."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "numerical-odes",
+     "to": "error",
+     "why": "Stability and round-off propagation (§§6.9–6.10) are error theory governing the walk."
+    }
+   }
+  ],
+  "state": "19580f3c153f7816ab8852b9def53652be208e5fa5aa34cab8f99b1c0b8b5373"
+ }
+}
