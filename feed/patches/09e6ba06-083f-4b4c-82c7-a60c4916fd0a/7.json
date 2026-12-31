@@ -1,0 +1,325 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 7,
+ "parent": "69bb8ed7990b15fe7d91650030ed0408089ee0903bdc211c024131e7bd97accd",
+ "state": "5396d54e17516f6c361d44047c319804c0002c8fd505ae09e4609b7f45daeb8b",
+ "patch": {
+  "id": "p6",
+  "date": "2026-12-31",
+  "why": "Nagell, Introduction to Number Theory: the number ring deepened — congruences, quadratic reciprocity, the distribution of primes, Fermat's last theorem as its author left it.",
+  "parent": "69bb8ed7990b15fe7d91650030ed0408089ee0903bdc211c024131e7bd97accd",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-nagell-number-theory",
+     "ring": "books",
+     "title": "The sixth book: Nagell, Introduction to Number Theory",
+     "text": "Introduction to Number Theory by Trygve Nagell (title page as photographed; no publisher or year photographed, none claimed). Seventy-four numbered sections in eight chapters: Divisibility (pp. 11–46), On the Distribution of Primes (47–67), Theory of Congruences (68–131), Theory of Quadratic Residues (132–155), Arithmetical Properties of the Roots of Unity (156–187), Diophantine Equations of the Second Degree (188–226), Diophantine Equations of Higher Degree (227–274), and The Prime Number Theorem (275–299) — with tables of primitive roots (300) and of fundamental solutions of x² − Dy² = ±1 (301), a name index (302) and a subject index (304). the steward photographed its title page, contents, and subject index on 2026-12-31. The SMSG climbed out of the integers into ever larger number systems; Nagell stays home and excavates the integers themselves.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "fundamental-theorem-of-arithmetic",
+     "ring": "number",
+     "title": "The fundamental theorem: every integer factors uniquely (Ch. I)",
+     "text": "Chapter I gives the integers their anatomy. Divisors (11) and remainders (12), primes (13) — and then §4 (p. 14), the fundamental theorem (the index calls it by its full name: fundamental theorem of number theory, 15): every integer decomposes into prime factors (15) in exactly one way. Around it the chapter builds the working tools: least common multiple and greatest common divisor (16), Euclid's algorithm (§7, p. 21) for computing the gcd — an algorithm already two thousand years old when Nagell wrote, and still the pattern of all algorithms — and, at §6 (p. 19), moduli, rings and fields: the SMSG's abstract finale, here assumed on page 19 as a tradesman's tool. Irrational numbers close the chapter (34), with the irrationality of e and π proved (38): the ladder's higher rungs exist because the integers' own equations demand them.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "congruences",
+     "ring": "number",
+     "title": "Congruences: arithmetic on a clock (Ch. III)",
+     "text": "Chapter III builds arithmetic modulo n. Two numbers are congruent (68) when their difference is divisible by n; the residue classes (69) partition the integers into n classes — equivalence classes, in Mendelson's exact sense — and a complete residue system (70) picks one from each. In this finite world the theorems are jewels: Fermat's theorem (71), generalized by Euler (72) through the φ-function (23) that counts the units; Wilson's theorem (99) and its generalization (100); the exponent of an integer modulo n (102) and the primitive roots (104, 107) that generate all units by powering; and the index calculus (111) — logarithms rebuilt inside the clock, centuries before they became cryptography's engine. The SMSG's Part II promised modular arithmetic at a distance (its index: congruence, 715); Nagell gives it a hundred pages.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "quadratic-reciprocity",
+     "ring": "number",
+     "title": "Quadratic reciprocity: the golden theorem (Ch. IV)",
+     "text": "Chapter IV asks the subtlest elementary question in the book: given an odd prime p, which numbers are squares modulo p? The quadratic residues (115, 132) are exactly half of the nonzero classes. Euler's criterion (133) tests them through the Legendre symbol (133); Gauss's lemma (139) counts lattice points to prove the law; and the quadratic reciprocity law itself (§41, p. 141) states the symmetry: for distinct odd primes p and q, p is a square mod q versus q a square mod p — the two answers determine each other, differing at most by a sign that depends only on p and q mod 4. Jacobi's symbol (145) generalizes it to composite moduli. Gauss called it the golden theorem and proved it eight times; Nagell's chapter is built so the reader watches it earned.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "distribution-of-primes",
+     "ring": "number",
+     "title": "The distribution of primes: a census with open borders (Ch. II)",
+     "text": "Chapter II counts. The sieve of Eratosthenes (§15, p. 51) generates the primes by elimination; the function π(x) (54) counts those up to x, with Li(x) (55) as its refined estimate and Riemann's zeta function (55) waiting in the wings; Tchebychef's inequalities (60, 62) give the first rigorous bounds. Then §18 (p. 64) files the frontier exactly as Nagell found it: Dirichlet's theorem (66) — every coprime arithmetic progression holds infinitely many primes; Goldbach's conjecture (66), unproved; Bertrand's conjecture (67) — always a prime between n and 2n; prime twins (67) and Brun's sieve theorem about them (66–67); and the named specimens, Mersenne's primes (44) and Fermat's primes (44), with perfect numbers (44) attached. A chapter that is half census, half map of the unknown — and honest about which half is which.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "prime-number-theorem",
+     "ring": "number",
+     "title": "The prime number theorem, proved elementarily (Ch. VIII)",
+     "text": "The book's crown (Ch. VIII, pp. 275–299): π(x) grows like x / log x — the primes thin out logarithmically, and the thinning has an exact law. Nagell assembles the proof in full: lemmata on orders of magnitude (275; the symbols o(x) and O(x), 275), lemmata on the Möbius function (278) — the μ of §9, not Barr's strip; the two share a name and nothing else — Selberg's formula (283, 286), and §74 (p. 286): an elementary proof of the prime number theorem, the Selberg–Erdős proof of 1949, printed here within a few years of its discovery. 'Elementary' is the famous misnomer: it means no complex analysis, not no difficulty — a theorem first proved through the zeta function's complex zeros, re-proved by finite sums and stubbornness. Nagell trusted his readers with the newest mathematics of his decade.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "roots-of-unity-nagell",
+     "ring": "number",
+     "title": "Roots of unity: complex numbers put to arithmetic work (Ch. V)",
+     "text": "Chapter V takes the SMSG's complex numbers onto the unit circle and sets them to work on integers. The roots of unity (156) — the n solutions of xⁿ = 1, spaced evenly around the circle of the Argand diagram — generate the cyclotomic polynomial (158), whose irreducibility (160) is a theorem about ordinary integer polynomials proved by leaving the integers. Its prime divisors (164) obey laws Bauer's theorem (168) sharpens, and the Gaussian sums (177) — roots of unity weighted by Legendre symbols — become the instrument that proves reciprocity's deeper forms. De Moivre's theorem in the SMSG's Part II index (718) pointed here; this chapter is the destination: the complex numbers, invented to solve cubics, end up deciding questions about primes.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "sums-of-squares-and-pell",
+     "ring": "number",
+     "title": "Sums of squares, and the Pell equation (Ch. VI §§54–58)",
+     "text": "Chapter VI opens with representation: which integers are sums of squares? The representation of integers as sums of integral squares (§54, p. 188) climbs from two squares to Bachet's theorem (§55, p. 191) — every natural number is a sum of four squares, conjectured by Bachet, proved by Lagrange. Then the book's most fertile single equation: x² − Dy² = 1 (§56, p. 195), the Pell equation — if it has one nontrivial solution it has infinitely many, generated from the fundamental solution, and Nagell prints the table of them (301) as an appendix to his own book. Its negative twin x² − Dy² = −1 (§57, p. 201) is subtler — sometimes soluble, sometimes not — and the general form u² − Dv² = C (§58, p. 204) organizes the whole family. One quadratic equation, an infinity of integer points: Diophantine analysis in its purest form.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "diophantine-conics",
+     "ring": "geometry",
+     "title": "Lattice and rational points on conics (Ch. VI §§59–61)",
+     "text": "The chapter closes by aiming arithmetic at geometry: lattice points on conics (212) — the integer-coordinate points of the plane's grid (the point lattice of §11, p. 32) that happen to lie on a conic; rational points on conics (216), where one rational point, found, generates all of them by drawing rational-slope lines; and the ternary form ax² + by² + cz² = 0 (218), Legendre's theorem's home ground, deciding by congruences whether a conic has any rational point at all. The SMSG's conic sections were curves to be drawn and measured; Nagell's are sieves — the same curves, asked which of their points the rationals are allowed to touch.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "fermats-last-theorem",
+     "ring": "number",
+     "title": "Fermat's last theorem, and the fields invented to attack it (Ch. VII)",
+     "text": "Chapter VII climbs the degrees. Fourth-degree equations fall to infinite descent (229) — 2x⁴ − y⁴ = z² has no solutions (§63, p. 232), Fermat's own method. The proofs move into the quadratic fields K(√−1), K(√−2), K(√−3) (§64, p. 235), where unique factorization survives (239) and does the work — and the subject index confesses why the theory of ideals (252) exists: in wider fields factorization fails, and Kummer's ideal numbers, with their Kummerian primes (253), were invented to restore it. Cubics follow: ξ³ + η³ + ζ³ = 0 (241), equations with infinitely many solutions (246), x⁷ + y⁷ + z⁷ = 0 (248) — and §68 (p. 251): Fermat's last theorem, stated by Nagell as the great unproved claim of three centuries. This brain records what Nagell could not: it was proved by Andrew Wiles in 1995. The chapter ends facing forward — Mordell's theorem (253) and the theorems of Thue and Siegel (260–265): on a curve of genus one or more (254), the rational points are finite or finitely generated. The frontier, surveyed.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Trygve Nagell, Introduction to Number Theory — title page, contents and subject index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-nagell-number-theory",
+     "why": "The brain's sixth book; the number ring excavated to its bedrock."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nagell-number-theory",
+     "to": "fundamental-theorem-of-arithmetic",
+     "why": "Chapter I of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nagell-number-theory",
+     "to": "distribution-of-primes",
+     "why": "Chapter II of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nagell-number-theory",
+     "to": "congruences",
+     "why": "Chapter III of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nagell-number-theory",
+     "to": "quadratic-reciprocity",
+     "why": "Chapter IV of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nagell-number-theory",
+     "to": "roots-of-unity-nagell",
+     "why": "Chapter V of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nagell-number-theory",
+     "to": "sums-of-squares-and-pell",
+     "why": "Chapter VI of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nagell-number-theory",
+     "to": "fermats-last-theorem",
+     "why": "Chapter VII of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nagell-number-theory",
+     "to": "prime-number-theorem",
+     "why": "Chapter VIII of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "fundamental-theorem-of-arithmetic",
+     "to": "the-number-ladder",
+     "why": "The ladder's second rung — the integers — given its inner anatomy: primes as atoms, factorization as chemistry."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "fundamental-theorem-of-arithmetic",
+     "to": "abstract-algebra-horizon",
+     "why": "Nagell's §6 (moduli, rings and fields, p. 19) is the SMSG finale, assumed as a working tool."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "congruences",
+     "to": "mendelson-ch1-sets",
+     "why": "Residue classes are equivalence classes — Mendelson's Chapter 1 machinery, at work in arithmetic."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "congruences",
+     "to": "counting",
+     "why": "The φ-function and reduced residue systems: the SMSG's counting, aimed at the units of a modulus."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "quadratic-reciprocity",
+     "to": "congruences",
+     "why": "Chapter IV is Chapter III's machinery aimed at squares."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "roots-of-unity-nagell",
+     "to": "complex-numbers",
+     "why": "The SMSG's complex numbers on the unit circle, deciding questions about primes."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "roots-of-unity-nagell",
+     "to": "fundamental-theorem-of-algebra",
+     "why": "Cyclotomic irreducibility is a claim about how xⁿ − 1 factors over the rationals — the algebra theorem's arithmetic shadow."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "sums-of-squares-and-pell",
+     "to": "diophantine-conics",
+     "why": "Sections 59–61 continue Chapter VI from equations to curves."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "diophantine-conics",
+     "to": "conic-sections",
+     "why": "The SMSG's conics, asked which of their points the rationals may touch."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "fermats-last-theorem",
+     "to": "fundamental-theorem-of-arithmetic",
+     "why": "Its partial proofs run on unique factorization — and its resistance created the theory of ideals where factorization fails."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "prime-number-theorem",
+     "to": "distribution-of-primes",
+     "why": "Chapter VIII crowns Chapter II's census with a law."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "prime-number-theorem",
+     "to": "sequences-and-series",
+     "why": "Orders of magnitude, finite sums, and the Möbius function: the SMSG's analysis, in service of arithmetic."
+    }
+   }
+  ],
+  "state": "5396d54e17516f6c361d44047c319804c0002c8fd505ae09e4609b7f45daeb8b"
+ }
+}
