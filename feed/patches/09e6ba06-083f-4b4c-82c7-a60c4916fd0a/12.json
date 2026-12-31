@@ -1,0 +1,251 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 12,
+ "parent": "88158d0e96ab4b1f89a1561f846681fb4608d0b01c5affd00ce19dbc2273c6f0",
+ "state": "882b94cb62de62909e0b6e31e83b89a4af7121a5cdbbdd5cfbfbe82b12c5a278",
+ "patch": {
+  "id": "p11",
+  "date": "2026-12-31",
+  "why": "Tinbergen & Bos, Mathematical Models of Economic Growth: growth models classified — production and substitution, dynamic input-output, linear programming, targets and instruments.",
+  "parent": "88158d0e96ab4b1f89a1561f846681fb4608d0b01c5affd00ce19dbc2273c6f0",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-tinbergen-growth",
+     "ring": "books",
+     "title": "The eleventh book: Tinbergen & Bos, Mathematical Models of Economic Growth (1962)",
+     "text": "Mathematical Models of Economic Growth by Jan Tinbergen, Professor of Development Programming, and Hendricus C. Bos, Senior Research Fellow, both of the Netherlands School of Economics (McGraw-Hill Book Company, 1962 — title page as photographed, year printed and claimed). Eight chapters: the use of mathematical models (p. 1); one scarce factor, one sector (15); several scarce factors, one sector (32); several sectors at fixed prices without substitution (52); with substitution (76); with variable prices (93); several sectors and several regions (100); and critical concluding remarks (113); symbols at 119, bibliography 127, index 129. the steward photographed its title page, contents, and index on 2026-12-31. Where Stone's essays surveyed a life's work, Tinbergen and Bos write a field manual for a young discipline: how to build growth models for poor countries, in ascending order of honesty about the world — and how to doubt them (Ch. 8) when built. The models ring gains its second book, and the two authors argue, across the shelf, about the same arithmetic.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Tinbergen & Bos, Mathematical Models of Economic Growth (McGraw-Hill, 1962) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "growth-model-taxonomy",
+     "ring": "models",
+     "title": "The taxonomy: models classified by factors, sectors, prices, substitution (Chs. 1–7)",
+     "text": "The book's skeleton is a classification. Chapter 1 sets the terms — aims and means of development policies (1), mathematical models as the hard core of programming (4), conditions of practical applicability (8), successive approximations as a method (9), the main elements of models (10) — and §1.6, the arrangement of subject matter (14), lays out the grid the rest of the book walks: how many scarce factors (one, several), how many sectors (one, several, several regions), at what prices (fixed, variable), with what substitution between factors (none, restricted, continuous). Chapters 2–7 are the grid's cells, in ascending complexity, each cell a family of models stated, solved, and priced in assumptions. It is a contents page built like a truth table — Whitesitt's combinatorics applied to model-building itself: enumerate the choices, and you have enumerated the discipline.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Tinbergen & Bos, Mathematical Models of Economic Growth (McGraw-Hill, 1962) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "macromodel",
+     "ring": "models",
+     "title": "The macromodel: one factor, one sector, and the optimum rate of development (Ch. 2)",
+     "text": "Chapter 2 is the simplest growth machine that still deserves the name. One scarce factor — capital — and one sector: output is set by the capital stock through the capital-output ratio (12, 16, 40, 41, 54), saving feeds investment, investment becomes capital. The variants add the world's frictions one at a time: depreciation and replacement (17), then the gestation lag (22; gestation periods in the index at 12, 53, 65, 67, 72, 100, 115) — investment takes time to ripen into productive capital, and the lag turns smooth growth into a recursion, this year's capital a function of decisions years old. The chapter ends by asking the normative question outright: the optimum rate of development (24) — not how fast an economy can grow, but how fast it should, weighing present consumption (minimum level, 24; maximum level, 25) against the future, with a social utility function (24) doing the weighing and even justice between generations (31) entering the ledger. Harrod and Domar stand in the index (15, 54, 59) as the model's parents; the savings ratio (16) and the capital-output ratio are its two moving parts.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Tinbergen & Bos, Mathematical Models of Economic Growth (McGraw-Hill, 1962) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "production-and-substitution",
+     "ring": "models",
+     "title": "Factors, production functions, and accounting prices (Chs. 3, 5)",
+     "text": "Chapters 3 and 5 let factors multiply and trade off. The population–capital–technical-change model (32) runs on a production function (11, 32, 38, 40) — the Cobb-Douglas production function (11, 32, 38, 40) its standard form — with continuous substitution between factors (32) measured by the elasticity of substitution (33, 40), and technological change (37) shifting the whole function over time. Where substitution is restricted (45) or markets misprice the factors, the book introduces accounting prices (41; accounting wage rates and interest rates, 43): shadow prices that value labour and capital not at what the market charges but at what they contribute to the policy aim — the planner's honest prices, computed from the model itself. Chapter 5 (76) carries substitution into the multi-sector world, with structural breaks (84), increasing marginal costs (85), indivisibilities (86), and nonlinear partial models (90) admitted one by one. The SMSG's function concept does the heavy lifting throughout: a production function is a function, and an economy's possibilities are its graph.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Tinbergen & Bos, Mathematical Models of Economic Growth (McGraw-Hill, 1962) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "dynamic-input-output",
+     "ring": "models",
+     "title": "Input–output in motion: capital goods, gestation lags, regions (Chs. 4, 7)",
+     "text": "Chapters 4 and 7 take Stone's static input–output table and set it moving. Chapter 4 (52) builds multi-sector models without substitution: interindustry deliveries (52), a closed economy with one capital good (52), then second-order capital goods (56) — machines that make machines — open economies (63), and the dynamic core: input–output models with uniform lags (65, 67), different lags (72), and variable coefficients (73), where today's investment becomes capital only after its gestation period, so the system's present is written by its past. Chapter 7 (100) adds space: rigid distribution of inputs over sectors of origin (100), prices varying between regions (104), and transportation costs (106, 109) charging distance its due. Stone's (I − A)x = d was a snapshot — an economy in balance at an instant; Tinbergen's version is a film, frames linked by lags, the balance re-struck every period. The social accounting matrix keeps the ledger; this book winds the clock inside it.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Tinbergen & Bos, Mathematical Models of Economic Growth (McGraw-Hill, 1962) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "linear-programming",
+     "ring": "models",
+     "title": "Linear programming: the best consistent future (Ch. 6, §6.5)",
+     "text": "Section 6.5 (97) introduces the discipline's optimizer: alternative techniques — a linear programming model. Given a policy aim stated as a quantity to maximize (maximization of income stands in the index at 77, 81, 84, 90, 96, 106), a set of techniques to choose among, and the economy's scarcities stated as linear constraints, linear programming finds the best feasible plan — and its optimum sits at a corner of the feasible region, where the binding constraints meet. The accounting prices of Chapter 3 return in their true identity: they are the dual variables of the programming problem, the shadow values of relaxing each scarcity by one unit. The index files the technique twice (97, 114), once as a tool and once among the discipline's open problems. Stone's final essays gestured at programming (Essay XV: programming and the capital market, 260); Tinbergen builds the model and names its prices. Optimization is consistency with an aim added: of all the futures that balance, choose the best.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Tinbergen & Bos, Mathematical Models of Economic Growth (McGraw-Hill, 1962) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "targets-and-instruments",
+     "ring": "models",
+     "title": "Targets and instruments: Tinbergen's counting rule (Ch. 1; index)",
+     "text": "Running under the whole book is a counting rule, stated in Chapter 1 and indexed under degrees of freedom (2, 76, 103). A policy fixes target variables (2) — the quantities it wants to set: fixed targets (2) or flexible targets (2), the aims of policy (2, 47, 113) — and disposes of instruments of economic policy (1, 70), the variables it directly controls. The rule: to hit n independent targets you need at least n independent instruments; want more targets than you have instruments and some aim must yield. It is the rank condition of the policy system, stated as statecraft — the same arithmetic Stone performed under the name degrees of freedom (his Essay I, §4e) when he counted a model's free variables. Two temperaments, one count: Stone counts to check that a projection can be consistent; Tinbergen counts to check that a government can govern. The models ring holds both, and the synapse between them is the count itself.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Tinbergen & Bos, Mathematical Models of Economic Growth (McGraw-Hill, 1962) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-tinbergen-growth",
+     "why": "The brain's eleventh book; the models ring gains its second author."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-tinbergen-growth",
+     "to": "growth-model-taxonomy",
+     "why": "Chapter 1 and the arrangement of the whole book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-tinbergen-growth",
+     "to": "macromodel",
+     "why": "Chapter 2 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-tinbergen-growth",
+     "to": "production-and-substitution",
+     "why": "Chapters 3 and 5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-tinbergen-growth",
+     "to": "dynamic-input-output",
+     "why": "Chapters 4 and 7 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-tinbergen-growth",
+     "to": "linear-programming",
+     "why": "Section 6.5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-tinbergen-growth",
+     "to": "targets-and-instruments",
+     "why": "The counting rule under the whole book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "growth-model-taxonomy",
+     "to": "consistency",
+     "why": "The grid enumerates models the way Stone's ladder enumerates consistency: every cell a complete set of commitments that must hold at once."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "macromodel",
+     "to": "sequences-and-series",
+     "why": "The gestation lag turns growth into a recursion — capital now as a function of decisions past; the discrete dynamics of the SMSG's series territory."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "macromodel",
+     "to": "cambridge-growth-model",
+     "why": "Two growth models, two schools: Stone's Cambridge summary and Tinbergen's development macromodel, built on the same capital arithmetic."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "production-and-substitution",
+     "to": "function-concept",
+     "why": "A production function is the SMSG's function concept at work: inputs in, output out, its graph the economy's possibilities."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "production-and-substitution",
+     "to": "linear-programming",
+     "why": "Accounting prices are the dual variables of the programming problem — shadow values computed from the aim."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "dynamic-input-output",
+     "to": "input-output",
+     "why": "Stone's static table, set in motion: lags and capital goods turn (I − A)x = d into a dynamical system."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "dynamic-input-output",
+     "to": "social-accounting-matrix",
+     "why": "The SAM keeps the ledger each period; Tinbergen's lags wind the clock inside it."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "linear-programming",
+     "to": "consistency",
+     "why": "Optimization is consistency with an aim added: of all futures that balance, the program chooses the best."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "targets-and-instruments",
+     "to": "cambridge-growth-model",
+     "why": "One count, two temperaments: Stone's degrees of freedom check consistency; Tinbergen's targets-and-instruments rule checks governability."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "targets-and-instruments",
+     "to": "rank",
+     "why": "The rule is a rank condition: independent instruments must number at least the independent targets, or the system cannot be steered."
+    }
+   }
+  ],
+  "state": "882b94cb62de62909e0b6e31e83b89a4af7121a5cdbbdd5cfbfbe82b12c5a278"
+ }
+}
