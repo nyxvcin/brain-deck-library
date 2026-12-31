@@ -1,7 +1,7 @@
 {
  "catalog": "VCIN verified brain library",
  "version": 2,
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "brains": [
   {
    "brain_id": "c039769c-0ff4-4d65-ba6c-cf681bf10435",
@@ -1146,6 +1146,179 @@
    },
    "patches": [],
    "blurb": "This brain organises the documented record of Gustav Klimt's The Kiss (1907–09) — a square of real gold leaf, silver and platinum in the Belvedere, Vienna, and by wide agreement Austria's most famous painting. It maps the picture itself, element by element; the gold engraver's son who made it and the scandal that made him; the gold — Ravenna's mosaics, Japan's lacquer, the Wiener Werkstätte's workshops — and how the surface was built, layer by layer, as the Belvedere's own technical research describes it; the couple in the picture and the couple they are said to be, Klimt and Emilie Flöge, with the identification filed as the claim it is and the museum's allegory reading beside it; the painting's strange, safe journey — bought by the state unfinished, at a record price, in 1908, and never privately owned since; the fame that put it on a €100 coin, a search engine's homepage, and ten thousand digital tiles; and the questions that remain open, including the one the picture was never designed to answer. Where the record is a claim, a reading, or a debate, the point says so in its first lines, with claimant and disputant named. The brain organises evidence; it settles nothing the evidence has not settled."
+  },
+  {
+   "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+   "title": "Mathematics, Grown from Books",
+   "file": "mathematics-grown-from-books.sbf2.brain",
+   "bytes": 275969,
+   "points": 155,
+   "synapses": 310,
+   "rings": 10,
+   "editions": 16,
+   "genesis_sha256": "ed1178cb15fd79ca220c89a20f98be8e51260cb0afb3edec1455c3c6492b739a",
+   "head_sha256": "d49b2a0002f7533c9dae9668dab84f588f930859b5c1d64dec74795844076903",
+   "file_sha256": "6948f0d0943b1ba57d4232008379d69a12ebe3dd704bdded24150aa7fab4c3b1",
+   "issued": true,
+   "signature": {
+    "alg": "ed25519",
+    "by": "VCIN",
+    "key": "vcin-issuance-2026",
+    "value": "+XGCeGyQKCUW5Nqn7AcwFIrmNZ6628yeGaCJ7fIEx20Udv3Fm0UYLE1oAdUvJNg6AG0slT7or1mtpwKAfVhHBA=="
+   },
+   "patches": [
+    {
+     "edition": 2,
+     "id": "p1",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/2.json",
+     "bytes": 15717,
+     "file_sha256": "f239788807de765de31024044b92eb10bcc77f771262c6a3f4b126ea95e2e2bd",
+     "parent": "ed1178cb15fd79ca220c89a20f98be8e51260cb0afb3edec1455c3c6492b739a",
+     "state": "10e4c835ad9f7e4abc5b1321e7bbcbefd3cef8dba781ab5b3ce3c798c840724a"
+    },
+    {
+     "edition": 3,
+     "id": "p2",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/3.json",
+     "bytes": 19051,
+     "file_sha256": "fad595ff93e13025999b113ac0d65ee2d6d4b94daf2f1225816b661251117582",
+     "parent": "10e4c835ad9f7e4abc5b1321e7bbcbefd3cef8dba781ab5b3ce3c798c840724a",
+     "state": "cd2f53e4a84d2216ef904272d3a1da99d292c665dfbe279c9dfdc6dcfbc35c5a"
+    },
+    {
+     "edition": 4,
+     "id": "p3",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/4.json",
+     "bytes": 19131,
+     "file_sha256": "969b6193fee9298531f0aa17b6c8f1e98d8058c9fd972f606abbf692add37a26",
+     "parent": "cd2f53e4a84d2216ef904272d3a1da99d292c665dfbe279c9dfdc6dcfbc35c5a",
+     "state": "48b18e14d90c35e52939b352a822e1cd9f5457703d9fca1a86941bfbd5eeb178"
+    },
+    {
+     "edition": 5,
+     "id": "p4",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/5.json",
+     "bytes": 20369,
+     "file_sha256": "5592b4b9e0685878561c651a2fed45a39586ea9f8e4131b9ee39eae5fb1ca1cd",
+     "parent": "48b18e14d90c35e52939b352a822e1cd9f5457703d9fca1a86941bfbd5eeb178",
+     "state": "19580f3c153f7816ab8852b9def53652be208e5fa5aa34cab8f99b1c0b8b5373"
+    },
+    {
+     "edition": 6,
+     "id": "p5",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/6.json",
+     "bytes": 14433,
+     "file_sha256": "825a82286eb8f0503977f7183f8009d0db4b39aa364b78bfe71fdf4fc270ce18",
+     "parent": "19580f3c153f7816ab8852b9def53652be208e5fa5aa34cab8f99b1c0b8b5373",
+     "state": "69bb8ed7990b15fe7d91650030ed0408089ee0903bdc211c024131e7bd97accd"
+    },
+    {
+     "edition": 7,
+     "id": "p6",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/7.json",
+     "bytes": 17466,
+     "file_sha256": "2444443ee1104661d10046e1c023b8557c88f76b9114e5184a8104f339fdcafe",
+     "parent": "69bb8ed7990b15fe7d91650030ed0408089ee0903bdc211c024131e7bd97accd",
+     "state": "5396d54e17516f6c361d44047c319804c0002c8fd505ae09e4609b7f45daeb8b"
+    },
+    {
+     "edition": 8,
+     "id": "p7",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/8.json",
+     "bytes": 17870,
+     "file_sha256": "cde0dbe06c89868cde0a9f4b95b43117e488ffd8ca12f94b892075e2ebfc6b5b",
+     "parent": "5396d54e17516f6c361d44047c319804c0002c8fd505ae09e4609b7f45daeb8b",
+     "state": "664710d8d71f9c91d6a666b40b18a304922114b7ef4ae1a6d9182168d81f7ada"
+    },
+    {
+     "edition": 9,
+     "id": "p8",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/9.json",
+     "bytes": 17115,
+     "file_sha256": "d33af0c849a0513d37d3a34560ea9ab8d965b6f366e64364d47bf52152266085",
+     "parent": "664710d8d71f9c91d6a666b40b18a304922114b7ef4ae1a6d9182168d81f7ada",
+     "state": "e3208937dc3ac26ac25acc805de5f7bf83ced43048c05b3d0e0274f55dc68253"
+    },
+    {
+     "edition": 10,
+     "id": "p9",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/10.json",
+     "bytes": 14216,
+     "file_sha256": "647d831bc9f11a9836fb47275571a3541509d623db84299f45a2c697b2cbf645",
+     "parent": "e3208937dc3ac26ac25acc805de5f7bf83ced43048c05b3d0e0274f55dc68253",
+     "state": "cb68b88c9afbd4df6f5b7867382be35cd372c79ef3aa8523b0c54d74c7d7d98c"
+    },
+    {
+     "edition": 11,
+     "id": "p10",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/11.json",
+     "bytes": 16668,
+     "file_sha256": "1649ceebedef7928627b12e7e90bb9880594a9e244088ac606da8c61bc400363",
+     "parent": "cb68b88c9afbd4df6f5b7867382be35cd372c79ef3aa8523b0c54d74c7d7d98c",
+     "state": "88158d0e96ab4b1f89a1561f846681fb4608d0b01c5affd00ce19dbc2273c6f0"
+    },
+    {
+     "edition": 12,
+     "id": "p11",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/12.json",
+     "bytes": 14800,
+     "file_sha256": "921a9050a81502549ea6ea4349a5199ca44997c86521e1536c01775561c366a0",
+     "parent": "88158d0e96ab4b1f89a1561f846681fb4608d0b01c5affd00ce19dbc2273c6f0",
+     "state": "882b94cb62de62909e0b6e31e83b89a4af7121a5cdbbdd5cfbfbe82b12c5a278"
+    },
+    {
+     "edition": 13,
+     "id": "p12",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/13.json",
+     "bytes": 14907,
+     "file_sha256": "caf7a583ecffd406a1e41cfbe27ea10d67d5b31bcdaa7ebac5bb556e859eaca3",
+     "parent": "882b94cb62de62909e0b6e31e83b89a4af7121a5cdbbdd5cfbfbe82b12c5a278",
+     "state": "96de441c7a74c3b758e54a89c70712555fa6c472e6942b2cbdcf1a2e69b8912a"
+    },
+    {
+     "edition": 14,
+     "id": "p13",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/14.json",
+     "bytes": 13928,
+     "file_sha256": "a32d1a1d6b37e0702c75b14e00a139aeb70551bd2ea6b414f234a5cb4562cab7",
+     "parent": "96de441c7a74c3b758e54a89c70712555fa6c472e6942b2cbdcf1a2e69b8912a",
+     "state": "a40631a0b80640607a2e4a2b454c7d4c9a581f346308b514262be134f3281210"
+    },
+    {
+     "edition": 15,
+     "id": "p14",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/15.json",
+     "bytes": 22460,
+     "file_sha256": "1f7e2a9cdfddc45d6d1ea984dd0695b570e29bf39847a9a0889239f56e15bc3c",
+     "parent": "a40631a0b80640607a2e4a2b454c7d4c9a581f346308b514262be134f3281210",
+     "state": "29f1f70c8cb4127be81a8d3fdee9508c2f14a588e20afdcc444c18c226b025dd"
+    },
+    {
+     "edition": 16,
+     "id": "p15",
+     "date": "2026-12-31",
+     "file": "patches/09e6ba06-083f-4b4c-82c7-a60c4916fd0a/16.json",
+     "bytes": 14352,
+     "file_sha256": "0092861e1054a4bf3283f9369f997d8c96dd555095f1d291dd8beaacbd38c7a8",
+     "parent": "29f1f70c8cb4127be81a8d3fdee9508c2f14a588e20afdcc444c18c226b025dd",
+     "state": "d49b2a0002f7533c9dae9668dab84f588f930859b5c1d64dec74795844076903"
+    }
+   ],
+   "blurb": "A sphere brain of mathematics grown from a specific collection of fifteen books, photographed and read one at a time: the SMSG's Intermediate Mathematics, which builds the number systems rung by rung; Mendelson's topology and Barr's experiments with surfaces; Shields's and Brauer's linear algebra; Conte and de Boor's numerical analysis; Nagell's number theory; Churchill's complex variables; Whitesitt's Boolean algebra; the modellers — Stone's two volumes of essays, Tinbergen on growth, Nourse on regions, Askin and Kraft's econometrics — and Levitt and Dubner's Freakonomics, the same discipline written for everyone. It is the companion volume to this library's Mathematics: that brain tells the subject's story; this one works its substance, book by book."
   }
  ]
 }
