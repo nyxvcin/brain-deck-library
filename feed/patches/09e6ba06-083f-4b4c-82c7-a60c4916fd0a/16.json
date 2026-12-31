@@ -1,0 +1,197 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 16,
+ "parent": "29f1f70c8cb4127be81a8d3fdee9508c2f14a588e20afdcc444c18c226b025dd",
+ "state": "d49b2a0002f7533c9dae9668dab84f588f930859b5c1d64dec74795844076903",
+ "patch": {
+  "id": "p15",
+  "date": "2026-12-31",
+  "why": "Levitt & Dubner, Freakonomics (Revised and Expanded Edition): incentives and cheating, information asymmetry, conventional wisdom audited, and regression over parenting and names.",
+  "parent": "29f1f70c8cb4127be81a8d3fdee9508c2f14a588e20afdcc444c18c226b025dd",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-levitt-dubner-freakonomics",
+     "ring": "books",
+     "title": "The fifteenth book: Levitt & Dubner, Freakonomics",
+     "text": "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything, by Steven D. Levitt and Stephen J. Dubner — Revised and Expanded Edition (William Morrow, an imprint of HarperCollins; title page as photographed; the contents dates the bonus material to the Revised and Expanded 2006 Edition). An explanatory note (ix) and preface (xiii), an introduction, The Hidden Side of Everything (p. 1), six chapters — What Do Schoolteachers and Sumo Wrestlers Have in Common? (15); How Is the Ku Klux Klan Like a Group of Real-Estate Agents? (49); Why Do Drug Dealers Still Live with Their Moms? (79); Where Have All the Criminals Gone? (105); What Makes a Perfect Parent? (133); Perfect Parenting, Part II (163) — an epilogue, Two Paths to Harvard (189), bonus material (193), notes (285), and an index (311). the steward photographed its title page, contents, and five index pages (pp. 311–318, A–S as photographed) on 2026-12-31. It is the shelf's popular front and its only bestseller: the same empirical discipline the models ring practices at national scale — estimation, incentives, counterfactuals — carried into classrooms, sumo rings, crack houses, and nurseries, for general readers. The introduction states the creed in one line the contents prints in full: if morality represents how people would like the world to work, then economics shows how it actually does work; and its method in another: knowing what to measure, and how to measure it, is the key.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Levitt & Dubner, Freakonomics: A Rogue Economist Explores the Hidden Side of Everything, Revised and Expanded Edition (William Morrow) — title page, contents, and index pages photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "incentives-and-cheating",
+     "ring": "models",
+     "title": "Incentives, and their dark side: cheating (Ch. 1)",
+     "text": "Chapter 1 (p. 15) founds the book on the economist's atom: the incentive — economic, social, and moral rewards braided together, a payoff schedule laid over human action. Its dark side is cheating: the moment a measure becomes a target, effort bends toward the measure. Chicago schoolteachers, whose pay and schools rode on test scores, altered answer sheets — and were caught by the data itself, algorithms (index: 25, 30, 32–33) reading the fingerprints cheating leaves in answer patterns, blocks of identical strings and improbable gains. Sumo wrestlers on the bubble of a winning record win suspiciously often against opponents who owe them (cheating to lose, which the book ranks worse than cheating to win); seven million American children vanished from the tax rolls the year dependents first required Social Security numbers — an incentive audit conducted by the IRS's form design. And the counterweight, from an Israeli day-care: fining late parents increased lateness, because the fine replaced a moral incentive with a price. The Bagel Man's honor-system ledgers close the chapter: measured honestly, most people, most of the time, pay. Incentives are Tinbergen's instruments at human scale — and this chapter is the warning label: every instrument teaches the steered exactly what to game.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Levitt & Dubner, Freakonomics: A Rogue Economist Explores the Hidden Side of Everything, Revised and Expanded Edition (William Morrow) — title page, contents, and index pages photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "information-asymmetry",
+     "ring": "models",
+     "title": "Information: the expert's currency, and its abuse (Ch. 2)",
+     "text": "Chapter 2 (p. 49) argues that nothing is more powerful than information, especially abused. The Ku Klux Klan and real-estate agents are alike in this: both trade on what they know and you don't (the index keeps the bookkeeping: information asymmetry 60–62; as currency 61–62; power of 58–60). The Klan was weakened less by law than by publicity — its secrets, rituals, and passwords broadcast until the mystique that was its capital spent itself. The real-estate agent, paid a small share of your price but the whole cost of waiting, sells your house a little cheap and her own a little dear, and her advertisements speak in code the chapter breaks: 'well maintained' signals its opposite class of house, while concrete virtues are stated plainly. Experts of every kind — the index again: exploitation and abuse by experts 61–70 — sit where the asymmetry is widest. The antidote the book names is dissemination: the Internet (index: comparative shopping 59–60) collapsing the gap between what sellers know and buyers can check. In this brain's terms: an information asymmetry is a gradient, and like Nourse's rent gradients it prices everything that flows across it.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Levitt & Dubner, Freakonomics: A Rogue Economist Explores the Hidden Side of Everything, Revised and Expanded Edition (William Morrow) — title page, contents, and index pages photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "conventional-wisdom-audited",
+     "ring": "models",
+     "title": "Conventional wisdom, audited by a gang's ledger (Ch. 3)",
+     "text": "Chapter 3 (p. 79) treats conventional wisdom as a hypothesis with interested authors: a web, the chapter description says, of fabrication, self-interest, and convenience. Experts routinely make up statistics; chronic halitosis was invented to sell mouthwash — a disease manufactured by the party selling its cure. The chapter's center is primary data of a kind no survey could buy: the financial ledgers of a Chicago crack gang, kept by its treasurer and reached through Sudhir Venkatesh's years inside the organization. The books refute the street's mythology line by line: a drug gang runs like a franchise — the index calls the structure out (organization and hierarchy of 89–93) — with a few leaders earning well and the foot soldiers, facing tournament odds and lethal risk, earning less than minimum wage, which is why they still live with their moms. Life is a tournament: many enter at the bottom for a small chance at the top, as with quarterbacks and editorial assistants. The methodological point is the one this whole shelf keeps making in different dialects: the ledger outranks the legend. Askin & Kraft audited a government's program against its data; this chapter audits a subculture against its own accounts.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Levitt & Dubner, Freakonomics: A Rogue Economist Explores the Hidden Side of Everything, Revised and Expanded Edition (William Morrow) — title page, contents, and index pages photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "crime-and-causation",
+     "ring": "models",
+     "title": "Where have all the criminals gone? Sorting causes (Ch. 4)",
+     "text": "Chapter 4 (p. 105) sorts the great American crime drop of the 1990s into causes that worked and fictions that flattered. Innovative policing and the booming economy: little measurable effect, the chapter argues — the New York police 'miracle' dissolves under comparison with cities that changed nothing. More prisons and more police: real effects, at real cost (index: imprisonment and 108, 110–12; police and 114–18). Capital punishment: no measurable deterrence at its actual scale of use (index: deterrence of 114–15). And the book's headline cause, argued from a natural experiment: the legalization of abortion in 1973 meant that the cohort most at risk of criminal involvement was disproportionately never born, and crime fell as that missing cohort reached late adolescence — with Ceaușescu's Romania, which banned abortion in 1966 and reaped a generation of unwanted children and then a revolution, as the mirror case. Filed as the book argues it. This brain's later knowledge, labeled as such: the claim became the book's most contested — later scholarship disputed its size and mechanism even as the broad fact of the crime drop stood — and the chapter remains the shelf's clearest popular lesson in causal inference: every explanation of a trend is a counterfactual in disguise, a claim about the world where the cause was absent.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Levitt & Dubner, Freakonomics: A Rogue Economist Explores the Hidden Side of Everything, Revised and Expanded Edition (William Morrow) — title page, contents, and index pages photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "regression-and-parenting",
+     "ring": "models",
+     "title": "Regression as a microscope: parenting, names, and the residue of chance (Chs. 5–6, Epilogue)",
+     "text": "Chapters 5 and 6 (pp. 133, 163) run the book's engine — regression analysis (index: 147–49, 172) — over the most anxious data in American life. Regression is least squares taught to hold things constant: compare children alike in everything measured except one factor, and ask whether that factor still moves the outcome. Run over school success, it sorts parenting into eight things that correlate with doing better and eight that don't, and the pattern is the finding: what parents are correlates strongly; much of what parents do, once who they are is held constant, correlates weakly — a result the book states carefully as correlation disciplined by controls, not destiny abolished. Chapter 6 applies the same discipline to names: distinctively black and white names (index: names 163–88) mark the circumstances children are born into, and circumstances, not syllables, do the causal work — a name is a symptom, not a cause; Winner and Loser, the brothers of the chapter's opening, are its parable. The Epilogue (189) then sets the limit honestly: two paths to Harvard, data's dependability against life's randomness — regression explains the slope of the world; the individual life still rolls its dice, which is why this brain keeps a probability point beside every regression.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Levitt & Dubner, Freakonomics: A Rogue Economist Explores the Hidden Side of Everything, Revised and Expanded Edition (William Morrow) — title page, contents, and index pages photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-levitt-dubner-freakonomics",
+     "why": "The brain's fifteenth book; the shelf's popular front."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-levitt-dubner-freakonomics",
+     "to": "incentives-and-cheating",
+     "why": "Chapter 1 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-levitt-dubner-freakonomics",
+     "to": "information-asymmetry",
+     "why": "Chapter 2 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-levitt-dubner-freakonomics",
+     "to": "conventional-wisdom-audited",
+     "why": "Chapter 3 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-levitt-dubner-freakonomics",
+     "to": "crime-and-causation",
+     "why": "Chapter 4 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-levitt-dubner-freakonomics",
+     "to": "regression-and-parenting",
+     "why": "Chapters 5 and 6 and the epilogue of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "incentives-and-cheating",
+     "to": "housekeeper-and-steersman",
+     "why": "Incentives are the subconscious cybernetics' signals: the feedback by which the unsteered economy steers itself — and every signal invites gaming."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "information-asymmetry",
+     "to": "incentives-and-cheating",
+     "why": "Information is the currency incentives are paid in — the book's own index entry — and experts mint it."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "conventional-wisdom-audited",
+     "to": "econometric-models",
+     "why": "The same audit at two scales: Askin & Kraft checked a government's claims against its data; the gang's ledger checks a subculture's claims against its books."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "crime-and-causation",
+     "to": "counterfactual-simulation",
+     "why": "Every claimed cause of the crime drop is a simulated history without it — Chapter 6 of Askin & Kraft, run on a natural experiment instead of a model."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "regression-and-parenting",
+     "to": "least-squares",
+     "why": "Regression is Conte & de Boor's least squares holding the world constant — the same fit, reading children instead of curves."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "regression-and-parenting",
+     "to": "probability-finite",
+     "why": "The epilogue's honesty: after the regression, the residue is chance — two paths to Harvard, and the dice unabolished."
+    }
+   }
+  ],
+  "state": "d49b2a0002f7533c9dae9668dab84f588f930859b5c1d64dec74795844076903"
+ }
+}
