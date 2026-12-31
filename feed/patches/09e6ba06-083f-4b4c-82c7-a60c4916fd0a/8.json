@@ -1,0 +1,317 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 8,
+ "parent": "5396d54e17516f6c361d44047c319804c0002c8fd505ae09e4609b7f45daeb8b",
+ "state": "664710d8d71f9c91d6a666b40b18a304922114b7ef4ae1a6d9182168d81f7ada",
+ "patch": {
+  "id": "p7",
+  "date": "2026-12-31",
+  "why": "Stone, Mathematical Models of the Economy and Other Essays: the models ring — input-output, social accounting, consistency, demographic accounting.",
+  "parent": "5396d54e17516f6c361d44047c319804c0002c8fd505ae09e4609b7f45daeb8b",
+  "ops": [
+   {
+    "op": "add_ring",
+    "ring": {
+     "id": "models",
+     "name": "MODELS",
+     "note": "Mathematics aimed at the world: systems of equations and matrices built to represent economies, populations, and plans — and judged by whether they balance, compute, and hold."
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-stone-models",
+     "ring": "books",
+     "title": "The seventh book: Stone, Mathematical Models of the Economy",
+     "text": "Mathematical Models of the Economy and Other Essays by Richard Stone (Chapman and Hall Ltd, London — title page as photographed; no year photographed, none claimed). Not a textbook but a life's work bound as nineteen essays (pp. 1–329): models of the economy, input–output analysis, consistent projections, seasonal adjustment, a theorem of Frisch and Waugh, demand projections, consumers' wants, spending and saving, social accounting and the standardized national accounts, the revision of the SNA, a comparison of the SNA and the MPS, planning models, financial models, the distribution of income, and — at the end — educational planning and demographic accounting, closing with schoolchildren moving through a matrix. the steward photographed its title page, contents, and List of Works Cited (the book has no subject index) on 2026-12-31. Every previous book in this brain proved things; Stone's builds instruments and points them at a nation.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "input-output",
+     "ring": "models",
+     "title": "Input–output analysis: the economy as a system of equations (Essays III, V, XIV)",
+     "text": "Leontief's construction, put to work. Divide the economy into industries; each industry's output is partly consumed by the others as input and partly delivered to final demand. If A is the matrix of input coefficients — how much of each good each unit of production eats — then total output x must satisfy x = Ax + d, and planning becomes linear algebra: solve (I − A)x = d. Essay III (p. 23) runs it for foreign trade and full employment, comparing export expansion against import saving numerically; Essay V (45) builds the dual system, consistent prices alongside consistent quantities (46–56); Essay XIV returns to it as the skeleton of planning models (230). Shields taught this brain what a matrix is; Stone makes a matrix carry an economy.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "cambridge-growth-model",
+     "ring": "models",
+     "title": "The Cambridge Growth Model, and degrees of freedom (Essay I)",
+     "text": "The opening essay (pp. 1–12) climbs from toy models (1) through prediction and planning (3) to large-scale models (4), and summarizes the Cambridge Growth Model (5): a whole economy written as variables and equations, its heart a diagram of the circuit of commodity balances (8) fed by a data-processing pipeline (6). The section that matters most is the last (10): variables, equations, degrees of freedom. A model with as many independent equations as unknowns is closed; the variables left over are the degrees of freedom — and they are exactly the planner's levers. Prediction fixes them by forecast; planning fixes them by choice. The count itself is rank, wearing an economist's clothes: Shields's dimension count decides what a government may choose and what it must accept.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "consistency",
+     "ring": "models",
+     "title": "Consistency: a projection must balance in every ledger (Essay IV)",
+     "text": "Essay IV (pp. 35–43) asks the book's deepest question in its second section's title: Consistent with what? (35). The answers form a ladder: consistency with arithmetic identities (36); with accounting identities (36); with what we know about past behaviour and technology (37); with technology itself (38); with what we expect about future behaviour and technology (39); with transitional possibilities (41); with all aspects of the problem (42); and with all our long-term aims (42). A projection is a story about the future that must close — every flow accounted, every stock consistent with its flows — or it is not a plan but a wish. Only then (43) can projections, planning and predictions be told apart. It is the nearest thing in this brain to a conservation law for models: nothing appears from nowhere, and the books must balance.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "frisch-waugh",
+     "ring": "linear-algebra",
+     "title": "The theorem of Frisch and Waugh: regression by projection (Essay VII)",
+     "text": "The book's one pure theorem (Essay VII, pp. 73–75): a generalization, with proof (75), of the 1933 result of Frisch and Waugh (works cited, 23). In least-squares regression with two groups of explanatory variables, the coefficients of one group can be computed by first purging both the outcome and those variables of everything the other group explains — regressing residuals on residuals. Partialling out is orthogonal projection: the residual is what remains after projection onto a subspace, which is Shields's dot product and Conte & de Boor's least squares doing geometry inside statistics. Stone states it, generalizes it, and proves it in three pages, in the middle of a book of essays — a reminder that the applied worker keeps a theorem in his kit.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "seasonal-adjustment",
+     "ring": "computation",
+     "title": "Models for seasonal adjustment: cleaning the calendar out of data (Essay VI)",
+     "text": "Essay VI (pp. 57–71) treats a time series as a sum of voices — trend, seasonal rhythm, and irregular noise — and builds models (the simplest at 58; models (15), (24), (29) after) to separate them. Each model is interrogated: tests of significance (60, 61, 64), standard errors of the estimators (65), transformations of variables (63), the introduction of specific causal factors (65), and a test for serial correlation in the residuals (69) — the Durbin–Watson problem, whose papers stand in the works cited (17–18). The test bed is British consumers' expenditure, 1948–1954 (66). Before data can testify about the economy it must be cross-examined about the calendar; this essay is the cross-examination, formalized.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "linear-expenditure-system",
+     "ring": "models",
+     "title": "The linear expenditure system: a demand model that computes (Essay VIII)",
+     "text": "Essay VIII (pp. 75–93), on models for demand projections, is built around computability: strategy and tactics (76), then the computable models (77). The first is Stone's own famous construction, the simple linear expenditure system (77): for each good, a subsistence quantity is bought first; the income remaining is then divided among goods in fixed proportions — demand equations linear in income and prices, whose parameters can be estimated from budget studies (81) and time series together (statistical estimation, 87). Around it the variants gather: price-sensitive (79), changes in tastes (eighty), a link with budget studies and the consumption function (81, 86), disaggregation (82), adaptation (83), subgroups (85) — and a worked example of demand projections (91). A model, for Stone, is not finished when it is true in form; it is finished when it can be fed numbers.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "social-accounting-matrix",
+     "ring": "linear-algebra",
+     "title": "The social accounting matrix: double-entry bookkeeping for a nation (Essays XI–XIV)",
+     "text": "Stone's monument. Social accounting (Essay XI, p. 152) standardizes the national accounts (154) until a whole economy fits in one square matrix: every account is a row of receipts and a column of outgoings, and the two totals for each account must agree — double-entry bookkeeping, invented for merchants, scaled to a civilization. Essay XII (163) outlines the revised SNA: the four accounts of the nation (164), balance sheets admitted (165), opening assets and liabilities (172) reconciled to closing ones (192) through production, consumption, accumulation, and the rest of the world (190). Essay XIII (201) performs the diplomatic version: the UN's SNA and the Soviet MPS, two rival accountings of an economy, set side by side as grouped matrices and merged into a super-matrix (217, 223) so they can be compared cell by cell. Essay XIV (224) puts the matrices to work as the frame of planning models. The works cited show the standard travelling the world: the United Nations' System of National Accounts (93–99).",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "demographic-accounting",
+     "ring": "models",
+     "title": "Demographic accounting: the matrix learns to count people (Essays XVIII–XIX)",
+     "text": "The book's last turn (Essays XVIII–XIX, pp. 286–329): the input–output machinery, aimed at human beings. Demographic input–output (293) treats a population as stocks and flows through a matrix of categories (298) — and the worked example (Essay XIX, with Giovanna Stone and Jane Ganton) is the school ages (301): a population accounting matrix (305) through which children flow by births, deaths, and migration (321–322) into school categories (324), school flows (324), leavers and their destinations (326), the sixth form (327) — with Category 0, 'not at school' (322), honestly carried, and an 'Unallocated' row (322) for what the records cannot place. The insistence is the same as in the national accounts: every person is counted somewhere, the flows must reconcile with the stocks, and what cannot be classified gets a named row rather than a quiet omission.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "stone-bibliography",
+     "ring": "books",
+     "title": "A book with no index: the List of Works Cited as its skeleton",
+     "text": "Stone's volume carries no subject index; its skeleton is the List of Works Cited (pp. 330–335), 102 entries, and this brain read it as it has read the other books' indexes — as the map of what the work stands on. The map shows a field being born: Leontief's Structure of American Economy (34), Klein and Rubin (33), Markowitz's Portfolio Selection (37), Frisch and Waugh (23), the young Durbin and Watson (17–18), the Cambridge programme's own reports (6–16), and the United Nations documents (93–99) that carried Stone's accounting standard around the world. Its headnote records the book's internal coherence: the essays cite one another by roman numeral — the collection is one system, cross-referenced, like the accounts it describes. Twenty of the entries are Stone's own earlier papers: the essays are a summation, and the bibliography is their genealogy.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Richard Stone, Mathematical Models of the Economy and Other Essays (Chapman and Hall, London) — title page, contents and List of Works Cited photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-stone-models",
+     "why": "The brain's seventh book, and its first new ring since computation: models."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-models",
+     "to": "input-output",
+     "why": "Essays III, V and XIV of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-models",
+     "to": "cambridge-growth-model",
+     "why": "Essay I of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-models",
+     "to": "consistency",
+     "why": "Essay IV of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-models",
+     "to": "frisch-waugh",
+     "why": "Essay VII of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-models",
+     "to": "seasonal-adjustment",
+     "why": "Essay VI of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-models",
+     "to": "linear-expenditure-system",
+     "why": "Essay VIII of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-models",
+     "to": "social-accounting-matrix",
+     "why": "Essays XI–XIV of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-models",
+     "to": "demographic-accounting",
+     "why": "Essays XVIII–XIX of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-stone-models",
+     "to": "stone-bibliography",
+     "why": "The book's List of Works Cited, read as its index."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "input-output",
+     "to": "inverse-and-determinant",
+     "why": "Solving (I − A)x = d is Shields's inverse, at the scale of a national economy."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "input-output",
+     "to": "numerical-linear-algebra",
+     "why": "Conte & de Boor's systems of equations, grown from a chapter into an economy."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "cambridge-growth-model",
+     "to": "rank",
+     "why": "Degrees of freedom are variables minus rank: Shields's count decides what a planner may choose."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "consistency",
+     "to": "social-accounting-matrix",
+     "why": "The social accounting matrix is consistency made visible — every row balanced against its column."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "frisch-waugh",
+     "to": "least-squares",
+     "why": "The theorem is a fact about least-squares fits: partialling out before regressing changes nothing."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "frisch-waugh",
+     "to": "dot-product",
+     "why": "A residual is an orthogonal remainder — projection, in Shields's sense, inside statistics."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "seasonal-adjustment",
+     "to": "error",
+     "why": "The residual series is Conte & de Boor's error term, given a distribution and interrogated."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "linear-expenditure-system",
+     "to": "least-squares",
+     "why": "Its parameters are estimated by regression from budget studies and time series."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "demographic-accounting",
+     "to": "input-output",
+     "why": "The same matrix machinery, with people flowing through it in place of commodities."
+    }
+   }
+  ],
+  "state": "664710d8d71f9c91d6a666b40b18a304922114b7ef4ae1a6d9182168d81f7ada"
+ }
+}
