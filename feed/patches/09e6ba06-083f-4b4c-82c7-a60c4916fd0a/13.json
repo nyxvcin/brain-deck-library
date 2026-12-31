@@ -1,0 +1,243 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 13,
+ "parent": "882b94cb62de62909e0b6e31e83b89a4af7121a5cdbbdd5cfbfbe82b12c5a278",
+ "state": "96de441c7a74c3b758e54a89c70712555fa6c472e6942b2cbdcf1a2e69b8912a",
+ "patch": {
+  "id": "p12",
+  "date": "2026-12-31",
+  "why": "Nourse, Regional Economics: the models ring located — systems of cities, agglomeration, land rent, regional accounts and growth.",
+  "parent": "882b94cb62de62909e0b6e31e83b89a4af7121a5cdbbdd5cfbfbe82b12c5a278",
+  "ops": [
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-nourse-regional",
+     "ring": "books",
+     "title": "The twelfth book: Nourse, Regional Economics",
+     "text": "Regional Economics: A Study in the Economic Structure, Stability, and Growth of Regions, by Hugh O. Nourse, Associate Professor of Economics at the University of Missouri—St. Louis (McGraw-Hill Book Company — title page as photographed; no year photographed, none claimed). Ten chapters in two parts: Part I, Regional Structure — introduction (p. 1), location of the individual producer (9), systems of cities (33), industrial location patterns (63), land use (93); Part II, Measurement and Change in Regional Economic Activity — measurement of regional economic activity (129), interregional theory of income and trade (155), regional economic growth (181), the impact of growth on regional structure (209), public policy (225); selected bibliography 237, index 241. the steward photographed its title page, contents, and index on 2026-12-31. It is the models ring's third book, and it answers a question Tinbergen only opened: his Chapter 7 gave models several regions and charged them transportation costs — Nourse gives space itself a whole economics, where distance is a price, location is a decision, and a region is a model with borders drawn through it.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Nourse, Regional Economics: A Study in the Economic Structure, Stability, and Growth of Regions (McGraw-Hill) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "location-of-producer",
+     "ring": "models",
+     "title": "The location of the individual producer: optimization with an address (Ch. 2)",
+     "text": "Chapter 2 (p. 9) starts the subject at its atom: one producer choosing where to be. The tools are the calculus of the firm with location admitted as a variable — profit maximization as motivation (9–11), cost minimization, the least-cost combination of inputs (12–15) drawn with isoquants (defined, 13) and the isocost line (13–15), cost and scale of output (economies of scale, 17), receipts varying with location (20–24, including geographic price discrimination, 49–52), conditions for optimum location, and uncertainty admitted at the end (with the survival argument, 11, and chance in the location decision, 11, kept in the index's own honesty). Alfred Weber's least-cost location theory stands in the footnotes (74n.) as the tradition's root. It is Tinbergen's factor-substitution problem given coordinates: the producer does not merely choose proportions among factors; he chooses where the choosing happens, and transport costs grade every candidate site.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Nourse, Regional Economics: A Study in the Economic Structure, Stability, and Growth of Regions (McGraw-Hill) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "systems-of-cities",
+     "ring": "geometry",
+     "title": "Systems of cities: trading areas on a homogeneous plain (Ch. 3)",
+     "text": "Chapter 3 (p. 33) is geometry outright. On a homogeneous plain, a central place (defined, 40) serves a market area (34–40, 59) whose reach is set by distance and transport cost; a simple model of a system of cities (40–45) tiles the plain with such places, and the hierarchy of central places (59–62) stacks them — hamlet, town, city — each level supplying the goods the level below cannot support, with a rank-size rule (48) describing the sizes the system settles into and the Iowa countryside called in as the model's correspondence with reality (45–47). The index keeps the model's seams visible: contradictions in the simple system (44–45, 58), historical accident (58), resource endowment (58–59) — the plain is homogeneous; the world declines to be. August Lösch's footnotes run through the chapter (33n.–52n.) like a second author. Filed in the geometry ring: this is the SMSG's coordinate plane with an economy drawn on it, distance doing the work that transport gradients (95) price.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Nourse, Regional Economics: A Study in the Economic Structure, Stability, and Growth of Regions (McGraw-Hill) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "agglomeration-and-orientation",
+     "ring": "models",
+     "title": "Orientation and agglomeration: why industry clusters (Ch. 4)",
+     "text": "Chapter 4 (p. 63) explains the map of manufacturing. Industries orient: material-oriented (66, 76, 84–85) toward their inputs when production loses weight (weight losing process, 75–76), market-oriented (67, 83–84, 88) toward their customers when it gains (76), labor-oriented (67, 83–84, 88) toward cheap hands — with geographic variation in input prices underneath (materials 69–71, labor 71–73, land 73) and transportation rates (69–71) charging for every mile of the choice. Then the chapter's second force: agglomeration economies (85–92; defined, 85) — external economies of scale (87–89), to the firm (85) and to the industry (85, 88–89), transfer economies (defined, 86) — the savings of being near suppliers, workers, and rivals, which pull firms together even when the plain says spread out. Measurement keeps pace: the coefficient of localization (defined, 66; computed for U.S. industries, 65) scores how concentrated an industry is. Two forces, dispersion and clustering, and the industrial map is their compromise.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Nourse, Regional Economics: A Study in the Economic Structure, Stability, and Growth of Regions (McGraw-Hill) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "land-use-rent",
+     "ring": "geometry",
+     "title": "Land use and the rent bid curve: rent as a function of distance (Ch. 5)",
+     "text": "Chapter 5 (p. 93) prices the ground itself. Each use of land bids a ceiling rent (defined, 99) — the most it can pay at each distance from the center — and the rent bid curve (for agriculture defined at 99–100; manufacturing 107–110; housing 110–114; commercial enterprise 105–107) slopes down as distance taxes access, drawing a rent gradient (100–101, 114–115, 119–121) and a rent surface (100–101, 115) over the city. Uses sort themselves along the slope: the concentric land use theory (115) rings the center with zones — the central business district (105–106, 119–121) at the peak — and the conditions for spatial equilibrium (115–117) state when the sorting rests; the chapter then modifies the theory toward realism (117–121), letting transport networks bend the curves (117–119) and multiple centers raise satellite cities (119–121). It is the SMSG's function concept wearing a surveyor's chain: rent is a function of distance, and the city's shape is its graph.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Nourse, Regional Economics: A Study in the Economic Structure, Stability, and Growth of Regions (McGraw-Hill) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "regional-accounts",
+     "ring": "models",
+     "title": "Measuring a region: its input–output table, its base, its multiplier (Chs. 6–7)",
+     "text": "Part II turns from structure to measurement. Chapter 6 (p. 129) first draws the object — defining the region (statistical definition, 129–135; Standard Metropolitan Statistical Areas, defined, 130; State Economic Areas, 130–131; Functional Economic Areas, 130) — then builds a descriptive input–output model of a region (the table explained at 137–142, interindustry purchases and sales at 140, value added defined at 141–142), personal income by regions (145), and interregional trade (149–150). Chapter 7 (155) sets the region in motion: a short-run model of an open economy (156–160), economic base studies (161–162) splitting employment into basic and nonbasic (the basic-nonbasic ratio, 161–163), and the multiplier (159–161) driven by the marginal propensities to consume, to import, and to spend locally (159) — export income recirculating until leakage drains it — with impact studies (163–176), intersectoral flows (California's, 160n.–174n.), and business cycles and regions (176–179) closing the account. Stone's national table, cut to a region and opened to trade: the same double-entry discipline, one border smaller.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Nourse, Regional Economics: A Study in the Economic Structure, Stability, and Growth of Regions (McGraw-Hill) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "regional-growth",
+     "ring": "models",
+     "title": "Regional growth and its feedback on structure (Chs. 8–10)",
+     "text": "Chapter 8 (p. 181) asks why regions grow at different rates: a simple long-run model of an open economy (181–192), differential growth rates in the volume of production (193–197) and in per capita income (197–205), industry-mix and resource migration (186–192) doing the explaining, and labor and capital migration as the equilibrator — factors moving toward higher returns until equalizing differences in wages (198–201) absorb the gaps, mobility of capital (205–206) included. Chapter 9 (209) closes the loop: growth reshapes the structure it grew from — population growth (209–210), rising per capita income (212–214), falling transportation costs (215–218), technological change, and urbanization (222–223), with growth poles (222) and the city-size distribution (222–223) among the results. Chapter 10 (225) hands the whole apparatus to public policy: the role of government (226–229), social costs and benefits (227–228), spillovers (231), subsidies for industrial development (234), urban renewal (235–236), zoning (236). Tinbergen modeled growth for nations; Nourse shows the same machinery running at regional scale, where the borders leak and the factors walk.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Nourse, Regional Economics: A Study in the Economic Structure, Stability, and Growth of Regions (McGraw-Hill) — title page, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-nourse-regional",
+     "why": "The brain's twelfth book; the models ring goes spatial."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nourse-regional",
+     "to": "location-of-producer",
+     "why": "Chapter 2 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nourse-regional",
+     "to": "systems-of-cities",
+     "why": "Chapter 3 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nourse-regional",
+     "to": "agglomeration-and-orientation",
+     "why": "Chapter 4 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nourse-regional",
+     "to": "land-use-rent",
+     "why": "Chapter 5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nourse-regional",
+     "to": "regional-accounts",
+     "why": "Chapters 6 and 7 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-nourse-regional",
+     "to": "regional-growth",
+     "why": "Chapters 8 through 10 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "location-of-producer",
+     "to": "linear-programming",
+     "why": "Kin in optimization: the producer's least-cost combination is the small, drawable ancestor of Tinbergen's programming problem."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "location-of-producer",
+     "to": "production-and-substitution",
+     "why": "Tinbergen's factor substitution, given coordinates: choose the proportions, and choose where."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "systems-of-cities",
+     "to": "distance-and-slope",
+     "why": "Market areas are drawn by distance: the SMSG's coordinate geometry, with transport cost as the metric."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "land-use-rent",
+     "to": "function-concept",
+     "why": "The rent bid curve is a function of distance; the city's rings are its level sets."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "land-use-rent",
+     "to": "systems-of-cities",
+     "why": "The rings of land use wrap the central place whose market area Chapter 3 draws."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "regional-accounts",
+     "to": "input-output",
+     "why": "Stone's national table cut to a region and opened to interregional trade — the same ledger, one border smaller."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "regional-accounts",
+     "to": "linear-expenditure-system",
+     "why": "The multiplier runs on Stone's territory: marginal propensities to consume and import decide how far an export dollar travels."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "regional-growth",
+     "to": "macromodel",
+     "why": "Tinbergen's growth machinery at regional scale: differential rates, and migration as the equilibrator his closed models lacked."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "regional-growth",
+     "to": "dynamic-input-output",
+     "why": "Tinbergen's Chapter 7 opened the regional question — sectors and regions, transport costs; Nourse's book is the full answer."
+    }
+   }
+  ],
+  "state": "96de441c7a74c3b758e54a89c70712555fa6c472e6942b2cbdcf1a2e69b8912a"
+ }
+}
