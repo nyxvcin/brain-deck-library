@@ -1,0 +1,375 @@
+{
+ "format": "sphere-brain-patch",
+ "sbf": "2.0",
+ "brain_id": "09e6ba06-083f-4b4c-82c7-a60c4916fd0a",
+ "edition": 3,
+ "parent": "10e4c835ad9f7e4abc5b1321e7bbcbefd3cef8dba781ab5b3ce3c798c840724a",
+ "state": "cd2f53e4a84d2216ef904272d3a1da99d292c665dfbe279c9dfdc6dcfbc35c5a",
+ "patch": {
+  "id": "p2",
+  "date": "2026-12-31",
+  "why": "Mendelson, Introduction to Topology (3rd edition): the topology ring — metric and topological spaces, connectedness, compactness, the fundamental group.",
+  "parent": "10e4c835ad9f7e4abc5b1321e7bbcbefd3cef8dba781ab5b3ce3c798c840724a",
+  "ops": [
+   {
+    "op": "add_ring",
+    "ring": {
+     "id": "topology",
+     "name": "TOPOLOGY",
+     "note": "Nearness without distance: sets, metrics, open sets, and the properties of spaces — connectedness, compactness — that maps preserve."
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "book-mendelson-topology",
+     "ring": "books",
+     "title": "The second book: Mendelson, Introduction to Topology, 3rd edition",
+     "text": "Introduction to Topology by Bert Mendelson, 3rd edition (no publisher named on the cover as photographed). Five chapters: Theory of Sets (pp. 1–28), Metric Spaces (29–69), Topological Spaces (70–111), Connectedness (112–156), Compactness (157–191); bibliography at 192, index at 203. the steward photographed its cover, contents, and index on 2026-12-31. The contents pages bear a reader's pencil checkmarks beside many sections of Chapters 2–5: this copy was studied. Where the SMSG text climbs from numbers to structure, Mendelson starts from sets and asks what nearness itself is — the brain's second book opens a second front.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "mendelson-ch1-sets",
+     "ring": "topology",
+     "title": "Chapter 1 — Theory of Sets (pp. 1–28): the language, rebuilt exactly",
+     "text": "Before any topology, the language: sets and subsets, the operations (union, intersection, complement), indexed families of sets, products of sets, functions, relations, composition of functions with diagrams, inverse functions with extensions and restrictions, and arbitrary products. Everything the SMSG text used informally — its functions, its ordered pairs, its one-to-one correspondences (its index: 120, 189, 680, 783) — is here defined once, exactly, as the foundation the rest of the book stands on. Peano's axioms and the successor function appear on page 1: even the natural numbers are rebuilt before use.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "metric-space",
+     "ring": "topology",
+     "title": "A metric space: distance, abstracted into axioms (Ch. 2)",
+     "text": "Chapter 2 takes the SMSG's distance formula and asks what makes it a distance: a function assigning to each pair of points a number that is positive for distinct points, zero only for a point with itself, symmetric, and obeying the triangle inequality. Any set with such a function is a metric space (§2, p. 30) — the Euclidean distance is one metric among many, and spaces can be metrically equivalent (60) or isometric (60) without sharing one. On this single abstraction the chapter rebuilds continuity (§3), open balls and neighborhoods (§4), limits (§5), open and closed sets (§6) — and ends with an infinite-dimensional Euclidean space, the Hilbert space of the index (66).",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "continuity",
+     "ring": "topology",
+     "title": "Continuity: the preimage of every open set is open",
+     "text": "The concept both books were walking toward. In metric spaces (Mendelson, Ch. 2 §3) continuity is still about distances shrinking; the topological definition (Ch. 3 §5, pp. 87–88; index: continuous, 36, 37, 88) discards the distances: a function is continuous when the inverse image of every open set is open. Nothing in the definition mentions numbers at all — which is why it survives where limits cannot be stated, and why the intermediate value theorem (122) reappears in Chapter 4 as a theorem about connectedness rather than about graphs. The SMSG's sequences pointed at limits (its index: limit of a sequence, 754); Mendelson names the thing itself.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "topological-space",
+     "ring": "topology",
+     "title": "A topological space: nearness declared, distance dismissed (Ch. 3)",
+     "text": "Chapter 3's object (p. 71): a set together with a chosen family of subsets called open — the family containing the empty set and the whole set, closed under arbitrary unions and finite intersections. That is all. From it, neighborhoods (75), closure, interior, and boundary (81) are defined without any distance; the Hausdorff axiom (76) asks that distinct points have disjoint neighborhoods, the least politeness a space can offer; the discrete topology (72), where every set is open, is the limiting case. A metric induces such a family (the index: 'topological space associated with a metric', 71) — but the family can exist where no metric does. Structure first, exactly as the SMSG taught: here the structure is nearness itself.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "homeomorphism",
+     "ring": "topology",
+     "title": "Homeomorphism: when two spaces are the same space (p. 90)",
+     "text": "Chapter 3 §5 ends by naming topology's equality: a homeomorphism is a bijection continuous in both directions — a perfect translation between two spaces that preserves every open set, hence every topological property (index: topological property, 115). What a homeomorphism preserves is what topology studies; what it destroys (distances, angles, straightness) is what topology discards. It stands in this brain beside the SMSG's equivalence of problems and the algebraists' isomorphism (index: isomorphism, 155): three books' worth of the same instinct — sameness is always sameness under a chosen kind of map.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "connectedness",
+     "ring": "topology",
+     "title": "Connectedness: a space that cannot be split in two (Ch. 4)",
+     "text": "Chapter 4's property (p. 113): a space is connected if it cannot be divided into two disjoint nonempty open sets — one piece, in the only sense topology can say it. On the real line (§3, p. 119) connectedness is exactly the intervals, and its first applications (§4) are the theorems calculus always assumed: the intermediate value theorem (122) and fixed points (123–127). The chapter refines the notion — components, the maximal connected pieces (130), local connectedness (130), path-connectedness (133), where any two points are joined by a path — each refinement a separate way for a space to hold together.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "fundamental-group",
+     "ring": "topology",
+     "title": "The fundamental group: algebra assigned to a space (Ch. 4 §§7–8)",
+     "text": "The book's summit. Paths in a space (p. 134) can be composed end to end; loops — paths that end where they began (135) — can be deformed into one another, and paths that deform into each other are homotopic (141), forming homotopy classes (145). The classes of loops at a point, composed, form a group (the index binds it plainly: Group, 108; the chapter's title names it: the fundamental group, §7, p. 139). A space is simply connected (151) when that group is trivial — every loop shrinks to a point. The SMSG's long climb ended with abstract groups on an empty stage; Mendelson builds a group out of a space's own shape. This is where algebra and geometry stop being separate subjects.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "brouwer-fixed-point",
+     "ring": "topology",
+     "title": "Brouwer's fixed-point theorem: every map of a disc fixes a point (p. 125)",
+     "text": "Among Chapter 4's applications of connectedness (§4, pp. 122–130): the fixed-point entries run 123–127, the Brouwer fixed-point theorem stands at 125, the disc at 126, the n-sphere at 59 and 127, antipodal points at 127, and the Borsuk-Ulam theorem at 128. The claim, for the disc: any continuous map of a disc into itself leaves at least one point unmoved. Stir a cup of coffee, the slogan goes, and some point of the coffee is exactly where it started. Kept here as the type specimen of a topological theorem: a statement about all continuous maps at once, proved from the shape of the space alone.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "compactness",
+     "ring": "topology",
+     "title": "Compactness: every open covering has a finite subcovering (Ch. 5)",
+     "text": "Chapter 5's property (pp. 158–159; index: covering, 158; finite, 158; open, 159; subcovering, 158): a space is compact when every covering of it by open sets can be thinned to finitely many that still cover. Finiteness, extracted from arbitrary infinity — the property that makes infinite spaces behave, in theorem after theorem, like finite ones. On the real line (§3, p. 164) it is the Heine-Borel theorem (167): compact means closed and bounded. In metric spaces (§§5–6) it meets the SMSG's sequences head-on: the Bolzano-Weierstrass property (175–176, 183–184), the Lebesgue number (175), Cauchy sequences (178), completeness (178), and at the chapter's edge a Banach space (179). One-point compactification (172) shows the property can even be given to a space that lacks it, by adding a single point at infinity.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "surfaces-by-identification",
+     "ring": "topology",
+     "title": "Surfaces by identification: glue the edges, get a world (Ch. 3 §8, Ch. 5 §7)",
+     "text": "The book's closing construction (§7 of Ch. 5, from p. 186; prepared by identification topologies, Ch. 3 §8, p. 101): take a polygon and declare its edges glued in pairs, with directions — and the quotient is a surface. The index is the atlas: cylinder, 187; Möbius strip, 189; torus, 106, 190; Klein bottle, 192; projective plane, 195–197; crosscap, 198; surface symbol, 198; orientable and non-orientable, 190. A sphere with a handle, a bottle whose inside is its outside, a plane that cannot be embedded in our space at all — all from one square of paper and a gluing rule. The Cantor set stands in the same section's index neighborhood (101): the book's menagerie of spaces that defeat intuition, gathered in one chapter.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "cantor-set",
+     "ring": "topology",
+     "title": "The Cantor set: uncountable, and almost nothing there (p. 101)",
+     "text": "One index line — Cantor set, 101 — for the standard counterexample of the whole subject: begin with the interval, delete its open middle third, delete the middle thirds of what remains, forever. What survives is closed, contains no interval at all, and yet holds as many points as the original interval (the index keeps the company it keeps: uncountable, 181; dense, 178, whose opposite it is). It is compact — closed and bounded, by the Heine-Borel reading — and it is the first exhibit in every later argument that intuition about 'how much' is two arguments (size and measure) wearing one coat.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_point",
+    "point": {
+     "id": "categories-and-functors",
+     "ring": "topology",
+     "title": "Categories and functors: the book's last page of foundations (Ch. 3 §9)",
+     "text": "A topology text that ends its foundational chapter with category theory (p. 107; index: Category, 107; Functor, 107; Group, 108): a category is a collection of objects with the maps between them, composed; a functor is a map between categories that respects the composition. It is the SMSG finale one level up — where the SMSG abstracted number systems into groups and fields, Mendelson's last foundational section abstracts the pattern of abstraction itself: objects, maps, and maps between systems of maps. The fundamental group, two chapters later, is exactly a functor's output: a space goes in, a group comes out, and continuous maps become homomorphisms.",
+     "date": "2026-12-31",
+     "status": "settled",
+     "sources": [
+      "Bert Mendelson, Introduction to Topology, 3rd edition — cover, contents and index photographed, 2026-12-31"
+     ]
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "core",
+     "to": "book-mendelson-topology",
+     "why": "The brain's second book; it opens the topology ring."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-mendelson-topology",
+     "to": "mendelson-ch1-sets",
+     "why": "Chapter 1 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-mendelson-topology",
+     "to": "metric-space",
+     "why": "Chapter 2 of the book: metric spaces."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-mendelson-topology",
+     "to": "topological-space",
+     "why": "Chapter 3 of the book: topological spaces."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-mendelson-topology",
+     "to": "connectedness",
+     "why": "Chapter 4 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-mendelson-topology",
+     "to": "compactness",
+     "why": "Chapter 5 of the book."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "book-mendelson-topology",
+     "to": "surfaces-by-identification",
+     "why": "The book's closing construction (Ch. 5 §7)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "mendelson-ch1-sets",
+     "to": "function-concept",
+     "why": "The SMSG's function concept, rebuilt with full rigor: functions, relations, composition, inverses (Ch. 1 §§6–9)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "metric-space",
+     "to": "distance-and-slope",
+     "why": "The SMSG's distance formula, abstracted into the metric axioms."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "metric-space",
+     "to": "continuity",
+     "why": "Continuity first in metric spaces (Ch. 2 §3)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "continuity",
+     "to": "topological-space",
+     "why": "The topological definition of continuity (Ch. 3 §5) needs the space concept — and then no longer needs distance."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "topological-space",
+     "to": "homeomorphism",
+     "why": "Named at the end of Ch. 3 §5 (p. 90)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "topological-space",
+     "to": "surfaces-by-identification",
+     "why": "Identification topologies (Ch. 3 §8) are the construction's machinery."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "topological-space",
+     "to": "cantor-set",
+     "why": "The subject's standing counterexample, at p. 101."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "topological-space",
+     "to": "categories-and-functors",
+     "why": "Ch. 3 §9 closes the foundational chapter."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "connectedness",
+     "to": "fundamental-group",
+     "why": "Ch. 4 §§7–8 grow from path-connectedness."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "connectedness",
+     "to": "brouwer-fixed-point",
+     "why": "An application of connectedness (Ch. 4 §4)."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "fundamental-group",
+     "to": "abstract-algebra-horizon",
+     "why": "The SMSG's abstract groups, met again — this time built from a space's shape."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "homeomorphism",
+     "to": "equivalence",
+     "why": "Sameness of spaces under continuous translation, kin to the SMSG's equivalence of problems."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "compactness",
+     "to": "sequences-and-series",
+     "why": "Bolzano-Weierstrass: in metric spaces compactness is sequential — the SMSG's sequences return as the test."
+    }
+   },
+   {
+    "op": "add_synapse",
+    "edge": {
+     "from": "categories-and-functors",
+     "to": "abstract-algebra-horizon",
+     "why": "Both books end by abstracting: the SMSG names structures, Mendelson names the maps between structures."
+    }
+   }
+  ],
+  "state": "cd2f53e4a84d2216ef904272d3a1da99d292c665dfbe279c9dfdc6dcfbc35c5a"
+ }
+}
